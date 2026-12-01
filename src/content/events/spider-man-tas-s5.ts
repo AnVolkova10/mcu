@@ -60,6 +60,17 @@ export default defineEvents('spider-man-tas-s5', [
     locations: ['battleworld-proving-ground', 'miriam-castle'],
   },
   {
+    id: 'spider-carnage-destroys-every-reality',
+    date: { year: 1997, order: 45 },
+    segment: 'E12',
+    title: "Spider-Carnage's bomb destroys every reality",
+    branch: 'destroyed-universe-1997',
+    text: [
+      "[Spider-Carnage](spider-carnage), a Peter Parker bonded with a Carnage symbiote, sets off a bomb that destroys every reality. When the blast reaches the dimension of [the Beyonder](the-beyonder), he and [Madame Web](madame-web) turn back time to gather Spider-Men from other realities to stop him.",
+    ],
+    locations: ['spider-carnage-new-york'],
+  },
+  {
     id: 'spider-men-spider-carnage',
     date: { year: 1997, order: 50 },
     segment: 'E12–E13',

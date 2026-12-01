@@ -62,7 +62,7 @@ Si la producción es una realidad que todavía no está (como pasó con Legion, 
   },
 ```
 
-El universo nuevo aparece solo en el mapa Multiverso, pero en un carril por defecto que se pisa con Noir. Para ordenarlo, sumale una altura en `LANES`, en `src/features/map/multiverse/strands.ts`. Con las ramas pasa lo mismo: aparecen solas, a la altura libre más cercana a su universo, y `BRANCH_LANES` fija su altura a ojo. Mirá el mapa con todos los universos: una rama no puede pisar a otra en los años que comparten.
+El universo nuevo aparece solo en el mapa Multiverso, pero en un carril por defecto que se pisa con Noir. Para ordenarlo, sumale una altura en `LANES`, en `src/features/map/multiverse/strands.ts`. Con las ramas pasa lo mismo: aparecen solas, a la altura libre más cercana a su universo, y `BRANCH_LANES` fija su altura a ojo. Si la etiqueta de una rama pisa una línea u otra etiqueta, `LABEL_BELOW` la pone debajo de su punta y `LABEL_LEFT` antes del brote. Mirá el mapa con todos los universos: una rama no puede pisar a otra en los años que comparten.
 
 Una rama es una realidad que se separa de su universo. Va en `branches`, en el mismo archivo:
 

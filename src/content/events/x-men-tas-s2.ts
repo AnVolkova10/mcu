@@ -92,6 +92,7 @@ export default defineEvents('x-men-tas-s2', [
     date: { year: 3999, order: 10 },
     segment: 'E7–E8',
     title: "Cable races back to undo Bishop's change, and his son Tyler is saved",
+    branch: 'cable-future',
     text: [
       "In 3999, ruled by [Apocalypse](en-sabah-nur-apocalypse), a time storm erases fighters on both sides of [Cable](cable-nathan-summers)'s war: Bishop has destroyed the plague of 1993 before it could make the antibodies mutants will need. Cable watches his son Tyler vanish and goes back to stop him, and when he returns his world is saved and Tyler greets him.",
     ],

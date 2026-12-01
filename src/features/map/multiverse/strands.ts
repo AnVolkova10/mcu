@@ -29,6 +29,8 @@ export interface Strand {
   label: string;
   path: string;
   beads: Bead[];
+  /** Where the line leaves the strand it splits from, and where it ends. */
+  start: { x: number; y: number };
   end: { x: number; y: number };
   /** A branch that lives a single date: too short to carry its label above, so the label trails it. */
   stub: boolean;
@@ -37,9 +39,11 @@ export interface Strand {
 /** Vertical place of each main strand; the Sacred Timeline runs through the middle. */
 const LANES: Record<string, number> = { 'earth-10005': 170, 'earth-616': 345, 'earth-92131': 560, 'earth-62533': 650, 'earth-19264': 770 };
 /** Height of each branch, chosen by eye. A branch missing here takes the nearest free height (`freeLane`). */
-const BRANCH_LANES: Record<string, number> = { 'fox-original': 92, 'chronicom-war': 262, 'shattered-earth-2091': 428, 'last-panther-future': 482, 'first-1993': 518, 'bishop-future': 632, 'legion-original': 730, 'world-killer-future': 775 };
+const BRANCH_LANES: Record<string, number> = { 'fox-original': 92, 'chronicom-war': 262, 'shattered-earth-2091': 428, 'last-panther-future': 482, 'first-1993': 518, 'bishop-future': 632, 'legion-original': 730, 'world-killer-future': 775, 'moscow-ambush-2023': 52, 'cable-future': 540, 'destroyed-universe-1997': 520 };
 /** Branches whose strand drops into their last bead, so the label goes under the bead instead of over the line. Chosen by eye. */
-export const LABEL_BELOW: ReadonlySet<string> = new Set(['shattered-earth-2091']);
+export const LABEL_BELOW: ReadonlySet<string> = new Set(['shattered-earth-2091', 'cable-future']);
+/** Short branches whose label goes before the sprout, where trailing it would run off the map or over another label. Chosen by eye. */
+export const LABEL_LEFT: ReadonlySet<string> = new Set(['first-1993', 'moscow-ambush-2023']);
 /** Closest two strands may run while they share years. */
 const GAP = 50;
 
@@ -68,7 +72,7 @@ function buildStrand(id: string, universe: Universe, label: string, events: Arch
     else byIndex.set(index, [event]);
   }
   const beads = [...byIndex.entries()].map(([index, list]) => ({ group: groups[index], index, events: list, x: beadX(index), y: yAt(beadX(index)) }));
-  return { id, universe, branch, label, path: `M ${points.join(' L ')}`, beads, end: { x: x1, y: yAt(x1) }, stub };
+  return { id, universe, branch, label, path: `M ${points.join(' L ')}`, beads, start: { x: x0, y: yAt(x0) }, end: { x: x1, y: yAt(x1) }, stub };
 }
 
 const smooth = (t: number) => t * t * (3 - 2 * t);

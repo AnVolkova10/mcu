@@ -159,6 +159,7 @@ export default defineEvents('x-men-tas-s4', [
     date: { year: 3999, order: 30 },
     segment: 'E18–E20',
     title: 'Cable loses his time computer to Apocalypse and steals a time ship',
+    branch: 'cable-future',
     text: [
       'In Cairo, [Apocalypse](en-sabah-nur-apocalypse) traps [Cable](cable-nathan-summers) and the Clan Chosen and takes his time computer to reach the Axis of Time. Cable steals a time machine to go back and fight him, and Apocalypse diverts the trip so that Cable lands in the present.',
     ],

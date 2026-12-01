@@ -61,12 +61,24 @@ export default defineEvents('x-men-days-of-future-past', [
     ],
   },
   {
+    id: 'sentinels-kill-the-moscow-mutants',
+    date: { year: 2023, order: 5 },
+    title: 'Sentinels kill the mutants hiding in Moscow',
+    branch: 'moscow-ambush-2023',
+    text: [
+      'In 2023, [Sentinels](object:sentinels) that adapt to any mutant power find [Kitty Pryde](kitty-pryde), [Bishop](bishop-lucas-bishop), [Iceman](iceman-bobby-drake), [Colossus](colossus-piotr-rasputin), [Blink](blink-clarice-ferguson), [Sunspot](sunspot-roberto-da-costa) and [Warpath](warpath-james-proudstar) in an underground hideout in Moscow. The others die holding them off while Kitty sends the mind of Bishop a few days back to warn them.',
+    ],
+    locations: ['ruined-underground-metro-catacombs'],
+    objects: [{ id: 'sentinels', at: ['ruined-underground-metro-catacombs'] }],
+    deaths: ['iceman-bobby-drake', 'colossus-piotr-rasputin', 'blink-clarice-ferguson', 'sunspot-roberto-da-costa', 'warpath-james-proudstar'],
+  },
+  {
     id: 'kitty-rewinds-moscow-ambush',
     date: { year: 2023, order: 10 },
     title: 'Kitty Pryde rewinds a Sentinel ambush in Moscow',
     branch: 'fox-original',
     text: [
-      'In 2023, [Sentinels](object:sentinels) that adapt to any mutant power have killed most mutants and the humans who help them. In an underground hideout in Moscow they find [Kitty Pryde](kitty-pryde), [Bishop](bishop-lucas-bishop), [Iceman](iceman-bobby-drake), [Colossus](colossus-piotr-rasputin), [Blink](blink-clarice-ferguson), [Sunspot](sunspot-roberto-da-costa) and [Warpath](warpath-james-proudstar). The others die holding them off while Kitty sends the mind of Bishop a few days back to warn them, and the attack never happens.',
+      'In 2023, [Sentinels](object:sentinels) that adapt to any mutant power have killed most mutants and the humans who help them. Warned by [Bishop](bishop-lucas-bishop), whose mind [Kitty Pryde](kitty-pryde) has sent a few days back, [Iceman](iceman-bobby-drake), [Colossus](colossus-piotr-rasputin), [Blink](blink-clarice-ferguson), [Sunspot](sunspot-roberto-da-costa) and [Warpath](warpath-james-proudstar) leave their hideout in Moscow before the Sentinels arrive.',
     ],
     locations: ['ruined-underground-metro-catacombs'],
     objects: [{ id: 'sentinels', at: ['ruined-underground-metro-catacombs'] }],

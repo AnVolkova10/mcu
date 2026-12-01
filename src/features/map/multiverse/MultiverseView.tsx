@@ -4,7 +4,7 @@ import type { DateGroup } from '@/domain/archive';
 import { href } from '@/app/router';
 import { cn } from '@/shared/lib/cn';
 import { PlaceCard } from '../SideCards';
-import { HEIGHT, LABEL_BELOW, periodMarks, strands, WIDTH, xOf, type Bead, type Strand } from './strands';
+import { HEIGHT, LABEL_BELOW, LABEL_LEFT, periodMarks, strands, WIDTH, xOf, type Bead, type Strand } from './strands';
 
 interface MultiverseViewProps {
   group: DateGroup | null;
@@ -71,9 +71,9 @@ export function MultiverseView({ group, universes, onPickDate }: MultiverseViewP
                   </a>
                 ) : (
                   <text
-                    x={strand.stub ? strand.end.x + 8 : Math.min(strand.end.x, WIDTH - 12)}
+                    x={LABEL_LEFT.has(strand.id) ? strand.start.x - 6 : strand.stub ? strand.end.x + 8 : Math.min(strand.end.x, WIDTH - 12)}
                     y={strand.stub ? strand.end.y + 4 : LABEL_BELOW.has(strand.id) ? strand.end.y + 24 : strand.end.y - 12}
-                    textAnchor={strand.stub ? 'start' : 'end'}
+                    textAnchor={strand.stub && !LABEL_LEFT.has(strand.id) ? 'start' : 'end'}
                     fill={color}
                     fontSize={12}
                     fontWeight={600}

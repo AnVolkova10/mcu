@@ -72,6 +72,15 @@ export const branches = {
     erased: true,
     description: 'The timeline erased by Days of Future Past: Weapon X, Three Mile Island and the Sentinel apocalypse of 2023.',
   },
+  'moscow-ambush-2023': {
+    universe: 'earth-10005',
+    parent: 'fox-original',
+    name: 'The Moscow ambush',
+    designation: 'Earth-TRN1942',
+    divergence: 2023,
+    erased: true,
+    description: "The days of 2023 in which the Sentinels find the mutants hiding in Moscow and kill them, until Kitty Pryde sends Bishop's mind back to warn them and the attack never happens.",
+  },
   'bishop-future': {
     universe: 'earth-92131',
     name: "Bishop's future",
@@ -94,6 +103,21 @@ export const branches = {
     divergence: 1959,
     erased: true,
     description: "The timeline in which Trevor Fitzroy's bomb kills the young Charles Xavier in 1959: there are no X-Men, Magneto's rebels fight a war in the ruins of New York, and Master Mold rules 2055. Bishop and the married Wolverine and Storm of this world erase it by going back and saving Xavier.",
+  },
+  'cable-future': {
+    universe: 'earth-92131',
+    name: "Cable's future",
+    designation: 'Earth-13393',
+    divergence: 1998,
+    description: 'The far future Cable comes from, where Apocalypse rules the Earth. Around 3960 Clan Askani raises the boy Nathan, and in 3999 Cable fights Apocalypse with the Clan Chosen.',
+  },
+  'destroyed-universe-1997': {
+    universe: 'earth-92131',
+    name: 'The destroyed universe',
+    designation: 'Earth-33489',
+    divergence: 1997,
+    erased: true,
+    description: "The 1997 in which Spider-Carnage's bomb destroys every reality, until the Beyonder and Madame Web turn back time and gather Spider-Men from other realities to stop him.",
   },
   'legion-original': {
     universe: 'earth-19264',

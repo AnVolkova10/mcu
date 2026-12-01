@@ -22,6 +22,7 @@ export default defineEvents('x-men-97-s2', [
     date: { year: 3960, order: 20 },
     segment: 'S1 E10–S2 E2',
     title: 'Forge finds the lost X-Men in 3960, and Nathan sends them home',
+    branch: 'cable-future',
     text: [
       '[Cyclops](cyclops-scott-summers) and [Jean Grey](jean-grey), pulled through time from 1997, wake in 3960, a long way from a place called Crestcoast, where [Mother Askani](mother-askani-rachel-summers), leader of Clan Askani, greets them and calls over a boy named [Nathan](young-nathan-summers). Months later [Forge](forge) reaches the 40th century and finds them with [Storm](storm-ororo-munroe), [Wolverine](logan-wolverine) and [Morph](morph-kevin-sydney). Mother Askani, who comes from another, darker timeline, tells them that she pulled them out of 1997 to save them from their fated deaths: one team to the future, to train Nathan, destined to kill [Apocalypse](en-sabah-nur-apocalypse), and another to the past, to stop En Sabah Nur from ever becoming him.',
       "Apocalypse's Horsemen take Scott, Jean and Nathan to make the boy his new vessel, but Storm powers the living starship [Ship](object:ship) with a solar storm, the X-Men free the slaves of his citadel, and Apocalypse flees to the 1990s. Ship bonds with Nathan, setting him on the path to becoming Cable, and Nathan sends the X-Men back to their own time.",
