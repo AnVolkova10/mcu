@@ -5,7 +5,7 @@ import { branches, universeList, type Branch, type Universe } from '@/domain/cat
 import { periods } from '@/domain/dates';
 
 export const WIDTH = 1600;
-export const HEIGHT = 720;
+export const HEIGHT = 800;
 const LEFT = 190;
 const RIGHT = 50;
 
@@ -35,9 +35,11 @@ export interface Strand {
 }
 
 /** Vertical place of each main strand; the Sacred Timeline runs through the middle. */
-const LANES: Record<string, number> = { 'earth-10005': 170, 'earth-616': 345, 'earth-92131': 560, 'earth-62533': 650 };
+const LANES: Record<string, number> = { 'earth-10005': 170, 'earth-616': 345, 'earth-92131': 560, 'earth-62533': 650, 'earth-19264': 770 };
 /** Height of each branch, chosen by eye. A branch missing here takes the nearest free height (`freeLane`). */
-const BRANCH_LANES: Record<string, number> = { 'fox-original': 92, 'chronicom-war': 262, 'shattered-earth-2091': 428, 'last-panther-future': 482, 'first-1993': 518, 'bishop-future': 632 };
+const BRANCH_LANES: Record<string, number> = { 'fox-original': 92, 'chronicom-war': 262, 'shattered-earth-2091': 428, 'last-panther-future': 482, 'first-1993': 518, 'bishop-future': 632, 'legion-original': 730, 'world-killer-future': 775 };
+/** Branches whose strand drops into their last bead, so the label goes under the bead instead of over the line. Chosen by eye. */
+export const LABEL_BELOW: ReadonlySet<string> = new Set(['shattered-earth-2091']);
 /** Closest two strands may run while they share years. */
 const GAP = 50;
 
@@ -115,11 +117,11 @@ function buildStrands(): Strand[] {
         const last = Math.max(...events.map(indexOf));
         // A branch that only lives its divergence date still takes room: its short line and the label that trails it.
         const stub = last <= from;
-        const reach = stub ? Math.ceil((SPROUT + STUB_TAIL + `${branch.name}${branch.erased ? ' · erased' : ''}`.length * 7) / STEP) : 0;
+        const reach = stub ? Math.ceil((SPROUT + STUB_TAIL + branchLabel(branch).length * 7) / STEP) : 0;
         return { branch, b, events, from, to: Math.max(last, from + reach), stub, early: events.some((e) => indexOf(e) === from) };
       })
       .filter((split) => split.events.length),
-  }));
+  })).map((reality) => ({ ...reality, splits: parentsFirst(reality.splits) }));
 
   // Branches with no lane of their own go where they do not run over another strand.
   const taken: Span[] = realities.flatMap(({ lane, main, splits }) => [
@@ -127,9 +129,11 @@ function buildStrands(): Strand[] {
     ...splits.filter((s) => s.branch.id in BRANCH_LANES).map((s) => ({ y: BRANCH_LANES[s.branch.id], from: s.from, to: s.to })),
   ]);
   const freeLanes = new Map<string, number>();
+  const laneOf = (id: string) => BRANCH_LANES[id] ?? freeLanes.get(id);
   for (const { lane, splits } of realities) {
     for (const split of splits.filter((s) => !(s.branch.id in BRANCH_LANES))) {
-      const y = freeLane(lane, split.from, split.to, taken);
+      // A branch of a branch looks for its height near the branch it splits from.
+      const y = freeLane((split.branch.parent && laneOf(split.branch.parent)) || lane, split.from, split.to, taken);
       freeLanes.set(split.branch.id, y);
       taken.push({ y, from: split.from, to: split.to });
     }
@@ -143,16 +147,21 @@ function buildStrands(): Strand[] {
       const shape = { x0: xOf(first), x1: xOf(Math.max(...main.map(indexOf), first + 1)), beadX: xOf };
       strands.push(buildStrand(universe.id, universe, `${universe.name} · ${universe.label}`, main, yMain, shape));
     }
+    // Where each branch runs, so a branch of a branch can split from it.
+    const curves = new Map<string, { y: (x: number) => number; lane: number }>();
     splits.forEach(({ branch, b, events, from, stub, early }) => {
-      const target = BRANCH_LANES[branch.id] ?? freeLanes.get(branch.id) ?? lane - 70;
+      const parent = branch.parent ? curves.get(branch.parent) : undefined;
+      const [base, baseLane] = parent ? [parent.y, parent.lane] : [yMain, lane];
+      const target = laneOf(branch.id) ?? baseLane - 70;
       // A branch that already differs in its divergence year sprouts just before it; any other eases away from that year.
       const [start, run] = early ? [xOf(from) - STEP * 0.8, stub ? SPROUT : EARLY_SPLIT] : [xOf(from), SPLIT];
       const yBranch = (x: number) => {
         const t = smooth(Math.min(1, Math.max(0, (x - start) / run)));
-        return yMain(x) + (target - lane) * t + wave(x, b + 3) * t * 0.6;
+        return base(x) + (target - baseLane) * t + wave(x, b + 3) * t * 0.6;
       };
-      // The bead of the divergence year sits where the branch is already clear of its reality, not on top of its bead.
-      const clear = start + run * unsmooth(Math.min(1, CLEAR / Math.abs(target - lane)));
+      curves.set(branch.id, { y: yBranch, lane: target });
+      // The bead of the divergence year sits where the branch is already clear of the strand it left, not on top of its bead.
+      const clear = start + run * unsmooth(Math.min(1, CLEAR / Math.abs(target - baseLane)));
       const beadX = (index: number) => (index === from ? Math.max(xOf(index), clear) : xOf(index));
       const lastBead = Math.max(...events.map((e) => beadX(indexOf(e))));
       const shape = { x0: start, x1: stub ? lastBead + STUB_TAIL : Math.max(lastBead, xOf(from + 1)), beadX };
@@ -160,6 +169,26 @@ function buildStrands(): Strand[] {
     });
   });
   return strands;
+}
+
+/** How a branch is labelled on the map: its name, its number in the multiverse and whether the work erases it. */
+export function branchLabel(branch: Branch): string {
+  return [branch.name, branch.designation, branch.erased ? 'erased' : undefined].filter(Boolean).join(' · ');
+}
+
+/** Branches in an order where each comes after the branch it splits from. */
+function parentsFirst<T extends { branch: Branch }>(splits: T[]): T[] {
+  const placed = new Set<string>();
+  const ordered: T[] = [];
+  const place = (split: T) => {
+    if (placed.has(split.branch.id)) return;
+    placed.add(split.branch.id);
+    const parent = splits.find((s) => s.branch.id === split.branch.parent);
+    if (parent) place(parent);
+    ordered.push(split);
+  };
+  splits.forEach(place);
+  return ordered;
 }
 
 export const strands = buildStrands();

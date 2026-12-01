@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (33 producciones auditadas, 33 verificadas, 49 legacy de la v1).
+Estado actual: `npm run content -- status` (36 producciones auditadas, 36 verificadas, 49 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como *Stark Expo 1974*: se auditan en ese mismo orden.
 
@@ -48,16 +48,18 @@ Estado actual: `npm run content -- status` (33 producciones auditadas, 33 verifi
 - [x] *Spider-Man: The Animated Series* T5
 - [x] *The Incredible Hulk* T2
 - [x] *X-Men '97* T2
+- [x] *Legion* T1–T3 (FX), universo nuevo: Earth-19264
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 
 **Fechas pendientes de auditoría.** `2,000 years ago` (la Mano, *The Defenders*) sigue en texto libre hasta que se audite esa producción. Las dos `Ancient times` del catálogo de gemas (Morag y Agamotto) son recorridos sin fecha en el canon.
 
+**Números de realidad.** Desde *Legion*, cada rama lleva el número que le da Marvel Database (`designation`) y una rama puede salir de otra (`parent`). Ya los tienen todas las ramas y los tres mundos de Spider Wars del Cosmos. `bishop-future` muestra Earth-31393, aunque su 2055 sin la plaga es Earth-121893. Quedan para decidir con quien mantiene el proyecto: el ataque a Moscú de *Days of Future Past* como rama borrada (Earth-TRN1942), el futuro de Cable (Earth-13393) y el universo que destruye Spider-Carnage (Earth-33489).
+
 **Por auditar (legacy).** Todo el MCU de la v1: Iron Man → Infinity War, los one-shots, las series de ABC, Netflix y Freeform.
 
 **Por agregar.** Producciones que todavía no están en el archivo:
 
-- *Legion* (FX), en curso.
 - *Runaways* T1–T3 y la trama principal de *Ant-Man and the Wasp* (2018). Estaban en el HTML de 2021 y se perdieron en la migración de la v2; el texto original sigue en el historial de git (`git show 57d9a2f:index.html`).
 - *Avengers: Endgame* y todo lo posterior a Infinity War (Fase 4 en adelante).
 - *Spider-Man Unlimited* (Counter-Earth).

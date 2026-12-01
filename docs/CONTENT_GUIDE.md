@@ -48,9 +48,9 @@ Ejemplo: la temporada 1 de **Legion** (FX, 2017).
 
 ### Paso 2 · El universo
 
-Abrí `src/content/catalog/universes.ts` y elegí el universo donde pasa la historia (`earth-616`, `earth-10005`, `earth-92131`, `earth-62533`).
+Abrí `src/content/catalog/universes.ts` y elegí el universo donde pasa la historia (`earth-616`, `earth-10005`, `earth-92131`, `earth-62533`, `earth-19264`).
 
-Si la producción es una realidad que todavía no está (Legion, por ejemplo, no es claramente ninguna de las cuatro), **preguntá a quien mantiene el proyecto qué universo usar.** Si hay que crear uno, agregalo así:
+Si la producción es una realidad que todavía no está (como pasó con Legion, que abrió `earth-19264`), **preguntá a quien mantiene el proyecto qué universo usar.** Si hay que crear uno, agregalo así:
 
 ```ts
   'earth-xxxxx': {
@@ -72,6 +72,8 @@ Una rama es una realidad que se separa de su universo. Va en `branches`, en el m
     name: 'The first 1993',        // lo que se ve en el mapa Multiverso
     divergence: 1993,              // año en que se separa de su universo
     erased: true,                  // solo si la obra la borra: alguien deshace el cambio que la creó
+    designation: 'Earth-XXXXX',    // su número en Marvel Database, si tiene (también los provisorios, Earth-TRN…)
+    parent: 'id-de-otra-rama',     // solo si sale de otra rama y no de su universo
     description: 'Una o dos oraciones: qué cambia y cómo termina.',
   },
 ```
@@ -119,7 +121,7 @@ import { defineEvents } from '@/domain/define';
 export default defineEvents('legion-s1', [
   {
     id: 'david-escapes-clockworks',
-    date: { year: 2017 },
+    date: { year: 1986, approx: true },
     title: 'David Haller escapes Clockworks with Syd Barrett',
     text: [
       'Primer párrafo con [David Haller](david-haller) y [Syd Barrett](syd-barrett)…',

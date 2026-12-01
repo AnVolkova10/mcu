@@ -67,9 +67,10 @@ Un dato que no aparece en dos fuentes es una duda y va a la ficha. Si la memoria
 - **El tiempo manda.** Seis semanas no cortan un evento; seis meses sí. Una película que abarca años tiene muchos eventos.
 - **Un viaje en el tiempo son eventos separados:** uno en cada época.
 - **Si la obra muestra dos versiones del mismo momento, la que se borra es una rama con `erased: true`,** aunque dure un solo año, y sus muertes van en ella. En *X-Men: The Animated Series* T2, el primer 1993, el que Cable deshace, es la rama `first-1993`. Las reglas son las de cada obra: en el MCU cambiar el pasado no borra nada, abre una rama.
+- **Cada realidad lleva su número.** El que le da Marvel Database, fijo (`Earth-17040`) o provisorio (`Earth-TRN1067`), va en `designation`: todos cuentan. Una rama que sale de otra rama lleva `parent`: en *Legion*, el futuro de la Syd del futuro cuelga de la línea original. Una realidad que la obra no fecha, como las vidas del capítulo 14 de *Legion*, queda en el texto con su número.
 - **Los flashbacks se deciden caso por caso.** Si solo recuerdan algo que ya está contado, no suman. Si muestran algo que no está en otro lado, proponé un evento en la ficha. Un recuerdo sin fecha no entra, ni siquiera en el texto: en *X-Men: The Animated Series* T1 quedaron afuera Xavier conociendo a Magnus "después de una guerra" y el primer beso de Rogue.
 - **Las versiones oficiales de una película también cuentan.** Lo que solo pasa en una de ellas, como el Rogue Cut de *Days of Future Past*, entra al texto diciendo de qué versión es. Las muertes y los lugares siguen a la versión de cines.
-- Un epílogo que cae en otro año es otro evento. Si otra producción lo muestra, usá `alsoIn`.
+- **Lo que pasa en otro año va en su propio evento, siempre.** El texto de un evento no cuenta sucesos de otro año, ni de pasada: en *Legion*, Charles y Gabrielle se conocen en el hospital en un evento de c. 1946, no en una oración del de 1955. Un epílogo que cae en otro año también es otro evento. Si otra producción lo muestra, usá `alsoIn`.
 - **Una producción menor se condensa, sin perder información.** Si pasa todo en pocas semanas, juntá episodios en un mismo evento, con un párrafo por episodio. *Spider-Noir* tiene cuatro eventos en 1933 para sus ocho episodios, y conserva lugares, personajes y muertes.
 - **Las series de episodios sueltos, como las animadas de los 90, van con un evento por historia que cambia algo.** Queda sola la historia que deja algo distinto: una muerte que importa, un secreto de familia, un casamiento, alguien que aparece y vuelve. También la que le importa al multiverso: viajes en el tiempo, otras realidades, amenazas cósmicas. Los episodios de "villano de la semana" de una temporada van todos en un evento, con una oración cada uno. Lo que pasa en otro año o en otra rama sigue aparte. Los personajes, lugares, muertes y objetos no se pierden: los que el texto ya no nombra pasan a `cast` y `objects`. Una serie que cuenta una sola historia, como *X-Men '97*, conserva un evento por arco.
 
@@ -77,6 +78,7 @@ Un dato que no aparece en dos fuentes es una duda y va a la ficha. Si la memoria
 
 - **Siempre exacta si se puede.** Si las fuentes sostienen un año, va sin `approx`, aunque no aparezca en un cartel: la muerte de Ruby es 1928 por su tumba y por "hace cinco años".
 - Año dicho en pantalla: exacto, sin `approx`.
+- **El guion manda, no el año de estreno.** Si la obra nunca dice el año, se deduce de lo que muestra y dice (épocas, edades, "hace 30 años") y de cómo la lee la gente (wikis, TV Tropes), con `approx: true`. El año de estreno no es la fecha por defecto: *Legion* se ve de posguerra y va en c. 1955 y c. 1986–1988, aunque se estrenó en 2017.
 - Fecha relativa (*500 años después*): se calcula desde una fecha firme y lleva `approx: true`. Se escribe el año calculado, no un número redondo: *Eyes of Wakanda* tiene 1896 + 500 = `{ year: 2396, approx: true }`.
 
 ### Lugares

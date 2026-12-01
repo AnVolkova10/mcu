@@ -35,6 +35,10 @@ export interface BranchInput {
   divergence: number;
   /** The work itself wipes this timeline out, as when someone undoes the change that made it. */
   erased?: boolean;
+  /** The branch it splits from, when it splits from another branch instead of from its universe. The validator checks it. */
+  parent?: string;
+  /** Number Marvel Database gives this reality, e.g. "Earth-17040" or "Earth-TRN1067". */
+  designation?: string;
   description: string;
 }
 
@@ -169,6 +173,8 @@ export interface CosmosNodeInput {
   look: 'planet' | 'moon' | 'station' | 'realm' | 'portal' | 'nexus' | 'star';
   color: string;
   description: string;
+  /** For a world that is a whole other reality: the number Marvel Database gives it, e.g. "Earth-98311". */
+  designation?: string;
 }
 
 // ─── Infinity Stones ──────────────────────────────────────────────────────────

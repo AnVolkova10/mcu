@@ -44,6 +44,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'amelia-voght': [
     { actor: 'Susan Roman', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s5'], voice: true, photo: '/vyWyOdnKcoNf40ytZSy6qlIIr9p.jpg' },
   ],
+  'amy-haller': [
+    { actor: 'Katie Aselton', universe: 'earth-19264', productions: ['legion-s1', 'legion-s2'], photo: '/84sto9pOvYMOMPYmHsYhIzM1qT5.jpg' },
+  ],
   'ana-jarvis': [
     { actor: 'Lotte Verbeek', universe: 'earth-616', productions: ['agent-carter-s2'], photo: '/aLZXflxdMqBO7jejTuYnqGmA4yW.jpg' },
   ],
@@ -126,7 +129,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Keith David', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/jJLJuR7FNHYL1fB5igjj7IXzOel.jpg' },
   ],
   'black-widow': [
-    { actor: 'Scarlett Johansson', universe: 'earth-616', productions: ['black-widow', 'iron-man-2', 'the-avengers', 'captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/TiJIJGNWk0r1Y4bYuB50clneUd.jpg' },
+    { actor: 'Scarlett Johansson', universe: 'earth-616', productions: ['black-widow', 'iron-man-2', 'the-avengers', 'captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/xCr7ahGmwxQEjYNDXR09QfXWgEz.jpg' },
     { actor: 'Lake Bell', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/sITVdq39jtR1l3VohWYDyxorx1v.jpg' },
   ],
   'blade-eric-brooks': [
@@ -166,6 +169,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'carol-danvers': [
     { actor: 'Brie Larson', universe: 'earth-616', productions: ['captain-marvel'], photo: '/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg' },
   ],
+  'cary-loudermilk': [
+    { actor: 'Bill Irwin', universe: 'earth-19264', productions: ['legion-s3', 'legion-s1', 'legion-s2'], photo: '/bAV5qsljgiHQkn3QluB5clVYC13.jpg' },
+  ],
   'cat-hardy-noir': [
     { actor: 'Li Jun Li', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/9glGNxymt1vHxyMPesTreJTpD7n.jpg' },
   ],
@@ -175,12 +181,16 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'charles-xavier': [
     { actor: 'James McAvoy', universe: 'earth-10005', productions: ['x-men-first-class', 'x-men-days-of-future-past', 'x-men-dark-phoenix', 'x-men-apocalypse'], photo: '/u4REKbm3zhFI2J5tVyqRovGRYUJ.jpg' },
-    { actor: 'Patrick Stewart', universe: 'earth-10005', productions: ['x-men-days-of-future-past', 'x-men-origins-wolverine'], photo: '/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg' },
+    { actor: 'Patrick Stewart', universe: 'earth-10005', productions: ['x-men-days-of-future-past', 'x-men-origins-wolverine'], photo: '/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg' },
+    { actor: 'Harry Lloyd', universe: 'earth-19264', productions: ['legion-s3'], photo: '/qZSf6OzRpDaZdOCX6pynSRp6jVV.jpg' },
     { actor: 'Cedric Smith', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'x-men-tas-s5'], voice: true, photo: '/wW6TtXWBChAD4ANSxVV8r6g8aw5.jpg' },
     { actor: 'Ross Marquand', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1'], voice: true, photo: '/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg' },
   ],
   'chester-phillips': [
     { actor: 'Tommy Lee Jones', universe: 'earth-616', productions: ['captain-america-the-first-avenger'], photo: '/mCiZNRAzbnPojJEZwVZWLw9kzxR.jpg' },
+  ],
+  'clark-debussy': [
+    { actor: 'Hamish Linklater', universe: 'earth-19264', productions: ['legion-s1', 'legion-s2', 'legion-s3'], photo: '/ksTXQnWuKvmcVcbmHrvGaDof0P2.jpg' },
   ],
   'cletus-kasady-carnage': [
     { actor: 'Scott Cleverdon', universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true, photo: '/lsCFyEQZimxS8c6vWe4WH3lge95.jpg' },
@@ -231,6 +241,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'dark-aegis': [
     { actor: 'Scott Valentine', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/pbrMqDZKSRW4Bgd9x7fBCPpy1A0.jpg' },
+  ],
+  'david-haller': [
+    { actor: 'Dan Stevens', universe: 'earth-19264', productions: ['legion-s3', 'legion-s1', 'legion-s2'], photo: '/fFsgginZKH527o38ZfdDxuzx7Ew.jpg' },
   ],
   'deathbird': [
     { actor: 'Cari Kabinoff', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true },
@@ -295,7 +308,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'James Blendick', universe: 'earth-92131', productions: ['x-men-tas-s5'], voice: true },
   ],
   'erik-killmonger': [
-    { actor: 'Michael B. Jordan', universe: 'earth-616', productions: ['black-panther'], photo: '/sMBpav8cK7t7Nk0yf4tuNOqNUyW.jpg' },
+    { actor: 'Michael B. Jordan', universe: 'earth-616', productions: ['black-panther'], photo: '/515xNvaMC6xOEOlo0sFqW69ZqUH.jpg' },
   ],
   'erik-lehnsherr': [
     { actor: 'Michael Fassbender', universe: 'earth-10005', productions: ['x-men-first-class', 'x-men-days-of-future-past', 'x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg' },
@@ -358,6 +371,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'gabe-jones': [
     { actor: 'Derek Luke', universe: 'earth-616', productions: ['captain-america-the-first-avenger'], photo: '/sJR0LET3ppMwyqIMdV0B0LL9ObB.jpg' },
+  ],
+  'gabrielle-xavier': [
+    { actor: 'Stephanie Corneliussen', universe: 'earth-19264', productions: ['legion-s3'], photo: '/1GHECMoMmSkKiYkzRp0VsYxh6kJ.jpg' },
   ],
   'galactus': [
     { actor: 'Tony Jay', universe: 'earth-92131', productions: ['fantastic-four-tas-s1', 'fantastic-four-tas-s2'], voice: true, photo: '/rlL918sjBA5m6qVEjYDCKmxU7QO.jpg' },
@@ -552,8 +568,11 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'kayla-silverfox': [
     { actor: 'Lynn Collins', universe: 'earth-10005', productions: ['x-men-origins-wolverine'], photo: '/ajPwDxFs3D0gbsaphHyB0ufWc3V.jpg' },
   ],
+  'kerry-loudermilk': [
+    { actor: 'Amber Midthunder', universe: 'earth-19264', productions: ['legion-s3', 'legion-s1', 'legion-s2'], photo: '/f8VWGyaIS38NkDIzQ2hapXKt0N5.jpg' },
+  ],
   'kitty-pryde': [
-    { actor: 'Elliot Page', universe: 'earth-10005', productions: ['x-men-days-of-future-past'], photo: '/nXO8DE4biVXY4UDYP0NdIY1zvXS.jpg' },
+    { actor: 'Elliot Page', universe: 'earth-10005', productions: ['x-men-days-of-future-past'], photo: '/eCeFgzS8dYHnMfWQT0oQitCrsSz.jpg' },
   ],
   'korath': [
     { actor: 'Djimon Hounsou', universe: 'earth-616', productions: ['captain-marvel'], photo: '/tpvtxxvCx2Mb5DV632hmuYlHoiY.jpg' },
@@ -578,6 +597,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'last-black-panther': [
     { actor: 'Anika Noni Rose', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/d7aLtuNXBqVtqNnZl8wXsFV4ML5.jpg' },
+  ],
+  'lenny-busker': [
+    { actor: 'Aubrey Plaza', universe: 'earth-19264', productions: ['legion-s1', 'legion-s2', 'legion-s3'], photo: '/ejtGfjOAvUHBdVc3xTIV1HtJBi9.jpg' },
   ],
   'lilandra-neramani': [
     { actor: 'Camilla Scott', universe: 'earth-92131', productions: ['x-men-tas-s3', 'x-men-tas-s5'], voice: true },
@@ -646,6 +668,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'megawatt-noir': [
     { actor: 'Andrew Lewis Caldwell', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/re79YZi81oxsk1D2yfaa35kfU1T.jpg' },
   ],
+  'melanie-bird': [
+    { actor: 'Jean Smart', universe: 'earth-19264', productions: ['legion-s1', 'legion-s2', 'legion-s3'], photo: '/gOvEAOtrtedfgS7oQvPgHuJV4F8.jpg' },
+  ],
   'memnon': [
     { actor: 'Larry Herron', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/mihVPLvkS7AQynQM81i4hPXiysJ.jpg' },
   ],
@@ -710,7 +735,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'James Warwick', universe: 'earth-92131', productions: ['fantastic-four-tas-s1'], voice: true, photo: '/2Dnl52M7SN80CSSkLTbCv6QDV2J.jpg' },
   ],
   'nebula': [
-    { actor: 'Karen Gillan', universe: 'earth-616', productions: ['guardians-of-the-galaxy-vol-2', 'avengers-infinity-war'], photo: '/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg' },
+    { actor: 'Karen Gillan', universe: 'earth-616', productions: ['guardians-of-the-galaxy-vol-2', 'avengers-infinity-war'], photo: '/rWx8u4F4aYIqmjJDeMK78ysPsu0.jpg' },
   ],
   'nightcrawler-kurt-wagner': [
     { actor: 'Kodi Smit-McPhee', universe: 'earth-10005', productions: ['x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/sesCWba9NwPDYDZzbVLs7OgLOti.jpg' },
@@ -740,6 +765,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'okoye': [
     { actor: 'Danai Gurira', universe: 'earth-616', productions: ['black-panther', 'avengers-infinity-war'], photo: '/z7H7QeQvr24vskGlANQhG43vozQ.jpg' },
   ],
+  'oliver-bird': [
+    { actor: 'Jemaine Clement', universe: 'earth-19264', productions: ['legion-s1', 'legion-s3'], photo: '/6eiNbeurpHb2fxIeT0RrJ0wRI25.jpg' },
+  ],
   'omega-red-arkady-rossovich': [
     { actor: 'Len Doncheff', universe: 'earth-92131', productions: ['x-men-tas-s2'], voice: true, photo: '/fyH1UScj9Jw04qlu7WwptiA7He0.jpg' },
     { actor: 'Darin De Paul', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/vGzewVsLWtXyEU7X3iNdjWEd6y9.jpg' },
@@ -751,7 +779,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Cameron Britton', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/9HFxi8ZnBiby3AQ7tBOPDxXFkCT.jpg' },
   ],
   'peggy-carter': [
-    { actor: 'Hayley Atwell', universe: 'earth-616', productions: ['agent-carter-s2', 'captain-america-the-first-avenger', 'agents-of-shield-s2', 'one-shot-agent-carter', 'agent-carter-s1', 'captain-america-the-winter-soldier'], photo: '/x57wXHexIjD2ywly9cRA4rov7cu.jpg' },
+    { actor: 'Hayley Atwell', universe: 'earth-616', productions: ['agent-carter-s2', 'captain-america-the-first-avenger', 'agents-of-shield-s2', 'one-shot-agent-carter', 'agent-carter-s1', 'captain-america-the-winter-soldier'], photo: '/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg' },
   ],
   'pietro': [
     { actor: 'Aaron Taylor-Johnson', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'avengers-age-of-ultron'], photo: '/pFtHhih2XEaFaD3qOFyQW6q83br.jpg' },
@@ -772,6 +800,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'psylocke-betsy-braddock': [
     { actor: 'Olivia Munn', universe: 'earth-10005', productions: ['x-men-apocalypse'], photo: '/ha4W3WfxBopQK2FZmVochNrN1GT.jpg' },
     { actor: 'Naoko Mori', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/hUrrFXt0ncgnfX1cjxvjCZa6DHj.jpg' },
+  ],
+  'ptonomy-wallace': [
+    { actor: 'Jeremie Harris', universe: 'earth-19264', productions: ['legion-s1', 'legion-s2', 'legion-s3'], photo: '/ch08czz0JbGFm346bDpoladXwsG.jpg' },
   ],
   'pyro': [
     { actor: 'Graham Haley', universe: 'earth-92131', productions: ['x-men-tas-s1'], voice: true },
@@ -836,7 +867,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Jack Huston', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/qWGoZaUbeuaOLbDvyP5txYr9Hct.jpg' },
   ],
   'scarlet-witch': [
-    { actor: 'Elizabeth Olsen', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg' },
+    { actor: 'Elizabeth Olsen', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/kV1PPpUtxRE7lXYvur7DW41LEDn.jpg' },
     { actor: 'Katherine Moffat', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true, photo: '/A5BPQyzE5CVeypPCsK6nmz8nJl9.jpg' },
     { actor: 'Jennifer Darling', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/rDD3Nrpm1m61gsk1i3bFvZw0ljZ.jpg' },
     { actor: 'Susan Roman', universe: 'earth-92131', productions: ['x-men-tas-s4'], voice: true, photo: '/vyWyOdnKcoNf40ytZSy6qlIIr9p.jpg' },
@@ -859,6 +890,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Len Carlson', universe: 'earth-92131', productions: ['x-men-tas-s1'], voice: true, photo: '/xmj4nwXFymJHFjrEErQ1aiFl16M.jpg' },
   ],
   'shadow-king-amahl-farouk': [
+    { actor: 'Navid Negahban', universe: 'earth-19264', productions: ['legion-s3', 'legion-s2'], photo: '/pWi5tINf4mDvTYbNKZDJPODYKra.jpg' },
     { actor: 'Maurice Dean Wint', universe: 'earth-92131', productions: ['x-men-tas-s2', 'x-men-tas-s4'], voice: true, photo: '/aTCGk2zc9z4xurgAtLrVSFk5HkU.jpg' },
   ],
   'shard-bishop': [
@@ -936,11 +968,17 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'supreme-intelligence': [
     { actor: 'Annette Bening', universe: 'earth-616', productions: ['captain-marvel'], photo: '/kGslMAWcpv8MKzODhDRDkFE0uX7.jpg' },
   ],
+  'switch-jia-yi': [
+    { actor: 'Lauren Tsai', universe: 'earth-19264', productions: ['legion-s3'], photo: '/8jjXzpZ3f8BsMv4XXvH84XJfg8D.jpg' },
+  ],
+  'syd-barrett': [
+    { actor: 'Rachel Keller', universe: 'earth-19264', productions: ['legion-s3', 'legion-s1', 'legion-s2'], photo: '/7WPsuYzygjtLbbG97GQksQNi1eG.jpg' },
+  ],
   'taina': [
     { actor: 'Stephanie Eustase', universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true },
   ],
   'talos': [
-    { actor: 'Ben Mendelsohn', universe: 'earth-616', productions: ['captain-marvel'], photo: '/pA9mu9D2IolVA0v2Yo0tJm6uUyI.jpg' },
+    { actor: 'Ben Mendelsohn', universe: 'earth-616', productions: ['captain-marvel'], photo: '/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg' },
   ],
   'tchaka': [
     { actor: 'Isaac Robinson-Smith', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/ceNxqevAX7c9uAzl8IthjG3slqy.jpg' },
@@ -975,14 +1013,14 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Cress Williams', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/pIOyAg9U0eAUvs8N2Xca7uRKlOe.jpg' },
   ],
   'the-punisher': [
-    { actor: 'Jon Bernthal', universe: 'earth-616', productions: ['daredevil-s2', 'the-punisher-s1', 'the-punisher-s2'], photo: '/bjcglF1IpDcZNs1HwFxakGpzBo6.jpg' },
+    { actor: 'Jon Bernthal', universe: 'earth-616', productions: ['daredevil-s2', 'the-punisher-s1', 'the-punisher-s2'], photo: '/aSH27tGD4PJoCO54RQnARSSSIQy.jpg' },
     { actor: 'John Beck', universe: 'earth-92131', productions: ['spider-man-tas-s2', 'spider-man-tas-s4'], voice: true, photo: '/8NjkFDDJHrEOSRIuvyoWhlHs0X1.jpg' },
   ],
   'the-seeker': [
     { actor: 'Kerrigan Mahan', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/nms8sNmjLhEJtbbr5Ji1fPebudi.jpg' },
   ],
   'the-spot': [
-    { actor: 'Oliver Muirhead', universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true },
+    { actor: 'Oliver Muirhead', universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true, photo: '/mdvW3EWZZYLi3zIkB7a9fm0wl8O.jpg' },
   ],
   'the-wizard': [
     { actor: 'Ron Perlman', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/nfky6J9ueey1gMdWMNU9k9YdfGP.jpg' },
@@ -1048,10 +1086,13 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Paul Bettany', universe: 'earth-616', productions: ['avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/awlH20l93cgHOIDPNP6FCnGuIJy.jpg' },
   ],
   'vuk-dbari': [
-    { actor: 'Jessica Chastain', universe: 'earth-10005', productions: ['x-men-dark-phoenix'], photo: '/mR1ELpP0T2Q1ZRSaADPgtrbPGla.jpg' },
+    { actor: 'Jessica Chastain', universe: 'earth-10005', productions: ['x-men-dark-phoenix'], photo: '/lodMzLKSdrPcBry6TdoDsMN3Vge.jpg' },
   ],
   'wade-wilson': [
     { actor: 'Ryan Reynolds', universe: 'earth-10005', productions: ['x-men-origins-wolverine'], photo: '/trzgptffGvAlAT6MEu01fz47cLW.jpg' },
+  ],
+  'walter-the-eye': [
+    { actor: 'Mackenzie Gray', universe: 'earth-19264', productions: ['legion-s1'], photo: '/yGU7RTVvI9fR9BpCt5TePYOpx7W.jpg' },
   ],
   'war-machine': [
     { actor: 'Don Cheadle', universe: 'earth-616', productions: ['iron-man-2', 'iron-man-3', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/umhTmcVF26qZKEpSfG1ZNpcbs9D.jpg' },
@@ -1063,7 +1104,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'David Corban', universe: 'earth-92131', productions: ['x-men-tas-s5'], voice: true },
   ],
   'warpath-james-proudstar': [
-    { actor: 'Booboo Stewart', universe: 'earth-10005', productions: ['x-men-days-of-future-past'], photo: '/sJgcmGZphOcCA1cKAQRDONeaCfz.jpg' },
+    { actor: 'Booboo Stewart', universe: 'earth-10005', productions: ['x-men-days-of-future-past'], photo: '/8V4UXWSMZHJ5juaY7pp1KuVQp20.jpg' },
   ],
   'wasp': [
     { actor: 'Evangeline Lilly', universe: 'earth-616', productions: ['ant-man'], photo: '/pJHX2jd7ytre3NQbF9nlyWUqxH3.jpg' },

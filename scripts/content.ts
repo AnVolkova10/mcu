@@ -7,7 +7,7 @@
  *   npm run content -- unused        characters, objects and places nothing points to
  */
 import { normalize } from '../src/domain/archive';
-import { characterList, characters, factionList, locationList, objectList, productionList, productions, stoneList, getCosmosNode, getLocation } from '../src/domain/catalog';
+import { branches, characterList, characters, factionList, locationList, objectList, productionList, productions, stoneList, getBranch, getCosmosNode, getLocation } from '../src/domain/catalog';
 import { toPlainText } from '../src/domain/markup';
 import { loadArchive } from './load-archive';
 
@@ -37,6 +37,23 @@ async function validate() {
         const plain = toPlainText(p);
         if (/\]\(|\*\*|==/.test(plain)) err(`${id}: paragraph ${i + 1} has broken markup near "${plain.match(/.{0,20}(\]\(|\*\*|==).{0,20}/)?.[0]}"`);
       });
+    }
+  }
+
+  // A branch can split from another branch of its universe, never from itself through its parents.
+  for (const branch of Object.values(branches)) {
+    if (!branch.parent) continue;
+    const parent = getBranch(branch.parent);
+    if (!parent) err(`branch ${branch.id}: unknown parent "${branch.parent}"`);
+    else if (parent.universe !== branch.universe) err(`branch ${branch.id}: its parent "${parent.id}" belongs to another universe`);
+    else if (parent.divergence > branch.divergence) err(`branch ${branch.id}: splits in ${branch.divergence}, before its parent "${parent.id}" exists (${parent.divergence})`);
+    const line = new Set([branch.id]);
+    for (let up = parent; up; up = up.parent ? getBranch(up.parent) : undefined) {
+      if (line.has(up.id)) {
+        err(`branch ${branch.id}: its parents loop back to it`);
+        break;
+      }
+      line.add(up.id);
     }
   }
 

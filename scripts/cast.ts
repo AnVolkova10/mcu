@@ -25,6 +25,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'anastasia-hardy': ['Mrs. Hardy'],
   'archangel-warren-worthington': ['Angel'],
   'fred-dukes': ['Fred Dukes'],
+  'gabrielle-xavier': ['Gabrielle'],
   'glenn-talbot': ['Major Talbot'],
   'henry-gyrich': ['Henry Gyrich'],
   'herbert-landon': ['Landon'],
@@ -51,6 +52,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'spider-carnage': ['Peter Parker'],
   'stan-lee-creator': ['The Man'],
   'sunspot-roberto-da-costa': ['Roberto'],
+  'syd-barrett': ['Sydney Barrett'],
   taina: ['Maria Taina Elizando'],
   'terri-lee': ['Detective Terri Lee'],
   'thaddeus-ross': ['General Ross'],
@@ -64,6 +66,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
 /** Credits that name the character but are not them: child versions, doubles, other people under the same title. */
 const NOT_THEM: Record<string, readonly string[]> = {
   'charles-xavier': ['Laurence Belcher'],
+  'david-haller': ['Luke Roessler'],
   'en-sabah-nur-apocalypse': ['Brendan Pedder'],
   'miss-america-madeline-joyce': ['David Hayter'],
   'monica-rambeau': ['Azari Akbar'],

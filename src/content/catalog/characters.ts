@@ -21,6 +21,14 @@ export const characters = {
     origin: 'Greece',
     bio: "Greek warrior of the Trojan War and closest friend of B'Kai, who fought at his side undercover for nine years. He attacks B'Kai when he sees him let Helen escape, and dies in the fight.",
   },
+  'admiral-fukyama': {
+    name: 'Admiral Fukyama',
+    color: '#a16207',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['division-3'],
+    bio: 'Head of Division 3, who hides his face under a wicker basket and speaks through the Vermillion, his androids. After the year David spends in the orb, he joins forces with Summerland to hunt the Shadow King.',
+  },
   'adrian-toomes': {
     name: 'Adrian Toomes',
     alias: 'Vulture',
@@ -120,6 +128,15 @@ export const characters = {
     status: 'alive',
     factions: ['acolytes'],
     bio: "Nurse who cared for Charles Xavier after he lost the use of his legs and became his lover, later one of Magneto's Acolytes on Asteroid M. She shows the asteroid's people the security tape of Fabian Cortez's betrayal and leaves the Acolytes; later, as a medic on Muir Island, she helps fight the Phalanx and leads Beast's allies to Magneto. In 1997 she runs triage in the ruins of Genosha.",
+  },
+  'amy-haller': {
+    name: 'Amy Haller',
+    color: '#f472b6',
+    role: 'civilian',
+    status: 'variable',
+    factions: [],
+    origin: 'Upstate New York',
+    bio: "David's adoptive sister, who at four watches a stranger bring him to the house at night. Division 3 holds her to get to him, and later the Shadow King uses her body to make a new one for Lenny.",
   },
   'ana-jarvis': {
     name: 'Ana Jarvis',
@@ -533,6 +550,14 @@ export const characters = {
       'earth-92131': "Ms. Marvel, whose powers and mind Rogue absorbed for good while fighting for Mystique. She lies in a coma in a Manhattan hospital, and her personality lives on inside Rogue, locked away.",
     },
   },
+  'cary-loudermilk': {
+    name: 'Cary Loudermilk',
+    color: '#b45309',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['summerland', 'division-3', 'mutants'],
+    bio: "Summerland's scientist, who shares his body with his sister Kerry. He builds the machine that pulls the Shadow King out of David and, by Division 3's reckoning, will one day build the orb that takes David away.",
+  },
   'cat-hardy-noir': {
     name: 'Cat Hardy',
     color: '#c084fc',
@@ -569,6 +594,9 @@ export const characters = {
     factions: ['x-men', 'division-x', 'illuminati', 'mutants'],
     origin: 'Westchester, New York',
     bio: "World's most powerful telepath and genetics scholar who dreams of peaceful coexistence between mutants and humanity, founder of Xavier's School and the X-Men.",
+    variants: {
+      'earth-19264': 'In the reality of Legion, a telepath back from the war who meets Gabrielle in a mental hospital and marries her. Around 1955 he finds Amahl Farouk with a machine and defeats him, but Farouk hides in their baby son, David. In the new timeline the adult David warns him, Charles makes peace with Farouk, and he says he always wanted to be a teacher.',
+    },
   },
   'chester-phillips': {
     name: 'Colonel Chester Phillips',
@@ -578,6 +606,14 @@ export const characters = {
     factions: ['ssr', 'us-military', 'shield'],
     origin: 'United States',
     bio: 'No-nonsense US Army colonel and military head of the Strategic Scientific Reserve during World War II.',
+  },
+  'clark-debussy': {
+    name: 'Clark DeBussy',
+    color: '#64748b',
+    role: 'secondary',
+    status: 'variable',
+    factions: ['division-3'],
+    bio: "Division 3 interrogator, burned when Summerland rescues David from his custody, who later works with Summerland against the Shadow King and leads the hunt for David. He dies thrown into space when David's other selves take the airship.",
   },
   'cletus-kasady-carnage': {
     name: 'Cletus Kasady',
@@ -753,6 +789,16 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: 'Doctor of Skull Mesa who takes in Cyclops after his crash in the desert and gives him back his power.',
+  },
+  'david-haller': {
+    name: 'David Haller',
+    alias: 'Legion',
+    color: '#3b82f6',
+    role: 'anti-hero',
+    status: 'alive',
+    factions: ['summerland', 'mutants'],
+    origin: 'Upstate New York',
+    bio: 'Son of Charles Xavier and Gabrielle, given up for adoption as a baby and raised by the Hallers, while the Shadow King hid in his mind and haunted him for three decades. Diagnosed with schizophrenia, he is perhaps the most powerful mutant alive; in the end he goes back to his infancy and erases his own first life.',
   },
   deathbird: {
     name: 'Deathbird',
@@ -1150,6 +1196,14 @@ export const characters = {
     variants: {
       'earth-92131': 'In the animated series Gabriel Jones is a S.H.I.E.L.D. agent whom Nick Fury sends to advise the Hulkbusters in 1996, who takes the Hulk away for disposal, and who later runs Sea Base off California.',
     },
+  },
+  'gabrielle-xavier': {
+    name: 'Gabrielle Xavier',
+    color: '#86efac',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: 'Wife of Charles Xavier and mother of David, a survivor of the camps whom Charles meets in a mental hospital after the war. Left alone with the baby, she is haunted by visitors from his future; in the new timeline she keeps him and raises him with Charles.',
   },
   galactus: {
     name: 'Galan',
@@ -1810,6 +1864,14 @@ export const characters = {
       'earth-92131': 'In the animated series, Silver Fox is one of the four subjects of Weapon X whose memories the program rewrote. Believed dead, she sends Logan the photo that leads him back to the ruined facility, and tells him that their love belonged to a different lifetime.',
     },
   },
+  'kerry-loudermilk': {
+    name: 'Kerry Loudermilk',
+    color: '#f97316',
+    role: 'hero',
+    status: 'alive',
+    factions: ['summerland', 'division-3', 'mutants'],
+    bio: "Cary's sister and Summerland's fighter, who lives inside her brother's body and steps out to fight. She ages only while she is outside him, so she stays young while he grows old.",
+  },
   'kitty-pryde': {
     name: 'Kitty Pryde',
     alias: 'Shadowcat',
@@ -1891,6 +1953,14 @@ export const characters = {
     factions: ['wakanda'],
     origin: 'Wakanda, about 2396',
     bio: 'Queen of Wakanda and Black Panther 500 years in the future, when the Horde has conquered the rest of Earth. She reaches 1896 through the Quantum Scanner to make sure the Vibranium ax stays where it is, then holds the way back as Wakanda falls.',
+  },
+  'lenny-busker': {
+    name: 'Lenny Busker',
+    color: '#facc15',
+    role: 'anti-hero',
+    status: 'variable',
+    factions: [],
+    bio: "A patient at Clockworks and David's friend, killed when Syd unleashes her power in David's body. The Shadow King wears her face until he gives her a new body made from Amy's; she ends up at David's side in his commune and takes her own life.",
   },
   'lilandra-neramani': {
     name: 'Lilandra Neramani',
@@ -2136,6 +2206,14 @@ export const characters = {
     factions: ['silvermane-syndicate'],
     origin: 'Poughkeepsie, New York',
     bio: 'Former POW and subway driver who can absorb and release electricity. He joins Silvermane in 1933, kills Dr. Faber and her son, and dies when The Spider throws him under a train.',
+  },
+  'melanie-bird': {
+    name: 'Melanie Bird',
+    color: '#10b981',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['summerland', 'division-3'],
+    bio: 'Head of Summerland, the hidden refuge for mutants that her husband Oliver built with Cary on a ranch he inherited in the 1940s. She waits twenty years for Oliver, lost on the astral plane, and then loses him to the Shadow King.',
   },
   memnon: {
     name: "B'Kai",
@@ -2422,6 +2500,14 @@ export const characters = {
     origin: 'Wakanda',
     bio: 'Fiercely loyal General of the Dora Milaje and champion warrior of Wakanda.',
   },
+  'oliver-bird': {
+    name: 'Oliver Bird',
+    color: '#d6d3d1',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['summerland', 'mutants'],
+    bio: "Melanie's husband, a telepath and poet who built Summerland with Cary and spent twenty years lost on the astral plane, in a cube of ice. The Shadow King takes his body to search for his own.",
+  },
   'omega-red-arkady-rossovich': {
     name: 'Arkady Rossovich',
     alias: 'Omega Red',
@@ -2533,6 +2619,14 @@ export const characters = {
     variants: {
       'earth-92131': "In the animated series, Jean Grey first finds her through Cerebro while she searches for the missing Xavier. Later Apocalypse's allies take her from Castle Worthington for his collection of psychics. In 1998 she fights Apocalypse's Horsemen in Cable's X-Force.",
     },
+  },
+  'ptonomy-wallace': {
+    name: 'Ptonomy Wallace',
+    color: '#14b8a6',
+    role: 'secondary',
+    status: 'variable',
+    factions: ['summerland', 'division-3', 'mutants'],
+    bio: "A memory artist from Summerland who walks people through their memories. His body dies at Division 3's headquarters, and his mind lives on in Admiral Fukyama's mainframe.",
   },
   pyro: {
     name: 'Pyro',
@@ -2812,6 +2906,9 @@ export const characters = {
     factions: ['cosmic-entities'],
     origin: 'The Astral Plane / Cairo, Egypt',
     bio: "Malevolent pure-telepathic entity inhabiting the Astral Plane who feeds on human hatred, possessing Storm's godson Mjnari in Mount Kilimanjaro to ensnare Ororo Munroe.",
+    variants: {
+      'earth-19264': "In the reality of Legion, a telepath from Morocco, centuries old by his own account, who hides in the baby David Haller when Charles Xavier defeats him around 1955 and lives in his mind for three decades. Driven out, he takes Oliver Bird's body, recovers his own from the Mi-Go monks and, in the new timeline, makes peace with Charles.",
+    },
   },
   'shard-bishop': {
     name: 'Shard Bishop',
@@ -3028,6 +3125,23 @@ export const characters = {
     factions: ['kree-empire', 'artificial-intelligences'],
     origin: 'Hala (Kree Empire)',
     bio: 'Artificial intelligence that rules the Kree Empire and appears to each person in a shape their own mind chooses; to Vers it appears as Dr. Wendy Lawson.',
+  },
+  'switch-jia-yi': {
+    name: 'Jia-yi',
+    alias: 'Switch',
+    color: '#67e8f9',
+    role: 'secondary',
+    status: 'variable',
+    factions: ['mutants'],
+    bio: "A young time traveler who joins David's commune and takes him back to his infancy through her hallway of doors. Every trip brings her closer to becoming time itself, like her father.",
+  },
+  'syd-barrett': {
+    name: 'Syd Barrett',
+    color: '#f43f5e',
+    role: 'hero',
+    status: 'alive',
+    factions: ['summerland', 'division-3', 'mutants'],
+    bio: 'A mutant who swaps bodies with anyone she touches, so she lives without touching anyone. She falls in love with David at Clockworks, follows him to Summerland and later hunts him with Division 3; in the end she helps erase the timeline in which they met.',
   },
   taina: {
     name: 'Taina',
@@ -3409,6 +3523,15 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "Gamma scientist and Bruce Banner's college friend, who has been turning into a beast while searching for a cure. When his blue-ice machine fails, he becomes Sasquatch for good and drifts away on an iceberg.",
+  },
+  'walter-the-eye': {
+    name: 'Walter',
+    alias: 'The Eye',
+    color: '#65a30d',
+    role: 'villain',
+    status: 'variable',
+    factions: ['division-3', 'mutants'],
+    bio: "A mutant who came to Summerland and turned against it, hunting its people for Division 3; he can take on other people's looks. The Shadow King kills him.",
   },
   'war-machine': {
     name: 'James Rhodes',

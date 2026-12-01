@@ -12,6 +12,7 @@ export const WIKIS: Record<string, string> = {
   'earth-10005': 'https://xmenmovies.fandom.com',
   'earth-92131': 'https://marvelanimated.fandom.com',
   'earth-62533': 'https://spidernoir.fandom.com',
+  'earth-19264': 'https://legion.fandom.com',
 };
 
 export const pause = () => new Promise((resolve) => setTimeout(resolve, PAUSE_MS));

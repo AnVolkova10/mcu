@@ -30,6 +30,13 @@ export const universes = {
     color: '#c7c7cf',
     description: 'A darker, Depression-era reality where The Spider prowls 1930s New York.',
   },
+  'earth-19264': {
+    name: 'Earth-19264',
+    label: 'Legion',
+    short: '19264',
+    color: '#fb7185',
+    description: "The reality of the FX series Legion, rewritten around 1955 when the adult David Haller goes back to his infancy and his father makes peace with the Shadow King. Marvel Database keeps Earth-17040 for the timeline that is erased.",
+  },
 } as const satisfies Record<string, UniverseInput>;
 
 export type UniverseId = keyof typeof universes;
@@ -39,24 +46,28 @@ export const branches = {
   'chronicom-war': {
     universe: 'earth-616',
     name: 'Chronicom time war',
+    designation: 'Earth-19859',
     divergence: 1931,
     description: 'Agents of S.H.I.E.L.D. chase the Chronicoms through the 20th century, splitting off a branched reality.',
   },
   'shattered-earth-2091': {
     universe: 'earth-616',
     name: 'Shattered Earth',
+    designation: 'Earth-17516',
     divergence: 2018,
     description: 'The possible future where Earth is broken apart and the survivors live under Kree rule in the Lighthouse.',
   },
   'last-panther-future': {
     universe: 'earth-616',
     name: "The Last Panther's future",
+    designation: 'Earth-TRN1663',
     divergence: 1896,
     description: 'A future in which an isolated Wakanda falls to the Horde, until its last Black Panther travels back to 1896.',
   },
   'fox-original': {
     universe: 'earth-10005',
     name: 'Original timeline',
+    designation: 'Earth-41578',
     divergence: 1973,
     erased: true,
     description: 'The timeline erased by Days of Future Past: Weapon X, Three Mile Island and the Sentinel apocalypse of 2023.',
@@ -64,12 +75,14 @@ export const branches = {
   'bishop-future': {
     universe: 'earth-92131',
     name: "Bishop's future",
+    designation: 'Earth-31393',
     divergence: 1992,
     description: 'The 2055 that Bishop comes from: a killing in Washington in the 1990s is blamed on mutants, and the Sentinels round them up and then turn on humans too. Once Kelly survives, a plague sweeps it instead, until Bishop and Cable stop the virus in 1993. Later Forge sends Bishop and his sister Shard after Trevor Fitzroy, and then Shard alone after Bishop when he is lost in time.',
   },
   'first-1993': {
     universe: 'earth-92131',
     name: 'The first 1993',
+    designation: 'Earth-121193',
     divergence: 1993,
     erased: true,
     description: "The 1993 in which Bishop destroys Apocalypse's plague before Wolverine's healing can make the antibodies, and Apocalypse kills the X-Men. Cable erases it by going back to the moment Bishop arrives.",
@@ -77,9 +90,27 @@ export const branches = {
   'xavier-dies-1959': {
     universe: 'earth-92131',
     name: 'A world without Xavier',
+    designation: 'Earth-95099',
     divergence: 1959,
     erased: true,
     description: "The timeline in which Trevor Fitzroy's bomb kills the young Charles Xavier in 1959: there are no X-Men, Magneto's rebels fight a war in the ruins of New York, and Master Mold rules 2055. Bishop and the married Wolverine and Storm of this world erase it by going back and saving Xavier.",
+  },
+  'legion-original': {
+    universe: 'earth-19264',
+    name: 'Original timeline',
+    designation: 'Earth-17040',
+    divergence: 1955,
+    erased: true,
+    description: "David Haller's first life: the Shadow King hides in him as a baby and haunts him for three decades, through Clockworks, Summerland and Division 3, until David goes back to his infancy and erases it.",
+  },
+  'world-killer-future': {
+    universe: 'earth-19264',
+    parent: 'legion-original',
+    name: "The world killer's future",
+    designation: 'Earth-TRN1067',
+    divergence: 1987,
+    erased: true,
+    description: 'The future Syd comes from: David kills the Shadow King in the desert and ends the world as Legion, the world killer. It is erased when Syd stops David from killing Farouk.',
   },
 } as const satisfies Record<string, BranchInput>;
 

@@ -20,6 +20,7 @@ export const series = {
   'iron-man-tas': { title: 'Iron Man: The Animated Series', shortTitle: 'Iron Man: TAS', network: 'Syndication', animated: true, tmdbId: 3097 },
   'incredible-hulk-tas': { title: 'The Incredible Hulk: The Animated Series', shortTitle: 'Hulk: TAS', network: 'UPN', animated: true, tmdbId: 6332 },
   'x-men-97': { title: "X-Men '97", shortTitle: "X-Men '97", network: 'Disney+', animated: true, tmdbId: 138502 },
+  legion: { title: 'Legion', shortTitle: 'Legion', network: 'FX', tmdbId: 67195 },
 } as const satisfies Record<string, SeriesInput>;
 
 export type SeriesId = keyof typeof series;

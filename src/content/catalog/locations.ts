@@ -478,6 +478,13 @@ export const locations = {
     coords: [49.3, 5.05],
     approximate: true,
   },
+  'clockworks-psychiatric-hospital': {
+    name: 'Clockworks Psychiatric Hospital',
+    place: 'Red Hook, Brooklyn, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.6779, -74.0129],
+  },
   'club-m': {
     name: 'Club M',
     place: 'Manhattan, New York City',
@@ -534,6 +541,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7471, -73.9742],
   },
+  'davids-commune': {
+    name: "David's Commune",
+    place: 'Cementon, Greene County, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.133, -73.915],
+  },
   'dbari-star-system': {
     name: "D'Bari Star System",
     country: 'Deep space',
@@ -560,6 +574,19 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [42.3778, -83.0273],
+  },
+  'division-3-airship': {
+    name: 'Division 3 Airship',
+    country: 'Low Earth orbit',
+    kind: 'orbit',
+    node: 'shuttle-orbit',
+  },
+  'division-3-headquarters': {
+    name: 'Division 3 Headquarters',
+    place: 'Hudson Highlands woods, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [41.247, -74.095],
   },
   'dken-imperial-cruiser': {
     name: "D'Ken's Imperial Cruiser",
@@ -641,6 +668,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.8448, -73.8648],
     approximate: true,
+  },
+  'farouks-palace': {
+    name: "Farouk's Palace",
+    place: 'Mouassine, Marrakesh medina',
+    country: 'Morocco',
+    kind: 'earth',
+    coords: [31.6312, -7.9905],
   },
   'first-national-bank': {
     name: 'First National Bank',
@@ -803,6 +837,13 @@ export const locations = {
     country: 'Kree Empire',
     kind: 'space',
     node: 'hala',
+  },
+  'haller-house': {
+    name: 'Haller House',
+    place: 'Bovina, Delaware County, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.2135, -74.8212],
   },
   'hammer-channel-tunnel': {
     name: 'Hammer Channel Tunnel',
@@ -1193,6 +1234,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.633, -73.756],
+  },
+  'le-desole': {
+    name: 'Le Désolé',
+    place: 'Erg Chigaga, Draa Valley',
+    country: 'Morocco',
+    kind: 'earth',
+    coords: [29.8414, -6.293],
   },
   'leader-desert-lab': {
     name: "The Leader's Lab",
@@ -1787,6 +1835,13 @@ export const locations = {
     kind: 'dimension',
     node: 'polemachus',
   },
+  'postwar-mental-hospital': {
+    name: 'Mental Hospital',
+    place: 'Wingdale, Dutchess County, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [41.6415, -73.5605],
+  },
   'potomac-river-recovery': {
     name: 'Potomac River',
     place: 'Washington, D.C.',
@@ -2304,6 +2359,13 @@ export const locations = {
     kind: 'dimension',
     node: 'kun-lun',
   },
+  summerland: {
+    name: 'Summerland',
+    place: 'Copake Lake, Columbia County, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.143, -73.6045],
+  },
   'sunken-soviet-submarine': {
     name: 'Sunken Soviet Submarine',
     place: 'Off Pearl Harbor, Hawaii',
@@ -2470,6 +2532,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.1534, -76.7247],
+  },
+  'time-between-time': {
+    name: 'The Time Between Time',
+    place: 'A rift in the astral plane',
+    country: 'Outside time',
+    kind: 'dimension',
+    node: 'time-between-time',
   },
   titan: { name: 'Titan', kind: 'space', node: 'titan' },
   'times-square': {
