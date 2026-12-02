@@ -1,7 +1,7 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Globe2, Orbit, Sparkles } from 'lucide-react';
 import { archive } from '@/content';
-import { earthPlaces, inView, nodeEvents } from '@/domain/atlas';
+import { earthPlaces, inView, nodeEvents, type TraceStop } from '@/domain/atlas';
 import type { DateGroup } from '@/domain/archive';
 import { getCosmosNode, getLocation } from '@/domain/catalog';
 import type { UniverseId } from '@/domain/schema';
@@ -25,11 +25,24 @@ const VIEWS: { id: MapView; label: string; icon: React.ReactNode }[] = [
 ];
 
 const STOP_MS = 2800;
+/** Extra time on a stop that crosses from the globe to the Cosmos or back, while the new view loads. */
+const CROSSING_MS = 1500;
+
+/** The view that shows a stop: the globe for places on Earth, the Cosmos for the rest. */
+const viewOf = (stop: TraceStop): MapView => (stop.location.kind === 'earth' ? 'earth' : 'cosmos');
 
 export function MapPage() {
   const { view, group, universes, audited, filters, place, node, trace, update } = useMapState();
   const [stopIndex, setStopIndex] = useState(0);
   const [playingTrace, setPlayingTrace] = useState(false);
+
+  // A new journey starts from its first stop, before anything follows the old journey's stop.
+  const [journey, setJourney] = useState(trace?.ref);
+  if (journey !== trace?.ref) {
+    setJourney(trace?.ref);
+    setStopIndex(0);
+    setPlayingTrace(false);
+  }
 
   const places = useMemo(() => earthPlaces(archive, filters), [filters]);
   const selectedPlace = place ? getLocation(place) : undefined;
@@ -44,25 +57,27 @@ export function MapPage() {
     update({ u: next.length ? next.join(',') : undefined });
   };
 
-  // A new journey starts from its first stop.
+  // Following a journey, the globe and the Cosmos take turns: the map goes to the view that shows each stop. Only a new
+  // stop moves it, so the buttons above still let you look at the other view in the meantime.
+  const followed = useRef('');
   useEffect(() => {
-    setStopIndex(0);
-    setPlayingTrace(false);
-  }, [trace?.ref]);
+    const stop = trace?.stops[stopIndex];
+    if (!trace || !stop) return;
+    const key = `${trace.ref}|${stopIndex}`;
+    if (followed.current === key) return;
+    followed.current = key;
+    if ((view === 'earth' || view === 'cosmos') && viewOf(stop) !== view) update({}, { view: viewOf(stop) });
+  }, [trace, stopIndex, view, update]);
 
   useEffect(() => {
     if (!playingTrace || !trace) return;
-    const timer = setInterval(() => {
-      setStopIndex((i) => {
-        if (i >= trace.stops.length - 1) {
-          setPlayingTrace(false);
-          return i;
-        }
-        return i + 1;
-      });
-    }, STOP_MS);
-    return () => clearInterval(timer);
-  }, [playingTrace, trace]);
+    const crossing = stopIndex > 0 && viewOf(trace.stops[stopIndex]) !== viewOf(trace.stops[stopIndex - 1]);
+    const timer = setTimeout(() => {
+      if (stopIndex >= trace.stops.length - 1) setPlayingTrace(false);
+      else setStopIndex(stopIndex + 1);
+    }, STOP_MS + (crossing ? CROSSING_MS : 0));
+    return () => clearTimeout(timer);
+  }, [playingTrace, trace, stopIndex]);
 
   const eventsHere = (id: string) => (archive.byLocation.get(id) ?? []).filter((e) => inView(e, filters));
 
