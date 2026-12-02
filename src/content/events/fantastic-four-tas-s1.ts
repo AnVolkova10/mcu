@@ -11,6 +11,9 @@ export default defineEvents('fantastic-four-tas-s1', [
       'Sent back in time by [Doctor Doom](victor-von-doom) to find a coffin, [Reed Richards](reed-richards), [Johnny Storm](johnny-storm) and [Ben Grimm](ben-grimm) land at the Battle of Thermopylae and fight beside the Greeks against the invading Persians. The Oracle of Delphi tells them where the coffin is, and the grateful Greeks ask them to stay, but the Time Platform pulls the three back to the present.',
     ],
     locations: ['ancient-aegean-battlegrounds', 'mycenaean-citadel-and-aegean-coastal-ruins'],
+    whereabouts: {
+      'victor-von-doom': [],
+    },
   },
   {
     id: 'cosmic-rays-mutation',
@@ -23,6 +26,20 @@ export default defineEvents('fantastic-four-tas-s1', [
     ],
     cast: ['lady-dorma', 'alicia-masters'],
     locations: ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'skrull-mothership', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom', 'the-negative-zone'],
+    whereabouts: {
+      'reed-richards': ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'skrull-mothership', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom'],
+      'sue-storm': ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom'],
+      'johnny-storm': ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom'],
+      'ben-grimm': ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom'],
+      'namor-the-sub-mariner': ['atlantis-sovereign-throne-and-abyssal-trenches'],
+      'krang': ['atlantis-sovereign-throne-and-abyssal-trenches'],
+      'super-skrull': ['super-skrull-volcano'],
+      'mole-man': ['subterranean-cavern-kingdom'],
+      'annihilus': ['baxter-building-and-upper-manhattan', 'the-negative-zone'],
+      'blastaar': ['baxter-building-and-upper-manhattan', 'the-negative-zone'],
+      'lady-dorma': ['atlantis-sovereign-throne-and-abyssal-trenches'],
+      'alicia-masters': ['rockefeller-center', 'baxter-building-and-upper-manhattan'],
+    },
   },
   {
     id: 'surfer-rebels-against-galactus',
@@ -34,6 +51,17 @@ export default defineEvents('fantastic-four-tas-s1', [
     ],
     cast: ['reed-richards', 'ben-grimm', 'firelord', 'terrax', 'sue-storm'],
     locations: ['baxter-building-and-upper-manhattan', 'manhattan-stratosphere-and-taa-ii-worldship'],
+    whereabouts: {
+      'uatu-the-watcher': ['baxter-building-and-upper-manhattan'],
+      'silver-surfer': ['baxter-building-and-upper-manhattan'],
+      'galactus': ['manhattan-stratosphere-and-taa-ii-worldship'],
+      'alicia-masters': [],
+      'reed-richards': ['baxter-building-and-upper-manhattan'],
+      'ben-grimm': ['baxter-building-and-upper-manhattan'],
+      'firelord': [],
+      'terrax': [],
+      'sue-storm': ['baxter-building-and-upper-manhattan'],
+    },
   },
   {
     id: 'castle-doom-raid',
@@ -45,6 +73,9 @@ export default defineEvents('fantastic-four-tas-s1', [
     ],
     cast: ['alicia-masters'],
     locations: ['baxter-building-and-upper-manhattan', 'castle-doom-and-haasenstadt-citadel'],
+    whereabouts: {
+      'alicia-masters': ['baxter-building-and-upper-manhattan'],
+    },
   },
   {
     id: 'doom-steals-power-cosmic',
@@ -56,5 +87,17 @@ export default defineEvents('fantastic-four-tas-s1', [
     ],
     cast: ['reed-richards', 'sue-storm', 'johnny-storm', 'ben-grimm', 'alicia-masters'],
     locations: ['baxter-building-and-upper-manhattan', 'manhattan-stratosphere-and-taa-ii-worldship'],
+    whereabouts: {
+      'silver-surfer': [],
+      'galactus': ['manhattan-stratosphere-and-taa-ii-worldship'],
+      'tony-stark': [],
+      'war-machine': [],
+      'ultimo': [],
+      'reed-richards': ['baxter-building-and-upper-manhattan'],
+      'sue-storm': ['baxter-building-and-upper-manhattan'],
+      'johnny-storm': ['baxter-building-and-upper-manhattan'],
+      'ben-grimm': ['baxter-building-and-upper-manhattan'],
+      'alicia-masters': [],
+    },
   },
 ]);
