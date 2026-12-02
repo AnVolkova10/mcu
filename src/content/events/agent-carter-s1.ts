@@ -24,6 +24,15 @@ export default defineEvents('agent-carter-s1', [
     locations: ['ssr-new-york-field-headquarters', 'roxxon-refinery', 'cedar-grove-new-jersey', 'griffith-hotel'],
     cast: ['angie-martinelli'],
     deaths: [{ name: "Colleen O'Brien" }, { name: 'Leet Brannis' }, { name: 'Sasha Demidov' }, { name: 'Ray Krzeminski' }],
+    whereabouts: {
+      'howard-stark': ['griffith-hotel'],
+      'edwin-jarvis': ['roxxon-refinery', 'cedar-grove-new-jersey', 'ssr-new-york-field-headquarters'],
+      'roger-dooley': ['ssr-new-york-field-headquarters', 'roxxon-refinery', 'cedar-grove-new-jersey'],
+      'jack-thompson': ['ssr-new-york-field-headquarters', 'roxxon-refinery', 'cedar-grove-new-jersey'],
+      'daniel-sousa': ['ssr-new-york-field-headquarters', 'roxxon-refinery', 'cedar-grove-new-jersey'],
+      'dottie-underwood': ['griffith-hotel'],
+      'angie-martinelli': ['griffith-hotel'],
+    },
   },
   {
     id: 'peggy-raids-the-red-room',
@@ -35,6 +44,11 @@ export default defineEvents('agent-carter-s1', [
     ],
     locations: ['red-room-academy-training-facility', 'ssr-new-york-field-headquarters'],
     deaths: [{ name: 'Junior Juniper' }, { name: 'Yauch' }],
+    whereabouts: {
+      'dum-dum-dugan': ['red-room-academy-training-facility'],
+      'daniel-sousa': ['ssr-new-york-field-headquarters'],
+      'dottie-underwood': [],
+    },
   },
   {
     id: 'peggy-foils-leviathan',
@@ -48,5 +62,16 @@ export default defineEvents('agent-carter-s1', [
     locations: ['ssr-new-york-field-headquarters', 'howard-stark-hangar', 'times-square', 'brooklyn-bridge'],
     cast: ['edwin-jarvis', 'jack-thompson'],
     deaths: ['roger-dooley'],
+    whereabouts: {
+      'peggy-carter': ['ssr-new-york-field-headquarters', 'howard-stark-hangar', 'brooklyn-bridge'],
+      'johann-fennhoff': ['ssr-new-york-field-headquarters', 'howard-stark-hangar'],
+      'roger-dooley': ['ssr-new-york-field-headquarters'],
+      'howard-stark': ['ssr-new-york-field-headquarters', 'howard-stark-hangar'],
+      'dottie-underwood': ['ssr-new-york-field-headquarters', 'howard-stark-hangar'],
+      'daniel-sousa': ['ssr-new-york-field-headquarters', 'howard-stark-hangar'],
+      'arnim-zola': [],
+      'edwin-jarvis': ['ssr-new-york-field-headquarters', 'howard-stark-hangar'],
+      'jack-thompson': ['ssr-new-york-field-headquarters', 'howard-stark-hangar'],
+    },
   },
 ]);

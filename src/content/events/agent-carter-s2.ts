@@ -33,6 +33,18 @@ export default defineEvents('agent-carter-s2', [
       "With [Edwin Jarvis](edwin-jarvis) and [Howard Stark](howard-stark), Peggy uncovers the Council of Nine, protected by [Vernon Masters](vernon-masters). She stops Frost from taking an atomic bomb at a Roxxon warehouse, but is badly wounded.",
     ],
     locations: ['bowery-savings-bank', 'echo-park', 'ssr-west-coast-branch', 'isodyne-energy-particle-laboratory', 'arena-club', 'roxxon-warehouse'],
+    whereabouts: {
+      'peggy-carter': ['bowery-savings-bank', 'ssr-west-coast-branch', 'isodyne-energy-particle-laboratory', 'arena-club', 'roxxon-warehouse'],
+      'jack-thompson': ['bowery-savings-bank', 'ssr-west-coast-branch', 'arena-club'],
+      'dottie-underwood': ['bowery-savings-bank'],
+      'daniel-sousa': ['echo-park', 'ssr-west-coast-branch', 'isodyne-energy-particle-laboratory', 'roxxon-warehouse'],
+      'calvin-chadwick': ['arena-club', 'roxxon-warehouse'],
+      'whitney-frost': ['isodyne-energy-particle-laboratory', 'roxxon-warehouse'],
+      'jason-wilkes': ['isodyne-energy-particle-laboratory'],
+      'edwin-jarvis': ['ssr-west-coast-branch', 'isodyne-energy-particle-laboratory', 'arena-club', 'roxxon-warehouse'],
+      'howard-stark': ['arena-club'],
+      'vernon-masters': ['ssr-west-coast-branch', 'arena-club'],
+    },
   },
   {
     id: 'whitney-frost-zero-matter',
@@ -46,5 +58,14 @@ export default defineEvents('agent-carter-s2', [
     locations: ['macarthur-grand-hotel', 'isodyne-test-site', 'stark-pictures-motion-picture-studio', 'ssr-west-coast-branch'],
     cast: ['edwin-jarvis'],
     deaths: ['calvin-chadwick', 'vernon-masters'],
+    whereabouts: {
+      'whitney-frost': ['macarthur-grand-hotel', 'isodyne-test-site', 'stark-pictures-motion-picture-studio'],
+      'calvin-chadwick': ['macarthur-grand-hotel'],
+      'joseph-manfredi': ['isodyne-test-site'],
+      'ana-jarvis': [],
+      'jason-wilkes': ['isodyne-test-site', 'ssr-west-coast-branch', 'stark-pictures-motion-picture-studio'],
+      'vernon-masters': ['macarthur-grand-hotel', 'ssr-west-coast-branch', 'isodyne-test-site'],
+      'howard-stark': ['ssr-west-coast-branch', 'stark-pictures-motion-picture-studio'],
+    },
   },
 ]);

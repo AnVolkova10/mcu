@@ -12,6 +12,10 @@ export default defineEvents('eyes-of-wakanda-s1', [
     ],
     locations: ['war-dogs-headquarters', 'knossos-palace-and-mediterranean-outpost', 'lions-kingdom'],
     deaths: ['the-lion'],
+    whereabouts: {
+      'akeya': ['war-dogs-headquarters'],
+      'the-lion': ['knossos-palace-and-mediterranean-outpost', 'lions-kingdom'],
+    },
   },
   {
     id: 'memnon-vibranium-spear',
@@ -43,6 +47,10 @@ export default defineEvents('eyes-of-wakanda-s1', [
       "War Dog [Basha](basha) is sent to a snowbound village in K'un-Lun to recover [Vibranium](object:vibranium) hidden in a sacred statue of Shou-Lao. After weeks living among the villagers and with [Jorani](jorani), he steals the statue's head and flies home, unaware she has stowed away. Revealed as the Iron Fist, she breaks into War Dogs headquarters, pulls the Vibranium tongue from the head and keeps only what belongs to her people. Basha and [Ebo](ebo) pass it all off to [Rakim](rakim) as a drill and take her home.",
     ],
     locations: ['kun-lun-gate', 'kun-lun-heavenly-gate', 'war-dogs-headquarters'],
+    whereabouts: {
+      'ebo': ['war-dogs-headquarters'],
+      'rakim': ['war-dogs-headquarters'],
+    },
   },
   {
     id: 'kuda-tafari-adwa',
@@ -54,6 +62,10 @@ export default defineEvents('eyes-of-wakanda-s1', [
     ],
     locations: ['adwa-mountain-pass', 'wakandan-borderlands-and-outer-pastoral-villages', 'birnin-zana-citadel'],
     objects: [{ id: 'vibranium-ax', at: ['adwa-mountain-pass', 'wakandan-borderlands-and-outer-pastoral-villages', 'adwa-mountain-pass'] }],
+    whereabouts: {
+      'last-black-panther': ['wakandan-borderlands-and-outer-pastoral-villages'],
+      'uatu-the-watcher': ['adwa-mountain-pass'],
+    },
   },
   {
     id: 'killmonger-finds-the-ax',

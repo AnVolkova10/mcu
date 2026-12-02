@@ -12,5 +12,9 @@ export default defineEvents('stark-expo-1974', [
     ],
     locations: ['stark-world-exposition-of-tomorrow', 'stark-industries-headquarters'],
     alsoIn: ['iron-man-2'],
+    whereabouts: {
+      'howard-stark': ['stark-industries-headquarters'],
+      'tony-stark': ['stark-industries-headquarters'],
+    },
   },
 ]);

@@ -12,6 +12,10 @@ export default defineEvents('captain-america-the-first-avenger', [
     locations: ['ancient-norse-crypt', 'kraussberg-hydra-central-fortress'],
     deaths: [{ name: 'Church Keeper' }],
     stones: ['space'],
+    whereabouts: {
+      'red-skull': ['ancient-norse-crypt'],
+      'arnim-zola': [],
+    },
   },
   {
     id: 'steve-alley-bully',
@@ -40,6 +44,13 @@ export default defineEvents('captain-america-the-first-avenger', [
     ],
     locations: ['camp-lehigh-military-training-base', 'ssr-secret-laboratory-and-vita-ray-chamber', 'pier-13'],
     deaths: ['abraham-erskine', 'heinz-kruger'],
+    whereabouts: {
+      'chester-phillips': ['camp-lehigh-military-training-base', 'ssr-secret-laboratory-and-vita-ray-chamber'],
+      'abraham-erskine': ['camp-lehigh-military-training-base', 'ssr-secret-laboratory-and-vita-ray-chamber'],
+      'howard-stark': ['ssr-secret-laboratory-and-vita-ray-chamber'],
+      'peggy-carter': ['camp-lehigh-military-training-base', 'ssr-secret-laboratory-and-vita-ray-chamber'],
+      'heinz-kruger': ['ssr-secret-laboratory-and-vita-ray-chamber', 'pier-13'],
+    },
   },
   {
     id: 'captain-america-on-tour',
@@ -51,6 +62,11 @@ export default defineEvents('captain-america-the-first-avenger', [
     locations: ['radio-city-music-hall', 'kraussberg-hydra-central-fortress'],
     deaths: [{ name: 'Hutter' }, { name: 'Roeder' }, { name: 'Schneider' }],
     stones: ['space'],
+    whereabouts: {
+      'steve-rogers': ['radio-city-music-hall'],
+      'arnim-zola': ['kraussberg-hydra-central-fortress'],
+      'red-skull': ['kraussberg-hydra-central-fortress'],
+    },
   },
   {
     id: 'steve-frees-the-107th',
@@ -61,6 +77,13 @@ export default defineEvents('captain-america-the-first-avenger', [
     ],
     locations: ['azzano', 'hydra-107th-prison-facility'],
     cast: ['chester-phillips', 'dum-dum-dugan', 'gabe-jones', 'jim-morita', 'james-montgomery-falsworth', 'jacques-dernier'],
+    whereabouts: {
+      'peggy-carter': ['azzano'],
+      'howard-stark': [],
+      'arnim-zola': ['hydra-107th-prison-facility'],
+      'red-skull': ['hydra-107th-prison-facility'],
+      'chester-phillips': ['azzano'],
+    },
   },
   {
     id: 'howling-commandos-dismantle-hydra',
@@ -72,6 +95,17 @@ export default defineEvents('captain-america-the-first-avenger', [
     locations: ['whip-and-fiddle', 'london-ssr-underground-strategic-bunker', 'hydra-base-france', 'hydra-base-poland'],
     objects: [{ id: 'captain-america-shield', at: ['london-ssr-underground-strategic-bunker', 'hydra-base-france', 'hydra-base-poland'] }],
     cast: ['chester-phillips'],
+    whereabouts: {
+      'bucky-barnes': ['whip-and-fiddle', 'hydra-base-france', 'hydra-base-poland'],
+      'dum-dum-dugan': ['whip-and-fiddle', 'hydra-base-france', 'hydra-base-poland'],
+      'gabe-jones': ['whip-and-fiddle', 'hydra-base-france', 'hydra-base-poland'],
+      'jim-morita': ['whip-and-fiddle', 'hydra-base-france', 'hydra-base-poland'],
+      'james-montgomery-falsworth': ['whip-and-fiddle', 'hydra-base-france', 'hydra-base-poland'],
+      'jacques-dernier': ['whip-and-fiddle', 'hydra-base-france', 'hydra-base-poland'],
+      'howard-stark': ['london-ssr-underground-strategic-bunker'],
+      'peggy-carter': ['london-ssr-underground-strategic-bunker', 'whip-and-fiddle'],
+      'chester-phillips': ['london-ssr-underground-strategic-bunker'],
+    },
   },
   {
     id: 'bucky-falls-from-the-train',
@@ -84,6 +118,13 @@ export default defineEvents('captain-america-the-first-avenger', [
     objects: [{ id: 'captain-america-shield', at: ['hydra-mountain-train-railway'] }],
     cast: ['chester-phillips'],
     deaths: [{ character: 'bucky-barnes', presumed: true }],
+    whereabouts: {
+      'arnim-zola': ['hydra-mountain-train-railway', 'london-ssr-underground-strategic-bunker'],
+      'bucky-barnes': ['hydra-mountain-train-railway'],
+      'gabe-jones': ['hydra-mountain-train-railway', 'london-ssr-underground-strategic-bunker'],
+      'peggy-carter': ['whip-and-fiddle', 'london-ssr-underground-strategic-bunker'],
+      'chester-phillips': ['london-ssr-underground-strategic-bunker'],
+    },
   },
   {
     id: 'valkyrie-arctic-plunge',
@@ -101,6 +142,13 @@ export default defineEvents('captain-america-the-first-avenger', [
       { character: 'steve-rogers', presumed: true, note: 'Presumed Lost' },
     ],
     stones: ['space'],
+    whereabouts: {
+      'chester-phillips': ['kraussberg-hydra-central-fortress'],
+      'red-skull': ['kraussberg-hydra-central-fortress'],
+      'peggy-carter': ['kraussberg-hydra-central-fortress'],
+      'howard-stark': [],
+      'jim-morita': ['kraussberg-hydra-central-fortress'],
+    },
   },
   {
     id: 'steve-rogers-wakes-up',
@@ -111,5 +159,9 @@ export default defineEvents('captain-america-the-first-avenger', [
     ],
     locations: ['valkyrie-crash-site-and-cryogenic-trench', 'shield-times-square-bunker'],
     objects: [{ id: 'captain-america-shield', at: ['valkyrie-crash-site-and-cryogenic-trench'] }],
+    whereabouts: {
+      'steve-rogers': ['shield-times-square-bunker'],
+      'fury': ['shield-times-square-bunker'],
+    },
   },
 ]);

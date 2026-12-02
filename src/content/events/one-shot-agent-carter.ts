@@ -11,5 +11,11 @@ export default defineEvents('one-shot-agent-carter', [
     ],
     locations: ['ssr-new-york-field-headquarters', 'zodiac-secret-warehouse', 'stark-country-estate'],
     cast: ['dum-dum-dugan'],
+    whereabouts: {
+      'peggy-carter': ['ssr-new-york-field-headquarters', 'zodiac-secret-warehouse'],
+      'john-flynn': ['ssr-new-york-field-headquarters'],
+      'howard-stark': ['stark-country-estate'],
+      'dum-dum-dugan': ['stark-country-estate'],
+    },
   },
 ]);
