@@ -1,6 +1,6 @@
 /** Where every world sits in the 3D scene. A new node only needs its zone; its seat is computed here. */
 import { cosmosNodes, type CosmosNode, type Location } from '@/domain/catalog';
-import { BAND } from './stationStyles';
+import { LOW_ORBIT } from './stationStyles';
 
 export type Vec3 = [number, number, number];
 
@@ -62,8 +62,8 @@ function hashRadius(id: string, min: number, max: number) {
 function place(node: CosmosNode, index: number, count: number): Body {
   switch (node.zone) {
     case 'orbit': {
-      // A band is not an object on an orbit: it wraps the Earth, so it sits at the Earth's center with the size of its edge.
-      if (node.style === 'band') return { node, position: [0, 0, 0], radius: BAND.outer };
+      // Low Earth orbit is not an object on an orbit: its paths wrap the Earth, so it sits at the Earth's center, as big as its outermost path.
+      if (node.style === 'orbits') return { node, position: [0, 0, 0], radius: LOW_ORBIT.outer };
       const [angle, r] = ORBITS[node.id] ?? [index * 1.3, 6.5 + index * 0.3];
       return { node, position: [Math.cos(angle) * r, 0, Math.sin(angle) * r], radius: ORBIT_SIZES[node.id] ?? (node.look === 'moon' ? 0.75 : 0.32) };
     }

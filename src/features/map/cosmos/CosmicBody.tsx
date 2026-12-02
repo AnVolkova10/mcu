@@ -7,8 +7,8 @@ import { seedOf, type Body, type Vec3 } from './layout';
 import { PLANET_SHADERS } from './planetStyles';
 import { PORTAL_SHADERS } from './portalStyles';
 import { coronaFragment, planetFragment, portalFragment, portalVertex, sunFragment, surfaceVertex } from './shaders';
-import { Asteroid, BAND_LABEL, Band, Cloaked } from './Stations';
-import { BAND } from './stationStyles';
+import { Asteroid, Cloaked, LOW_ORBIT_LABEL, LowOrbit } from './Stations';
+import { LOW_ORBIT } from './stationStyles';
 
 /** A drag that begins on a world moves the camera; only a still press counts as a click. */
 export const CLICK_TOLERANCE = 4;
@@ -114,7 +114,7 @@ function Crystal({ body, dim }: { body: Body; dim: number }) {
 }
 
 /** Stations with a look of their own; any other station is the family's ring. */
-const STATIONS: Partial<Record<CosmosStyle, typeof Band>> = { asteroid: Asteroid, cloaked: Cloaked, band: Band };
+const STATIONS: Partial<Record<CosmosStyle, typeof LowOrbit>> = { asteroid: Asteroid, cloaked: Cloaked, orbits: LowOrbit };
 
 function Station({ body, dim }: { body: Body; dim: number }) {
   const Shape = body.node.style && STATIONS[body.node.style];
@@ -202,9 +202,9 @@ export const CosmicBody = memo(function CosmicBody({ body, activity, filtering, 
   });
 
   const highlight = selected || (filtering && activity > 0);
-  // A band wraps the Earth: its label sits on its edge, not over the Earth.
-  const band = body.node.style === 'band';
-  const label: Vec3 = band ? BAND_LABEL : [0, body.radius, 0];
+  // Low Earth orbit wraps the Earth: its label sits on its outermost path, not over the Earth.
+  const wraps = body.node.style === 'orbits';
+  const label: Vec3 = wraps ? LOW_ORBIT_LABEL : [0, body.radius, 0];
 
   return (
     <group
@@ -216,10 +216,10 @@ export const CosmicBody = memo(function CosmicBody({ body, activity, filtering, 
         if (e.delta < CLICK_TOLERANCE) onClick(body.node.id);
       }}
     >
-      {band ? (
-        // The band's own ring, a little wider than it: the Earth inside it stays clickable.
-        <mesh rotation={BAND.tilt} visible={false}>
-          <ringGeometry args={[BAND.inner - 0.1, BAND.outer + 0.2, 64]} />
+      {wraps ? (
+        // The flat ring its paths cover, a little wider: the Earth inside it stays clickable.
+        <mesh rotation={LOW_ORBIT.tilt} visible={false}>
+          <ringGeometry args={[LOW_ORBIT.radii[0] - 0.12, LOW_ORBIT.outer + 0.15, 64]} />
           <meshBasicMaterial side={THREE.DoubleSide} />
         </mesh>
       ) : (

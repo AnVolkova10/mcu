@@ -1,10 +1,10 @@
-/** Stations with a look of their own (stationStyles.ts): Asteroid M's rock, Mar-Vell's cloak and the band of Low Earth orbit. */
+/** Stations with a look of their own (stationStyles.ts): Asteroid M's rock, Mar-Vell's cloak and the paths of Low Earth orbit. */
 import { useMemo, useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { seedOf, type Body, type Vec3 } from './layout';
 import { surfaceVertex } from './shaders';
-import { BAND, bandFragment, bandVertex, cloakFragment, rockFragment } from './stationStyles';
+import { cloakFragment, LOW_ORBIT, rockFragment } from './stationStyles';
 
 interface ShapeProps {
   body: Body;
@@ -70,12 +70,14 @@ export function Asteroid({ body, dim }: ShapeProps) {
   );
 }
 
-/** Seconds between two moments when Mar-Vell's laboratory drops its cloak. */
+/** Seconds between two moments when Mar-Vell's laboratory lets its cloak slip. */
 const UNCLOAK = 7;
+/** How far the cloak slips at most: the ship only just shows. */
+const SLIP = 0.2;
 
-/** The cloak over one part of the station; `solid` is how that part looks when the cloak drops. */
-const cloak = (color: string, solid: THREE.Color, size: number) => ({
-  uniforms: { uColor: { value: new THREE.Color(color) }, uSolid: { value: solid }, uTime: { value: 0 }, uDim: { value: 1 }, uShow: { value: 0 }, uSize: { value: size } },
+/** The cloak over one part of the ship; `solid` is how that part looks when the cloak drops. The ship is built in its own units. */
+const cloak = (color: string, solid: THREE.Color) => ({
+  uniforms: { uColor: { value: new THREE.Color(color) }, uSolid: { value: solid }, uTime: { value: 0 }, uDim: { value: 1 }, uShow: { value: 0 }, uSize: { value: 1 } },
   vertexShader: surfaceVertex,
   fragmentShader: cloakFragment,
   transparent: true,
@@ -83,73 +85,90 @@ const cloak = (color: string, solid: THREE.Color, size: number) => ({
   side: THREE.DoubleSide,
 });
 
-/** Mar-Vell's laboratory: the family's ring and core, cloaked, coming out for a moment now and then. */
+/** One swept wing, flat and thin: a triangle from the hull back to its tip, in the ship's units. */
+function wingGeometry() {
+  const shape = new THREE.Shape([new THREE.Vector2(0.3, 0), new THREE.Vector2(-0.65, 0), new THREE.Vector2(-0.8, 0.85)]);
+  const geometry = new THREE.ExtrudeGeometry(shape, { depth: 0.035, bevelEnabled: false });
+  geometry.translate(0, 0, -0.0175);
+  return geometry;
+}
+
+/**
+ * Mar-Vell's laboratory, her own Kree cruiser: a long, flat hull with a pointed nose, a spine, swept wings and the
+ * glow of its light-speed engine at the stern. Cloaked, it is almost invisible, and now and then it only just shows.
+ * About three radii long.
+ */
 export function Cloaked({ body, dim }: ShapeProps) {
-  const group = useRef<THREE.Group>(null);
-  const ring = useMemo(() => cloak(body.node.color, new THREE.Color(body.node.color).multiplyScalar(1.8), body.radius), [body.node.color, body.radius]);
-  const core = useMemo(() => cloak('#ffffff', new THREE.Color('#ffffff'), body.radius), [body.radius]);
+  const ship = useRef<THREE.Group>(null);
+  const wing = useMemo(wingGeometry, []);
+  const hull = useMemo(() => cloak(body.node.color, new THREE.Color(body.node.color).multiplyScalar(1.8)), [body.node.color]);
+  const engine = useMemo(() => cloak('#ffffff', new THREE.Color('#dbeafe').multiplyScalar(2)), []);
   useFrame(({ clock }, delta) => {
-    if (group.current) group.current.rotation.z += delta * 0.3;
-    const show = THREE.MathUtils.smoothstep(Math.sin((clock.elapsedTime / UNCLOAK) * Math.PI * 2), 0.55, 0.95);
-    for (const shader of [ring, core]) {
+    // It drifts a little on its orbit, instead of spinning like a station.
+    if (ship.current) ship.current.position.y = Math.sin(clock.elapsedTime * 0.8) * 0.05;
+    const show = SLIP * THREE.MathUtils.smoothstep(Math.sin((clock.elapsedTime / UNCLOAK) * Math.PI * 2), 0.55, 0.95);
+    for (const shader of [hull, engine]) {
       shader.uniforms.uTime.value += delta;
       shader.uniforms.uShow.value = show;
     }
   });
   return (
-    <group ref={group} rotation={[1.1, 0.4, 0]}>
-      <mesh>
-        <torusGeometry args={[body.radius, body.radius * 0.16, 16, 64]} />
-        <shaderMaterial args={[ring]} uniforms-uDim-value={dim} />
-      </mesh>
-      <mesh>
-        <sphereGeometry args={[body.radius * 0.42, 32, 32]} />
-        <shaderMaterial args={[core]} uniforms-uDim-value={dim} />
-      </mesh>
+    <group rotation={[0.15, 0.45, 0]} scale={body.radius}>
+      <group ref={ship}>
+        <mesh scale={[1.4, 0.26, 0.4]}>
+          <octahedronGeometry args={[1, 0]} />
+          <shaderMaterial args={[hull]} uniforms-uDim-value={dim} />
+        </mesh>
+        <mesh position={[-0.15, 0.17, 0]}>
+          <boxGeometry args={[1.5, 0.06, 0.08]} />
+          <shaderMaterial args={[hull]} uniforms-uDim-value={dim} />
+        </mesh>
+        {/* The wing lies flat, from the hull out to its tip on either side. */}
+        {[-1, 1].map((side) => (
+          <mesh key={side} geometry={wing} position={[-0.1, -0.02, side * 0.2]} rotation={[(side * Math.PI) / 2, 0, 0]}>
+            <shaderMaterial args={[hull]} uniforms-uDim-value={dim} />
+          </mesh>
+        ))}
+        <mesh position={[-1.3, 0, 0]}>
+          <sphereGeometry args={[0.15, 16, 16]} />
+          <shaderMaterial args={[engine]} uniforms-uDim-value={dim} />
+        </mesh>
+      </group>
     </group>
   );
 }
 
-/** Ships and satellites along the band: [radius, speed, start, size, light]. */
-const CRAFT: [number, number, number, number, boolean][] = Array.from({ length: 9 }, (_, i) => [2.62 + (i % 4) * 0.08, 0.25 + (i % 5) * 0.07, i * 0.71, i % 3 ? 0.035 : 0.06, i % 3 === 0]);
+/** Satellites on the paths: [path, speed, start, size]. A negative speed goes the other way round. */
+const SATELLITES: [number, number, number, number][] = [[0, 0.32, 0, 0.05], [1, -0.27, 1.1, 0.04], [1, -0.27, 4.3, 0.035], [2, 0.22, 2.4, 0.05], [3, -0.19, 3.6, 0.04], [4, 0.16, 5.4, 0.05], [4, 0.16, 2, 0.035]];
 
-/** Where the band's label sits: over its front edge, to the right of the Earth, where the orbit view sees it. */
-export const BAND_LABEL = new THREE.Vector3(Math.cos(-0.35) * BAND.outer, Math.sin(-0.35) * BAND.outer, 0).applyEuler(new THREE.Euler(...BAND.tilt)).toArray() as Vec3;
+/** Where the label of Low Earth orbit sits: on its outermost path, in front and to the right of the Earth, where the orbit view sees it. */
+export const LOW_ORBIT_LABEL = new THREE.Vector3(Math.cos(0.35) * LOW_ORBIT.outer, Math.sin(0.35) * LOW_ORBIT.outer, 0).applyEuler(new THREE.Euler(...LOW_ORBIT.tilt)).toArray() as Vec3;
 
-/** Low Earth orbit: a band around the Earth, just above its atmosphere, with ships and satellites going round. */
-export function Band({ body, dim }: ShapeProps) {
-  const craft = useRef<THREE.Mesh[]>([]);
-  const shader = useMemo(
-    () => ({
-      uniforms: { uColor: { value: new THREE.Color(body.node.color) }, uTime: { value: 0 }, uDim: { value: 1 }, uInner: { value: BAND.inner }, uOuter: { value: BAND.outer } },
-      vertexShader: bandVertex,
-      fragmentShader: bandFragment,
-      transparent: true,
-      depthWrite: false,
-      side: THREE.DoubleSide,
-      blending: THREE.AdditiveBlending,
-    }),
-    [body.node.color],
-  );
-  const ship = useMemo(() => new THREE.Color(body.node.color).multiplyScalar(2.2 * dim), [body.node.color, dim]);
-  const satellite = useMemo(() => new THREE.Color('#ffffff').multiplyScalar(1.4 * dim), [dim]);
-  useFrame(({ clock }, delta) => {
-    shader.uniforms.uTime.value += delta;
-    CRAFT.forEach(([radius, speed, start], i) => {
+/** Low Earth orbit: the paths of ships and satellites around the Earth, thin lines in the plane of the other orbits, with satellites going round. */
+export function LowOrbit({ body, dim }: ShapeProps) {
+  const satellites = useRef<THREE.Mesh[]>([]);
+  const line = useMemo(() => new THREE.Color(body.node.color).multiplyScalar(1.6 * dim), [body.node.color, dim]);
+  const light = useMemo(() => new THREE.Color('#ffffff').multiplyScalar(1.5 * dim), [dim]);
+  useFrame(({ clock }) => {
+    SATELLITES.forEach(([path, speed, start], i) => {
       const angle = clock.elapsedTime * speed + start;
-      craft.current[i]?.position.set(Math.cos(angle) * radius, Math.sin(angle) * radius, 0);
+      const radius = LOW_ORBIT.radii[path];
+      satellites.current[i]?.position.set(Math.cos(angle) * radius, Math.sin(angle) * radius, 0);
     });
   });
   return (
-    <group rotation={BAND.tilt}>
-      <mesh>
-        <ringGeometry args={[BAND.inner, BAND.outer, 128, 1]} />
-        <shaderMaterial args={[shader]} uniforms-uDim-value={dim} />
-      </mesh>
-      {CRAFT.map(([, , start, size, light], i) => (
-        <mesh key={start} ref={(m) => { if (m) craft.current[i] = m; }}>
+    <group rotation={LOW_ORBIT.tilt}>
+      {LOW_ORBIT.radii.map((radius) => (
+        // Drawn like the other orbit lines (Backdrop.tsx): a flat ring a hair wide, faint.
+        <mesh key={radius}>
+          <ringGeometry args={[radius, radius + 0.012, 200]} />
+          <meshBasicMaterial color={line} transparent opacity={0.16} side={THREE.DoubleSide} depthWrite={false} toneMapped={false} />
+        </mesh>
+      ))}
+      {SATELLITES.map(([, , start, size], i) => (
+        <mesh key={start} ref={(m) => { if (m) satellites.current[i] = m; }}>
           <sphereGeometry args={[size, 8, 8]} />
-          <meshBasicMaterial color={light ? ship : satellite} toneMapped={false} />
+          <meshBasicMaterial color={light} toneMapped={false} />
         </mesh>
       ))}
     </group>

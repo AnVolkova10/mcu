@@ -172,8 +172,8 @@ export type PortalStyle = 'nebula' | 'doors' | 'crackle' | 'flames' | 'hollow' |
 /** What a planet or moon shows instead of the plain banded sphere. */
 export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area';
 
-/** What a station is instead of the plain ring: Asteroid M's rock, Mar-Vell's cloak, the band of Low Earth orbit. */
-export type StationStyle = 'asteroid' | 'cloaked' | 'band';
+/** What a station is instead of the plain ring: Asteroid M's rock, Mar-Vell's cloak, the paths of Low Earth orbit. */
+export type StationStyle = 'asteroid' | 'cloaked' | 'orbits';
 
 /** A world's own look inside its family. */
 export type CosmosStyle = PortalStyle | PlanetStyle | StationStyle;

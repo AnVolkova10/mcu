@@ -11,7 +11,7 @@ import { cn } from '@/shared/lib/cn';
 import { EarthCore, Galaxy, Yggdrasil } from './Backdrop';
 import { CLICK_TOLERANCE, CosmicBody, WorldLabel } from './CosmicBody';
 import { bodies, bodyById, EARTH_RADIUS, orbitRadius, positionOf, ZONES, type Vec3, type Zone, type ZoneId } from './layout';
-import { BAND } from './stationStyles';
+import { LOW_ORBIT } from './stationStyles';
 
 interface CosmosViewProps {
   filters: MapFilters;
@@ -31,15 +31,15 @@ function framed({ position, target }: Zone, extra = 1): Vec3 {
 }
 
 /**
- * Stops on Earth share its center, and so does the band of Low Earth orbit; a leg ends where the Earth, or the band,
- * faces the other stop.
+ * Stops on Earth share its center, and so does Low Earth orbit; a leg ends where the Earth, or the outermost path of
+ * Low Earth orbit, faces the other stop.
  */
 function onSurface(point: Vec3, toward: Vec3, reach: number): Vec3 {
   if (point.some(Boolean)) return point;
   const scale = reach / Math.hypot(...toward);
   return [toward[0] * scale, toward[1] * scale, toward[2] * scale];
 }
-const reachOf = (location: Trace['stops'][number]['location']) => (location.node && bodyById.get(location.node)?.node.style === 'band' ? BAND.outer : EARTH_RADIUS);
+const reachOf = (location: Trace['stops'][number]['location']) => (location.node && bodyById.get(location.node)?.node.style === 'orbits' ? LOW_ORBIT.outer : EARTH_RADIUS);
 
 /** One arc per leg of a journey; legs already travelled glow. */
 function TracePath({ trace, stopIndex }: { trace: Trace; stopIndex: number }) {
@@ -89,8 +89,8 @@ export function CosmosView({ filters, selected, onSelect, trace, stopIndex }: Co
     [filters.universes, filters.audited, traceNodes],
   );
   const shown = useMemo(() => new Set<string>(worlds.map((b) => b.node.id)), [worlds]);
-  // The Sun does not circle the Earth, and a band wraps it: no orbit line for either.
-  const orbits = useMemo(() => worlds.filter((b) => b.node.zone === 'orbit' && b.node.look !== 'star' && b.node.style !== 'band').map(orbitRadius), [worlds]);
+  // The Sun does not circle the Earth, and Low Earth orbit draws its own paths: no orbit line for either.
+  const orbits = useMemo(() => worlds.filter((b) => b.node.zone === 'orbit' && b.node.look !== 'star' && b.node.style !== 'orbits').map(orbitRadius), [worlds]);
   const zones = useMemo(() => ZONES.filter((z) => z.id === 'overview' || z.id === 'orbit' || worlds.some((b) => b.node.zone === z.id)), [worlds]);
 
   useEffect(() => {

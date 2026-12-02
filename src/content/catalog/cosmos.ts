@@ -38,8 +38,8 @@ export const cosmosNodes = {
     name: 'Low Earth orbit',
     zone: 'orbit',
     look: 'station',
-    style: 'band',
-    color: '#fb923c',
+    style: 'orbits',
+    color: '#a1a1aa',
     description: 'Shuttle missions, cosmic storms and orbital factories just above the atmosphere.',
   },
   sun: {
