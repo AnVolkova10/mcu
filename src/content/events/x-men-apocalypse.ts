@@ -22,6 +22,14 @@ export default defineEvents('x-men-apocalypse', [
     ],
     locations: ['old-cairo-bazaars-and-underground-tomb', 'underground-mutant-fight-club', 'forest-cottage-and-steel-foundry', 'auschwitz-birkenau-concentration-camp'],
     deaths: [{ name: 'Magda' }, { name: 'Nina Lehnsherr' }],
+    whereabouts: {
+      'moira-mactaggert': ['old-cairo-bazaars-and-underground-tomb'],
+      'raven-darkholme': ['underground-mutant-fight-club'],
+      'nightcrawler-kurt-wagner': ['underground-mutant-fight-club'],
+      'archangel-warren-worthington': ['underground-mutant-fight-club', 'forest-cottage-and-steel-foundry', 'auschwitz-birkenau-concentration-camp'],
+      'psylocke-betsy-braddock': ['underground-mutant-fight-club', 'forest-cottage-and-steel-foundry', 'auschwitz-birkenau-concentration-camp'],
+      'erik-lehnsherr': ['forest-cottage-and-steel-foundry', 'auschwitz-birkenau-concentration-camp'],
+    },
   },
   {
     id: 'apocalypse-abducts-xavier',
@@ -58,6 +66,12 @@ export default defineEvents('x-men-apocalypse', [
     locations: ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins', 'xaviers-school-for-gifted-youngsters'],
     deaths: ['en-sabah-nur-apocalypse', 'archangel-warren-worthington'],
     objects: [{ id: 'sentinels', at: ['xaviers-school-for-gifted-youngsters'] }],
+    whereabouts: {
+      'en-sabah-nur-apocalypse': ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins'],
+      'archangel-warren-worthington': ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins'],
+      'psylocke-betsy-braddock': ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins'],
+      'moira-mactaggert': ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins'],
+    },
   },
   {
     id: 'essex-corp-wolverine-blood',

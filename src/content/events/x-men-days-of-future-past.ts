@@ -29,6 +29,10 @@ export default defineEvents('x-men-days-of-future-past', [
       'To free [Erik Lehnsherr](erik-lehnsherr), held a hundred floors under the Pentagon for the death of Kennedy, they recruit [Peter Maximoff](quicksilver-peter-maximoff), a teenager from outside Washington who moves faster than anyone can see. Peter gets them in and out of the prison. Erik says he was trying to save Kennedy, who was one of them.',
     ],
     locations: ['xaviers-school-for-gifted-youngsters', 'maximoff-family-residence', 'the-pentagon-subterranean-incarceration-facility'],
+    whereabouts: {
+      'erik-lehnsherr': ['the-pentagon-subterranean-incarceration-facility'],
+      'quicksilver-peter-maximoff': ['maximoff-family-residence', 'the-pentagon-subterranean-incarceration-facility'],
+    },
   },
   {
     id: 'paris-clash-trask',
@@ -43,6 +47,14 @@ export default defineEvents('x-men-days-of-future-past', [
       { id: 'magneto-helmet', at: [] },
       { id: 'sentinels', at: ['sentinel-prototype-rail-transit-yard'] },
     ],
+    whereabouts: {
+      'raven-darkholme': ['hotel-royal-monceau'],
+      'bolivar-trask': ['hotel-royal-monceau'],
+      'william-stryker': ['hotel-royal-monceau'],
+      'charles-xavier': ['hotel-royal-monceau'],
+      'logan-wolverine': ['hotel-royal-monceau'],
+      'hank-mccoy': ['hotel-royal-monceau'],
+    },
   },
   {
     id: 'mystique-spares-trask',
@@ -59,6 +71,14 @@ export default defineEvents('x-men-days-of-future-past', [
       { id: 'magneto-helmet', at: ['the-white-house-lawn-and-rfk-stadium'] },
       { id: 'sentinels', at: ['the-white-house-lawn-and-rfk-stadium'] },
     ],
+    whereabouts: {
+      'charles-xavier': ['xaviers-school-for-gifted-youngsters', 'the-white-house-lawn-and-rfk-stadium'],
+      'logan-wolverine': ['xaviers-school-for-gifted-youngsters', 'the-white-house-lawn-and-rfk-stadium', 'potomac-river-recovery'],
+      'raven-darkholme': ['xaviers-school-for-gifted-youngsters', 'the-white-house-lawn-and-rfk-stadium', 'potomac-river-recovery'],
+      'hank-mccoy': ['xaviers-school-for-gifted-youngsters', 'the-white-house-lawn-and-rfk-stadium'],
+      'erik-lehnsherr': ['rfk-stadium', 'the-white-house-lawn-and-rfk-stadium'],
+      'bolivar-trask': ['the-white-house-lawn-and-rfk-stadium', 'the-pentagon-subterranean-incarceration-facility'],
+    },
   },
   {
     id: 'sentinels-kill-the-moscow-mutants',
@@ -96,6 +116,16 @@ export default defineEvents('x-men-days-of-future-past', [
     locations: ['wulin-mountain-sanctuary-and-monastery', 'xaviers-school-for-gifted-youngsters'],
     objects: [{ id: 'sentinels', at: ['xaviers-school-for-gifted-youngsters', 'wulin-mountain-sanctuary-and-monastery'] }],
     deaths: ['storm-ororo-munroe', 'bishop-lucas-bishop', 'warpath-james-proudstar', 'sunspot-roberto-da-costa', 'colossus-piotr-rasputin', 'blink-clarice-ferguson', 'iceman-bobby-drake'],
+    whereabouts: {
+      'storm-ororo-munroe': ['wulin-mountain-sanctuary-and-monastery'],
+      'logan-wolverine': ['wulin-mountain-sanctuary-and-monastery'],
+      'kitty-pryde': ['wulin-mountain-sanctuary-and-monastery'],
+      'bishop-lucas-bishop': ['wulin-mountain-sanctuary-and-monastery'],
+      'warpath-james-proudstar': ['wulin-mountain-sanctuary-and-monastery'],
+      'sunspot-roberto-da-costa': ['wulin-mountain-sanctuary-and-monastery'],
+      'colossus-piotr-rasputin': ['wulin-mountain-sanctuary-and-monastery'],
+      'blink-clarice-ferguson': ['wulin-mountain-sanctuary-and-monastery'],
+    },
   },
   {
     id: 'logan-finds-jean-cyclops-alive',

@@ -68,6 +68,12 @@ export default defineEvents('x-men-origins-wolverine', [
     ],
     locations: ['canadian-rockies-homestead', 'springfield-ohio-carnival'],
     deaths: [{ name: 'Chris Bradley' }],
+    whereabouts: {
+      'logan-wolverine': ['canadian-rockies-homestead'],
+      'kayla-silverfox': ['canadian-rockies-homestead'],
+      'william-stryker': ['canadian-rockies-homestead'],
+      'agent-zero': ['canadian-rockies-homestead'],
+    },
   },
   {
     id: 'logan-adamantium-skeleton',
@@ -80,6 +86,10 @@ export default defineEvents('x-men-origins-wolverine', [
     ],
     locations: ['alkali-lake-weapon-x-facility', 'hudson-farm'],
     deaths: ['agent-zero', { name: 'Travis Hudson' }, { name: 'Heather Hudson' }],
+    whereabouts: {
+      'william-stryker': ['alkali-lake-weapon-x-facility'],
+      'agent-zero': ['hudson-farm'],
+    },
   },
   {
     id: 'logan-hunts-the-island',
@@ -92,6 +102,12 @@ export default defineEvents('x-men-origins-wolverine', [
     ],
     locations: ['las-vegas-underground-boxing-gym', 'french-quarter-underground-poker-club'],
     deaths: ['john-wraith'],
+    whereabouts: {
+      'fred-dukes': ['las-vegas-underground-boxing-gym'],
+      'victor-creed': ['french-quarter-underground-poker-club'],
+      'cyclops-scott-summers': [],
+      'gambit-remy-lebeau': ['french-quarter-underground-poker-club'],
+    },
   },
   {
     id: 'weapon-xi-logan-amnesia',
