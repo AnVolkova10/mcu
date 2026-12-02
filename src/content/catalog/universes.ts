@@ -119,6 +119,27 @@ export const branches = {
     erased: true,
     description: "The 1997 in which Spider-Carnage's bomb destroys every reality, until the Beyonder and Madame Web turn back time and gather Spider-Men from other realities to stop him.",
   },
+  'spider-carnage-world': {
+    universe: 'earth-92131',
+    name: "Spider-Carnage's world",
+    designation: 'Earth-98311',
+    divergence: 1997,
+    description: "A reality whose New York lies in ruins under Spider-Carnage, a Peter Parker bonded with a Carnage symbiote, and its Kingpin, Alistair Smythe, Hobgoblin and Green Goblin. The Scarlet Spider comes from here. The show never says when it parted from Earth-92131, so here it starts in 1997, when Spider-Man goes there.",
+  },
+  'armored-spider-man-world': {
+    universe: 'earth-92131',
+    name: "The armored Spider-Man's world",
+    designation: 'Earth-31198',
+    divergence: 1997,
+    description: "A reality whose Peter Parker is a billionaire in high-tech armor, known to everyone, engaged to Gwen Stacy, with Mary Jane and Uncle Ben alive. Spider-Carnage dies here. The show never says when it parted from Earth-92131: with Uncle Ben alive, it is different since before his death. Here it starts in 1997, when Spider-Man goes there.",
+  },
+  'actor-world': {
+    universe: 'earth-92131',
+    name: "The actor's world",
+    designation: 'Earth-38119',
+    divergence: 1997,
+    description: 'A reality where Spider-Man is a comic-book character, home of the actor who plays him and of his creator, Stan Lee. The show never says when it parted from Earth-92131, so here it starts in 1997, when Spider-Man goes there.',
+  },
   'legion-original': {
     universe: 'earth-19264',
     name: 'Original timeline',

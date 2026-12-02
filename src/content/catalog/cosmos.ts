@@ -311,22 +311,6 @@ export const cosmosNodes = {
     color: '#64748b',
     description: 'The void between dimensions where the Spot, Mary Jane Watson and Norman Osborn are lost.',
   },
-  'spider-carnage-world': {
-    name: "Spider-Carnage's World",
-    zone: 'dimensions',
-    look: 'planet',
-    color: '#9f1239',
-    description: 'A reality whose Peter Parker, bonded with a Carnage symbiote, has laid New York in ruins with its Kingpin, Alistair Smythe, Hobgoblin and Green Goblin. The Scarlet Spider comes from here.',
-    designation: 'Earth-98311',
-  },
-  'armored-spider-man-world': {
-    name: "The Armored Spider-Man's World",
-    zone: 'dimensions',
-    look: 'planet',
-    color: '#eab308',
-    description: 'A reality whose Peter Parker is a billionaire in high-tech armor, known to everyone, engaged to Gwen Stacy, with Mary Jane and Uncle Ben alive. Spider-Carnage dies here.',
-    designation: 'Earth-31198',
-  },
   microverse: {
     name: 'Microverse',
     zone: 'dimensions',
@@ -340,14 +324,6 @@ export const cosmosNodes = {
     look: 'planet',
     color: '#16a34a',
     description: "The Skrull Emperor's world, in the Skrull galaxy, whose air takes away the Fantastic Four's powers.",
-  },
-  'actor-world': {
-    name: "The Actor's World",
-    zone: 'dimensions',
-    look: 'planet',
-    color: '#60a5fa',
-    description: 'A reality where Spider-Man is a comic-book character, home of the actor who plays him and of his creator, Stan Lee.',
-    designation: 'Earth-38119',
   },
 } as const satisfies Record<string, CosmosNodeInput>;
 

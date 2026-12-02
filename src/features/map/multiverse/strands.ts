@@ -39,9 +39,9 @@ export interface Strand {
 /** Vertical place of each main strand; the Sacred Timeline runs through the middle. */
 const LANES: Record<string, number> = { 'earth-10005': 170, 'earth-616': 345, 'earth-92131': 560, 'earth-62533': 650, 'earth-19264': 770 };
 /** Height of each branch, chosen by eye. A branch missing here takes the nearest free height (`freeLane`). */
-const BRANCH_LANES: Record<string, number> = { 'fox-original': 92, 'chronicom-war': 262, 'shattered-earth-2091': 428, 'last-panther-future': 482, 'first-1993': 518, 'bishop-future': 632, 'legion-original': 730, 'world-killer-future': 775, 'moscow-ambush-2023': 52, 'cable-future': 540, 'destroyed-universe-1997': 520 };
-/** Branches whose strand drops into their last bead, so the label goes under the bead instead of over the line. Chosen by eye. */
-export const LABEL_BELOW: ReadonlySet<string> = new Set(['shattered-earth-2091', 'cable-future']);
+const BRANCH_LANES: Record<string, number> = { 'fox-original': 92, 'chronicom-war': 262, 'shattered-earth-2091': 428, 'last-panther-future': 482, 'first-1993': 518, 'bishop-future': 632, 'legion-original': 730, 'world-killer-future': 775, 'moscow-ambush-2023': 52, 'cable-future': 535, 'destroyed-universe-1997': 512, 'spider-carnage-world': 575, 'armored-spider-man-world': 592, 'actor-world': 609 };
+/** Branches whose label goes under their last bead instead of over the line: their strand drops into it, or the room above is taken. Chosen by eye. */
+export const LABEL_BELOW: ReadonlySet<string> = new Set(['shattered-earth-2091', 'cable-future', 'bishop-future', 'xavier-dies-1959']);
 /** Short branches whose label goes before the sprout, where trailing it would run off the map or over another label. Chosen by eye. */
 export const LABEL_LEFT: ReadonlySet<string> = new Set(['first-1993', 'moscow-ambush-2023']);
 /** Closest two strands may run while they share years. */
@@ -165,7 +165,8 @@ function buildStrands(): Strand[] {
       };
       curves.set(branch.id, { y: yBranch, lane: target });
       // The bead of the divergence year sits where the branch is already clear of the strand it left, not on top of its bead.
-      const clear = start + run * unsmooth(Math.min(1, CLEAR / Math.abs(target - baseLane)));
+      // A branch of a single date carries it at the tip of its sprout, so sprouts of the same date fan out without their beads meeting.
+      const clear = stub ? start + run : start + run * unsmooth(Math.min(1, CLEAR / Math.abs(target - baseLane)));
       const beadX = (index: number) => (index === from ? Math.max(xOf(index), clear) : xOf(index));
       const lastBead = Math.max(...events.map((e) => beadX(indexOf(e))));
       const shape = { x0: start, x1: stub ? lastBead + STUB_TAIL : Math.max(lastBead, xOf(from + 1)), beadX };

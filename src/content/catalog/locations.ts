@@ -617,9 +617,10 @@ export const locations = {
   },
   'earth-real-skyscraper-rooftop': {
     name: 'Marvel Comics Offices',
-    country: "The Actor's World",
-    kind: 'dimension',
-    node: 'actor-world',
+    place: 'Park Avenue South, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7427, -73.984],
   },
   'echo-park': {
     name: 'Echo Park',
@@ -1809,9 +1810,10 @@ export const locations = {
   },
   'peter-parker-science-foundation': {
     name: 'Peter Parker Science Foundation',
-    country: "The Armored Spider-Man's World",
-    kind: 'dimension',
-    node: 'armored-spider-man-world',
+    place: 'Park Avenue, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7647, -73.9688],
   },
   'phalanx-assimilation-spire-and-muir-island': {
     name: 'Empire State Building',
@@ -2169,9 +2171,10 @@ export const locations = {
   },
   'spider-carnage-new-york': {
     name: "Spider-Carnage's New York",
-    country: "Spider-Carnage's World",
-    kind: 'dimension',
-    node: 'spider-carnage-world',
+    place: 'Manhattan, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7411, -73.9896],
   },
   'springfield-ohio-carnival': {
     name: 'Carnival',

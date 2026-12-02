@@ -64,7 +64,7 @@ Si la producción es una realidad que todavía no está (como pasó con Legion, 
 
 El universo nuevo aparece solo en el mapa Multiverso, pero en un carril por defecto que se pisa con Noir. Para ordenarlo, sumale una altura en `LANES`, en `src/features/map/multiverse/strands.ts`. Con las ramas pasa lo mismo: aparecen solas, a la altura libre más cercana a su universo, y `BRANCH_LANES` fija su altura a ojo. Si la etiqueta de una rama pisa una línea u otra etiqueta, `LABEL_BELOW` la pone debajo de su punta y `LABEL_LEFT` antes del brote. Mirá el mapa con todos los universos: una rama no puede pisar a otra en los años que comparten.
 
-Una rama es una realidad que se separa de su universo. Va en `branches`, en el mismo archivo:
+Una rama es una realidad que se separa de su universo. Otra Tierra que la obra visita también es una rama, no un mundo del Cosmos: si la obra no dice cuándo se separa, sale el año en que la vemos, y su `description` lo aclara. Va en `branches`, en el mismo archivo:
 
 ```ts
   'first-1993': {
@@ -78,7 +78,7 @@ Una rama es una realidad que se separa de su universo. Va en `branches`, en el m
   },
 ```
 
-Una rama se ve aunque dure un solo año: sale como un brote corto, con el nombre al costado. Si ya es distinta en el año en que se separa, se abre un poco antes, para que su primera cuenta no tape la de su universo. Una rama con `erased: true` se dibuja punteada, con cuentas huecas y la palabra *erased*.
+Una rama se ve aunque dure un solo año: sale como un brote corto, con su cuenta en la punta y el nombre al costado. Si varias salen del mismo año, como los mundos de las Spider Wars en 1997, se abren en abanico: dales alturas cercanas en `BRANCH_LANES`. Una rama que ya es distinta en el año en que se separa se abre un poco antes, para que su primera cuenta no tape la de su universo. Una rama con `erased: true` se dibuja punteada, con cuentas huecas y la palabra *erased*.
 
 ### Paso 3 · La serie (solo si es una serie nueva)
 
@@ -223,6 +223,8 @@ Lugar en la Tierra, con coordenadas `[latitud, longitud]`. Para sacarlas: en Goo
 **Cada lugar tiene su propio punto.** Dos lugares distintos nunca llevan la misma coordenada, aunque estén en la misma ciudad. Marcá solo lo que la obra nombra: si dice *Creta*, no pongas el palacio de Cnosos.
 
 Si la obra solo nombra una zona, o no dice dónde pasó, elegí igual un punto puntual verosímil: un punto gana a un anillo, aunque no se sepa tan exacto. Mirá antes qué hay alrededor, para no pegarlo a un lugar que no tiene nada que ver. `approximate: true` dibuja un anillo y queda solo en los lugares que ya lo tienen.
+
+Otra Tierra no es un lugar fuera de la Tierra: sus lugares llevan coordenadas en su ciudad, y sus eventos, `branch` (paso 2).
 
 Lugar fuera de la Tierra: sin coordenadas, con el `node` del mapa Cosmos (IDs en `src/content/catalog/cosmos.ts`):
 

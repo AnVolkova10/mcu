@@ -91,7 +91,6 @@ export function MapPage() {
     <PlaceCard
       kicker={selectedNode.zone.replace('-', ' ')}
       title={selectedNode.name}
-      subtitle={selectedNode.designation}
       description={selectedNode.description}
       color={selectedNode.color}
       events={nodeEvents(archive, selectedNode.id).filter((e) => inView(e, filters))}

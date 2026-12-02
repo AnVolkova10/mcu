@@ -38,11 +38,12 @@ const ORBIT_SIZES: Record<string, number> = { sun: 3.2 };
 /**
  * Worlds of one family sit side by side, in this order; a world not listed goes after the others, in catalog order. Chosen by eye.
  * Deep space: the Kree, the Skrulls, the Shi'ar and the Phoenix, the living planet and Elysian, then the worlds of the films.
- * Dimensions: the very small, other universes and hidden cities, other realities, the mind, and time.
+ * Dimensions: the very small, other universes and hidden cities, the Beyonder's Battleworld, the mind, and time.
+ * Another Earth is not a world of the Cosmos: it is a branch of the Multiverse, and its places go on the globe.
  */
 const ORDER: Partial<Record<CosmosNode['zone'], readonly string[]>> = {
   'deep-space': ['hala', 'torfa', 'skrull-homeworld', 'shiar-empire', 'd-bari', 'ego', 'elysian', 'xandar', 'knowhere', 'morag', 'sovereign', 'contraxia', 'sakaar', 'statesman', 'titan', 'vormir', 'maveth'],
-  dimensions: ['quantum-realm', 'microverse', 'negative-zone', 'polemachus', 'kun-lun', 'ta-lo', 'mojoverse', 'armored-spider-man-world', 'battleworld', 'actor-world', 'spider-carnage-world', 'interdimensional-limbo', 'dark-dimension', 'astral-plane', 'time-between-time', 'axis-of-time', 'tva'],
+  dimensions: ['quantum-realm', 'microverse', 'negative-zone', 'polemachus', 'kun-lun', 'ta-lo', 'mojoverse', 'battleworld', 'interdimensional-limbo', 'dark-dimension', 'astral-plane', 'time-between-time', 'axis-of-time', 'tva'],
 };
 
 const rank = (node: CosmosNode) => {

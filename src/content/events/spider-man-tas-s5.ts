@@ -75,12 +75,34 @@ export default defineEvents('spider-man-tas-s5', [
     date: { year: 1997, order: 50 },
     segment: 'E12–E13',
     title: 'Spider-Man leads Spider-Men of other realities against Spider-Carnage',
+    branch: 'spider-carnage-world',
     text: [
-      "[Madame Web](madame-web) gives [Spider-Man](spider-man) five Spider-Men of other realities to lead against [Spider-Carnage](spider-carnage), a Peter Parker bonded with a Carnage symbiote who means to destroy every reality with a bomb: the Scarlet Spider, an armored Spider-Man, a six-armed one, one with Doctor Octopus's arms and an actor who plays Spider-Man. Spider-Carnage escapes to the armored Spider-Man's world, where everyone knows Peter is Spider-Man and Mary Jane and Uncle Ben are alive, and when Uncle Ben reaches the Peter inside him, he throws himself into an unstable portal that destroys him.",
-      "In the actor's reality, where Spider-Man is fiction, Spider-Man takes his creator, [Stan Lee](stan-lee-creator), web-swinging, and Madame Web takes him to find the real Mary Jane.",
+      "[Madame Web](madame-web) gives [Spider-Man](spider-man) five Spider-Men of other realities to lead against [Spider-Carnage](spider-carnage), a Peter Parker bonded with a Carnage symbiote who means to destroy every reality with a bomb: the Scarlet Spider, an armored Spider-Man, a six-armed one, one with Doctor Octopus's arms and an actor who plays Spider-Man. They stop him in his own New York, which he has laid in ruins with that world's Kingpin, Alistair Smythe, Hobgoblin and Green Goblin, but he escapes to another reality.",
     ],
     cast: ['the-beyonder'],
-    locations: ['spider-carnage-new-york', 'peter-parker-science-foundation', 'earth-real-skyscraper-rooftop'],
+    locations: ['spider-carnage-new-york'],
+  },
+  {
+    id: 'uncle-ben-reaches-spider-carnage',
+    date: { year: 1997, order: 53 },
+    segment: 'E13',
+    title: 'Uncle Ben reaches the Peter inside Spider-Carnage',
+    branch: 'armored-spider-man-world',
+    text: [
+      "[Spider-Carnage](spider-carnage) escapes to the armored Spider-Man's world, where everyone knows Peter is Spider-Man and Mary Jane and Uncle Ben are alive, and [Madame Web](madame-web) sends [Spider-Man](spider-man) after him. When Uncle Ben reaches the Peter inside him, he throws himself into an unstable portal that destroys him.",
+    ],
+    locations: ['peter-parker-science-foundation'],
     deaths: ['spider-carnage'],
+  },
+  {
+    id: 'spider-man-meets-stan-lee',
+    date: { year: 1997, order: 56 },
+    segment: 'E13',
+    title: 'Spider-Man meets his creator, Stan Lee',
+    branch: 'actor-world',
+    text: [
+      "In the actor's reality, where Spider-Man is fiction, [Spider-Man](spider-man) takes his creator, [Stan Lee](stan-lee-creator), web-swinging, and [Madame Web](madame-web) takes him to find the real Mary Jane.",
+    ],
+    locations: ['earth-real-skyscraper-rooftop'],
   },
 ]);

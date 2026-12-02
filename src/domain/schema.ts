@@ -176,8 +176,6 @@ export interface CosmosNodeInput {
   look: 'planet' | 'moon' | 'station' | 'realm' | 'portal' | 'nexus' | 'star';
   color: string;
   description: string;
-  /** For a world that is a whole other reality: the number Marvel Database gives it, e.g. "Earth-98311". */
-  designation?: string;
   /** Its own look inside its family. Only doors have them so far. */
   style?: PortalStyle;
 }
