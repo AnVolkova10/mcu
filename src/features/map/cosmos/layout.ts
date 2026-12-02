@@ -43,7 +43,7 @@ const ORBIT_SIZES: Record<string, number> = { sun: 3.2 };
  */
 const ORDER: Partial<Record<CosmosNode['zone'], readonly string[]>> = {
   'deep-space': ['hala', 'torfa', 'skrull-homeworld', 'shiar-empire', 'd-bari', 'ego', 'elysian', 'xandar', 'knowhere', 'morag', 'sovereign', 'contraxia', 'sakaar', 'statesman', 'titan', 'vormir', 'maveth'],
-  dimensions: ['quantum-realm', 'microverse', 'negative-zone', 'polemachus', 'kun-lun', 'ta-lo', 'mojoverse', 'battleworld', 'interdimensional-limbo', 'dark-dimension', 'astral-plane', 'time-between-time', 'axis-of-time', 'tva'],
+  dimensions: ['quantum-realm', 'negative-zone', 'polemachus', 'kun-lun', 'ta-lo', 'mojoverse', 'battleworld', 'interdimensional-limbo', 'dark-dimension', 'astral-plane', 'time-between-time', 'tva'],
 };
 
 const rank = (node: CosmosNode) => {
@@ -73,7 +73,9 @@ function place(node: CosmosNode, index: number, count: number): Body {
     case 'dimensions': {
       // An arch of doors behind the galaxy: seen from the front, none hides another.
       const angle = (count > 1 ? index / (count - 1) - 0.5 : 0) * Math.PI * 0.8;
-      return { node, position: [Math.sin(angle) * 88, 28 + Math.cos(angle) * 16 + (index % 2 ? 7 : -4), -30 - Math.cos(angle) * 30], radius: 3 };
+      // Toward its ends the arch bunches up, so there neighbors step further apart in height and their labels stay clear.
+      const step = (index % 2 ? 7 : -4) * (1 + 0.8 * (1 - Math.cos(angle)));
+      return { node, position: [Math.sin(angle) * 88, 28 + Math.cos(angle) * 16 + step, -30 - Math.cos(angle) * 30], radius: 3 };
     }
   }
 }

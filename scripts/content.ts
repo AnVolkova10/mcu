@@ -7,8 +7,10 @@
  *   npm run content -- unused        characters, objects and places nothing points to
  */
 import { normalize } from '../src/domain/archive';
-import { branches, characterList, characters, factionList, locationList, objectList, productionList, productions, stoneList, getBranch, getCosmosNode, getLocation } from '../src/domain/catalog';
+import { branches, characterList, characters, cosmosNodes, factionList, locationList, objectList, productionList, productions, stoneList, getBranch, getCosmosNode, getLocation, type CosmosNode } from '../src/domain/catalog';
 import { toPlainText } from '../src/domain/markup';
+import { PLANET_SHADERS } from '../src/features/map/cosmos/planetStyles';
+import { PORTAL_SHADERS } from '../src/features/map/cosmos/portalStyles';
 import { loadArchive } from './load-archive';
 
 /** Newer dates are always printed from their year, so the same age never gets two names. */
@@ -87,6 +89,12 @@ async function validate() {
       if (!c) err(`location ${loc.id}: earth places need coords [lat, lng]`);
       else if (Math.abs(c[0]) > 90 || Math.abs(c[1]) > 180) err(`location ${loc.id}: coords out of range`);
     } else if (!loc.node || !getCosmosNode(loc.node)) err(`location ${loc.id}: off-world places need a valid cosmos "node"`);
+  }
+
+  // A world's style must be one of its family's: doors take door styles, and the worlds drawn as a sphere, planet styles.
+  const stylesOf: Partial<Record<CosmosNode['look'], string[]>> = { portal: Object.keys(PORTAL_SHADERS), planet: Object.keys(PLANET_SHADERS), moon: Object.keys(PLANET_SHADERS), realm: Object.keys(PLANET_SHADERS) };
+  for (const node of Object.values(cosmosNodes)) {
+    if (node.style && !stylesOf[node.look]?.includes(node.style)) err(`cosmos ${node.id}: style "${node.style}" is not a style of look "${node.look}"`);
   }
 
   for (const c of characterList) {

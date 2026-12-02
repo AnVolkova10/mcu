@@ -4,7 +4,7 @@
  * Guards as in shaders.ts: atan() only away from the center, no pow() of a negative base, and smoothstep() always with
  * its first edge below the second.
  */
-import type { PortalStyle } from '@/domain/schema';
+import type { CosmosStyle, PortalStyle } from '@/domain/schema';
 import { noise } from './shaders';
 
 /** The family's swirl: what every door looks like while closed. */
@@ -106,6 +106,42 @@ const LOOKS = {
       vec3 color = mix(light, vec3(0.07, 0.035, 0.0), gate * 0.88);
       return vec4(color, (1.0 - smoothstep(0.82, 1.0, r)) * 0.85);
     }`,
+  /**
+   * Shrinking without end: a six-sided kaleidoscope whose layers are born in the middle and grow outward, made of the
+   * rounded waves and motes of the films' Quantum Realm, in its colors. At the bottom, the Quantum Void.
+   */
+  kaleidoscope: /* glsl */ `
+    // The realm's colors besides its own: violet, magenta and amber, over a deep indigo.
+    vec3 realm(float t) {
+      vec3 violet = vec3(0.42, 0.2, 1.0);
+      vec3 magenta = vec3(1.0, 0.18, 0.6);
+      vec3 amber = vec3(1.0, 0.5, 0.1);
+      float s = fract(t) * 4.0;
+      return s < 1.0 ? mix(uColor, violet, s) : s < 2.0 ? mix(violet, magenta, s - 1.0) : s < 3.0 ? mix(magenta, amber, s - 2.0) : mix(amber, uColor, s - 3.0);
+    }
+    const vec3 DEEP = vec3(0.012, 0.006, 0.04);
+    vec4 own(vec2 p, float r) {
+      float a = r > 0.001 ? atan(p.y, p.x) : 0.0;
+      float wedge = abs(fract(a * 6.0 / 6.2831853) - 0.5) * 2.0;
+      float z = log(max(r, 0.002)) * 1.3 - uTime * 0.4;
+      // Three wave sources move inside the mirrored wedge; their pattern repeats with every layer of the fall.
+      float w = 0.0;
+      for (int i = 0; i < 3; i++) {
+        float f = float(i);
+        vec2 s = vec2(0.5 + 0.4 * sin(uTime * (0.3 + f * 0.07) + f * 2.1), f * 0.33 + 0.15 * sin(uTime * (0.25 + f * 0.05) + f));
+        vec2 d = vec2(wedge - s.x, fract(z - s.y + 0.5) - 0.5);
+        w += sin(length(d) * 17.0 - uTime * 2.2);
+      }
+      float crest = smoothstep(0.6, 2.4, w);
+      float peak = smoothstep(2.1, 2.9, w);
+      float motes = smoothstep(0.9, 0.96, noise(vec3(p * 24.0, uTime * 0.5)));
+      vec3 tint = mix(uColor, realm(floor(z) * 0.23 + wedge * 0.15), 0.5);
+      vec3 color = DEEP + mix(realm(z * 0.12 + 0.25) * 0.2, tint * 1.15, crest) + realm(z * 0.12 + 0.75) * peak * 0.9 + vec3(1.0, 0.85, 0.6) * motes * 0.8;
+      float inside = 1.0 - smoothstep(0.08, 0.22, r);
+      float pockets = smoothstep(0.55, 0.85, noise(vec3(p * 18.0, uTime * 0.2)));
+      color = mix(color, DEEP + realm(uTime * 0.03) * pockets * 0.5, inside);
+      return vec4(color, (1.0 - smoothstep(0.82, 1.0, r)) * 0.96);
+    }`,
 } as const satisfies Record<PortalStyle, string>;
 
 /** The whole door: the swirl, its own look, and the spiral that turns one into the other as uOpen goes from 0 to 1. */
@@ -132,4 +168,5 @@ const door = (look: string) => /* glsl */ `
   }
 `;
 
-export const PORTAL_SHADERS = Object.fromEntries(Object.entries(LOOKS).map(([style, look]) => [style, door(look)])) as Record<PortalStyle, string>;
+/** Keyed by every style, so a world's style can be looked up whatever its family; only door styles are here. */
+export const PORTAL_SHADERS: Partial<Record<CosmosStyle, string>> = Object.fromEntries(Object.entries(LOOKS).map(([style, look]) => [style, door(look)]));

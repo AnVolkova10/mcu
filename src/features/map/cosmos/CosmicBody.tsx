@@ -3,6 +3,7 @@ import { Billboard, Html } from '@react-three/drei';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import type { Body } from './layout';
+import { PLANET_SHADERS } from './planetStyles';
 import { PORTAL_SHADERS } from './portalStyles';
 import { coronaFragment, planetFragment, portalFragment, portalVertex, sunFragment, surfaceVertex } from './shaders';
 
@@ -32,13 +33,14 @@ export function WorldLabel({ y, children }: { y: number; children: ReactNode }) 
 }
 
 function Planet({ body, dim }: { body: Body; dim: number }) {
+  const fragment = (body.node.style && PLANET_SHADERS[body.node.style]) || planetFragment;
   const shader = useMemo(
     () => ({
       uniforms: { uColor: { value: new THREE.Color(body.node.color) }, uSeed: { value: seedOf(body.node.id) }, uDim: { value: 1 }, uTime: { value: 0 } },
       vertexShader: surfaceVertex,
-      fragmentShader: planetFragment,
+      fragmentShader: fragment,
     }),
-    [body.node.color, body.node.id],
+    [body.node.color, body.node.id, fragment],
   );
   useFrame((_, delta) => { shader.uniforms.uTime.value += delta; });
   return (
@@ -53,7 +55,7 @@ function Planet({ body, dim }: { body: Body; dim: number }) {
 const OPENING = 1.2;
 
 function Portal({ body, dim }: { body: Body; dim: number }) {
-  const fragment = body.node.style ? PORTAL_SHADERS[body.node.style] : portalFragment;
+  const fragment = (body.node.style && PORTAL_SHADERS[body.node.style]) || portalFragment;
   const shader = useMemo(
     () => ({
       uniforms: { uColor: { value: new THREE.Color(body.node.color) }, uTime: { value: 0 }, uDim: { value: 1 }, uOpen: { value: 0 } },

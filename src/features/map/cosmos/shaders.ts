@@ -43,7 +43,7 @@ export const noise = /* glsl */ `
  * How much a surface faces away from the camera, 0 to 1. Rounding can push the dot product just past 1, and pow() of a
  * negative base is NaN on real GPUs: one such pixel spreads through the bloom blur and blacks out the whole frame.
  */
-const rim = /* glsl */ `
+export const rim = /* glsl */ `
   float rimOf(vec3 normal, vec3 view) {
     return clamp(1.0 - dot(normal, view), 0.0, 1.0);
   }

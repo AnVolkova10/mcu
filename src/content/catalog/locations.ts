@@ -1441,7 +1441,7 @@ export const locations = {
     name: "Psycho-Man's City",
     country: 'Microverse',
     kind: 'dimension',
-    node: 'microverse',
+    node: 'quantum-realm',
   },
   'midtown-manhattan-construction-site': {
     name: 'Construction Site',
@@ -2424,7 +2424,7 @@ export const locations = {
     place: 'Extradimensional Nexus',
     country: 'Axis of Time',
     kind: 'dimension',
-    node: 'axis-of-time',
+    node: 'time-between-time',
   },
   'the-calypso': {
     name: 'The Calypso',

@@ -167,7 +167,13 @@ export interface LocationInput {
 export type CosmosZone = 'orbit' | 'realms' | 'deep-space' | 'dimensions';
 
 /** What a door to another dimension becomes as it opens; a door without one stays the plain swirl. */
-export type PortalStyle = 'nebula' | 'doors' | 'crackle' | 'flames' | 'hollow' | 'snow' | 'gate';
+export type PortalStyle = 'nebula' | 'doors' | 'crackle' | 'flames' | 'hollow' | 'snow' | 'gate' | 'kaleidoscope';
+
+/** What a planet shows instead of the plain banded sphere. */
+export type PlanetStyle = 'paradise' | 'cyclones';
+
+/** A world's own look inside its family. */
+export type CosmosStyle = PortalStyle | PlanetStyle;
 
 export interface CosmosNodeInput {
   name: string;
@@ -176,8 +182,8 @@ export interface CosmosNodeInput {
   look: 'planet' | 'moon' | 'station' | 'realm' | 'portal' | 'nexus' | 'star';
   color: string;
   description: string;
-  /** Its own look inside its family. Only doors have them so far. */
-  style?: PortalStyle;
+  /** Its own look inside its family: a door's or a planet's. The validator checks that it belongs to the world's `look`. */
+  style?: CosmosStyle;
 }
 
 // ─── Infinity Stones ──────────────────────────────────────────────────────────

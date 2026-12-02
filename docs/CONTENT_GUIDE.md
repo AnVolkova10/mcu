@@ -236,6 +236,8 @@ Lugar fuera de la Tierra: sin coordenadas, con el `node` del mapa Cosmos (IDs en
   },
 ```
 
+Antes de crear un mundo, buscá si ya existe con otro nombre: el Microverso de los 90 es el Quantum Realm, y el Axis of Time es The Time Between Time. El lugar conserva el nombre de su obra y usa el `node` del mundo que ya existe.
+
 Mundo nuevo en `cosmos.ts`. No lleva posición: la escena la calcula sola según la `zone`. En el espacio profundo y en Dimensiones, sumalo a `ORDER` (`src/features/map/cosmos/layout.ts`), al lado de los de su grupo.
 
 ```ts
@@ -243,7 +245,7 @@ Mundo nuevo en `cosmos.ts`. No lleva posición: la escena la calcula sola según
     name: 'Astral Plane',
     zone: 'dimensions',        // 'orbit' | 'realms' | 'deep-space' | 'dimensions'
     look: 'portal',            // 'planet' | 'moon' | 'station' | 'realm' | 'portal' | 'nexus' | 'star'
-    style: 'nebula',           // opcional: su forma propia; una puerta se abre en ella al entrar al Cosmos (portalStyles.ts)
+    style: 'nebula',           // opcional: su forma propia, de portalStyles.ts si es puerta o de planetStyles.ts si es planeta
     color: '#a78bfa',
     description: 'Una oración que explique qué es este lugar.',
   },
@@ -392,5 +394,6 @@ Las producciones `legacy` vienen del HTML original. Para ponerla al día sin la 
 | `verified productions link objects as [Label](object:id)` | Cambiá `==texto==` por un enlace al objeto, o sacá las marcas |
 | `say where "x" is in this event` | Agregá el objeto a `objects` con su `at` (paso 10) |
 | `object "x" is at "y", which is not a place of this event` | Sumá ese lugar a `locations` o corregí `at` |
+| `cosmos x: style "y" is not a style of look "z"` | Ese estilo es de otra familia: una puerta usa los de `portalStyles.ts`, y un planeta, una luna o un reino, los de `planetStyles.ts` |
 
 Si TypeScript marca en rojo un ID mientras escribís, es porque no existe: es el mismo aviso, antes de validar.
