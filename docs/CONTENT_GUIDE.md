@@ -234,13 +234,14 @@ Lugar fuera de la Tierra: sin coordenadas, con el `node` del mapa Cosmos (IDs en
   },
 ```
 
-Mundo nuevo en `cosmos.ts`. No lleva posición: la escena la calcula sola según la `zone`.
+Mundo nuevo en `cosmos.ts`. No lleva posición: la escena la calcula sola según la `zone`. En el espacio profundo y en Dimensiones, sumalo a `ORDER` (`src/features/map/cosmos/layout.ts`), al lado de los de su grupo.
 
 ```ts
   'astral-plane': {
     name: 'Astral Plane',
     zone: 'dimensions',        // 'orbit' | 'realms' | 'deep-space' | 'dimensions'
     look: 'portal',            // 'planet' | 'moon' | 'station' | 'realm' | 'portal' | 'nexus' | 'star'
+    style: 'nebula',           // opcional: su forma propia; una puerta se abre en ella al entrar al Cosmos (portalStyles.ts)
     color: '#a78bfa',
     description: 'Una oración que explique qué es este lugar.',
   },

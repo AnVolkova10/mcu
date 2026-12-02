@@ -92,6 +92,7 @@ Un dato que no aparece en dos fuentes es una duda y va a la ficha. Si la memoria
 - **Un lugar que la obra no sitúa se deduce.** Elegí un punto verosímil y contalo en la ficha. Lo que no se sabe no puede terminar todo en el mismo punto.
 - **Wakanda** está al norte del lago Turkana, según el *Marvel Atlas*.
 - Un lugar fuera de la Tierra usa `node`. Si tiene una puerta conocida en la Tierra, esa puerta es otro lugar: *K'un-Lun* tiene `kun-lun-gate`, en el Himalaya, y `kun-lun-heavenly-gate` en el Cosmos.
+- **Cada mundo del Cosmos tiene su propia forma.** La familia (`look`) dice qué tipo de lugar es: planeta, puerta a una dimensión, cristal, estación o estrella. El estilo (`style`) dice cuál es: una puerta arranca en el remolino de la familia y, al entrar al Cosmos, se abre en su estilo. Si la producción que auditás usa un mundo que todavía no tiene el suyo, se elige con quien mantiene el proyecto en una hoja de opciones dibujadas. El mundo va junto a los de su grupo, en `ORDER` (`src/features/map/cosmos/layout.ts`).
 
 ### Personajes
 

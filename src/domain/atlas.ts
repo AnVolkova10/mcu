@@ -7,10 +7,12 @@ export interface MapFilters {
   /** Only this date; null shows all of history. */
   group: DateGroup | null;
   universes: readonly string[];
+  /** Only what audited productions put on the map. */
+  audited?: boolean;
 }
 
-export const inView = (event: ArchiveEvent, { group, universes }: MapFilters) =>
-  (!group || event.dateLabel === group.label) && (!universes.length || universes.includes(event.universe.id));
+export const inView = (event: ArchiveEvent, { group, universes, audited }: MapFilters) =>
+  (!group || event.dateLabel === group.label) && (!universes.length || universes.includes(event.universe.id)) && (!audited || event.status === 'audited');
 
 export interface Place {
   location: Location;
@@ -43,8 +45,8 @@ export function nodeEvents(archive: Archive, node: CosmosNode['id']): ArchiveEve
 }
 
 /** The map marks milestones, not everything that exists: a reality only shows the worlds where something happened in it. */
-export const hasMilestone = (archive: Archive, node: CosmosNode['id'], universes: readonly string[]) =>
-  !universes.length || nodeEvents(archive, node).some((e) => universes.includes(e.universe.id));
+export const hasMilestone = (archive: Archive, node: CosmosNode['id'], universes: readonly string[], audited = false) =>
+  (!universes.length && !audited) || nodeEvents(archive, node).some((e) => (!universes.length || universes.includes(e.universe.id)) && (!audited || e.status === 'audited'));
 
 // ── Journeys ──────────────────────────────────────────────────────────────────
 

@@ -80,8 +80,8 @@ export function CosmosView({ filters, selected, onSelect, trace, stopIndex }: Co
   // A journey crosses realities, so its stops stay on the map whatever reality is selected.
   const traceNodes = useMemo(() => new Set(trace?.stops.flatMap((s) => (s.location.node ? [s.location.node as string] : []))), [trace]);
   const worlds = useMemo(
-    () => bodies.filter((b) => traceNodes.has(b.node.id) || hasMilestone(archive, b.node.id, filters.universes)),
-    [filters.universes, traceNodes],
+    () => bodies.filter((b) => traceNodes.has(b.node.id) || hasMilestone(archive, b.node.id, filters.universes, filters.audited)),
+    [filters.universes, filters.audited, traceNodes],
   );
   const shown = useMemo(() => new Set<string>(worlds.map((b) => b.node.id)), [worlds]);
   // The Sun does not circle the Earth: no orbit line for it.
@@ -156,7 +156,7 @@ export function CosmosView({ filters, selected, onSelect, trace, stopIndex }: Co
   const openEarth = (e: ThreeEvent<MouseEvent>) => {
     e.stopPropagation();
     if (e.delta >= CLICK_TOLERANCE) return;
-    navigate(href('map', { at: filters.group?.label, u: filters.universes.length ? filters.universes.join(',') : undefined }, ['earth']));
+    navigate(href('map', { at: filters.group?.label, u: filters.universes.length ? filters.universes.join(',') : undefined, audited: filters.audited ? '1' : undefined }, ['earth']));
   };
 
   const labelled = (id: string, nodeZone: string) => hovered === id || activeZone === nodeZone || traceNodes.has(id) || (filtering && (activity.get(id) ?? 0) > 0);

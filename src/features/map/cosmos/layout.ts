@@ -35,7 +35,20 @@ const ORBITS: Record<string, [angle: number, radius: number]> = {
 /** Bodies of the orbit zone bigger than a station or the Moon. The Sun outgrows every world of deep space (2.8 at most). */
 const ORBIT_SIZES: Record<string, number> = { sun: 3.2 };
 
-const GOLDEN_ANGLE = 2.39996;
+/**
+ * Worlds of one family sit side by side, in this order; a world not listed goes after the others, in catalog order. Chosen by eye.
+ * Deep space: the Kree, the Skrulls, the Shi'ar and the Phoenix, the living planet and Elysian, then the worlds of the films.
+ * Dimensions: the very small, other universes and hidden cities, other realities, the mind, and time.
+ */
+const ORDER: Partial<Record<CosmosNode['zone'], readonly string[]>> = {
+  'deep-space': ['hala', 'torfa', 'skrull-homeworld', 'shiar-empire', 'd-bari', 'ego', 'elysian', 'xandar', 'knowhere', 'morag', 'sovereign', 'contraxia', 'sakaar', 'statesman', 'titan', 'vormir', 'maveth'],
+  dimensions: ['quantum-realm', 'microverse', 'negative-zone', 'polemachus', 'kun-lun', 'ta-lo', 'mojoverse', 'armored-spider-man-world', 'battleworld', 'actor-world', 'spider-carnage-world', 'interdimensional-limbo', 'dark-dimension', 'astral-plane', 'time-between-time', 'axis-of-time', 'tva'],
+};
+
+const rank = (node: CosmosNode) => {
+  const at = ORDER[node.zone]?.indexOf(node.id) ?? -1;
+  return at < 0 ? Infinity : at;
+};
 
 function hashRadius(id: string, min: number, max: number) {
   const h = [...id].reduce((sum, c) => sum + c.charCodeAt(0), 0);
@@ -51,19 +64,20 @@ function place(node: CosmosNode, index: number, count: number): Body {
     case 'realms':
       return { node, position: REALMS[node.id] ?? [0, 20 + index, 0], radius: node.id === 'asgard' ? 2 : 1.25 };
     case 'deep-space': {
-      const angle = index * GOLDEN_ANGLE;
-      const r = 28 + (42 * (index + 0.5)) / count;
+      // One spiral arm around the galaxy, so the worlds of a family stay side by side. It starts in front and grows toward the back, where the camera sees farthest.
+      const angle = Math.PI / 2 - (index / count) * Math.PI * 1.6;
+      const r = 38 + (27 * (index + 0.5)) / count;
       return { node, position: [Math.cos(angle) * r, Math.sin(index * 1.7) * 4, Math.sin(angle) * r], radius: node.look === 'station' ? 0.8 : hashRadius(node.id, 1.5, 2.8) };
     }
     case 'dimensions': {
       // An arch of doors behind the galaxy: seen from the front, none hides another.
       const angle = (count > 1 ? index / (count - 1) - 0.5 : 0) * Math.PI * 0.8;
-      return { node, position: [Math.sin(angle) * 74, 28 + Math.cos(angle) * 16 + (index % 2 ? 7 : -4), -30 - Math.cos(angle) * 30], radius: 3 };
+      return { node, position: [Math.sin(angle) * 88, 28 + Math.cos(angle) * 16 + (index % 2 ? 7 : -4), -30 - Math.cos(angle) * 30], radius: 3 };
     }
   }
 }
 
-const allNodes = Object.values(cosmosNodes) as CosmosNode[];
+const allNodes = (Object.values(cosmosNodes) as CosmosNode[]).sort((a, b) => rank(a) - rank(b));
 const zoneCounts = new Map<string, number>();
 
 export const bodies: Body[] = allNodes.map((node) => {

@@ -7,6 +7,7 @@ import { getCosmosNode, getLocation } from '@/domain/catalog';
 import type { UniverseId } from '@/domain/schema';
 import { href } from '@/app/router';
 import { ErrorBoundary } from '@/shared/ui/ErrorBoundary';
+import { FilterButton } from '@/shared/ui/FilterButton';
 import { UniverseToggles } from '@/shared/ui/UniverseToggles';
 import { cn } from '@/shared/lib/cn';
 import { PlaceCard, TraceCard } from './SideCards';
@@ -26,7 +27,7 @@ const VIEWS: { id: MapView; label: string; icon: React.ReactNode }[] = [
 const STOP_MS = 2800;
 
 export function MapPage() {
-  const { view, group, universes, filters, place, node, trace, update } = useMapState();
+  const { view, group, universes, audited, filters, place, node, trace, update } = useMapState();
   const [stopIndex, setStopIndex] = useState(0);
   const [playingTrace, setPlayingTrace] = useState(false);
 
@@ -37,6 +38,7 @@ export function MapPage() {
   const setGroup = useCallback((g: DateGroup | null) => update({ at: g?.label }), [update]);
   const selectPlace = useCallback((id: string | null) => update({ place: id ?? undefined }), [update]);
   const selectNode = useCallback((id: string | null) => update({ node: id ?? undefined }), [update]);
+  const toggleAudited = () => update({ audited: audited ? undefined : '1' });
   const toggleUniverse = (id: UniverseId) => {
     const next = universes.includes(id) ? universes.filter((u) => u !== id) : [...universes, id];
     update({ u: next.length ? next.join(',') : undefined });
@@ -112,7 +114,7 @@ export function MapPage() {
           {VIEWS.map((v) => (
             <a
               key={v.id}
-              href={href('map', { at: group?.label, u: universes.length ? universes.join(',') : undefined, trace: trace?.ref }, [v.id])}
+              href={href('map', { at: group?.label, u: universes.length ? universes.join(',') : undefined, trace: trace?.ref, audited: audited ? '1' : undefined }, [v.id])}
               aria-current={view === v.id ? 'page' : undefined}
               className={cn('inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold transition', view === v.id ? 'bg-ink text-bg' : 'text-ink-muted hover:text-ink')}
             >
@@ -122,8 +124,16 @@ export function MapPage() {
           ))}
         </nav>
         {!trace && (
-          <div className="pointer-events-auto min-w-0 max-w-full rounded-2xl border border-line bg-bg/80 p-1 backdrop-blur-xl">
-            <UniverseToggles selected={universes} onToggle={toggleUniverse} />
+          <div className="pointer-events-auto flex min-w-0 max-w-full items-center gap-1.5 rounded-2xl border border-line bg-bg/80 p-1 backdrop-blur-xl">
+            <UniverseToggles selected={universes} onToggle={toggleUniverse} className="min-w-0" />
+            {view !== 'multiverse' && (
+              <>
+                <span className="h-6 w-px shrink-0 bg-line" aria-hidden />
+                <FilterButton active={audited} onClick={toggleAudited} title="Hide what only unaudited productions put on the map">
+                  Audited only
+                </FilterButton>
+              </>
+            )}
           </div>
         )}
       </div>

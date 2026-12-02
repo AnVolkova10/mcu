@@ -15,7 +15,8 @@ export const surfaceVertex = /* glsl */ `
   }
 `;
 
-const noise = /* glsl */ `
+/** Value noise and fbm, shared by the procedural surfaces. */
+export const noise = /* glsl */ `
   float hash(vec3 p) { return fract(sin(dot(p, vec3(127.1, 311.7, 74.7))) * 43758.5453); }
   float noise(vec3 p) {
     vec3 i = floor(p);

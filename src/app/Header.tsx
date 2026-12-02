@@ -7,11 +7,11 @@ import { href, type PageId } from './router';
 
 const nav: { page: PageId; label: string }[] = [
   { page: 'timeline', label: 'Timeline' },
+  { page: 'map', label: 'Map' },
   { page: 'productions', label: 'Movies & Series' },
   { page: 'characters', label: 'Characters' },
   { page: 'stones', label: 'Stones' },
   { page: 'objects', label: 'Objects' },
-  { page: 'map', label: 'Map' },
   { page: 'saved', label: 'Saved' },
   { page: 'archive', label: 'Archive' },
 ];

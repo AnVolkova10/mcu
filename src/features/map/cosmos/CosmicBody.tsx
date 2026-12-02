@@ -3,6 +3,7 @@ import { Billboard, Html } from '@react-three/drei';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import type { Body } from './layout';
+import { PORTAL_SHADERS } from './portalStyles';
 import { coronaFragment, planetFragment, portalFragment, portalVertex, sunFragment, surfaceVertex } from './shaders';
 
 /** A drag that begins on a world moves the camera; only a still press counts as a click. */
@@ -48,18 +49,32 @@ function Planet({ body, dim }: { body: Body; dim: number }) {
   );
 }
 
+/** Seconds a door takes to unwind into its own look. */
+const OPENING = 1.2;
+
 function Portal({ body, dim }: { body: Body; dim: number }) {
+  const fragment = body.node.style ? PORTAL_SHADERS[body.node.style] : portalFragment;
   const shader = useMemo(
     () => ({
-      uniforms: { uColor: { value: new THREE.Color(body.node.color) }, uTime: { value: 0 }, uDim: { value: 1 } },
+      uniforms: { uColor: { value: new THREE.Color(body.node.color) }, uTime: { value: 0 }, uDim: { value: 1 }, uOpen: { value: 0 } },
       vertexShader: portalVertex,
-      fragmentShader: portalFragment,
+      fragmentShader: fragment,
       transparent: true,
       depthWrite: false,
     }),
-    [body.node.color],
+    [body.node.color, fragment],
   );
-  useFrame((_, delta) => { shader.uniforms.uTime.value += delta; });
+  // Entering the Cosmos, every door opens after a short wait of its own, so they open in a random order, close together.
+  // The wait is drawn on the first frame, not during render, and long frames count short, so loading never skips the opening.
+  const opening = useRef({ wait: -1, time: 0 });
+  useFrame((_, delta) => {
+    const { uTime, uOpen } = shader.uniforms;
+    uTime.value += delta;
+    const door = opening.current;
+    if (door.wait < 0) door.wait = 0.6 + Math.random() * 0.9;
+    door.time += Math.min(delta, 1 / 30);
+    uOpen.value = THREE.MathUtils.smoothstep(door.time, door.wait, door.wait + OPENING);
+  });
   const ringColor = useMemo(() => new THREE.Color(body.node.color).multiplyScalar(2.2 * dim), [body.node.color, dim]);
   return (
     <Billboard>

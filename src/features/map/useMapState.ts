@@ -13,6 +13,7 @@ const VIEWS: readonly MapView[] = ['earth', 'cosmos', 'multiverse'];
  *   #/map/earth?at=1945&u=earth-616&place=sanctum-sanctorum
  *   #/map/cosmos?node=hala
  *   #/map/earth?trace=stone:space
+ *   #/map/cosmos?audited=1          only what audited productions put on the map
  */
 export function useMapState() {
   const route = useRoute();
@@ -23,10 +24,11 @@ export function useMapState() {
   const place = query.get('place');
   const node = query.get('node');
   const traceRef = query.get('trace');
+  const audited = query.get('audited') === '1';
 
   const universes = useMemo<string[]>(() => universesFromQuery(query), [query]);
   const group = useMemo(() => archive.groups.find((g) => g.label === at) ?? null, [at]);
-  const filters = useMemo<MapFilters>(() => ({ group, universes }), [group, universes]);
+  const filters = useMemo<MapFilters>(() => ({ group, universes, audited }), [group, universes, audited]);
   const trace = useMemo(() => buildTrace(archive, traceRef), [traceRef]);
 
   const update = useCallback(
@@ -38,5 +40,5 @@ export function useMapState() {
     [],
   );
 
-  return { view, group, universes, filters, place, node, trace, update };
+  return { view, group, universes, audited, filters, place, node, trace, update };
 }

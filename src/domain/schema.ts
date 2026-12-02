@@ -166,6 +166,9 @@ export interface LocationInput {
 
 export type CosmosZone = 'orbit' | 'realms' | 'deep-space' | 'dimensions';
 
+/** What a door to another dimension becomes as it opens; a door without one stays the plain swirl. */
+export type PortalStyle = 'nebula' | 'doors' | 'crackle' | 'flames' | 'hollow' | 'snow' | 'gate';
+
 export interface CosmosNodeInput {
   name: string;
   zone: CosmosZone;
@@ -175,6 +178,8 @@ export interface CosmosNodeInput {
   description: string;
   /** For a world that is a whole other reality: the number Marvel Database gives it, e.g. "Earth-98311". */
   designation?: string;
+  /** Its own look inside its family. Only doors have them so far. */
+  style?: PortalStyle;
 }
 
 // ─── Infinity Stones ──────────────────────────────────────────────────────────
