@@ -11,6 +11,7 @@ import { cn } from '@/shared/lib/cn';
 import { EarthCore, Galaxy, Yggdrasil } from './Backdrop';
 import { CLICK_TOLERANCE, CosmicBody, WorldLabel } from './CosmicBody';
 import { bodies, bodyById, EARTH_RADIUS, orbitRadius, positionOf, ZONES, type Vec3, type Zone, type ZoneId } from './layout';
+import { BAND } from './stationStyles';
 
 interface CosmosViewProps {
   filters: MapFilters;
@@ -29,12 +30,16 @@ function framed({ position, target }: Zone, extra = 1): Vec3 {
   return [0, 1, 2].map((i) => target[i] + (position[i] - target[i]) * step) as Vec3;
 }
 
-/** Stops on Earth share its center; a leg ends on the surface that faces the other stop. */
-function onSurface(point: Vec3, toward: Vec3): Vec3 {
+/**
+ * Stops on Earth share its center, and so does the band of Low Earth orbit; a leg ends where the Earth, or the band,
+ * faces the other stop.
+ */
+function onSurface(point: Vec3, toward: Vec3, reach: number): Vec3 {
   if (point.some(Boolean)) return point;
-  const scale = EARTH_RADIUS / Math.hypot(...toward);
+  const scale = reach / Math.hypot(...toward);
   return [toward[0] * scale, toward[1] * scale, toward[2] * scale];
 }
+const reachOf = (location: Trace['stops'][number]['location']) => (location.node && bodyById.get(location.node)?.node.style === 'band' ? BAND.outer : EARTH_RADIUS);
 
 /** One arc per leg of a journey; legs already travelled glow. */
 function TracePath({ trace, stopIndex }: { trace: Trace; stopIndex: number }) {
@@ -46,8 +51,8 @@ function TracePath({ trace, stopIndex }: { trace: Trace; stopIndex: number }) {
       const from = positionOf(trace.stops[i - 1].location);
       const to = positionOf(stop.location);
       if (from.join() === to.join()) return;
-      const start = onSurface(from, to);
-      const end = onSurface(to, from);
+      const start = onSurface(from, to, reachOf(trace.stops[i - 1].location));
+      const end = onSurface(to, from, reachOf(stop.location));
       const lift = Math.hypot(end[0] - start[0], end[1] - start[1], end[2] - start[2]) * 0.28;
       list.push({ start, end, stop: i, mid: [(start[0] + end[0]) / 2, (start[1] + end[1]) / 2 + lift, (start[2] + end[2]) / 2] });
     });
@@ -84,8 +89,8 @@ export function CosmosView({ filters, selected, onSelect, trace, stopIndex }: Co
     [filters.universes, filters.audited, traceNodes],
   );
   const shown = useMemo(() => new Set<string>(worlds.map((b) => b.node.id)), [worlds]);
-  // The Sun does not circle the Earth: no orbit line for it.
-  const orbits = useMemo(() => worlds.filter((b) => b.node.zone === 'orbit' && b.node.look !== 'star').map(orbitRadius), [worlds]);
+  // The Sun does not circle the Earth, and a band wraps it: no orbit line for either.
+  const orbits = useMemo(() => worlds.filter((b) => b.node.zone === 'orbit' && b.node.look !== 'star' && b.node.style !== 'band').map(orbitRadius), [worlds]);
   const zones = useMemo(() => ZONES.filter((z) => z.id === 'overview' || z.id === 'orbit' || worlds.some((b) => b.node.zone === z.id)), [worlds]);
 
   useEffect(() => {

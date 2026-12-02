@@ -169,11 +169,14 @@ export type CosmosZone = 'orbit' | 'realms' | 'deep-space' | 'dimensions';
 /** What a door to another dimension becomes as it opens; a door without one stays the plain swirl. */
 export type PortalStyle = 'nebula' | 'doors' | 'crackle' | 'flames' | 'hollow' | 'snow' | 'gate' | 'kaleidoscope';
 
-/** What a planet shows instead of the plain banded sphere. */
-export type PlanetStyle = 'paradise' | 'cyclones';
+/** What a planet or moon shows instead of the plain banded sphere. */
+export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area';
+
+/** What a station is instead of the plain ring: Asteroid M's rock, Mar-Vell's cloak, the band of Low Earth orbit. */
+export type StationStyle = 'asteroid' | 'cloaked' | 'band';
 
 /** A world's own look inside its family. */
-export type CosmosStyle = PortalStyle | PlanetStyle;
+export type CosmosStyle = PortalStyle | PlanetStyle | StationStyle;
 
 export interface CosmosNodeInput {
   name: string;

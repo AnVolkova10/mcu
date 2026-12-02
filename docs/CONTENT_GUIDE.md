@@ -245,7 +245,7 @@ Mundo nuevo en `cosmos.ts`. No lleva posición: la escena la calcula sola según
     name: 'Astral Plane',
     zone: 'dimensions',        // 'orbit' | 'realms' | 'deep-space' | 'dimensions'
     look: 'portal',            // 'planet' | 'moon' | 'station' | 'realm' | 'portal' | 'nexus' | 'star'
-    style: 'nebula',           // opcional: su forma propia, de portalStyles.ts si es puerta o de planetStyles.ts si es planeta
+    style: 'nebula',           // opcional: su forma propia, de portalStyles.ts (puerta), planetStyles.ts (planeta o luna) o stationStyles.ts (estación)
     color: '#a78bfa',
     description: 'Una oración que explique qué es este lugar.',
   },
@@ -394,6 +394,6 @@ Las producciones `legacy` vienen del HTML original. Para ponerla al día sin la 
 | `verified productions link objects as [Label](object:id)` | Cambiá `==texto==` por un enlace al objeto, o sacá las marcas |
 | `say where "x" is in this event` | Agregá el objeto a `objects` con su `at` (paso 10) |
 | `object "x" is at "y", which is not a place of this event` | Sumá ese lugar a `locations` o corregí `at` |
-| `cosmos x: style "y" is not a style of look "z"` | Ese estilo es de otra familia: una puerta usa los de `portalStyles.ts`, y un planeta, una luna o un reino, los de `planetStyles.ts` |
+| `cosmos x: style "y" is not a style of look "z"` | Ese estilo es de otra familia: una puerta usa los de `portalStyles.ts`; un planeta, una luna o un reino, los de `planetStyles.ts`, y una estación, los de `stationStyles.ts` |
 
 Si TypeScript marca en rojo un ID mientras escribís, es porque no existe: es el mismo aviso, antes de validar.

@@ -82,6 +82,44 @@ const LOOKS = {
       float edge = pow(rimOf(vNormal, vView), 3.0);
       gl_FragColor = vec4((surface + uColor * edge * 1.5) * uDim, 1.0);
     }`,
+  // Earth's Moon: craters and dark seas, and the Blue Area with the lights of its Kree ruins, the Watcher's citadel and
+  // Attilan, lit even at night. The Blue Area faces the way both the orbit view and the close-up look at the Moon.
+  'blue-area': /* glsl */ `
+    // Craters from cellular noise: each cell holds one, a dark bowl inside a bright lip.
+    float crater(vec3 p) {
+      vec3 i = floor(p);
+      vec3 f = fract(p);
+      float best = 8.0;
+      float id = 0.0;
+      for (int x = -1; x <= 1; x++) {
+        for (int y = -1; y <= 1; y++) {
+          for (int z = -1; z <= 1; z++) {
+            vec3 c = vec3(float(x), float(y), float(z));
+            vec3 o = vec3(hash(i + c), hash(i + c + 17.0), hash(i + c + 31.0));
+            float d = length(c + o - f);
+            if (d < best) { best = d; id = hash(i + c + 47.0); }
+          }
+        }
+      }
+      float size = 0.22 + 0.3 * id;
+      float bowl = 1.0 - smoothstep(size * 0.55, size, best);
+      float lip = smoothstep(size * 0.75, size, best) * (1.0 - smoothstep(size, size * 1.3, best));
+      return lip * 0.7 - bowl * 0.45;
+    }
+    void main() {
+      vec3 p = normalize(vPos);
+      float maria = smoothstep(0.47, 0.62, fbm(p * 1.6 + uSeed));
+      float h = crater(p * 3.2) + crater(p * 7.5 + 7.0) * 0.6;
+      vec3 ground = mix(uColor * 0.8, uColor * 0.32, maria) * (0.85 + 0.3 * fbm(p * 9.0));
+      ground = max(ground + vec3(max(h, 0.0) * 0.32 - max(-h, 0.0) * 0.22), vec3(0.0));
+      vec3 at = normalize(vec3(-0.35, 0.3, 0.89));
+      float area = 1.0 - smoothstep(0.3, 0.62, acos(clamp(dot(p, at), -1.0, 1.0)));
+      ground = mix(ground, vec3(0.2, 0.45, 1.0) * (0.3 + 0.45 * fbm(p * 6.0)), area * 0.75);
+      ground *= 0.12 + 1.1 * clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+      float lights = smoothstep(0.9, 0.96, noise(p * 46.0)) * area;
+      float edge = pow(rimOf(vNormal, vView), 3.0);
+      gl_FragColor = vec4((ground + vec3(0.6, 0.85, 1.0) * lights * 1.3 + uColor * edge * 0.5) * uDim, 1.0);
+    }`,
 } as const satisfies Record<PlanetStyle, string>;
 
 /** Keyed by every style, so a world's style can be looked up whatever its family; only planet styles are here. */

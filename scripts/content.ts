@@ -11,6 +11,7 @@ import { branches, characterList, characters, cosmosNodes, factionList, location
 import { toPlainText } from '../src/domain/markup';
 import { PLANET_SHADERS } from '../src/features/map/cosmos/planetStyles';
 import { PORTAL_SHADERS } from '../src/features/map/cosmos/portalStyles';
+import { STATION_STYLES } from '../src/features/map/cosmos/stationStyles';
 import { loadArchive } from './load-archive';
 
 /** Newer dates are always printed from their year, so the same age never gets two names. */
@@ -92,7 +93,7 @@ async function validate() {
   }
 
   // A world's style must be one of its family's: doors take door styles, and the worlds drawn as a sphere, planet styles.
-  const stylesOf: Partial<Record<CosmosNode['look'], string[]>> = { portal: Object.keys(PORTAL_SHADERS), planet: Object.keys(PLANET_SHADERS), moon: Object.keys(PLANET_SHADERS), realm: Object.keys(PLANET_SHADERS) };
+  const stylesOf: Partial<Record<CosmosNode['look'], string[]>> = { portal: Object.keys(PORTAL_SHADERS), planet: Object.keys(PLANET_SHADERS), moon: Object.keys(PLANET_SHADERS), realm: Object.keys(PLANET_SHADERS), station: STATION_STYLES };
   for (const node of Object.values(cosmosNodes)) {
     if (node.style && !stylesOf[node.look]?.includes(node.style)) err(`cosmos ${node.id}: style "${node.style}" is not a style of look "${node.look}"`);
   }

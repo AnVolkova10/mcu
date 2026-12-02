@@ -1,7 +1,11 @@
 /** Where every world sits in the 3D scene. A new node only needs its zone; its seat is computed here. */
 import { cosmosNodes, type CosmosNode, type Location } from '@/domain/catalog';
+import { BAND } from './stationStyles';
 
 export type Vec3 = [number, number, number];
+
+/** A number from 0 to 49 of each world, so two worlds with the same look still get different surfaces. */
+export const seedOf = (id: string) => [...id].reduce((sum, c) => sum + c.charCodeAt(0), 0) % 50;
 
 export interface Body {
   node: CosmosNode;
@@ -24,7 +28,6 @@ const REALMS: Record<string, Vec3> = {
 };
 
 const ORBITS: Record<string, [angle: number, radius: number]> = {
-  'shuttle-orbit': [0.85, 3.6],
   'mar-vell-lab': [2.5, 4.2],
   'asteroid-m': [4.1, 4.9],
   'saber-station': [5.6, 5.6],
@@ -59,6 +62,8 @@ function hashRadius(id: string, min: number, max: number) {
 function place(node: CosmosNode, index: number, count: number): Body {
   switch (node.zone) {
     case 'orbit': {
+      // A band is not an object on an orbit: it wraps the Earth, so it sits at the Earth's center with the size of its edge.
+      if (node.style === 'band') return { node, position: [0, 0, 0], radius: BAND.outer };
       const [angle, r] = ORBITS[node.id] ?? [index * 1.3, 6.5 + index * 0.3];
       return { node, position: [Math.cos(angle) * r, 0, Math.sin(angle) * r], radius: ORBIT_SIZES[node.id] ?? (node.look === 'moon' ? 0.75 : 0.32) };
     }

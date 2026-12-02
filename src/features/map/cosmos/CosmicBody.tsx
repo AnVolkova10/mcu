@@ -2,10 +2,13 @@ import { memo, useMemo, useRef, type ReactNode } from 'react';
 import { Billboard, Html } from '@react-three/drei';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
-import type { Body } from './layout';
+import type { CosmosStyle } from '@/domain/schema';
+import { seedOf, type Body, type Vec3 } from './layout';
 import { PLANET_SHADERS } from './planetStyles';
 import { PORTAL_SHADERS } from './portalStyles';
 import { coronaFragment, planetFragment, portalFragment, portalVertex, sunFragment, surfaceVertex } from './shaders';
+import { Asteroid, BAND_LABEL, Band, Cloaked } from './Stations';
+import { BAND } from './stationStyles';
 
 /** A drag that begins on a world moves the camera; only a still press counts as a click. */
 export const CLICK_TOLERANCE = 4;
@@ -21,12 +24,10 @@ interface CosmicBodyProps {
   onClick: (id: string) => void;
 }
 
-const seedOf = (id: string) => [...id].reduce((sum, c) => sum + c.charCodeAt(0), 0) % 50;
-
 /** The gap to the world is measured in pixels, so it holds at any zoom. */
-export function WorldLabel({ y, children }: { y: number; children: ReactNode }) {
+export function WorldLabel({ x = 0, y, z = 0, children }: { x?: number; y: number; z?: number; children: ReactNode }) {
   return (
-    <Html position={[0, y, 0]} zIndexRange={[5, 0]} style={{ pointerEvents: 'none' }}>
+    <Html position={[x, y, z]} zIndexRange={[5, 0]} style={{ pointerEvents: 'none' }}>
       <span className="absolute bottom-1.5 left-0 -translate-x-1/2 whitespace-nowrap rounded-full border border-line-strong bg-bg/90 px-2.5 py-1 text-xs font-semibold text-ink">{children}</span>
     </Html>
   );
@@ -112,7 +113,15 @@ function Crystal({ body, dim }: { body: Body; dim: number }) {
   );
 }
 
+/** Stations with a look of their own; any other station is the family's ring. */
+const STATIONS: Partial<Record<CosmosStyle, typeof Band>> = { asteroid: Asteroid, cloaked: Cloaked, band: Band };
+
 function Station({ body, dim }: { body: Body; dim: number }) {
+  const Shape = body.node.style && STATIONS[body.node.style];
+  return Shape ? <Shape body={body} dim={dim} /> : <RingStation body={body} dim={dim} />;
+}
+
+function RingStation({ body, dim }: { body: Body; dim: number }) {
   const group = useRef<THREE.Group>(null);
   const color = useMemo(() => new THREE.Color(body.node.color).multiplyScalar(1.8 * dim), [body.node.color, dim]);
   useFrame((_, delta) => {
@@ -193,6 +202,9 @@ export const CosmicBody = memo(function CosmicBody({ body, activity, filtering, 
   });
 
   const highlight = selected || (filtering && activity > 0);
+  // A band wraps the Earth: its label sits on its edge, not over the Earth.
+  const band = body.node.style === 'band';
+  const label: Vec3 = band ? BAND_LABEL : [0, body.radius, 0];
 
   return (
     <group
@@ -204,9 +216,17 @@ export const CosmicBody = memo(function CosmicBody({ body, activity, filtering, 
         if (e.delta < CLICK_TOLERANCE) onClick(body.node.id);
       }}
     >
-      <mesh visible={false}>
-        <sphereGeometry args={[Math.max(body.radius * 1.5, 1.1), 12, 12]} />
-      </mesh>
+      {band ? (
+        // The band's own ring, a little wider than it: the Earth inside it stays clickable.
+        <mesh rotation={BAND.tilt} visible={false}>
+          <ringGeometry args={[BAND.inner - 0.1, BAND.outer + 0.2, 64]} />
+          <meshBasicMaterial side={THREE.DoubleSide} />
+        </mesh>
+      ) : (
+        <mesh visible={false}>
+          <sphereGeometry args={[Math.max(body.radius * 1.5, 1.1), 12, 12]} />
+        </mesh>
+      )}
       <Shape body={body} dim={dim} />
       {highlight && (
         <Billboard>
@@ -216,7 +236,7 @@ export const CosmicBody = memo(function CosmicBody({ body, activity, filtering, 
           </mesh>
         </Billboard>
       )}
-      {(labelled || selected) && <WorldLabel y={body.radius}>{body.node.name}{activity > 0 ? ` · ${activity}` : ''}</WorldLabel>}
+      {(labelled || selected) && <WorldLabel x={label[0]} y={label[1]} z={label[2]}>{body.node.name}{activity > 0 ? ` · ${activity}` : ''}</WorldLabel>}
     </group>
   );
 });
