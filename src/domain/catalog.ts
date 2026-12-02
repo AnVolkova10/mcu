@@ -10,6 +10,7 @@ import { locations as locationData } from '@/content/catalog/locations';
 import { cosmosNodes as cosmosData } from '@/content/catalog/cosmos';
 import { stones as stoneData } from '@/content/catalog/stones';
 import { objectKinds as objectKindData, objects as objectData } from '@/content/catalog/objects';
+import { orbiters } from '@/content/catalog/orbiters';
 import type {
   BranchId, BranchInput, CharacterCredit, CharacterId, CharacterInput, CharacterPortraits, CosmosNodeId, CosmosNodeInput, FactionId, FactionInput,
   LocationId, LocationInput, ObjectId, ObjectInput, ObjectKindId, ObjectKindInput, ProductionId, ProductionInput, SeriesId, SeriesInput, StoneId, StoneInput,
@@ -97,3 +98,5 @@ export const stoneList = Object.values(stones) as Stone[];
 export const objectKindList = Object.values(objectKinds) as ObjectKind[];
 export const objectList = (Object.values(objects) as ArchiveObject[]).sort((a, b) => a.name.localeCompare(b.name));
 export const locationList = Object.values(locations) as Location[];
+/** What floats in Low Earth orbit in each event there. */
+export const orbiterList = orbiters;

@@ -7,7 +7,7 @@
  *   npm run content -- unused        characters, objects and places nothing points to
  */
 import { normalize } from '../src/domain/archive';
-import { branches, characterList, characters, cosmosNodes, factionList, locationList, objectList, productionList, productions, stoneList, getBranch, getCosmosNode, getLocation, type CosmosNode } from '../src/domain/catalog';
+import { branches, characterList, characters, cosmosNodes, factionList, locationList, objectList, orbiterList, productionList, productions, stoneList, getBranch, getCosmosNode, getLocation, type CosmosNode } from '../src/domain/catalog';
 import { toPlainText } from '../src/domain/markup';
 import { PLANET_SHADERS } from '../src/features/map/cosmos/planetStyles';
 import { PORTAL_SHADERS } from '../src/features/map/cosmos/portalStyles';
@@ -97,6 +97,20 @@ async function validate() {
   for (const node of Object.values(cosmosNodes)) {
     if (node.style && !stylesOf[node.look]?.includes(node.style)) err(`cosmos ${node.id}: style "${node.style}" is not a style of look "${node.look}"`);
   }
+
+  // A thing of Low Earth orbit floats there in each of its events, and an event has one thing at most.
+  const inLowOrbit = (id: string) => archive.eventById.get(id)?.locations.some(({ location }) => location.node && getCosmosNode(location.node)?.style === 'orbits');
+  const named = new Set<string>();
+  for (const orbiter of orbiterList) {
+    for (const id of orbiter.events) {
+      if (!archive.eventById.has(id)) err(`orbiter ${orbiter.look}: unknown event "${id}"`);
+      else if (!inLowOrbit(id)) err(`orbiter ${orbiter.look}: ${id} has no place in Low Earth orbit`);
+      if (named.has(id)) err(`orbiter ${orbiter.look}: ${id} already has a thing in catalog/orbiters.ts`);
+      named.add(id);
+    }
+  }
+  const plain = archive.events.filter((e) => !named.has(e.id) && inLowOrbit(e.id));
+  if (plain.length) hints.push(`${plain.length} events of Low Earth orbit go round as a plain satellite; catalog/orbiters.ts can give them their own thing: ${plain.map((e) => e.id).join(', ')}`);
 
   for (const c of characterList) {
     if (!/^#[0-9a-f]{6}$/i.test(c.color)) err(`character ${c.id}: color must be #rrggbb`);

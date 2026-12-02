@@ -1,14 +1,18 @@
 /** Stations with a look of their own (stationStyles.ts): Asteroid M's rock, Mar-Vell's cloak and the paths of Low Earth orbit. */
-import { useMemo, useRef } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
+import { archive } from '@/content';
+import { inReality, inView, orbitersAt, type MapFilters } from '@/domain/atlas';
 import { seedOf, type Body, type Vec3 } from './layout';
+import { buildOrbiter, dimOrbiter, disposeOrbiter } from './orbiters';
 import { surfaceVertex } from './shaders';
 import { cloakFragment, LOW_ORBIT, rockFragment } from './stationStyles';
 
-interface ShapeProps {
+export interface ShapeProps {
   body: Body;
   dim: number;
+  filters: MapFilters;
 }
 
 /** A lumpy, faceted rock: a sphere whose points are pushed in and out by a few waves, a little flattened. */
@@ -138,39 +142,66 @@ export function Cloaked({ body, dim }: ShapeProps) {
   );
 }
 
-/** Satellites on the paths: [path, speed, start, size]. A negative speed goes the other way round. */
-const SATELLITES: [number, number, number, number][] = [[0, 0.32, 0, 0.05], [1, -0.27, 1.1, 0.04], [1, -0.27, 4.3, 0.035], [2, 0.22, 2.4, 0.05], [3, -0.19, 3.6, 0.04], [4, 0.16, 5.4, 0.05], [4, 0.16, 2, 0.035]];
+/** How fast each path goes round, in radians a second; a negative speed goes the other way. */
+const PATH_SPEEDS = [0.32, -0.27, 0.22, -0.19, 0.16];
+/** How long a thing going round is, in the units of the scene. */
+const ORBITER_LENGTH = 0.4;
 
 /** Where the label of Low Earth orbit sits: on its outermost path, in front and to the right of the Earth, where the orbit view sees it. */
 export const LOW_ORBIT_LABEL = new THREE.Vector3(Math.cos(0.35) * LOW_ORBIT.outer, Math.sin(0.35) * LOW_ORBIT.outer, 0).applyEuler(new THREE.Euler(...LOW_ORBIT.tilt)).toArray() as Vec3;
 
-/** Low Earth orbit: the paths of ships and satellites around the Earth, thin lines in the plane of the other orbits, with satellites going round. */
-export function LowOrbit({ body, dim }: ShapeProps) {
-  const satellites = useRef<THREE.Mesh[]>([]);
+/**
+ * Low Earth orbit: the paths of ships and satellites around the Earth, thin lines in the plane of the other orbits.
+ * What floats there in its events goes round them, nose first, one thing per entry of catalog/orbiters.ts. The filters
+ * treat the things as they treat worlds: another reality hides them, another date dims them.
+ */
+export function LowOrbit({ body, dim, filters }: ShapeProps) {
   const line = useMemo(() => new THREE.Color(body.node.color).multiplyScalar(1.6 * dim), [body.node.color, dim]);
-  const light = useMemo(() => new THREE.Color('#ffffff').multiplyScalar(1.5 * dim), [dim]);
+  const things = useMemo(() => {
+    const orbiters = orbitersAt(archive, body.node.id);
+    const paths = LOW_ORBIT.radii.length;
+    // They take the paths in turns, spread evenly on each, and keep their place whatever the filters hide.
+    return orbiters.map((orbiter, i) => {
+      const path = i % paths;
+      const onPath = Math.ceil((orbiters.length - path) / paths);
+      const model = buildOrbiter(orbiter.look);
+      model.scale.setScalar(ORBITER_LENGTH / 2);
+      return { orbiter, path, start: (Math.floor(i / paths) / onPath) * Math.PI * 2 + path * 1.3, model };
+    });
+  }, [body.node.id]);
+  useEffect(() => () => things.forEach(({ model }) => disposeOrbiter(model)), [things]);
+
+  // Another reality takes a thing off the scene, not just out of sight: hidden, it would still catch the pointer.
+  const shown = useMemo(() => things.filter(({ orbiter }) => orbiter.events.some((e) => inReality(e, filters.universes, filters.audited))), [things, filters.universes, filters.audited]);
+  // Before the frame is drawn, so a dimmed thing never flashes lit.
+  useLayoutEffect(() => {
+    const filtering = Boolean(filters.group || filters.universes.length);
+    for (const { orbiter, model } of things) dimOrbiter(model, !filtering || orbiter.events.some((e) => inView(e, filters)) ? 1 : 0.22);
+  }, [things, filters]);
+
   useFrame(({ clock }) => {
-    SATELLITES.forEach(([path, speed, start], i) => {
+    for (const { path, start, model } of things) {
+      const speed = PATH_SPEEDS[path];
       const angle = clock.elapsedTime * speed + start;
       const radius = LOW_ORBIT.radii[path];
-      satellites.current[i]?.position.set(Math.cos(angle) * radius, Math.sin(angle) * radius, 0);
-    });
+      // The paths lie flat around the Earth, in the plane its other orbits are drawn in.
+      model.position.set(Math.cos(angle) * radius, 0, Math.sin(angle) * radius);
+      model.rotation.y = Math.atan2(-Math.cos(angle) * Math.sign(speed), -Math.sin(angle) * Math.sign(speed));
+    }
   });
+
   return (
-    <group rotation={LOW_ORBIT.tilt}>
-      {LOW_ORBIT.radii.map((radius) => (
-        // Drawn like the other orbit lines (Backdrop.tsx): a flat ring a hair wide, faint.
-        <mesh key={radius}>
-          <ringGeometry args={[radius, radius + 0.012, 200]} />
-          <meshBasicMaterial color={line} transparent opacity={0.16} side={THREE.DoubleSide} depthWrite={false} toneMapped={false} />
-        </mesh>
-      ))}
-      {SATELLITES.map(([, , start, size], i) => (
-        <mesh key={start} ref={(m) => { if (m) satellites.current[i] = m; }}>
-          <sphereGeometry args={[size, 8, 8]} />
-          <meshBasicMaterial color={light} toneMapped={false} />
-        </mesh>
-      ))}
+    <group>
+      <group rotation={LOW_ORBIT.tilt}>
+        {LOW_ORBIT.radii.map((radius) => (
+          // Drawn like the other orbit lines (Backdrop.tsx): a flat ring a hair wide, faint.
+          <mesh key={radius}>
+            <ringGeometry args={[radius, radius + 0.012, 200]} />
+            <meshBasicMaterial color={line} transparent opacity={0.16} side={THREE.DoubleSide} depthWrite={false} toneMapped={false} />
+          </mesh>
+        ))}
+      </group>
+      {shown.map(({ orbiter, model }) => <primitive key={orbiter.events[0].id} object={model} />)}
     </group>
   );
 }

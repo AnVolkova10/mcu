@@ -29,6 +29,7 @@ Está escrita para que cualquier agente la siga sin conocer el proyecto. Seguí 
 | Lugares | `src/content/catalog/locations.ts` (orden alfabético por id) |
 | Universos y ramas | `src/content/catalog/universes.ts` |
 | Mundos del mapa Cosmos | `src/content/catalog/cosmos.ts` |
+| Lo que da vueltas en Low Earth orbit | `src/content/catalog/orbiters.ts` |
 | Gemas del Infinito y su recorrido | `src/content/catalog/stones.ts` |
 | Objetos y sus tipos | `src/content/catalog/objects.ts` (orden alfabético por id) |
 
@@ -253,6 +254,12 @@ Mundo nuevo en `cosmos.ts`. No lleva posición: la escena la calcula sola según
 
 El mapa marca hitos: al elegir un universo, un mundo solo aparece si tiene eventos de ese universo. Para que un mundo aparezca, cargá el lugar en `locations` del evento; no hay que declarar nada en `cosmos.ts`.
 
+Si el evento pasa en Low Earth orbit (un lugar con `node: 'shuttle-orbit'`), sumalo a `src/content/catalog/orbiters.ts` con lo que flota ahí: una nave, un satélite, una roca. Cada entrada es una cosita que da vueltas en las órbitas con la forma de su obra (`look`; las formas están en `src/features/map/cosmos/orbiters.ts`). Si dos eventos pasan en la misma nave, van en la misma entrada y se dibuja una sola. Un evento que no está en ninguna entrada da vueltas como un satélite simple, y el validador lo avisa.
+
+```ts
+  { look: 'airship', events: ['legion-s3.david-recruits-switch', 'legion-s3.time-eaters-break-loose'] },
+```
+
 Para contar algo particular de ese lugar en este evento: `locations: [{ id: 'sanctum-sanctorum', note: "M'Kraan mystic alert" }]`.
 
 ### Paso 10 · Objetos
@@ -395,5 +402,8 @@ Las producciones `legacy` vienen del HTML original. Para ponerla al día sin la 
 | `say where "x" is in this event` | Agregá el objeto a `objects` con su `at` (paso 10) |
 | `object "x" is at "y", which is not a place of this event` | Sumá ese lugar a `locations` o corregí `at` |
 | `cosmos x: style "y" is not a style of look "z"` | Ese estilo es de otra familia: una puerta usa los de `portalStyles.ts`; un planeta, una luna o un reino, los de `planetStyles.ts`, y una estación, los de `stationStyles.ts` |
+| `orbiter x: unknown event "y"` | En `orbiters.ts`, el evento va con su producción: `produccion.evento` |
+| `orbiter x: y has no place in Low Earth orbit` | Ese evento no tiene ningún lugar con `node: 'shuttle-orbit'` |
+| `orbiter x: y already has a thing` | El evento ya está en otra entrada de `orbiters.ts`: cada evento tiene una sola cosita |
 
 Si TypeScript marca en rojo un ID mientras escribís, es porque no existe: es el mismo aviso, antes de validar.

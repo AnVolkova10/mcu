@@ -2,12 +2,13 @@ import { memo, useMemo, useRef, type ReactNode } from 'react';
 import { Billboard, Html } from '@react-three/drei';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
+import type { MapFilters } from '@/domain/atlas';
 import type { CosmosStyle } from '@/domain/schema';
 import { seedOf, type Body, type Vec3 } from './layout';
 import { PLANET_SHADERS } from './planetStyles';
 import { PORTAL_SHADERS } from './portalStyles';
 import { coronaFragment, planetFragment, portalFragment, portalVertex, sunFragment, surfaceVertex } from './shaders';
-import { Asteroid, Cloaked, LOW_ORBIT_LABEL, LowOrbit } from './Stations';
+import { Asteroid, Cloaked, LOW_ORBIT_LABEL, LowOrbit, type ShapeProps } from './Stations';
 import { LOW_ORBIT } from './stationStyles';
 
 /** A drag that begins on a world moves the camera; only a still press counts as a click. */
@@ -17,6 +18,8 @@ interface CosmicBodyProps {
   body: Body;
   /** Number of visible events here; 0 fades the body when a date is selected. */
   activity: number;
+  /** The map's filters, for the worlds that draw something per event, like the things of Low Earth orbit. */
+  filters: MapFilters;
   filtering: boolean;
   selected: boolean;
   labelled: boolean;
@@ -116,9 +119,9 @@ function Crystal({ body, dim }: { body: Body; dim: number }) {
 /** Stations with a look of their own; any other station is the family's ring. */
 const STATIONS: Partial<Record<CosmosStyle, typeof LowOrbit>> = { asteroid: Asteroid, cloaked: Cloaked, orbits: LowOrbit };
 
-function Station({ body, dim }: { body: Body; dim: number }) {
+function Station({ body, dim, filters }: ShapeProps) {
   const Shape = body.node.style && STATIONS[body.node.style];
-  return Shape ? <Shape body={body} dim={dim} /> : <RingStation body={body} dim={dim} />;
+  return Shape ? <Shape body={body} dim={dim} filters={filters} /> : <RingStation body={body} dim={dim} />;
 }
 
 function RingStation({ body, dim }: { body: Body; dim: number }) {
@@ -186,10 +189,11 @@ function Star({ body, dim }: { body: Body; dim: number }) {
   );
 }
 
-const LOOKS = { planet: Planet, moon: Planet, realm: Planet, portal: Portal, nexus: Crystal, station: Station, star: Star } as const;
+/** Each family's shape. Only stations read the filters, for Low Earth orbit. */
+const LOOKS: Record<Body['node']['look'], (props: ShapeProps) => ReactNode> = { planet: Planet, moon: Planet, realm: Planet, portal: Portal, nexus: Crystal, station: Station, star: Star };
 
 /** One world: its shape, a generous hit area, the selection ring and its label. */
-export const CosmicBody = memo(function CosmicBody({ body, activity, filtering, selected, labelled, onHover, onClick }: CosmicBodyProps) {
+export const CosmicBody = memo(function CosmicBody({ body, activity, filters, filtering, selected, labelled, onHover, onClick }: CosmicBodyProps) {
   const pulse = useRef<THREE.Mesh>(null);
   const Shape = LOOKS[body.node.look];
   const dim = filtering && !activity ? 0.22 : 1;
@@ -227,7 +231,7 @@ export const CosmicBody = memo(function CosmicBody({ body, activity, filtering, 
           <sphereGeometry args={[Math.max(body.radius * 1.5, 1.1), 12, 12]} />
         </mesh>
       )}
-      <Shape body={body} dim={dim} />
+      <Shape body={body} dim={dim} filters={filters} />
       {highlight && (
         <Billboard>
           <mesh ref={pulse}>

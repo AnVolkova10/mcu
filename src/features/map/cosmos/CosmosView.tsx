@@ -181,6 +181,7 @@ export function CosmosView({ filters, selected, onSelect, trace, stopIndex }: Co
               key={body.node.id}
               body={body}
               activity={activity.get(body.node.id) ?? 0}
+              filters={filters}
               filtering={filtering}
               selected={selected === body.node.id}
               labelled={labelled(body.node.id, body.node.zone)}

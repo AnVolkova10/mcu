@@ -189,6 +189,25 @@ export interface CosmosNodeInput {
   style?: CosmosStyle;
 }
 
+/** The shape of what floats in Low Earth orbit in an event; each one is drawn in `orbiters.ts` of the Cosmos. */
+export type OrbiterLook =
+  | 'skrull-battleship'
+  | 'accuser-fleet'
+  | 'hulk-on-asteroid'
+  | 'iron-man-satellite'
+  | 'star-well'
+  | 'airship'
+  | 'burning-shuttle'
+  | 'fire-bird'
+  | 'starcore';
+
+/** One thing going round Low Earth orbit: what floats there in its events. */
+export interface OrbiterInput {
+  look: OrbiterLook;
+  /** Full ids of its events ("production.event"). Events that share the thing, like two aboard the same ship, list it once. */
+  events: readonly string[];
+}
+
 // ─── Infinity Stones ──────────────────────────────────────────────────────────
 
 export interface StoneStopInput {

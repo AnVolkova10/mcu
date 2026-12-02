@@ -1,7 +1,8 @@
 /** Data for the three map views: which places are active for a date and reality, and traced journeys. */
 import type { Archive, ArchiveEvent, DateGroup } from './archive';
-import { getCharacter, getLocation, getObject, getStone, locationList, type CosmosNode, type Location, type Universe } from './catalog';
+import { getCharacter, getLocation, getObject, getStone, locationList, orbiterList, type CosmosNode, type Location, type Universe } from './catalog';
 import { formatDate } from './dates';
+import type { OrbiterLook } from './schema';
 
 export interface MapFilters {
   /** Only this date; null shows all of history. */
@@ -44,9 +45,31 @@ export function nodeEvents(archive: Archive, node: CosmosNode['id']): ArchiveEve
   return [...seen].sort((a, b) => a.date.year - b.date.year || a.sortKey - b.sortKey);
 }
 
+/** An event of the selected realities, at any date. */
+export const inReality = (event: ArchiveEvent, universes: readonly string[], audited = false) =>
+  (!universes.length || universes.includes(event.universe.id)) && (!audited || event.status === 'audited');
+
 /** The map marks milestones, not everything that exists: a reality only shows the worlds where something happened in it. */
 export const hasMilestone = (archive: Archive, node: CosmosNode['id'], universes: readonly string[], audited = false) =>
-  (!universes.length && !audited) || nodeEvents(archive, node).some((e) => (!universes.length || universes.includes(e.universe.id)) && (!audited || e.status === 'audited'));
+  (!universes.length && !audited) || nodeEvents(archive, node).some((e) => inReality(e, universes, audited));
+
+/** Something going round Low Earth orbit: what floats there in its events, or a plain satellite for an event nothing names. */
+export interface Orbiter {
+  look: OrbiterLook | 'satellite';
+  events: ArchiveEvent[];
+}
+
+/**
+ * The things going round a world of orbit paths: one per entry of the orbiters catalog with events there, and a plain
+ * satellite for each event no entry names, in the order of their first event.
+ */
+export function orbitersAt(archive: Archive, node: CosmosNode['id']): Orbiter[] {
+  const here = nodeEvents(archive, node);
+  const named: Orbiter[] = orbiterList.map((o) => ({ look: o.look, events: here.filter((e) => o.events.includes(e.id)) })).filter((o) => o.events.length > 0);
+  const claimed = new Set(named.flatMap((o) => o.events));
+  const plain: Orbiter[] = here.filter((e) => !claimed.has(e)).map((e) => ({ look: 'satellite', events: [e] }));
+  return [...named, ...plain].sort((a, b) => here.indexOf(a.events[0]) - here.indexOf(b.events[0]));
+}
 
 // ── Journeys ──────────────────────────────────────────────────────────────────
 
