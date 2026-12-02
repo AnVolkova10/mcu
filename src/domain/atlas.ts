@@ -113,7 +113,8 @@ const eventStops = (event: ArchiveEvent, places: readonly Location[]) =>
 function characterTrace(archive: Archive, id: string): Trace | null {
   const character = getCharacter(id);
   if (!character) return null;
-  const stops = (archive.byCharacter.get(id) ?? []).flatMap((event) => eventStops(event, event.locations.map((l) => l.location)));
+  // Only the places where the character is seen, when the event says so; otherwise every place of the event.
+  const stops = (archive.byCharacter.get(id) ?? []).flatMap((event) => eventStops(event, event.characterPlaces.get(id) ?? event.locations.map((l) => l.location)));
   return { ref: `character:${id}`, kind: 'character', name: character.label, color: character.color, stops };
 }
 

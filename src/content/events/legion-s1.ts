@@ -15,6 +15,17 @@ export default defineEvents('legion-s1', [
     ],
     locations: ['clockworks-psychiatric-hospital', 'division-3-headquarters', 'summerland', 'astral-plane'],
     deaths: ['lenny-busker', { name: 'Division 3 soldiers', note: 'in the rescue' }],
+    whereabouts: {
+      'lenny-busker': ['clockworks-psychiatric-hospital'],
+      'clark-debussy': ['division-3-headquarters'],
+      'melanie-bird': ['clockworks-psychiatric-hospital', 'division-3-headquarters', 'summerland'],
+      'ptonomy-wallace': ['clockworks-psychiatric-hospital', 'division-3-headquarters', 'summerland'],
+      'cary-loudermilk': ['summerland'],
+      'amy-haller': ['clockworks-psychiatric-hospital', 'division-3-headquarters'],
+      'oliver-bird': ['astral-plane', 'summerland'],
+      'walter-the-eye': ['division-3-headquarters', 'clockworks-psychiatric-hospital'],
+      'kerry-loudermilk': ['clockworks-psychiatric-hospital', 'division-3-headquarters', 'summerland'],
+    },
   },
   {
     id: 'shadow-king-leaves-david',
@@ -31,5 +42,13 @@ export default defineEvents('legion-s1', [
     locations: ['haller-house', 'division-3-headquarters', 'astral-plane', 'summerland'],
     deaths: ['walter-the-eye', { name: 'Division 3 agents' }],
     alsoIn: ['legion-s2'],
+    whereabouts: {
+      'amy-haller': ['haller-house', 'astral-plane', 'summerland'],
+      'oliver-bird': ['astral-plane', 'haller-house', 'summerland'],
+      'cary-loudermilk': ['summerland', 'haller-house', 'astral-plane'],
+      'walter-the-eye': ['haller-house', 'astral-plane'],
+      'clark-debussy': ['division-3-headquarters', 'summerland'],
+      'kerry-loudermilk': ['summerland', 'haller-house', 'astral-plane'],
+    },
   },
 ]);

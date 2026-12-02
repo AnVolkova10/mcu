@@ -56,6 +56,10 @@ export default defineEvents('legion-s2', [
     ],
     cast: ['cary-loudermilk', 'clark-debussy', 'admiral-fukyama'],
     locations: ['le-desole', 'division-3-headquarters'],
+    whereabouts: {
+      'ptonomy-wallace': ['division-3-headquarters'],
+      'oliver-bird': ['le-desole'],
+    },
   },
   {
     id: 'oliver-and-melanie-in-the-cube',

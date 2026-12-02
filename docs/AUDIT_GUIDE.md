@@ -107,6 +107,9 @@ Un dato que no aparece en dos fuentes es una duda y va a la ficha. Si la memoria
 - Revisá `status` contra la obra. En la v2 había muertes que nadie vio en pantalla.
 - Si la obra deshace una muerte, no va en `deaths`: a Weapon XI le cortan la cabeza, pero en la escena post-créditos abre los ojos.
 - Un nombre que solo existe en los cómics no va en la ficha, aunque lo usen las wikis: Wraith no se llama *Kestrel* en *X-Men Origins: Wolverine*.
+- **El recorrido de un personaje sale de dónde se lo ve.** En un evento con varios lugares, quien no estuvo en todos lleva `whereabouts` con los suyos, en el orden de la historia. Estar es que se lo vea en pantalla en ese lugar durante el evento, y un cameo cuenta. Si solo se lo nombra, va con `[]`. Quien estuvo en todos no lleva entrada.
+- **Un flashback de otra temporada que muestra el evento también cuenta,** porque va en su fecha: Amy, a los cuatro años, está en la casa de los Haller en 1955 por el recuerdo que abre el capítulo 7 de la T1 de *Legion*.
+- **Lo que solo se cuenta no suma lugares al recorrido de nadie,** aunque el lugar quede en el evento. En 1955 nadie pasa por el palacio de Farouk ni por Le Désolé.
 
 ### Objetos
 

@@ -297,6 +297,11 @@ export interface EventInput {
   stones?: readonly StoneId[];
   /** Objects not linked in the text, and where any object is in this event. */
   objects?: readonly ObjectRef[];
+  /**
+   * Where a character is seen in this event, when not at every place of it: their places in story order, or [] if they
+   * are only named. A character left out was at every place. Their journey on the map follows this.
+   */
+  whereabouts?: Partial<Record<CharacterId, readonly LocationId[]>>;
   /** Other productions that also show this event. */
   alsoIn?: readonly ProductionId[];
 }

@@ -37,6 +37,8 @@ export interface ArchiveEvent {
   objects: ArchiveObject[];
   /** Where an object is in this event, when the event says so. */
   objectPlaces: Map<string, Location[]>;
+  /** Where a character is in this event, when not at every place of it. */
+  characterPlaces: Map<string, Location[]>;
   status: AuditStatus;
   searchText: string;
 }
@@ -147,6 +149,19 @@ function resolveEvent(file: EventFile, input: EventInput, problems: string[]): A
     }));
   }
 
+  const characterPlaces = new Map<string, Location[]>();
+  for (const [characterId, at = []] of Object.entries(input.whereabouts ?? {})) {
+    if (!characters.has(characterId)) {
+      problem(`whereabouts of "${characterId}", who is not in this event: link them in the text or add them to cast`);
+      continue;
+    }
+    characterPlaces.set(characterId, at.flatMap((placeId) => {
+      const place = locations.find((l) => l.location.id === placeId);
+      if (!place) problem(`"${characterId}" is at "${placeId}", which is not a place of this event`);
+      return place ? [place.location] : [];
+    }));
+  }
+
   const deaths = (input.deaths ?? []).flatMap((ref) => {
     const death = resolveDeath(ref);
     if (!death) problem(`unknown death reference ${JSON.stringify(ref)}`);
@@ -189,6 +204,7 @@ function resolveEvent(file: EventFile, input: EventInput, problems: string[]): A
     stones: [...stones.values()],
     objects: objectList,
     objectPlaces,
+    characterPlaces,
     status: production.status,
     searchText,
   };

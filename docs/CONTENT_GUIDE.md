@@ -202,6 +202,7 @@ Para cada personaje importante del evento:
 - **Facción nueva:** agregala en `src/content/catalog/factions.ts`: `'division-3': { name: 'Division 3' },`.
 - **El mismo personaje en otro universo** (ej. el Wolverine de Fox y el animado) es **una sola ficha**. Si hace falta, explicá la versión en `variants: { 'earth-92131': 'Nota sobre esa versión.' }`.
 - Personajes que están en la escena pero no nombrás en el texto: `cast: ['syd-barrett'],`.
+- **Dónde se ve a cada uno.** Si el evento tiene varios lugares y un personaje no estuvo en todos, decí en cuáles se lo ve, en el orden de la historia: `whereabouts: { 'syd-barrett': ['division-3-airship'] },`. Si solo se lo nombra, va con `[]`. Quien estuvo en todos no lleva entrada. Su recorrido en el mapa sale de acá, como el de los objetos sale de `at`.
 
 ### Paso 9 · Lugares
 
@@ -401,6 +402,8 @@ Las producciones `legacy` vienen del HTML original. Para ponerla al día sin la 
 | `verified productions link objects as [Label](object:id)` | Cambiá `==texto==` por un enlace al objeto, o sacá las marcas |
 | `say where "x" is in this event` | Agregá el objeto a `objects` con su `at` (paso 10) |
 | `object "x" is at "y", which is not a place of this event` | Sumá ese lugar a `locations` o corregí `at` |
+| `whereabouts of "x", who is not in this event` | Enlazá al personaje en el texto o sumalo a `cast` |
+| `"x" is at "y", which is not a place of this event` | Sumá ese lugar a `locations` o corregí `whereabouts` |
 | `cosmos x: style "y" is not a style of look "z"` | Ese estilo es de otra familia: una puerta usa los de `portalStyles.ts`; un planeta, una luna o un reino, los de `planetStyles.ts`, y una estación, los de `stationStyles.ts` |
 | `orbiter x: unknown event "y"` | En `orbiters.ts`, el evento va con su producción: `produccion.evento` |
 | `orbiter x: y has no place in Low Earth orbit` | Ese evento no tiene ningún lugar con `node: 'shuttle-orbit'` |
