@@ -154,6 +154,23 @@ export const coronaFragment = /* glsl */ `
   }
 `;
 
+/**
+ * Soft glow around something bright, on a plane that always faces the camera: full in the middle, two thirds a quarter
+ * of the way out, none at the edge, as seen on screen. The scene adds light up linearly and turns it into screen color
+ * at the end, which lifts faint light, so the falloff is raised to the power 2.2 to look as it should instead of as a
+ * pale disc. Additive, like the corona.
+ */
+export const glowFragment = /* glsl */ `
+  uniform vec3 uColor;
+  uniform float uDim;
+  varying vec2 vUv;
+  void main() {
+    float r = length(vUv * 2.0 - 1.0);
+    float light = r < 0.25 ? mix(1.0, 0.67, r / 0.25) : mix(0.67, 0.0, clamp((r - 0.25) / 0.75, 0.0, 1.0));
+    gl_FragColor = vec4(uColor * pow(max(light, 0.0), 2.2) * uDim, 1.0);
+  }
+`;
+
 export const portalVertex = /* glsl */ `
   varying vec2 vUv;
   void main() {

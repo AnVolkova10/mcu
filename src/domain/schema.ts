@@ -169,8 +169,12 @@ export type CosmosZone = 'orbit' | 'realms' | 'deep-space' | 'dimensions';
 /** What a door to another dimension becomes as it opens; a door without one stays the plain swirl. */
 export type PortalStyle = 'nebula' | 'doors' | 'crackle' | 'flames' | 'hollow' | 'snow' | 'gate' | 'kaleidoscope';
 
-/** What a planet or moon shows instead of the plain banded sphere. */
-export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area';
+/**
+ * What a planet or moon shows instead of the plain banded sphere. `shattered`, `twin-suns` and `face` are more than a
+ * surface: D'Bari in pieces around its burning core, Elysian with its two suns and its moons, and Ego, whose face turns
+ * to whoever looks at it (Worlds.tsx).
+ */
+export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area' | 'city' | 'fog-fires' | 'toxic' | 'shattered' | 'twin-suns' | 'face';
 
 /** What a station is instead of the plain ring: Asteroid M's rock, Mar-Vell's cloak, the paths of Low Earth orbit. */
 export type StationStyle = 'asteroid' | 'cloaked' | 'orbits';
