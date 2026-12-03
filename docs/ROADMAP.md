@@ -54,6 +54,44 @@ Estado actual: `npm run content -- status` (36 producciones auditadas, 36 verifi
 
 **Dónde se ve a cada personaje.** El recorrido de un personaje pasaba por todos los lugares de cada evento donde aparece, aunque no hubiera estado en todos: Lenny Busker llegaba a The Time Between Time. Ahora un evento puede decir dónde se ve a cada uno (`whereabouts`). Falta llenarlo en las 36 auditadas, que tienen 136 eventos con varios lugares y 1574 apariciones por revisar. Se hizo show por show y solo sobre el paradero: primero *Legion*, después X-Men y lo que más pesa para Doomsday, y al final lo chico. Está completa en las 36 auditadas, con 1408 entradas en 131 eventos. Es una primera versión: las fuentes de algunas series fueron flojas, y la auditoría de lo ya hecho la va a pulir. Las producciones nuevas lo llevan desde el principio.
 
+**Backlog del paradero.** Lo que encontró la pasada y quedó para la auditoría de lo ya hecho.
+
+- **Lugares que faltan:** hay escenas que importan en sitios que el evento no tiene, y esos personajes quedan sin parada.
+  - *X-Men '97* T1: el escondite de los Friends of Humanity donde liberan a Roberto (E1); la Casa Blanca, el palacio de Wakanda, la calle de Nueva York y el Manhattan Memorial (E10); la batalla Shi'ar contra los Kree (E6), que deja a Ronan sin lugar.
+  - *X-Men '97* T2: el Helicarrier sobre Washington (E2 y E9).
+  - *X-Men: TAS*:
+    - T1: el segundo banco donde pelean con el Juggernaut (E8) y la pelea en las calles de París (E10).
+    - T2: el edificio de cuarentena mutante (E7–E8).
+    - T3: la nave camuflada de Apocalypse (E9) y Central Park (E16).
+    - T4: el aeropuerto JFK, la primera pelea de Proteus en tierra firme y el templo de Cyttorak.
+    - T5: la oficina de la agencia en Hidden Agendas.
+  - *Fantastic Four*: el departamento de Alicia (T1 E5–E6), el depósito de los Frightful Four (T2 E2), el escondite de los Inhumanos (T2 E3) y dónde arma Galactus su máquina.
+  - *Agent Carter*: el Griffith (T1 E5–E6), la casa de Stark en Los Ángeles (T2), la planta de residuos (T2 E9–E10) y la oficina de la SSR en Nueva York (T2 E1).
+  - *Captain Marvel*: la Helion.
+  - *Spider-Man*:
+    - la guarida de Mordo, la mansión de Jason Philips, la clínica falsa y la terraza del hotel de los Insidious Six, y la planta de reciclaje;
+    - la mansión de Kingpin y el hospital (T2 E7);
+    - el laboratorio de Silvermane en el depósito de pañales (T4 E5), el laboratorio de Landon bajo la morgue, el club Dungeon, el Hall of Freedom y Times Square.
+  - *Iron Man* y *Hulk*: el hospital de Detroit (Hulk T1 E9), Manhattan bajo la niebla (Iron Man T2 E12) y el salón de la boda (Iron Man T1 E13).
+  - *Spider-Noir*: la parada del convoy, la obra en construcción y la tortura de Donegal; la oficina de campaña de Morris y el departamento de Robbie.
+- **Lugares donde no se ve a nadie:**
+  - *X-Men: TAS*: la ciudadela de Magneto y St. John's en Phalanx (T5), y el plano astral en la boda (T4).
+  - *Captain America*: la base de Hydra en 1942, Times Square en 1946 y el lugar del choque en 2011.
+  - *Captain Marvel*: Hala en 1989.
+  - *Spider-Man*: Oscorp en el evento del Vulture y el Empire State en el de Black Cat.
+  - *Hulk*: el Capitolio y la cueva de los marginados.
+- **Choques entre el texto y las fuentes:**
+  - *X-Men '97*, 3000 a. C.: el texto dice que Ship borra la ciudad de Rama-Tut, y Marvel Database dice que Magneto y Xavier la salvan.
+  - *X-Men '97* T1: las fichas ponen a Ross y a Cap custodiando a Gyrich en la Gamma Base, pero el evento lo pone en México.
+  - *X-Men '97* T1: según la ficha, el Rito de M'Dashaa lo pide Deathbird; según el evento, Lilandra.
+  - *X-Men: TAS* T4: el texto dice que Rogue frena los misiles de Omega Red, y la wiki de los 90 dice que fueron Storm y Wolverine.
+  - *Fantastic Four* T1 E4: la wiki sube a los cuatro a la nave Skrull, y el archivo, solo a Reed.
+  - *Eyes of Wakanda*: Uatu mira la huida de Adwa, no el consejo.
+  - *Iron Man* T2 E7: `the-sun` puede ser el sol de Elysian.
+  - *Spider-Man*, "The Awakening": el laboratorio es la Herbert Foundation y no ESU.
+  - *Captain Marvel*: según la wiki de Torfa, Ronan dirige el bombardeo, pero ninguna fuente lo muestra en pantalla.
+- **Otros:** el id `the-white-house-lawn-and-rfk-stadium` es la Casa Blanca. Confunde, pero no se cambia.
+
 **Fechas pendientes de auditoría.** `2,000 years ago` (la Mano, *The Defenders*) sigue en texto libre hasta que se audite esa producción. Las dos `Ancient times` del catálogo de gemas (Morag y Agamotto) son recorridos sin fecha en el canon.
 
 **Números de realidad.** Desde *Legion*, cada rama lleva el número que le da Marvel Database (`designation`) y una rama puede salir de otra (`parent`). Ya lo tienen todas las ramas. Los tres mundos de las Spider Wars dejaron el Cosmos: son ramas de Earth-92131 que salen en 1997 (Earth-98311, Earth-31198 y Earth-38119), y sus lugares están en el globo. `bishop-future` muestra Earth-31393, aunque su 2055 sin la plaga es Earth-121893. Desde la pasada también son ramas el ataque a Moscú de *Days of Future Past* (Earth-TRN1942, borrada, cuelga de la original), el futuro de Cable con el 3999 de TAS y el 3960 de *X-Men '97* (Earth-13393) y el universo que destruye Spider-Carnage (Earth-33489, borrada). Quedan afuera a propósito dos sueños con número (Earth-95325 y Earth-TRN1611), y Earth-534834, que Marvel Database da a Iron Man y Fantastic Four de los 90: en el archivo siguen en Earth-92131.
