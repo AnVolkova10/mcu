@@ -5,12 +5,13 @@ import * as THREE from 'three';
 import type { MapFilters } from '@/domain/atlas';
 import type { CosmosStyle } from '@/domain/schema';
 import { seedOf, type Body, type Vec3 } from './layout';
+import { MKRAAN } from './nexusStyles';
 import { PLANET_SHADERS } from './planetStyles';
 import { PORTAL_SHADERS } from './portalStyles';
 import { coronaFragment, planetFragment, portalFragment, portalVertex, sunFragment, surfaceVertex } from './shaders';
 import { Asteroid, Cloaked, LOW_ORBIT_LABEL, LowOrbit, type ShapeProps } from './Stations';
 import { LOW_ORBIT } from './stationStyles';
-import { Face, Shattered, TwinSuns } from './Worlds';
+import { Face, MKraan, Shattered, TwinSuns } from './Worlds';
 
 /** A drag that begins on a world moves the camera; only a still press counts as a click. */
 export const CLICK_TOLERANCE = 4;
@@ -103,6 +104,14 @@ function Portal({ body, dim }: { body: Body; dim: number }) {
       </mesh>
     </Billboard>
   );
+}
+
+/** Nexuses with a look of their own (Worlds.tsx); any other nexus is the family's wire crystal. */
+const NEXUSES: Partial<Record<CosmosStyle, (props: { body: Body; dim: number }) => ReactNode>> = { mkraan: MKraan };
+
+function Nexus({ body, dim }: { body: Body; dim: number }) {
+  const Shape = body.node.style && NEXUSES[body.node.style];
+  return Shape ? <Shape body={body} dim={dim} /> : <Crystal body={body} dim={dim} />;
 }
 
 function Crystal({ body, dim }: { body: Body; dim: number }) {
@@ -199,7 +208,7 @@ function Star({ body, dim }: { body: Body; dim: number }) {
 }
 
 /** Each family's shape. Only stations read the filters, for Low Earth orbit. */
-const LOOKS: Record<Body['node']['look'], (props: ShapeProps) => ReactNode> = { planet: Planet, moon: Planet, realm: Planet, portal: Portal, nexus: Crystal, station: Station, star: Star };
+const LOOKS: Record<Body['node']['look'], (props: ShapeProps) => ReactNode> = { planet: Planet, moon: Planet, realm: Planet, portal: Portal, nexus: Nexus, station: Station, star: Star };
 
 /** One world: its shape, a generous hit area, the selection ring and its label. */
 export const CosmicBody = memo(function CosmicBody({ body, activity, filters, filtering, selected, labelled, onHover, onClick }: CosmicBodyProps) {
@@ -215,9 +224,11 @@ export const CosmicBody = memo(function CosmicBody({ body, activity, filters, fi
   });
 
   const highlight = selected || (filtering && activity > 0);
-  // Low Earth orbit wraps the Earth: its label sits on its outermost path, not over the Earth.
+  // Low Earth orbit wraps the Earth: its label sits on its outermost path, not over the Earth. The M'Kraan Crystal stands
+  // taller than its radius: its label sits on its tip.
   const wraps = body.node.style === 'orbits';
-  const label: Vec3 = wraps ? LOW_ORBIT_LABEL : [0, body.radius, 0];
+  const top = body.node.style === 'mkraan' ? MKRAAN.tip : 1;
+  const label: Vec3 = wraps ? LOW_ORBIT_LABEL : [0, body.radius * top, 0];
 
   return (
     <group

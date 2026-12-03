@@ -179,8 +179,11 @@ export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area' | 'city' | 'fog-
 /** What a station is instead of the plain ring: Asteroid M's rock, Mar-Vell's cloak, the paths of Low Earth orbit. */
 export type StationStyle = 'asteroid' | 'cloaked' | 'orbits';
 
+/** What a nexus is instead of the plain wire crystal: the M'Kraan Crystal of the Shi'ar, with a whole galaxy inside. */
+export type NexusStyle = 'mkraan';
+
 /** A world's own look inside its family. */
-export type CosmosStyle = PortalStyle | PlanetStyle | StationStyle;
+export type CosmosStyle = PortalStyle | PlanetStyle | StationStyle | NexusStyle;
 
 export interface CosmosNodeInput {
   name: string;
@@ -189,7 +192,7 @@ export interface CosmosNodeInput {
   look: 'planet' | 'moon' | 'station' | 'realm' | 'portal' | 'nexus' | 'star';
   color: string;
   description: string;
-  /** Its own look inside its family: a door's or a planet's. The validator checks that it belongs to the world's `look`. */
+  /** Its own look inside its family: a door's, a planet's, a station's or a nexus's. The validator checks that it belongs to the world's `look`. */
   style?: CosmosStyle;
 }
 

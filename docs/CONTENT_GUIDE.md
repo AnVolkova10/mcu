@@ -247,7 +247,7 @@ Mundo nuevo en `cosmos.ts`. No lleva posición: la escena la calcula sola según
     name: 'Astral Plane',
     zone: 'dimensions',        // 'orbit' | 'realms' | 'deep-space' | 'dimensions'
     look: 'portal',            // 'planet' | 'moon' | 'station' | 'realm' | 'portal' | 'nexus' | 'star'
-    style: 'nebula',           // opcional: su forma propia, de portalStyles.ts (puerta), planetStyles.ts (planeta o luna) o stationStyles.ts (estación)
+    style: 'nebula',           // opcional: su forma propia, de portalStyles.ts (puerta), planetStyles.ts (planeta o luna), stationStyles.ts (estación) o nexusStyles.ts (nexo)
     color: '#a78bfa',
     description: 'Una oración que explique qué es este lugar.',
   },
@@ -404,7 +404,7 @@ Las producciones `legacy` vienen del HTML original. Para ponerla al día sin la 
 | `object "x" is at "y", which is not a place of this event` | Sumá ese lugar a `locations` o corregí `at` |
 | `whereabouts of "x", who is not in this event` | Enlazá al personaje en el texto o sumalo a `cast` |
 | `"x" is at "y", which is not a place of this event` | Sumá ese lugar a `locations` o corregí `whereabouts` |
-| `cosmos x: style "y" is not a style of look "z"` | Ese estilo es de otra familia: una puerta usa los de `portalStyles.ts`; un planeta, una luna o un reino, los de `planetStyles.ts`, y una estación, los de `stationStyles.ts` |
+| `cosmos x: style "y" is not a style of look "z"` | Ese estilo es de otra familia: una puerta usa los de `portalStyles.ts`; un planeta, una luna o un reino, los de `planetStyles.ts`; una estación, los de `stationStyles.ts`, y un nexo, los de `nexusStyles.ts` |
 | `orbiter x: unknown event "y"` | En `orbiters.ts`, el evento va con su producción: `produccion.evento` |
 | `orbiter x: y has no place in Low Earth orbit` | Ese evento no tiene ningún lugar con `node: 'shuttle-orbit'` |
 | `orbiter x: y already has a thing` | El evento ya está en otra entrada de `orbiters.ts`: cada evento tiene una sola cosita |

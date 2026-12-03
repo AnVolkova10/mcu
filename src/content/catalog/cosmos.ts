@@ -125,6 +125,7 @@ export const cosmosNodes = {
     name: "Shi'ar Empire",
     zone: 'deep-space',
     look: 'nexus',
+    style: 'mkraan',
     color: '#f472b6',
     description: "Imperial space of the Shi'ar: the throne world Chandilar and the M'Kraan Crystal, nexus of all realities.",
   },

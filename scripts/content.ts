@@ -9,6 +9,7 @@
 import { normalize } from '../src/domain/archive';
 import { branches, characterList, characters, cosmosNodes, factionList, locationList, objectList, orbiterList, productionList, productions, stoneList, getBranch, getCosmosNode, getLocation, type CosmosNode } from '../src/domain/catalog';
 import { toPlainText } from '../src/domain/markup';
+import { NEXUS_STYLES } from '../src/features/map/cosmos/nexusStyles';
 import { PLANET_SHADERS } from '../src/features/map/cosmos/planetStyles';
 import { PORTAL_SHADERS } from '../src/features/map/cosmos/portalStyles';
 import { STATION_STYLES } from '../src/features/map/cosmos/stationStyles';
@@ -92,8 +93,9 @@ async function validate() {
     } else if (!loc.node || !getCosmosNode(loc.node)) err(`location ${loc.id}: off-world places need a valid cosmos "node"`);
   }
 
-  // A world's style must be one of its family's: doors take door styles, and the worlds drawn as a sphere, planet styles.
-  const stylesOf: Partial<Record<CosmosNode['look'], string[]>> = { portal: Object.keys(PORTAL_SHADERS), planet: Object.keys(PLANET_SHADERS), moon: Object.keys(PLANET_SHADERS), realm: Object.keys(PLANET_SHADERS), station: STATION_STYLES };
+  // A world's style must be one of its family's: doors take door styles, the worlds drawn as a sphere planet styles, and
+  // stations and nexuses their own.
+  const stylesOf: Partial<Record<CosmosNode['look'], string[]>> = { portal: Object.keys(PORTAL_SHADERS), planet: Object.keys(PLANET_SHADERS), moon: Object.keys(PLANET_SHADERS), realm: Object.keys(PLANET_SHADERS), station: STATION_STYLES, nexus: NEXUS_STYLES };
   for (const node of Object.values(cosmosNodes)) {
     if (node.style && !stylesOf[node.look]?.includes(node.style)) err(`cosmos ${node.id}: style "${node.style}" is not a style of look "${node.look}"`);
   }

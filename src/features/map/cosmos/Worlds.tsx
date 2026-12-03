@@ -1,14 +1,15 @@
 /**
- * Planets that are more than a surface: D'Bari in pieces around its burning core, Elysian with its two suns and its
- * moons, and Ego, whose face turns to whoever looks at it. Their surfaces are planet styles (planetStyles.ts), so the
- * validator knows their names; their shapes are here. Like every world of the Cosmos they light themselves: the scene
- * has no lights.
+ * Worlds that are more than a surface. Three planets: D'Bari in pieces around its burning core, Elysian with its two
+ * suns and its moons, and Ego, whose face turns to whoever looks at it. And a nexus: the M'Kraan Crystal of the Shi'ar,
+ * with a whole galaxy inside. Their styles live in plain modules (planetStyles.ts, nexusStyles.ts), so the validator
+ * knows their names; their shapes are here. Like every world of the Cosmos they light themselves: the scene has no lights.
  */
 import { useEffect, useMemo, useRef } from 'react';
 import { Billboard } from '@react-three/drei';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { seedOf, type Body } from './layout';
+import { galaxyFragment, galaxyVertex, glassFragment, MKRAAN } from './nexusStyles';
 import { moonRockFragment, PLANET_SHADERS } from './planetStyles';
 import { glowFragment, portalVertex, surfaceVertex } from './shaders';
 
@@ -37,8 +38,10 @@ function chunkGeometry(seed: number) {
 /**
  * A soft glow that always faces the camera. It is only light, so clicks go through it. Its color is taken as already
  * linear, which makes it paler and softer than the same color on a surface: the look picked on the options sheet.
+ * `strength` is the opacity the glow had on the sheet. There it dimmed the glow after the conversion to the screen;
+ * here light adds up before it, so it counts to the power 2.2.
  */
-function Glow({ color, size, dim }: { color: string; size: number; dim: number }) {
+function Glow({ color, size, dim, strength = 1 }: { color: string; size: number; dim: number; strength?: number }) {
   const shader = useMemo(
     () => ({
       uniforms: { uColor: { value: new THREE.Color().setStyle(color, THREE.LinearSRGBColorSpace) }, uDim: { value: 1 } },
@@ -54,7 +57,7 @@ function Glow({ color, size, dim }: { color: string; size: number; dim: number }
     <Billboard>
       <mesh raycast={() => null}>
         <planeGeometry args={[size, size]} />
-        <shaderMaterial args={[shader]} uniforms-uDim-value={dim} />
+        <shaderMaterial args={[shader]} uniforms-uDim-value={dim * strength ** 2.2} />
       </mesh>
     </Billboard>
   );
@@ -233,6 +236,131 @@ export function TwinSuns({ body, dim }: WorldProps) {
           </mesh>
         ))}
       </group>
+    </group>
+  );
+}
+
+/** The M'Kraan Crystal: a long six-sided gem, a short prism between two points. Its faces share no points, so each one is flat. */
+function gemGeometry(radius: number) {
+  const tip = radius * MKRAAN.tip;
+  const ring = (y: number) => Array.from({ length: 6 }, (_, i) => [Math.cos((i * Math.PI) / 3) * radius * MKRAAN.width, y, Math.sin((i * Math.PI) / 3) * radius * MKRAAN.width]);
+  const top = [0, tip, 0];
+  const bottom = [0, -tip, 0];
+  const up = ring(radius * MKRAAN.waist);
+  const down = ring(-radius * MKRAAN.waist);
+  const points: number[][] = [];
+  for (let i = 0; i < 6; i++) {
+    const j = (i + 1) % 6;
+    points.push(top, up[j], up[i], up[i], up[j], down[j], up[i], down[j], down[i], bottom, down[i], down[j]);
+  }
+  const geometry = new THREE.BufferGeometry();
+  geometry.setAttribute('position', new THREE.Float32BufferAttribute(points.flat(), 3));
+  geometry.computeVertexNormals();
+  return geometry;
+}
+
+/**
+ * The galaxy inside the crystal: two arms in a thin disc, `size` from its heart to its edge, white at the heart, pink and
+ * blue along the arms. Its stars come from a fixed seed, so it is always the galaxy of the options sheet.
+ */
+function galaxyGeometry(size: number) {
+  let seed = 11;
+  const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const count = 2000;
+  const positions = new Float32Array(count * 3);
+  const colors = new Float32Array(count * 3);
+  const sizes = new Float32Array(count);
+  const heart = new THREE.Color('#fff4e0');
+  const arms = [new THREE.Color('#f9a8d4'), new THREE.Color('#a5b4fc')];
+  const color = new THREE.Color();
+  for (let i = 0; i < count; i++) {
+    const t = Math.pow(random(), 0.65);
+    const angle = (i % 2) * Math.PI + t * 3.4 + (random() - 0.5) * 0.6;
+    const r = t * size;
+    positions.set([Math.cos(angle) * r + (random() - 0.5) * size * 0.07, (random() - 0.5) * size * 0.06 * (1 - t), Math.sin(angle) * r + (random() - 0.5) * size * 0.07], i * 3);
+    color.copy(heart).lerp(arms[i % 2], Math.min(1, t * 1.5));
+    colors.set([color.r, color.g, color.b], i * 3);
+    sizes[i] = size * (0.06 + 0.08 * random()) * (1.5 - t);
+  }
+  const geometry = new THREE.BufferGeometry();
+  geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+  geometry.setAttribute('aColor', new THREE.BufferAttribute(colors, 3));
+  geometry.setAttribute('aSize', new THREE.BufferAttribute(sizes, 1));
+  return geometry;
+}
+
+/** The options sheet saw the crystal from a little above, and its galaxy leaning back, so the arms show. */
+const SHEET_VIEW: [number, number, number] = [0.12, 0, 0];
+const GALAXY_TILT: [number, number, number] = [1.2, 0, 0.3];
+
+/**
+ * The M'Kraan Crystal, nexus of all realities, with a whole galaxy inside: the gem turns about its axis, its glass almost
+ * clear and its edges lit, and the galaxy spins. The whole crystal faces the camera, as the options sheet saw it, so from
+ * any side, even from far above, it shows standing at its full height with the galaxy's arms in sight.
+ */
+export function MKraan({ body, dim }: WorldProps) {
+  const { radius } = body;
+  const gem = useRef<THREE.Group>(null);
+  const facing = useRef<THREE.Group>(null);
+  const disc = useRef<THREE.Points>(null);
+  const shapes = useMemo(() => {
+    const geometry = gemGeometry(radius);
+    return { geometry, edges: new THREE.EdgesGeometry(geometry, 1), stars: galaxyGeometry(radius * MKRAAN.galaxy) };
+  }, [radius]);
+  useEffect(() => () => Object.values(shapes).forEach((geometry) => geometry.dispose()), [shapes]);
+  const glass = useMemo(
+    () => ({
+      uniforms: { uColor: { value: new THREE.Color(body.node.color) }, uDim: { value: 1 } },
+      vertexShader: surfaceVertex,
+      fragmentShader: glassFragment,
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+      side: THREE.DoubleSide,
+    }),
+    [body.node.color],
+  );
+  const galaxy = useMemo(
+    () => ({
+      uniforms: { uScale: { value: 1 }, uDim: { value: 1 } },
+      vertexShader: galaxyVertex,
+      fragmentShader: galaxyFragment,
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+    }),
+    [],
+  );
+  const edge = useMemo(() => new THREE.Color(body.node.color).multiplyScalar(2.2 * dim), [body.node.color, dim]);
+  useFrame(({ camera, size, viewport }, delta) => {
+    if (gem.current) gem.current.rotation.y += delta * 0.25;
+    if (disc.current) disc.current.rotation.y -= delta * 0.35;
+    facing.current?.lookAt(camera.position);
+    // The screen's height in pixels for a distance of 1, so the stars keep their size in the world.
+    const fov = THREE.MathUtils.degToRad((camera as THREE.PerspectiveCamera).fov);
+    galaxy.uniforms.uScale.value = (size.height * viewport.dpr) / (2 * Math.tan(fov / 2));
+  });
+  return (
+    <group>
+      <group ref={facing}>
+        <group rotation={SHEET_VIEW}>
+          <group ref={gem}>
+            <mesh geometry={shapes.geometry}>
+              <shaderMaterial args={[glass]} uniforms-uDim-value={dim} />
+            </mesh>
+            <lineSegments geometry={shapes.edges} raycast={() => null}>
+              <lineBasicMaterial color={edge} toneMapped={false} />
+            </lineSegments>
+          </group>
+          <group rotation={GALAXY_TILT}>
+            <points ref={disc} geometry={shapes.stars} raycast={() => null}>
+              <shaderMaterial args={[galaxy]} uniforms-uDim-value={dim} />
+            </points>
+          </group>
+        </group>
+      </group>
+      <Glow color="#fff1f2" size={radius * MKRAAN.galaxy * 0.9} dim={dim} strength={0.8} />
+      <Glow color={body.node.color} size={radius * MKRAAN.tip * 2.2} dim={dim} strength={0.25} />
     </group>
   );
 }
