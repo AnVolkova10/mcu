@@ -3,10 +3,10 @@ import { Users } from 'lucide-react';
 import { archive } from '@/content';
 import { normalize } from '@/domain/archive';
 import { characterList, factionList, getFaction, getUniverse, type Character } from '@/domain/catalog';
-import { universesFromQuery } from '@/domain/filters';
 import type { CharacterRole, UniverseId } from '@/domain/schema';
 import { navigate, useRoute, withQuery } from '@/app/router';
 import { PanelLink } from '@/features/archive/PanelLink';
+import { toggleReality, useUniverses } from '@/shared/lib/realities';
 import { useFitRows } from '@/shared/lib/useFitRows';
 import { Avatar } from '@/shared/ui/Avatar';
 import { FilterButton } from '@/shared/ui/FilterButton';
@@ -51,7 +51,7 @@ export function CharactersPage() {
   const route = useRoute();
   const roster = useFitRows<HTMLDivElement>(CARD_HEIGHT, CARD_GAP);
   const q = route.query.get('q') ?? '';
-  const universes = useMemo<string[]>(() => universesFromQuery(route.query), [route.query]);
+  const universes: string[] = useUniverses(route.query);
   const role = route.query.get('role');
   const faction = route.query.get('faction') ?? undefined;
   const sort = route.query.get('sort') ?? 'appearances';
@@ -62,10 +62,7 @@ export function CharactersPage() {
     [route],
   );
   const onSearch = useCallback((value: string) => update({ q: value || undefined }), [update]);
-  const toggleUniverse = (id: UniverseId) => {
-    const next = universes.includes(id) ? universes.filter((u) => u !== id) : [...universes, id];
-    update({ u: next.length ? next.join(',') : undefined });
-  };
+  const toggleUniverse = (id: UniverseId) => update({ u: toggleReality(universes, id) });
 
   const visible = useMemo(() => {
     const term = normalize(q.trim());

@@ -3,10 +3,10 @@ import { Film } from 'lucide-react';
 import { archive } from '@/content';
 import { normalize, type ArchiveEvent } from '@/domain/archive';
 import { getUniverse, productionList, REVIEW_LABEL, REVIEW_NOTE, reviewOf, type Production } from '@/domain/catalog';
-import { universesFromQuery } from '@/domain/filters';
 import type { UniverseId } from '@/domain/schema';
 import { navigate, useRoute, withQuery } from '@/app/router';
 import { PanelLink } from '@/features/archive/PanelLink';
+import { toggleReality, useUniverses } from '@/shared/lib/realities';
 import { useFitRows } from '@/shared/lib/useFitRows';
 import { FilterButton } from '@/shared/ui/FilterButton';
 import { PageHeader } from '@/shared/ui/PageHeader';
@@ -59,7 +59,7 @@ export function ProductionsPage() {
   const route = useRoute();
   const shelf = useFitRows<HTMLDivElement>(MIN_ROW, ROW_GAP);
   const q = route.query.get('q') ?? '';
-  const universes = useMemo<string[]>(() => universesFromQuery(route.query), [route.query]);
+  const universes: string[] = useUniverses(route.query);
   const kind = route.query.get('kind');
   const status = route.query.get('status');
   const sort = route.query.get('sort') ?? 'story';
@@ -69,10 +69,7 @@ export function ProductionsPage() {
     [route],
   );
   const onSearch = useCallback((value: string) => update({ q: value || undefined }), [update]);
-  const toggleUniverse = (id: UniverseId) => {
-    const next = universes.includes(id) ? universes.filter((u) => u !== id) : [...universes, id];
-    update({ u: next.length ? next.join(',') : undefined });
-  };
+  const toggleUniverse = (id: UniverseId) => update({ u: toggleReality(universes, id) });
 
   const visible = useMemo(() => {
     const term = normalize(q.trim());

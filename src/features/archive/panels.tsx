@@ -11,6 +11,7 @@ import { alpha, readableOn } from '@/domain/colors';
 import { formatDate } from '@/domain/dates';
 import type { CharacterCredit } from '@/domain/schema';
 import { cn } from '@/shared/lib/cn';
+import { useUniverses } from '@/shared/lib/realities';
 import { tmdbImage } from '@/shared/lib/tmdb';
 import { Sheet } from '@/shared/ui/Sheet';
 import { portraitSources } from '@/features/characters/portraits';
@@ -134,7 +135,7 @@ function CharacterPanel({ character: c }: { character: Character }) {
   const perUniverse = [...new Set(events.map((e) => e.universe.id))]
     .map((id) => ({ universe: getUniverse(id)!, count: events.filter((e) => e.universe.id === id).length }))
     .sort((a, b) => b.count - a.count);
-  const filtered = query.get('u')?.split(',') ?? [];
+  const filtered = useUniverses(query);
   const chosen = useVersions((s) => s.chosen[c.id]);
   const choose = useVersions((s) => s.choose);
   const [version, setVersion] = useState(() => pickVersion(perUniverse.map((p) => p.universe.id), filtered, chosen));

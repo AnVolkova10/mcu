@@ -11,6 +11,7 @@ import { FilterButton } from '@/shared/ui/FilterButton';
 import { UniverseToggles } from '@/shared/ui/UniverseToggles';
 import { ViewSwitch } from '@/shared/ui/ViewSwitch';
 import { cn } from '@/shared/lib/cn';
+import { toggleReality } from '@/shared/lib/realities';
 import { PlaceCard, TraceCard } from './SideCards';
 import { TimeBar } from './TimeBar';
 import { useMapState, type MapView } from './useMapState';
@@ -53,10 +54,7 @@ export function MapPage() {
   const selectPlace = useCallback((id: string | null) => update({ place: id ?? undefined }), [update]);
   const selectNode = useCallback((id: string | null) => update({ node: id ?? undefined }), [update]);
   const toggleAudited = () => update({ audited: audited ? undefined : '1' });
-  const toggleUniverse = (id: UniverseId) => {
-    const next = universes.includes(id) ? universes.filter((u) => u !== id) : [...universes, id];
-    update({ u: next.length ? next.join(',') : undefined });
-  };
+  const toggleUniverse = (id: UniverseId) => update({ u: toggleReality(universes, id) });
 
   // Following a journey, the globe and the Cosmos take turns: the map goes to the view that shows each stop. Only a new
   // stop moves it, so the buttons above still let you look at the other view in the meantime.

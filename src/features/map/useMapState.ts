@@ -1,8 +1,8 @@
 import { useCallback, useMemo } from 'react';
 import { archive } from '@/content';
 import { buildTrace, type MapFilters } from '@/domain/atlas';
-import { universesFromQuery } from '@/domain/filters';
 import { href, navigate, useRoute } from '@/app/router';
+import { useUniverses } from '@/shared/lib/realities';
 
 export type MapView = 'earth' | 'cosmos' | 'multiverse';
 
@@ -14,6 +14,7 @@ const VIEWS: readonly MapView[] = ['earth', 'cosmos', 'multiverse'];
  *   #/map/cosmos?node=hala
  *   #/map/earth?trace=stone:space
  *   #/map/cosmos?audited=1          only what audited productions put on the map
+ * An address without `u` shows the realities chosen last, on any page.
  */
 export function useMapState() {
   const route = useRoute();
@@ -26,7 +27,7 @@ export function useMapState() {
   const traceRef = query.get('trace');
   const audited = query.get('audited') === '1';
 
-  const universes = useMemo<string[]>(() => universesFromQuery(query), [query]);
+  const universes: string[] = useUniverses(query);
   const group = useMemo(() => archive.groups.find((g) => g.label === at) ?? null, [at]);
   const filters = useMemo<MapFilters>(() => ({ group, universes, audited }), [group, universes, audited]);
   const trace = useMemo(() => buildTrace(archive, traceRef), [traceRef]);

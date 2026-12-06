@@ -1,16 +1,19 @@
 import { useCallback, useMemo } from 'react';
 import { Box, Gem } from 'lucide-react';
 import { archive } from '@/content';
-import { normalize } from '@/domain/archive';
+import { normalize, type ArchiveEvent } from '@/domain/archive';
 import { getProduction, objectKindList, objectList, type ArchiveObject, type Production } from '@/domain/catalog';
+import type { UniverseId } from '@/domain/schema';
 import { href, navigate, useRoute, withQuery } from '@/app/router';
 import { PanelLink } from '@/features/archive/PanelLink';
 import { StonesView } from '@/features/stones/StonesView';
+import { rememberRealities, toggleReality, useUniverses } from '@/shared/lib/realities';
 import { useFitRows } from '@/shared/lib/useFitRows';
 import { FilterButton } from '@/shared/ui/FilterButton';
 import { PageHeader } from '@/shared/ui/PageHeader';
 import { SearchBox } from '@/shared/ui/SearchBox';
 import { SearchSelect, type SelectItem } from '@/shared/ui/SearchSelect';
+import { UniverseToggles } from '@/shared/ui/UniverseToggles';
 import { ViewSwitch, type ViewLink } from '@/shared/ui/ViewSwitch';
 
 const ROW_HEIGHT = 58;
@@ -32,8 +35,7 @@ interface Entry {
   search: string;
 }
 
-const entries: Entry[] = objectList.map((object) => {
-  const events = archive.byObject.get(object.id) ?? [];
+function entryOf(object: ArchiveObject, events: readonly ArchiveEvent[]): Entry {
   const productions = [...new Set(events.flatMap((e) => [e.production, ...e.alsoIn]))];
   return {
     object,
@@ -43,11 +45,25 @@ const entries: Entry[] = objectList.map((object) => {
     productions,
     search: normalize(`${object.name} ${object.kindLabel} ${object.description} ${productions.map((p) => p.title).join(' ')}`),
   };
-});
+}
 
-const productionItems: SelectItem[] = [...new Set(entries.flatMap((e) => e.productions))]
-  .sort((a, b) => a.title.localeCompare(b.title))
-  .map((p) => ({ id: p.id, label: p.title, hint: p.released, color: p.color }));
+const entries: Entry[] = objectList.map((object) => entryOf(object, archive.byObject.get(object.id) ?? []));
+
+/**
+ * With realities chosen, an object counts only its events there, so its dates and its count say what happened in
+ * them, and an object that never appears in them leaves the index.
+ */
+function entriesIn(universes: readonly string[]): Entry[] {
+  if (!universes.length) return entries;
+  return objectList
+    .map((object) => entryOf(object, (archive.byObject.get(object.id) ?? []).filter((e) => universes.includes(e.universe.id))))
+    .filter((e) => e.events > 0);
+}
+
+const productionItemsOf = (list: readonly Entry[]): SelectItem[] =>
+  [...new Set(list.flatMap((e) => e.productions))]
+    .sort((a, b) => a.title.localeCompare(b.title))
+    .map((p) => ({ id: p.id, label: p.title, hint: p.released, color: p.color }));
 
 const SORTS = [
   { id: 'story', label: 'Story order' },
@@ -79,6 +95,7 @@ function ObjectIndex() {
   const route = useRoute();
   const index = useFitRows<HTMLDivElement>(ROW_HEIGHT, 0, Infinity, HEADING_HEIGHT);
   const q = route.query.get('q') ?? '';
+  const universes: string[] = useUniverses(route.query);
   const production = getProduction(route.query.get('production'))?.id;
   const sort = route.query.get('sort') ?? 'story';
 
@@ -87,13 +104,16 @@ function ObjectIndex() {
     [route],
   );
   const onSearch = useCallback((value: string) => update({ q: value || undefined }), [update]);
+  const toggleUniverse = (id: UniverseId) => update({ u: toggleReality(universes, id) });
 
+  const scoped = useMemo(() => entriesIn(universes), [universes]);
+  const productionItems = useMemo(() => productionItemsOf(scoped), [scoped]);
   const visible = useMemo(() => {
     const term = normalize(q.trim());
-    return entries
+    return scoped
       .filter((e) => (!term || e.search.includes(term)) && (!production || e.productions.some((p) => p.id === production)))
       .sort(comparators[sort] ?? comparators.story);
-  }, [q, production, sort]);
+  }, [scoped, q, production, sort]);
 
   return (
     <>
@@ -102,15 +122,20 @@ function ObjectIndex() {
         say who is there.
       </PageHeader>
 
-      <div className="sticky top-[104px] z-30 -mx-4 mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line/70 bg-bg/85 px-4 py-3 backdrop-blur-xl sm:-mx-6 sm:px-6 lg:top-16">
-        <SearchBox value={q} onChange={onSearch} placeholder="Search by name, kind or story…" label="Search objects" className="basis-full lg:basis-0" />
-        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto">
-          {SORTS.map((s) => (
-            <FilterButton key={s.id} active={sort === s.id} onClick={() => update({ sort: s.id === 'story' ? undefined : s.id })}>{s.label}</FilterButton>
-          ))}
+      <div className="sticky top-[104px] z-30 -mx-4 mt-4 space-y-2 border-b border-line/70 bg-bg/85 px-4 py-3 backdrop-blur-xl sm:-mx-6 sm:px-6 lg:top-16">
+        <div className="flex flex-wrap items-center gap-2">
+          <SearchBox value={q} onChange={onSearch} placeholder="Search by name, kind or story…" label="Search objects" />
+          <UniverseToggles selected={universes} onToggle={toggleUniverse} className="order-last w-full lg:order-none lg:w-auto" />
         </div>
-        <div className="w-full sm:w-64">
-          <SearchSelect label="Movie or series" hideLabel placeholder="Any movie or series" items={productionItems} value={production} onChange={(id) => update({ production: id })} />
+        <div className="flex flex-wrap items-center gap-3">
+          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto">
+            {SORTS.map((s) => (
+              <FilterButton key={s.id} active={sort === s.id} onClick={() => update({ sort: s.id === 'story' ? undefined : s.id })}>{s.label}</FilterButton>
+            ))}
+          </div>
+          <div className="ml-auto w-full sm:w-64">
+            <SearchSelect label="Movie or series" hideLabel placeholder="Any movie or series" items={productionItems} value={production} onChange={(id) => update({ production: id })} />
+          </div>
         </div>
       </div>
 
@@ -121,7 +146,7 @@ function ObjectIndex() {
           <div className="rounded-3xl border border-dashed border-line p-12 text-center">
             <Box className="mx-auto size-10 text-ink-faint" />
             <p className="mt-4 text-ink-muted">No objects match these filters.</p>
-            <a href={href('objects')} className="mt-4 inline-block text-sm font-semibold text-accent-strong hover:underline">Clear filters</a>
+            <a href={href('objects')} onClick={() => rememberRealities([])} className="mt-4 inline-block text-sm font-semibold text-accent-strong hover:underline">Clear filters</a>
           </div>
         ) : (
           <div className="grid gap-x-6 gap-y-6 sm:grid-cols-3 lg:grid-cols-6">
