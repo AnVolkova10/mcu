@@ -7,7 +7,7 @@
  *   npm run content -- unused        characters, objects and places nothing points to
  */
 import { normalize } from '../src/domain/archive';
-import { branches, characterList, characters, cosmosNodes, factionList, locationList, objectList, orbiterList, productionList, productions, stoneList, getBranch, getCosmosNode, getLocation, type CosmosNode } from '../src/domain/catalog';
+import { branches, characterList, characters, cosmosNodes, factionList, hasJourney, locationList, objectList, orbiterList, productionList, productions, stoneList, getBranch, getCosmosNode, getLocation, type CosmosNode } from '../src/domain/catalog';
 import { toPlainText } from '../src/domain/markup';
 import { NEXUS_STYLES } from '../src/features/map/cosmos/nexusStyles';
 import { PLANET_SHADERS } from '../src/features/map/cosmos/planetStyles';
@@ -136,7 +136,7 @@ async function validate() {
     if (event.production.kind === 'season' && !event.segment) err(`${event.id}: verified productions say which episode or part each event covers ("segment")`);
     if (event.text.some((p) => /==[^=]+==/.test(p))) err(`${event.id}: verified productions link objects as [Label](object:id) instead of ==marks==`);
     for (const o of event.objects) {
-      if (o.kind !== 'material' && !event.objectPlaces.has(o.id)) err(`${event.id}: say where "${o.id}" is in this event, with objects: [{ id, at: [...] }]`);
+      if (hasJourney(o.kind) && !event.objectPlaces.has(o.id)) err(`${event.id}: say where "${o.id}" is in this event, with objects: [{ id, at: [...] }]`);
     }
     for (const { location } of event.locations) {
       const others = location.coords ? atPoint.get(pointOf(location.coords))!.filter((id) => id !== location.id) : [];

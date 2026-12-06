@@ -98,7 +98,8 @@ function ObjectIndex() {
   return (
     <>
       <PageHeader kicker="Things that changed history" title="Objects">
-        What changes the story or passes from hand to hand.
+        What changes the story or passes from hand to hand, the weapons and suits you know on sight, and the looks that
+        say who is there.
       </PageHeader>
 
       <div className="sticky top-[104px] z-30 -mx-4 mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line/70 bg-bg/85 px-4 py-3 backdrop-blur-xl sm:-mx-6 sm:px-6 lg:top-16">
@@ -123,7 +124,7 @@ function ObjectIndex() {
             <a href={href('objects')} className="mt-4 inline-block text-sm font-semibold text-accent-strong hover:underline">Clear filters</a>
           </div>
         ) : (
-          <div className="grid gap-x-6 gap-y-6 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-x-6 gap-y-6 sm:grid-cols-3 lg:grid-cols-6">
             {objectKindList.map((kind) => {
               const list = visible.filter((e) => e.object.kind === kind.id);
               const exists = entries.some((e) => e.object.kind === kind.id);

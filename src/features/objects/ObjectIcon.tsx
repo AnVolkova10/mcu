@@ -1,4 +1,4 @@
-import { Atom, BookOpen, Cpu, Gem, Swords, type LucideIcon } from 'lucide-react';
+import { Atom, BookOpen, Cpu, Gem, Glasses, Swords, type LucideIcon } from 'lucide-react';
 import type { ObjectKindId } from '@/domain/schema';
 
 const ICONS: Record<ObjectKindId, LucideIcon> = {
@@ -7,6 +7,7 @@ const ICONS: Record<ObjectKindId, LucideIcon> = {
   technology: Cpu,
   material: Atom,
   record: BookOpen,
+  cosmetic: Glasses,
 };
 
 /** The line drawing of an object's kind. */

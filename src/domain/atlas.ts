@@ -1,6 +1,6 @@
 /** Data for the three map views: which places are active for a date and reality, and traced journeys. */
 import type { Archive, ArchiveEvent, DateGroup } from './archive';
-import { getCharacter, getLocation, getObject, getStone, locationList, orbiterList, type CosmosNode, type Location, type Universe } from './catalog';
+import { getCharacter, getLocation, getObject, getStone, hasJourney, locationList, orbiterList, type CosmosNode, type Location, type Universe } from './catalog';
 import { formatDate } from './dates';
 import type { OrbiterLook } from './schema';
 
@@ -121,8 +121,8 @@ function characterTrace(archive: Archive, id: string): Trace | null {
 function objectTrace(archive: Archive, id: string): Trace | null {
   const object = getObject(id);
   if (!object) return null;
-  // A material is everywhere at once, so it has no journey.
-  const events = object.kind === 'material' ? [] : archive.byObject.get(id) ?? [];
+  // A material is everywhere at once and a cosmetic goes with whoever wears it, so neither has a journey.
+  const events = hasJourney(object.kind) ? archive.byObject.get(id) ?? [] : [];
   const stops = events.flatMap((event) => eventStops(event, event.objectPlaces.get(id) ?? event.locations.map((l) => l.location)));
   return { ref: `object:${id}`, kind: 'object', name: object.name, color: object.color, stops };
 }

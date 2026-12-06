@@ -96,6 +96,11 @@ export const characterList = (Object.values(characters) as Character[]).sort((a,
 export const factionList = (Object.values(factions) as Faction[]).sort((a, b) => a.name.localeCompare(b.name));
 export const stoneList = Object.values(stones) as Stone[];
 export const objectKindList = Object.values(objectKinds) as ObjectKind[];
+/**
+ * Whether an object has a journey of its own. A material is everywhere it is used, and a cosmetic goes wherever whoever
+ * wears it goes, so events need not say where they are.
+ */
+export const hasJourney = (kind: ObjectKindId) => kind !== 'material' && kind !== 'cosmetic';
 export const objectList = (Object.values(objects) as ArchiveObject[]).sort((a, b) => a.name.localeCompare(b.name));
 export const locationList = Object.values(locations) as Location[];
 /** What floats in Low Earth orbit in each event there. */

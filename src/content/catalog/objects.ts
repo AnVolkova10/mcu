@@ -8,11 +8,12 @@ export const objectKinds = {
   technology: { label: 'Technology', color: '#22d3ee' },
   material: { label: 'Material', color: '#a78bfa' },
   record: { label: 'Record', color: '#86efac' },
+  cosmetic: { label: 'Cosmetic', color: '#e879f9' },
 } as const satisfies Record<string, ObjectKindInput>;
 
 export type ObjectKindId = keyof typeof objectKinds;
 
-/** Named objects that change the plot or pass from hand to hand. Sorted by id. */
+/** Named objects that move the plot, special weapons and suits you know on sight, and iconic looks (cosmetics). Sorted by id. */
 export const objects = {
   adamantium: {
     name: 'Adamantium',
