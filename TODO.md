@@ -7,10 +7,10 @@ La lista corta. Lo largo, con el porqué, está en [docs/ROADMAP.md](docs/ROADMA
 ## Ahora
 
 - [x] Revisión de objetos: filtro abierto, 45 nuevos y el tipo Cosmetic.
-- [x] Objetos: las cuatro máquinas del tiempo de los X-Men, en una ficha.
-- [ ] Objetos de '97 para un rewatch: Soulsword, Death Seed y los viajes en el tiempo de Egipto.
+- [x] Objetos: las cinco máquinas del tiempo de los X-Men en una ficha, y el Death Seed.
 - [x] Piedras como objetos: son una vista de Objects.
-- [ ] Cosmos: en Everything, la barra de fechas tapa los planetas de abajo.
+- [ ] Cosmos: en Everything, la barra de fechas tapa los planetas de abajo (ya no en ventanas bajas; falta confirmarlo en tu pantalla).
+- [x] Filtro de universos en Objects y en Saved.
 
 ## Después
 
