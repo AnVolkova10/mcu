@@ -18,22 +18,18 @@ export default defineEvents('captain-america-the-first-avenger', [
     },
   },
   {
-    id: 'steve-alley-bully',
+    id: 'erskine-selects-steve',
     date: { year: 1943, order: 10 },
-    title: 'Steve Rogers stands up to an alley bully',
+    title: 'Steve stands up to a bully, and Erskine picks him for Project Rebirth',
     text: [
       "[Steve Rogers](steve-rogers), from Brooklyn, is rejected by the Army yet again for his small frame and poor health. At the movies he tells a loud patron to show some respect, takes a beating in the alley behind the theater and keeps getting up, until [Bucky Barnes](bucky-barnes), in uniform and about to ship out, drives the bully off.",
+      "On his last night home, Bucky takes Steve to the Stark Expo, where [Howard Stark](howard-stark) shows off a flying car that drops back to the stage. Steve slips away to try enlisting again, and [Dr. Abraham Erskine](abraham-erskine) overhears him telling Bucky why he wants to serve. Asked if he wants to kill Nazis, Steve answers that he doesn't like bullies, and Erskine accepts him for Project Rebirth.",
     ],
-    locations: ['brooklyn-cinema-alleyway'],
-  },
-  {
-    id: 'erskine-selects-steve',
-    date: { year: 1943, order: 20 },
-    title: 'Abraham Erskine selects Steve Rogers for Project Rebirth',
-    text: [
-      "On his last night home, [Bucky Barnes](bucky-barnes) takes [Steve Rogers](steve-rogers) to the Stark Expo, where [Howard Stark](howard-stark) shows off a flying car that drops back to the stage. Steve slips away to try enlisting again, and [Dr. Abraham Erskine](abraham-erskine) overhears him telling Bucky why he wants to serve. Asked if he wants to kill Nazis, Steve answers that he doesn't like bullies, and Erskine accepts him for Project Rebirth.",
-    ],
-    locations: ['stark-world-exposition-of-tomorrow'],
+    locations: ['brooklyn-cinema-alleyway', 'stark-world-exposition-of-tomorrow'],
+    whereabouts: {
+      'howard-stark': ['stark-world-exposition-of-tomorrow'],
+      'abraham-erskine': ['stark-world-exposition-of-tomorrow'],
+    },
   },
   {
     id: 'steve-becomes-super-soldier',

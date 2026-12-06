@@ -61,17 +61,20 @@ export default defineEvents('x-men-apocalypse', [
     text: [
       "In Cairo, [En Sabah Nur](en-sabah-nur-apocalypse) prepares to move into the body of [Charles Xavier](charles-xavier) to reach every mind on Earth, while [Erik Lehnsherr](erik-lehnsherr) bends the planet's magnetic field and wrecks cities around the world. The young X-Men arrive. [Kurt Wagner](nightcrawler-kurt-wagner) pulls Charles out, though Charles loses his hair, and [Angel](archangel-warren-worthington) dies when the plane he attacks crashes, while [Psylocke](psylocke-betsy-braddock) escapes.",
       "[Mystique](raven-darkholme) and [Peter Maximoff](quicksilver-peter-maximoff) bring Erik back, and [Ororo Munroe](storm-ororo-munroe) turns on her master. While Charles fights En Sabah Nur inside his mind, he asks [Jean Grey](jean-grey) to let go of all her power, and she burns En Sabah Nur to nothing.",
-      'Charles gives [Moira MacTaggert](moira-mactaggert) her memories back. Erik and Jean rebuild the school, and Erik leaves again without Peter telling him that he is his son. [Hank McCoy](hank-mccoy) and Mystique train the new X-Men, [Scott Summers](cyclops-scott-summers), Jean, Ororo, Kurt and Peter, against confiscated [Sentinels](object:sentinels).',
     ],
-    locations: ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins', 'xaviers-school-for-gifted-youngsters'],
+    cast: ['moira-mactaggert', 'hank-mccoy', 'cyclops-scott-summers'],
+    locations: ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins'],
     deaths: ['en-sabah-nur-apocalypse', 'archangel-warren-worthington'],
+  },
+  {
+    id: 'erik-jean-rebuild-school',
+    date: { year: 1983, order: 70 },
+    title: 'Erik and Jean rebuild the school, and the new X-Men start training',
+    text: [
+      '[Charles](charles-xavier) gives [Moira MacTaggert](moira-mactaggert) her memories back. [Erik](erik-lehnsherr) and [Jean](jean-grey) rebuild the school, and Erik leaves again without [Peter](quicksilver-peter-maximoff) telling him that he is his son. [Hank McCoy](hank-mccoy) and [Mystique](raven-darkholme) train the new X-Men, [Scott Summers](cyclops-scott-summers), Jean, [Ororo](storm-ororo-munroe), [Kurt](nightcrawler-kurt-wagner) and Peter, against confiscated [Sentinels](object:sentinels).',
+    ],
+    locations: ['xaviers-school-for-gifted-youngsters'],
     objects: [{ id: 'sentinels', at: ['xaviers-school-for-gifted-youngsters'] }],
-    whereabouts: {
-      'en-sabah-nur-apocalypse': ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins'],
-      'archangel-warren-worthington': ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins'],
-      'psylocke-betsy-braddock': ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins'],
-      'moira-mactaggert': ['apocalypses-grand-pyramid-and-metropolitan-cairo-ruins'],
-    },
   },
   {
     id: 'essex-corp-wolverine-blood',

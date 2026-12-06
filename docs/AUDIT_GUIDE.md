@@ -65,6 +65,7 @@ Un dato que no aparece en dos fuentes es una duda y va a la ficha. Si la memoria
 
 - Un evento es un conjunto de sucesos unidos por tiempo, lugar o relato. Tiene que poder intercalarse con los eventos de otras producciones.
 - **El tiempo manda.** Seis semanas no cortan un evento; seis meses sí. Una película que abarca años tiene muchos eventos.
+- **Unos días en la misma ciudad son un evento, aunque pasen muchas cosas.** El texto va en párrafos cortos, uno por día o por noche. Se parte por un año nuevo o porque la historia se va a otra ciudad o a otro mundo, sin irse al otro extremo: *Blade* (1998) tiene tres eventos, el nacimiento de Eric en 1967, los tres días en Los Ángeles y el epílogo en Moscú.
 - **Un viaje en el tiempo son eventos separados:** uno en cada época.
 - **Si la obra muestra dos versiones del mismo momento, la que se borra es una rama con `erased: true`,** aunque dure un solo año, y sus muertes van en ella. En *X-Men: The Animated Series* T2, el primer 1993, el que Cable deshace, es la rama `first-1993`. Las reglas son las de cada obra: en el MCU cambiar el pasado no borra nada, abre una rama.
 - **Cada realidad lleva su número.** El que le da Marvel Database, fijo (`Earth-17040`) o provisorio (`Earth-TRN1067`), va en `designation`: todos cuentan. Una rama que sale de otra rama lleva `parent`: en *Legion*, el futuro de la Syd del futuro cuelga de la línea original. Una realidad que la obra no fecha, como las vidas del capítulo 14 de *Legion*, queda en el texto con su número.

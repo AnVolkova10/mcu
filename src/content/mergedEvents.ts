@@ -5,6 +5,7 @@
  * Saved events, read marks and shared links follow it. An entry is never removed.
  */
 export const mergedEvents: Record<string, string> = {
+  'captain-america-the-first-avenger.steve-alley-bully': 'captain-america-the-first-avenger.erskine-selects-steve',
   'incredible-hulk-tas-s1.hulk-iron-man-thing': 'incredible-hulk-tas-s1.zzzax-hoover-dam',
   'incredible-hulk-tas-s1.ghost-rider-chicago': 'incredible-hulk-tas-s1.zzzax-hoover-dam',
   'incredible-hulk-tas-s1.sasquatch-canada': 'incredible-hulk-tas-s1.zzzax-hoover-dam',
