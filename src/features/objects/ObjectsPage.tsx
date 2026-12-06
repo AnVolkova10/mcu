@@ -1,19 +1,27 @@
 import { useCallback, useMemo } from 'react';
-import { Box } from 'lucide-react';
+import { Box, Gem } from 'lucide-react';
 import { archive } from '@/content';
 import { normalize } from '@/domain/archive';
 import { getProduction, objectKindList, objectList, type ArchiveObject, type Production } from '@/domain/catalog';
 import { href, navigate, useRoute, withQuery } from '@/app/router';
 import { PanelLink } from '@/features/archive/PanelLink';
+import { StonesView } from '@/features/stones/StonesView';
 import { useFitRows } from '@/shared/lib/useFitRows';
 import { FilterButton } from '@/shared/ui/FilterButton';
 import { PageHeader } from '@/shared/ui/PageHeader';
 import { SearchBox } from '@/shared/ui/SearchBox';
 import { SearchSelect, type SelectItem } from '@/shared/ui/SearchSelect';
+import { ViewSwitch, type ViewLink } from '@/shared/ui/ViewSwitch';
 
 const ROW_HEIGHT = 58;
 /** The colored line and the name of a column, above its first object. */
 const HEADING_HEIGHT = 40;
+
+/** Objects has two views: the index by kind, and the six Infinity Stones, the most special objects, with their own layout. */
+const VIEWS: ViewLink[] = [
+  { id: 'objects', label: 'Objects', icon: <Box className="size-4" />, href: href('objects') },
+  { id: 'stones', label: 'Infinity Stones', icon: <Gem className="size-4" />, href: href('objects', {}, ['stones']) },
+];
 
 interface Entry {
   object: ArchiveObject;
@@ -56,6 +64,19 @@ const comparators: Record<string, (a: Entry, b: Entry) => number> = {
 
 export function ObjectsPage() {
   const route = useRoute();
+  const view = route.rest[0] === 'stones' ? 'stones' : 'objects';
+
+  return (
+    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <ViewSwitch label="Objects views" views={VIEWS} active={view} labels className="mt-5" />
+      {view === 'stones' ? <StonesView /> : <ObjectIndex />}
+    </div>
+  );
+}
+
+/** Every object, one column per kind. */
+function ObjectIndex() {
+  const route = useRoute();
   const index = useFitRows<HTMLDivElement>(ROW_HEIGHT, 0, Infinity, HEADING_HEIGHT);
   const q = route.query.get('q') ?? '';
   const production = getProduction(route.query.get('production'))?.id;
@@ -75,7 +96,7 @@ export function ObjectsPage() {
   }, [q, production, sort]);
 
   return (
-    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+    <>
       <PageHeader kicker="Things that changed history" title="Objects">
         What changes the story or passes from hand to hand.
       </PageHeader>
@@ -132,6 +153,6 @@ export function ObjectsPage() {
           </div>
         )}
       </div>
-    </div>
+    </>
   );
 }

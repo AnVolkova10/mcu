@@ -9,6 +9,7 @@ import { href } from '@/app/router';
 import { ErrorBoundary } from '@/shared/ui/ErrorBoundary';
 import { FilterButton } from '@/shared/ui/FilterButton';
 import { UniverseToggles } from '@/shared/ui/UniverseToggles';
+import { ViewSwitch } from '@/shared/ui/ViewSwitch';
 import { cn } from '@/shared/lib/cn';
 import { PlaceCard, TraceCard } from './SideCards';
 import { TimeBar } from './TimeBar';
@@ -124,19 +125,12 @@ export function MapPage() {
       </ErrorBoundary>
 
       <div className="pointer-events-none absolute inset-x-0 top-0 flex flex-wrap items-start gap-2 p-3">
-        <nav aria-label="Map views" className="pointer-events-auto flex rounded-2xl border border-line bg-bg/80 p-1 backdrop-blur-xl">
-          {VIEWS.map((v) => (
-            <a
-              key={v.id}
-              href={href('map', { at: group?.label, u: universes.length ? universes.join(',') : undefined, trace: trace?.ref, audited: audited ? '1' : undefined }, [v.id])}
-              aria-current={view === v.id ? 'page' : undefined}
-              className={cn('inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold transition', view === v.id ? 'bg-ink text-bg' : 'text-ink-muted hover:text-ink')}
-            >
-              {v.icon}
-              <span className="hidden sm:inline">{v.label}</span>
-            </a>
-          ))}
-        </nav>
+        <ViewSwitch
+          label="Map views"
+          className="pointer-events-auto"
+          active={view}
+          views={VIEWS.map((v) => ({ ...v, href: href('map', { at: group?.label, u: universes.length ? universes.join(',') : undefined, trace: trace?.ref, audited: audited ? '1' : undefined }, [v.id]) }))}
+        />
         {!trace && (
           <div className="pointer-events-auto flex min-w-0 max-w-full items-center gap-1.5 rounded-2xl border border-line bg-bg/80 p-1 backdrop-blur-xl">
             <UniverseToggles selected={universes} onToggle={toggleUniverse} className="min-w-0" />

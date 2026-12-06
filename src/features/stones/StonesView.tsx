@@ -11,11 +11,12 @@ const MIN_CARD = 216;
 const CARD_GAP = 16;
 const ROWS = 2;
 
-export function StonesPage() {
+/** The six Infinity Stones, a view of Objects: one card per stone, then where each one went. */
+export function StonesView() {
   const grid = useFitRows<HTMLUListElement>(MIN_CARD, CARD_GAP, ROWS);
 
   return (
-    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+    <>
       <PageHeader kicker="The Infinity Saga" title="The Six Stones">
         Before creation there were six singularities. When the universe exploded into existence, their remnants were
         forged into concentrated ingots.
@@ -52,6 +53,6 @@ export function StonesPage() {
       <div className="mt-8">
         <StonesTimeline />
       </div>
-    </div>
+    </>
   );
 }

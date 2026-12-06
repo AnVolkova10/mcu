@@ -10,7 +10,6 @@ const nav: { page: PageId; label: string }[] = [
   { page: 'map', label: 'Map' },
   { page: 'productions', label: 'Movies & Series' },
   { page: 'characters', label: 'Characters' },
-  { page: 'stones', label: 'Stones' },
   { page: 'objects', label: 'Objects' },
   { page: 'saved', label: 'Saved' },
   { page: 'archive', label: 'Archive' },

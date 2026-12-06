@@ -7,9 +7,12 @@
  */
 import { useSyncExternalStore } from 'react';
 
-export type PageId = 'timeline' | 'productions' | 'characters' | 'stones' | 'objects' | 'map' | 'saved' | 'archive';
+export type PageId = 'timeline' | 'productions' | 'characters' | 'objects' | 'map' | 'saved' | 'archive';
 
-export const pages: readonly PageId[] = ['timeline', 'productions', 'characters', 'stones', 'objects', 'map', 'saved', 'archive'];
+export const pages: readonly PageId[] = ['timeline', 'productions', 'characters', 'objects', 'map', 'saved', 'archive'];
+
+/** Pages that moved inside another one, so old links and saved addresses still land: the Stones are a view of Objects. */
+const MOVED = new Map<string, { page: PageId; rest: string[] }>([['stones', { page: 'objects', rest: ['stones'] }]]);
 
 export interface Route {
   page: PageId;
@@ -27,6 +30,8 @@ let forwardPageChange = false;
 function parse(hash: string): Route {
   const [path, search = ''] = hash.replace(/^#\/?/, '').split('?');
   const [first, ...rest] = path.split('/').filter(Boolean);
+  const moved = MOVED.get(first);
+  if (moved) return { page: moved.page, rest: [...moved.rest, ...rest], query: new URLSearchParams(search) };
   const page = (pages as readonly string[]).includes(first) ? (first as PageId) : 'timeline';
   return { page, rest, query: new URLSearchParams(search) };
 }
