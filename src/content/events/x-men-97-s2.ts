@@ -10,10 +10,14 @@ export default defineEvents('x-men-97-s2', [
     text: [
       "Pulled through time from 1997, [Rogue](rogue-anna-marie), [Nightcrawler](nightcrawler-kurt-wagner), [Beast](hank-mccoy), [Charles Xavier](charles-xavier) and [Magneto](erik-lehnsherr) wake in ancient Egypt, and the young man they rescue tells them his name: [En Sabah Nur](en-sabah-nur-apocalypse). Months later Magneto mentors him as he leads the Sandstormers against the pharaoh [Rama-Tut](kang), hoping to make him \"the first X-Man\", while Xavier distrusts him.",
       "Rama-Tut's general, [Logos](general-logos), turns out to be Nur's first slave master, and Nur spares him on Magneto's word; but when he finds the X-Men using Rama-Tut's machines to get home, he kills Logos, back to his own creed: survival of the fittest. [Bishop](bishop-lucas-bishop) arrives from the 1990s just as Rama-Tut strikes their camp, where Baal and the other Sandstormers die and Magneto shields the X-Men.",
-      "Following a star to a lost temple of beings from the stars, Nur finds the living starship [Ship](object:ship), reads his future on its walls and takes its power: \"I am the rocks of the Eternal Shore.\" Rama-Tut, who tells Xavier that he has many names, \"Nathaniel, Victor, Kang\", leaves in his time machine for another age, telling his aide, the woman later known as the [X-Ternal](x-ternal), that only an external force can challenge Apocalypse. Magneto forces the time bands, mended with parts of Ship, on the others and stays behind, and as Ship erases Rama-Tut's city, Apocalypse kills him in front of Xavier, who calls him a monster: \"But I will always be.\" Bishop takes the X-Men home: \"We never stop him.\"",
+      "Following a star to a lost temple of beings from the stars, Nur finds the living starship [Ship](object:ship), reads his future on its walls and takes [its power](object:death-seed): \"I am the rocks of the Eternal Shore.\" Rama-Tut, who tells Xavier that he has many names, \"Nathaniel, Victor, Kang\", leaves in his [time machine](object:time-machines) for another age, telling his aide, the woman later known as the [X-Ternal](x-ternal), that only an external force can challenge Apocalypse. Magneto forces the time bands, mended with parts of Ship, on the others and stays behind, and as Ship erases Rama-Tut's city, Apocalypse kills him in front of Xavier, who calls him a monster: \"But I will always be.\" Bishop takes the X-Men home: \"We never stop him.\"",
     ],
     locations: ['nile-valley-and-giza-dunes', 'rama-tut-capital', 'ships-temple'],
-    objects: [{ id: 'ship', at: ['ships-temple'] }],
+    objects: [
+      { id: 'ship', at: ['ships-temple'] },
+      { id: 'death-seed', at: ['ships-temple'] },
+      { id: 'time-machines', at: ['nile-valley-and-giza-dunes', 'ships-temple', 'rama-tut-capital'] },
+    ],
     deaths: ['erik-lehnsherr', 'general-logos', { name: 'Baal' }],
     alsoIn: ['x-men-97-s1'],
     whereabouts: {

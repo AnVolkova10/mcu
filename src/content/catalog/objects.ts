@@ -65,6 +65,11 @@ export const objects = {
     kind: 'weapon',
     description: 'The two katanas of Wade Wilson, the mercenary of Team X, who fights with them when the team storms the office of a diamond trafficker in Lagos.',
   },
+  'death-seed': {
+    name: 'Death Seed',
+    kind: 'relic',
+    description: 'A gift of the Celestial Eson the Searcher. Aboard Ship, in ancient Egypt, it gives En Sabah Nur the power that makes him Apocalypse.',
+  },
   'doctor-doom-armor': {
     name: "Doctor Doom's Armor",
     kind: 'weapon',
@@ -278,7 +283,7 @@ export const objects = {
   'time-machines': {
     name: 'Time Machines',
     kind: 'technology',
-    description: "Machines for crossing time. In the X-Men's animated series, four of them carry Bishop, Cable and their enemies: Forge's Time Portal, which sends Bishop and his sister Shard from 2055 into the past; the Temporal Transceivers, the travelers' bracelets, which keep them in existence while history changes and, if broken, send them home; Cable's time computer, which Apocalypse takes in 3999 to reach the Axis of Time; and the time ship Cable steals to follow him.",
+    description: "Machines for crossing time. In the X-Men's animated series there are five: Forge's Time Portal, which sends Bishop and his sister Shard from 2055 into the past; the travelers' bracelets, the Temporal Transceivers that keep them in existence while history changes and send them home if broken, and the time bands Bishop brings to ancient Egypt to take the X-Men home; Cable's time computer, which Apocalypse takes in 3999 to reach the Axis of Time; the time ship Cable steals to follow him; and the ship in which Rama-Tut leaves ancient Egypt for another age.",
   },
   'universal-weapon': {
     name: 'Universal Weapon',
