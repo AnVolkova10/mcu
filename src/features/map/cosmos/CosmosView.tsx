@@ -1,4 +1,4 @@
-import { Suspense, useCallback, useEffect, useMemo, useState } from 'react';
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, type ThreeEvent } from '@react-three/fiber';
 import { CameraControls, QuadraticBezierLine, Stars } from '@react-three/drei';
 import { Bloom, EffectComposer, Vignette } from '@react-three/postprocessing';
@@ -22,11 +22,20 @@ interface CosmosViewProps {
 }
 
 const DESIGN_ASPECT = 1.6;
+/** Pixels of the canvas under the map's switches, along the top, and under its date bar, along the bottom. */
+const COVERED = 168;
+/** Share of the canvas height those leave free in the shortest window the presets still fit: 1536×730. */
+const DESIGN_FREE = 0.74;
 const small = () => window.innerWidth < 640;
 
-/** Presets are framed for a landscape screen; narrower ones step back until the zone fits. */
-function framed({ position, target }: Zone, extra = 1): Vec3 {
-  const step = Math.min(2.2, Math.max(1, DESIGN_ASPECT / (window.innerWidth / window.innerHeight))) * extra;
+/**
+ * Presets are framed for a landscape screen. Narrower ones step back until the zone fits, and so do shorter ones,
+ * where the switches and the date bar take more of the canvas and would hide the worlds at its edges.
+ */
+function framed({ position, target }: Zone, height: number, extra = 1): Vec3 {
+  const narrow = DESIGN_ASPECT / (window.innerWidth / window.innerHeight);
+  const short = DESIGN_FREE / Math.max(0.3, 1 - COVERED / height);
+  const step = Math.min(2.2, Math.max(1, narrow, short)) * extra;
   return [0, 1, 2].map((i) => target[i] + (position[i] - target[i]) * step) as Vec3;
 }
 
@@ -71,6 +80,7 @@ function TracePath({ trace, stopIndex }: { trace: Trace; stopIndex: number }) {
 export function CosmosView({ filters, selected, onSelect, trace, stopIndex }: CosmosViewProps) {
   // In state, not a ref: the scene mounts after this component, and the effects below wait for it.
   const [controls, setControls] = useState<CameraControls | null>(null);
+  const root = useRef<HTMLDivElement>(null);
   const [zone, setZone] = useState<ZoneId>('overview');
   const [hovered, setHovered] = useState<string | null>(null);
   const [earthHovered, setEarthHovered] = useState(false);
@@ -120,14 +130,15 @@ export function CosmosView({ filters, selected, onSelect, trace, stopIndex }: Co
     setZone(id);
     if (selected) onSelect(null);
     const preset = ZONES.find((z) => z.id === id)!;
-    fly(framed(preset), preset.target);
+    fly(framed(preset, root.current?.clientHeight ?? window.innerHeight), preset.target);
   }, [selected, onSelect, fly]);
 
   // The galaxy comes in from afar.
   useEffect(() => {
     if (!controls) return;
-    void controls.setLookAt(...framed(ZONES[0], 1.8), ...ZONES[0].target, false);
-    fly(framed(ZONES[0]), ZONES[0].target);
+    const height = root.current?.clientHeight ?? window.innerHeight;
+    void controls.setLookAt(...framed(ZONES[0], height, 1.8), ...ZONES[0].target, false);
+    fly(framed(ZONES[0], height), ZONES[0].target);
   }, [controls, fly]);
 
   // A world that leaves with its reality takes its card with it.
@@ -167,7 +178,7 @@ export function CosmosView({ filters, selected, onSelect, trace, stopIndex }: Co
   const labelled = (id: string, nodeZone: string) => hovered === id || activeZone === nodeZone || traceNodes.has(id) || (filtering && (activity.get(id) ?? 0) > 0);
 
   return (
-    <div className="absolute inset-0 isolate bg-[#02030a]">
+    <div ref={root} className="absolute inset-0 isolate bg-[#02030a]">
       <Canvas dpr={[1, small() ? 1.25 : 1.75]} camera={{ position: ZONES[0].position, fov: 42, near: 0.1, far: 900 }} gl={{ antialias: true, powerPreference: 'high-performance' }} onPointerMissed={() => { if (selected) onSelect(null); }}>
         <color attach="background" args={['#02030a']} />
         <Suspense fallback={null}>
