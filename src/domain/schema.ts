@@ -57,7 +57,8 @@ export type Network =
   | 'Fox Kids'
   | 'Syndication'
   | 'UPN'
-  | 'Marvel One-Shot';
+  | 'Marvel One-Shot'
+  | 'New Line Cinema';
 
 export type Phase = 'Phase 1' | 'Phase 2' | 'Phase 3' | 'Phase 4' | 'Phase 5' | 'Phase 6';
 

@@ -37,6 +37,13 @@ export const universes = {
     color: '#fb7185',
     description: "The reality of the FX series Legion, rewritten around 1955 when the adult David Haller goes back to his infancy and his father makes peace with the Shadow King. Marvel Database keeps Earth-17040 for the timeline that is erased.",
   },
+  'earth-26320': {
+    name: 'Earth-26320',
+    label: 'Blade',
+    short: '26320',
+    color: '#dc2626',
+    description: 'The reality of the New Line Blade films, where vampires rule the night from the shadows and the half-vampire Blade hunts them.',
+  },
 } as const satisfies Record<string, UniverseInput>;
 
 export type UniverseId = keyof typeof universes;

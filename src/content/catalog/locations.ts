@@ -219,6 +219,13 @@ export const locations = {
     kind: 'earth',
     coords: [5.2, 35.6],
   },
+  'blade-hideout': {
+    name: "Blade's Hideout",
+    place: 'Los Angeles, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.043, -118.233],
+  },
   'blockbuster-video-crash-site-and-metro-transit': {
     name: 'Blockbuster Video',
     place: 'Los Angeles, California',
@@ -421,6 +428,13 @@ export const locations = {
     kind: 'earth',
     coords: [25.8005, -80.1265],
   },
+  'chester-williams-building': {
+    name: 'Chester Williams Building',
+    place: 'Los Angeles, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.048, -118.2503],
+  },
   chicago: {
     name: 'Chicago',
     place: 'Illinois',
@@ -455,6 +469,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.9517, -77.1467],
+  },
+  'city-hospital-los-angeles': {
+    name: 'City Hospital',
+    place: 'Los Angeles, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.0541, -118.2653],
   },
   'clan-askani-sanctuary-citadel': {
     name: 'Clan Askani',
@@ -519,6 +540,13 @@ export const locations = {
     country: 'Svartalfheim',
     kind: 'space',
     node: 'svartalfheim',
+  },
+  'county-hospital-los-angeles': {
+    name: 'County Hospital',
+    place: 'Los Angeles, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.0594, -118.2092],
   },
   'cuban-missile-crisis-naval-quarantine-line': {
     name: 'Embargo Line',
@@ -601,6 +629,13 @@ export const locations = {
     kind: 'earth',
     coords: [38.944, -77.055],
   },
+  'downtown-los-angeles': {
+    name: 'Downtown Los Angeles',
+    place: 'Los Angeles, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.0559, -118.2448],
+  },
   'dr-miles-warrens-offshore-aquatic-bio-dome': {
     name: "Miles Warren's Underwater Lab",
     place: 'Hudson River, New York',
@@ -628,6 +663,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [34.0729, -118.2606],
+  },
+  'edgewood-towers': {
+    name: 'Edgewood Towers',
+    place: 'Los Angeles, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.053, -118.262],
   },
   'ego-the-living-planet-orbit': {
     name: 'Ego, the Living Planet',
@@ -745,6 +787,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.8, -77.5],
+  },
+  'frost-blood-club': {
+    name: "Frost's Blood Club",
+    place: 'Vernon, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.005, -118.218],
   },
   'galapagos-ozt-bastion-citadel': {
     name: 'Isla Morada',
@@ -982,6 +1031,13 @@ export const locations = {
     country: 'France',
     kind: 'earth',
     coords: [48.8708, 2.2933],
+  },
+  'house-of-erebus-chambers': {
+    name: 'House of Erebus',
+    place: 'Los Angeles, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.056, -118.2525],
   },
   'howard-stark-hangar': {
     name: "Howard Stark's Hangar",
@@ -1311,6 +1367,13 @@ export const locations = {
     kind: 'earth',
     coords: [-75.2, 139.6],
   },
+  'malibu-coast': {
+    name: 'Malibu Coast',
+    place: 'Malibu, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.0345, -118.683],
+  },
   'mandarins-volcanic-lair': {
     name: "The Mandarin's Base",
     place: 'Southern coast',
@@ -1524,6 +1587,13 @@ export const locations = {
     country: 'Soviet Union',
     kind: 'earth',
     coords: [55.7503, 37.6015],
+  },
+  'moscow-vampire-club': {
+    name: 'Vampire Club',
+    place: 'Moscow',
+    country: 'Russia',
+    kind: 'earth',
+    coords: [55.764, 37.638],
   },
   'mount-fuji': {
     name: 'Mount Fuji',
@@ -1779,6 +1849,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [34.8642, -118.1634],
+  },
+  'pearls-archive': {
+    name: "Pearl's Archive",
+    place: 'Los Angeles, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.044, -118.2544],
   },
   'pennsylvania-station': {
     name: 'Pennsylvania Station',
@@ -2396,6 +2473,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7739, -73.9806],
+  },
+  'temple-of-eternal-night': {
+    name: 'Temple of Eternal Night',
+    place: 'Los Angeles, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.0335, -118.2285],
   },
   'temple-vault-of-morag': { name: 'Temple vault of Morag', country: 'Morag', kind: 'space', node: 'morag' },
   'sunken-freighter': {

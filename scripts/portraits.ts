@@ -30,6 +30,7 @@ const HOME: Record<string, string> = {
  * When several actors play a character in one universe, the image is of the latest one: on the Fox wiki, the "/Revised Timeline" pages.
  */
 const PAGES: Record<string, Record<string, string>> = {
+  'abraham-whistler': { 'earth-92131': 'Whistler' },
   achilles: { 'earth-616': 'Achilles' },
   'agent-zero': { 'earth-92131': 'Maverick' },
   akeya: { 'earth-616': 'Akeya' },
@@ -37,6 +38,8 @@ const PAGES: Record<string, Record<string, string>> = {
   'black-panther': { 'earth-616': "T'Challa" },
   'black-tom-cassidy': { 'earth-92131': 'Black Tom Cassidy' },
   'black-widow': { 'earth-616': 'Natasha Romanoff', 'earth-92131': 'Black Widow (Age of Apocalypse)' },
+  'blade-eric-brooks': { 'earth-26320': 'Eric Brooks (Earth-26320)' },
+  crease: { 'earth-26320': 'Crease (Norrington series)' },
   'crusher-creel': { 'earth-92131': 'Absorbing Man' },
   'cyclops-scott-summers': { 'earth-10005': 'Cyclops/Revised Timeline' },
   'd-ken-neramani': { 'earth-92131': "D'Ken" },
@@ -58,6 +61,7 @@ const PAGES: Record<string, Record<string, string>> = {
   'miss-allure': { 'earth-92131': 'Miss Allure' },
   odysseus: { 'earth-616': 'Odysseus' },
   paris: { 'earth-616': 'Paris of Troy' },
+  quinn: { 'earth-26320': 'Quinn (Earth-26320)' },
   rakim: { 'earth-616': 'Rakim (War Dogs)' },
   'ruby-williams-noir': { 'earth-62533': 'Ruby J. Williams' },
   'steve-rogers': { 'earth-616': 'Steve Rogers' },
@@ -161,6 +165,7 @@ const bare = (name: string) => name.replace(/\s*\(.*?\)/g, '').replace(/\s['"‘
 /** No image in these universes: the wiki's page under this name is someone else, and it has none of this one. The app shows the actor or a silhouette. */
 const NONE: Record<string, readonly string[]> = {
   kang: ['earth-92131'], // marvelanimated's "Kang" is the one of The Avengers: United They Stand, not X-Men '97's Rama-Tut
+  'la-magra': ['earth-26320'],
 };
 
 const titlesOf = (c: Character, universe: string) => [...new Set([PAGES[c.id]?.[universe], c.alias, c.name, c.alias && bare(c.alias), bare(c.name)].filter((t): t is string => Boolean(t)))];

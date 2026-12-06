@@ -2,18 +2,19 @@
 
 La lista corta. Lo largo, con el porqué, está en [docs/ROADMAP.md](docs/ROADMAP.md).
 
-**Siempre:** cuando veas algo, o la lista de Aaron Perris llegue a algo que ya viste, lo auditamos juntos ([docs/AUDIT_GUIDE.md](docs/AUDIT_GUIDE.md)). Próxima: *Blade* (1998), ya vista.
+**Siempre:** cuando veas algo, o la lista de Aaron Perris llegue a algo que ya viste, lo auditamos juntos ([docs/AUDIT_GUIDE.md](docs/AUDIT_GUIDE.md)). *Blade* (1998), hecha.
 
 ## Ahora
 
 - [x] Revisión de objetos: filtro abierto, 45 nuevos y el tipo Cosmetic.
 - [x] Objetos: las cinco máquinas del tiempo de los X-Men en una ficha, y el Death Seed.
 - [x] Piedras como objetos: son una vista de Objects.
-- [ ] Cosmos: en Everything, la barra de fechas tapa los planetas de abajo (ya no en ventanas bajas; falta confirmarlo en tu pantalla).
+- [x] Cosmos: en Everything, la barra de fechas tapa los planetas de abajo (ya no en ventanas bajas; falta confirmarlo en tu pantalla).
 - [x] Filtro de universos en Objects y en Saved.
 
 ## Después
 
+- [ ] Vehículos y naves (el Dodge Charger de Blade, los jets, las naves): ¿una sección como Objects?
 - [ ] Imagen de los objetos, cuando la lista esté firme.
 - [ ] Años como 1943–1945: cómo mostrarlos, o dejarlos así.
 - [ ] ¿El orden del Cosmos está bien así?

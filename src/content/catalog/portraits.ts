@@ -5,6 +5,10 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'abraham-erskine': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/37/Abraham_Erskine.png/revision/latest/scale-to-width-down/250?cb=20210504031452',
   },
+  'abraham-whistler': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b7/Abraham_Whistler.jpg/revision/latest/scale-to-width-down/175?cb=20090528205902',
+    'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/41/Whistler.jpg/revision/latest/scale-to-width-down/300?cb=20150614002958',
+  },
   'achilles': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/f4/Achilles_Infobox.png/revision/latest/scale-to-width-down/192?cb=20250801080703',
   },
@@ -132,6 +136,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'blade-eric-brooks': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/94/Blade.jpg/revision/latest/scale-to-width-down/300?cb=20080824191703',
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/3/3f/Blade_D%26W.png/revision/latest/scale-to-width-down/226?cb=20250316195740',
   },
   'blastaar': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/00/Blastaar.jpg/revision/latest/scale-to-width-down/196?cb=20130915001129',
@@ -214,6 +219,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'coulson': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/98/Phil_Coulson_Infobox.jpg/revision/latest/window-crop/width/300/x-offset/168/y-offset/24/window-width/505/window-height/505?cb=20250203215516',
   },
+  'crease': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/2/2e/Crease.gif/revision/latest/scale-to-width-down/300?cb=20111204115322',
+  },
   'crimson-dynamo': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/3/38/Crimson_Dynamo.jpg/revision/latest/scale-to-width-down/300?cb=20100822140057',
   },
@@ -225,6 +233,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'curt-connors-lizard': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/2/29/Lizard.jpg/revision/latest/scale-to-width-down/300?cb=20160614070002',
+  },
+  'curtis-webb': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/5/5f/Marvel-_Tim_Guinee_in_Blade.jpg/revision/latest/scale-to-width-down/300?cb=20150214014409',
   },
   'cyclops-scott-summers': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/1/1d/Cyclops_XMA_Poster.jpg/revision/latest/scale-to-width-down/229?cb=20240803100854',
@@ -248,6 +259,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'david-haller': {
     'earth-19264': 'https://static.wikia.nocookie.net/legiontv/images/e/e5/David_Season_3_pic_2.jpg/revision/latest/scale-to-width-down/300?cb=20190624201413',
+  },
+  'deacon-frost': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/1/18/DeaconFrost-Blade.jpg/revision/latest/scale-to-width-down/203?cb=20140118062022',
   },
   'deathbird': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/5/55/Cal28Earth-921312797_Concept_Art_001.webp/revision/latest/scale-to-width-down/197?cb=20241217044015',
@@ -386,6 +400,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'ghost-rider-danny-ketch': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/e/ea/Ghost_Rider.jpg/revision/latest/scale-to-width-down/300?cb=20120219214035',
+  },
+  'gitano-dragonetti': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/0/01/9379-24082.gif/revision/latest/scale-to-width-down/300?cb=20100603112855',
   },
   'gladiator-kallark': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/7f/Gladiator.PNG/revision/latest/scale-to-width-down/300?cb=20170318214155',
@@ -559,6 +576,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'ka-zar-kevin-plunder': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/4e/Ka-Zar.jpg/revision/latest/scale-to-width-down/300?cb=20131021143636',
   },
+  'karen-jenson': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/d/df/Karen_Jenson.jpg/revision/latest/scale-to-width-down/179?cb=20090528210204',
+  },
   'karnak': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/8e/Karnak.jpg/revision/latest/scale-to-width-down/170?cb=20131015181710',
   },
@@ -583,6 +603,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'kree-sentry-459': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/86/Sentry_213.jpg/revision/latest/scale-to-width-down/300?cb=20140322030842',
+  },
+  'krieger': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/a/a9/Kevin_Patrick_Walls.gif/revision/latest/scale-to-width-down/300?cb=20091106174449',
   },
   'kuda': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e3/Kuda_Infobox.png/revision/latest/scale-to-width-down/240?cb=20250810015854',
@@ -681,6 +704,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'memnon': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3c/B%27Kai_Infobox.png/revision/latest/scale-to-width-down/270?cb=20250728193059',
   },
+  'mercury': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/c/c5/Mercury.jpg/revision/latest/scale-to-width-down/194?cb=20090528210921',
+  },
   'michael-carter': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/73/Michael_Carter_2.png/revision/latest/scale-to-width-down/258?cb=20160204090047',
   },
@@ -776,6 +802,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'patrick-donegal-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/e/e7/Patrick_Donegal.png/revision/latest/scale-to-width-down/291?cb=20260529142643',
   },
+  'pearl': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/7/73/Pearl.png/revision/latest?cb=20100520175900',
+  },
   'peggy-carter': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6b/Peggy_Carter_Infobox.png/revision/latest/scale-to-width-down/262?cb=20250209154948',
   },
@@ -811,8 +840,14 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'quicksilver-peter-maximoff': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/9/91/Xmen014.png/revision/latest/scale-to-width-down/261?cb=20140223071429',
   },
+  'quinn': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b6/Photo.PNG/revision/latest/scale-to-width-down/300?cb=20140826025233',
+  },
   'rachel-carpenter': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/42/Rachel_Carpenter.png/revision/latest/scale-to-width-down/300?cb=20181029061053',
+  },
+  'racquel': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/1/19/Racquel.jpg/revision/latest/scale-to-width-down/193?cb=20100523192233',
   },
   'rakim': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/48/Rakim_%28War_Dogs%29_Infobox.png/revision/latest/scale-to-width-down/204?cb=20250808223540',
@@ -1048,6 +1083,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'valkyrie': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d8/Valkyrie_in_LoveAndThunder_Poster.png/revision/latest/scale-to-width-down/230?cb=20231021012751',
+  },
+  'vanessa-brooks': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/a/a2/89619.jpg/revision/latest/scale-to-width-down/300?cb=20110309212051',
   },
   'vanessa-fisk': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/0e/Vanessa_Fisk.jpg/revision/latest/scale-to-width-down/300?cb=20180213003123',

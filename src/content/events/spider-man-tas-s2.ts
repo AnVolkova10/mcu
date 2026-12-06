@@ -40,7 +40,7 @@ export default defineEvents('spider-man-tas-s2', [
       '[Hydro-Man](hydro-man), who once dated [Mary Jane Watson](mary-jane-watson), carries her off and evaporates on a rooftop far from any water. Afraid of turning into a monster, [Spider-Man](spider-man) seeks the help of [Charles Xavier](charles-xavier), who cannot cure him, and teams up with [Wolverine](logan-wolverine) to save [Beast](hank-mccoy) from [Herbert Landon](herbert-landon), who wants to test on him a serum that destroys mutants.',
       'The vampire hunter [Blade](blade-eric-brooks) comes for [Morbius](michael-morbius), who takes a [Recombinator](object:neogenic-recombinator) blast to shield [Felicia Hardy](felicia-hardy), which makes his change permanent, and goes into hibernation. [Silvermane](silvermane-noir) and [the Kingpin](wilson-fisk-kingpin) fight over the [Tablet of Time](object:tablet-of-time), which makes Silvermane younger until he is a baby, and [Hammerhead](hammerhead) passes it on to [Adrian Toomes](adrian-toomes).',
     ],
-    cast: ['jean-grey', 'hobgoblin', 'genevieve', 'cyclops-scott-summers', 'storm-ororo-munroe', 'rogue-anna-marie', 'gambit-remy-lebeau', 'jubilee-jubilation-lee', 'alistair-smythe', 'terri-lee', 'may-parker', 'harry-osborn', 'curt-connors-lizard', 'j-jonah-jameson', 'robbie-robertson-noir', 'tombstone-noir', 'vanessa-fisk', 'alisa-silvermane'],
+    cast: ['jean-grey', 'hobgoblin', 'genevieve', 'cyclops-scott-summers', 'storm-ororo-munroe', 'rogue-anna-marie', 'gambit-remy-lebeau', 'jubilee-jubilation-lee', 'alistair-smythe', 'terri-lee', 'may-parker', 'harry-osborn', 'curt-connors-lizard', 'j-jonah-jameson', 'robbie-robertson-noir', 'tombstone-noir', 'vanessa-fisk', 'alisa-silvermane', 'abraham-whistler'],
     locations: ['coney-island', 'xaviers-school-for-gifted-youngsters', 'brand-corporation', 'chrysler-building', 'empire-state-university-and-daily-bugle', 'aunt-mays-house', 'daily-bugle-headquarters', 'jamaica-bay', 'connors-home', 'phalanx-assimilation-spire-and-muir-island'],
     objects: [
       { id: 'neogenic-recombinator', at: ['empire-state-university-and-daily-bugle'] },
@@ -48,6 +48,7 @@ export default defineEvents('spider-man-tas-s2', [
       { id: 'blade-sword', at: ['empire-state-university-and-daily-bugle', 'aunt-mays-house'] },
     ],
     whereabouts: {
+      'abraham-whistler': [],
       'hydro-man': ['coney-island'],
       'mary-jane-watson': ['coney-island', 'empire-state-university-and-daily-bugle', 'aunt-mays-house'],
       'spider-man': ['coney-island', 'empire-state-university-and-daily-bugle', 'xaviers-school-for-gifted-youngsters', 'brand-corporation', 'aunt-mays-house', 'daily-bugle-headquarters', 'jamaica-bay', 'connors-home', 'phalanx-assimilation-spire-and-muir-island'],

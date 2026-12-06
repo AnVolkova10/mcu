@@ -25,10 +25,35 @@ export const objects = {
     kind: 'weapon',
     description: 'A living alien symbiote that comes back from space with John Jameson and bonds with Peter Parker as a black suit, until a church bell tears it off and it joins Eddie Brock as Venom. Baron Mordo brings it back from space, and its offspring becomes Carnage.',
   },
+  'blade-machine-pistol': {
+    name: "Blade's Machine Pistol",
+    kind: 'weapon',
+    description: "Blade's machine pistol, loaded with silver rounds. He opens fire with it on the vampires of Deacon Frost's blood club.",
+  },
+  'blade-serum': {
+    name: "Blade's Serum",
+    kind: 'material',
+    description: "Whistler's serum, which holds back Blade's thirst for blood. His body is starting to reject it, and after defeating Deacon Frost he asks Karen Jenson for a better one.",
+  },
+  'blade-silver-stakes': {
+    name: "Blade's Silver Stakes",
+    kind: 'weapon',
+    description: "The silver stakes Blade carries strapped to his thigh. At Deacon Frost's blood club he pins Quinn to a wall with them before setting him on fire.",
+  },
+  'blade-sunglasses': {
+    name: "Blade's Sunglasses",
+    kind: 'cosmetic',
+    description: 'The dark glasses Blade wears day and night. In the Temple of Eternal Night, Deacon Frost takes them for himself: "Thanks for the shades."',
+  },
   'blade-sword': {
     name: "Blade's Sword",
     kind: 'weapon',
-    description: 'The sword Blade carries as he hunts vampires: Morbius in New York, and his own mother, Miriam, back to her castle in Europe.',
+    description: "The sword Blade carries as he hunts vampires. In the animated series he goes after Morbius in New York, and after his own mother, Miriam, back to her castle in Europe. In the Blade films it is titanium and acid-etched, with a trap in its hilt that costs Crease a hand, and in the Temple of Eternal Night Deacon Frost takes it for himself.",
+  },
+  'book-of-erebus': {
+    name: 'Book of Erebus',
+    kind: 'record',
+    description: "The vampires' bible, written in blood in a dead language. The archivist Pearl decodes its prophecy of La Magra for Deacon Frost; Blade takes some of its pages, and in them Whistler reads of the blood god and the twelve.",
   },
   'captain-america-shield': {
     name: "Captain America's Shield",
@@ -95,6 +120,11 @@ export const objects = {
     kind: 'technology',
     description: "The keys to the Red Skull's Doomsday Device, which the Six American Warriors divide among themselves in World War II after Captain America and the Skull are trapped in its vortex. Decades later the Device is opened again.",
   },
+  edta: {
+    name: 'EDTA',
+    kind: 'material',
+    description: 'An anticoagulant that Karen Jenson finds makes vampire blood explode. Blade kills Deacon Frost with syringes of it.',
+  },
   'eye-of-agamotto': {
     name: 'Eye of Agamotto',
     kind: 'relic',
@@ -154,6 +184,11 @@ export const objects = {
     name: 'Iron Man Armor',
     kind: 'weapon',
     description: 'The armor of Tony Stark, Iron Man, rebuilt again and again. Its stolen designs end up in the armors of his enemies, and the Mandarin learns who he is when it fails at the Heart of Darkness.',
+  },
+  'karen-jenson-cure': {
+    name: "Karen Jenson's Cure",
+    kind: 'material',
+    description: 'A gene therapy that Karen Jenson designs to cure vampirism caught from a bite. It cures her, but not Blade, who was born with it; he turns it down to keep his strength.',
   },
   'legacy-virus': {
     name: 'Legacy Virus',
@@ -304,6 +339,11 @@ export const objects = {
     name: 'Web-Shooters',
     kind: 'weapon',
     description: "The devices on Peter Parker's wrists that shoot his webs as Spider-Man.",
+  },
+  'whistler-garlic-spray': {
+    name: "Whistler's Garlic Spray",
+    kind: 'weapon',
+    description: 'Vampire mace of silver nitrate and garlic that Whistler gives Karen Jenson. She sprays Officer Krieger with it, and kills Mercury with it in the Temple of Eternal Night.',
   },
   'xavier-chair': {
     name: "Xavier's Chair",

@@ -11,6 +11,7 @@ export const studios = {
   hulu: { label: 'Hulu', color: '#3fe892' },
   'marvel-studios': { label: 'Marvel Studios', color: '#f0473c' },
   netflix: { label: 'Netflix', color: '#f28a3a' },
+  'new-line': { label: 'New Line Cinema', color: '#22c5e6' },
   'one-shot': { label: 'One-Shot', color: '#2ccfb8' },
   'prime-video': { label: 'Prime Video', color: '#33b5f0' },
 } as const satisfies Record<string, StudioInput>;
@@ -21,6 +22,7 @@ export type StudioId = keyof typeof studios;
 export const studioOfNetwork: Record<Network, StudioId> = {
   'Marvel Studios': 'marvel-studios',
   'Marvel One-Shot': 'one-shot',
+  'New Line Cinema': 'new-line',
   ABC: 'abc',
   Netflix: 'netflix',
   Freeform: 'freeform',
@@ -1046,6 +1048,18 @@ export const productions = {
     description: "Around 1988, David recruits the time traveler Switch to go back to his infancy. The Time Eaters break loose, Lenny takes her own life, and around 1955 Charles Xavier makes peace with the Shadow King, erasing David's first life.",
     verified: true,
     poster: '/4THIqrWWYdsxy6zkfzzYvWnXR6Z.jpg',
+  },
+  'blade-1998': {
+    kind: 'movie',
+    title: 'Blade',
+    released: '1998',
+    network: 'New Line Cinema',
+    universe: 'earth-26320',
+    status: 'audited',
+    verified: true,
+    description: 'In 1967 a vampire bites the pregnant Vanessa Brooks. Thirty years later her son, the half-vampire Blade, stops Deacon Frost from awakening the blood god La Magra in Los Angeles.',
+    tmdbId: 36647,
+    poster: '/oWT70TvbsmQaqyphCZpsnQR7R32.jpg',
   },
 } as const satisfies Record<string, ProductionInput>;
 

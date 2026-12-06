@@ -17,6 +17,7 @@ import { ROOT, tmdb, TV_SPECIALS } from './tmdb';
 
 /** Other names a character is credited under. */
 const CREDITED_AS: Record<string, readonly string[]> = {
+  'abraham-whistler': ['Whistler'],
   'adrian-toomes': ['Arthur Avis'],
   'agent-zero': ['Maverick'],
   'alethea-faber-noir': ['Dr. Faber'],
@@ -26,12 +27,14 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'archangel-warren-worthington': ['Angel'],
   'fred-dukes': ['Fred Dukes'],
   'gabrielle-xavier': ['Gabrielle'],
+  'gitano-dragonetti': ['Dragonetti'],
   'glenn-talbot': ['Major Talbot'],
   'henry-gyrich': ['Henry Gyrich'],
   'herbert-landon': ['Landon'],
   'howard-walters-noir': ['Walters'],
   'jimmy-addison-noir': ['Addison'],
   'johann-fennhoff': ['Dr. Ivchenko'],
+  'karen-jenson': ['Karen'],
   'kree-sentry-459': ['Sentry'],
   'last-black-panther': ['The Intruder'],
   'lilandra-neramani': ['Lilandra', 'Empress Lilandra'],
@@ -56,6 +59,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   taina: ['Maria Taina Elizando'],
   'terri-lee': ['Detective Terri Lee'],
   'thaddeus-ross': ['General Ross'],
+  'vanessa-brooks': ['Vanessa'],
   'vera-addison-noir': ['Vera'],
   'war-machine': ['Rhodey'],
   'william-stryker': ['Stryker', 'Bill Stryker'],

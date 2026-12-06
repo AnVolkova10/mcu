@@ -1,0 +1,82 @@
+// Content of the MCU Archive. See docs/CONTENT_GUIDE.md before editing.
+import { defineEvents } from '@/domain/define';
+
+export default defineEvents('blade-1998', [
+  {
+    id: 'vanessa-brooks-gives-birth',
+    date: { year: 1967, order: 10 },
+    title: 'Bitten while pregnant, Vanessa Brooks gives birth to Eric',
+    text: [
+      'The police find the pregnant [Vanessa Brooks](vanessa-brooks) bitten in the street, as if by an animal. At the hospital the doctors deliver her son, [Eric](blade-eric-brooks), by C-section, and she flatlines; that same night she comes back as a vampire, and [Deacon Frost](deacon-frost), the vampire who bit her, takes her in.',
+    ],
+    locations: ['county-hospital-los-angeles'],
+    whereabouts: {
+      'deacon-frost': [],
+    },
+  },
+  {
+    id: 'blade-destroys-deacon-frost',
+    date: { year: 1997, order: 85 },
+    title: 'Blade destroys Deacon Frost before he can awaken La Magra',
+    text: [
+      "In one of [Deacon Frost](deacon-frost)'s blood clubs, [Blade](blade-eric-brooks) kills [Racquel](racquel), pins [Quinn](quinn) to a wall with [silver stakes](object:blade-silver-stakes) and sets him on fire. Quinn revives in the hospital morgue and bites the hematologist [Karen Jenson](karen-jenson) and her colleague [Curtis Webb](curtis-webb); Blade cuts off his hand with his [sword](object:blade-sword) and takes Karen to the hideout of his mentor, [Abraham Whistler](abraham-whistler), where they save her with garlic. The pure-blood elders of the House of Erebus, led by [Gitano Dragonetti](gitano-dragonetti), rebuke Frost, a turned vampire, for drawing attention to their kind.",
+      "Blade's body is starting to reject Whistler's [serum](object:blade-serum), and Karen goes home with a [garlic spray](object:whistler-garlic-spray) from Whistler, which she turns on Officer [Krieger](krieger), Frost's familiar, when he comes to kill her. Beaten, Krieger gives away the archive of the vampire [Pearl](pearl), who is decoding the [Book of Erebus](object:book-of-erebus) for Frost; Blade takes pages of it, [Crease](crease) loses a hand to the trap in Blade's hilt, and Whistler blows up the archive as they escape. Frost kills Krieger for his failure, has Dragonetti's fangs pulled out and leaves him to the sunrise on the coast, and takes the other elders.",
+      "Karen finds that the anticoagulant [EDTA](object:edta) makes vampire blood explode, cures herself with a [gene therapy](object:karen-jenson-cure), and Blade turns down a truce from Frost. Frost's crew bites Whistler, who asks Blade for his gun so as not to turn, and carries Karen off to Edgewood Towers, where Blade finds his mother, [Vanessa](vanessa-brooks), at Frost's side. In the Temple of Eternal Night, Frost takes Blade's [sunglasses](object:blade-sunglasses), drains his blood and sacrifices twelve pure-blood elders to become the vessel of [La Magra](la-magra); revived with Karen's blood, Blade kills Vanessa and Quinn, Karen kills [Mercury](mercury) with the garlic spray, and Blade destroys Frost with EDTA. He turns down Karen's cure and asks her for a better serum.",
+    ],
+    locations: [
+      'frost-blood-club',
+      'city-hospital-los-angeles',
+      'blade-hideout',
+      'house-of-erebus-chambers',
+      'chester-williams-building',
+      'pearls-archive',
+      'edgewood-towers',
+      'malibu-coast',
+      'downtown-los-angeles',
+      'temple-of-eternal-night',
+    ],
+    objects: [
+      { id: 'blade-silver-stakes', at: ['frost-blood-club'] },
+      { id: 'blade-machine-pistol', at: ['frost-blood-club'] },
+      { id: 'blade-sword', at: ['frost-blood-club', 'city-hospital-los-angeles', 'pearls-archive', 'temple-of-eternal-night'] },
+      { id: 'whistler-garlic-spray', at: ['blade-hideout', 'chester-williams-building', 'temple-of-eternal-night'] },
+      { id: 'book-of-erebus', at: ['pearls-archive', 'blade-hideout'] },
+    ],
+    deaths: [
+      'racquel',
+      'krieger',
+      'gitano-dragonetti',
+      { character: 'pearl', presumed: true },
+      { character: 'crease', presumed: true },
+      { character: 'abraham-whistler', presumed: true },
+      'vanessa-brooks',
+      'quinn',
+      'mercury',
+      'deacon-frost',
+      'la-magra',
+    ],
+    whereabouts: {
+      'deacon-frost': ['house-of-erebus-chambers', 'edgewood-towers', 'malibu-coast', 'house-of-erebus-chambers', 'downtown-los-angeles', 'blade-hideout', 'edgewood-towers', 'temple-of-eternal-night'],
+      'blade-eric-brooks': ['frost-blood-club', 'city-hospital-los-angeles', 'blade-hideout', 'chester-williams-building', 'pearls-archive', 'blade-hideout', 'downtown-los-angeles', 'blade-hideout', 'edgewood-towers', 'temple-of-eternal-night'],
+      racquel: ['frost-blood-club'],
+      quinn: ['frost-blood-club', 'city-hospital-los-angeles', 'pearls-archive', 'edgewood-towers', 'malibu-coast', 'blade-hideout', 'temple-of-eternal-night'],
+      'karen-jenson': ['city-hospital-los-angeles', 'blade-hideout', 'chester-williams-building', 'pearls-archive', 'blade-hideout', 'edgewood-towers', 'temple-of-eternal-night'],
+      'curtis-webb': ['city-hospital-los-angeles', 'temple-of-eternal-night'],
+      'abraham-whistler': ['blade-hideout', 'pearls-archive', 'blade-hideout'],
+      'gitano-dragonetti': ['house-of-erebus-chambers', 'malibu-coast'],
+      krieger: ['chester-williams-building', 'edgewood-towers'],
+      pearl: ['pearls-archive'],
+      crease: ['pearls-archive'],
+      'vanessa-brooks': ['edgewood-towers', 'temple-of-eternal-night'],
+      'la-magra': ['temple-of-eternal-night'],
+      mercury: ['edgewood-towers', 'malibu-coast', 'temple-of-eternal-night'],
+    },
+  },
+  {
+    id: 'blade-hunts-vampire-moscow',
+    date: { year: 1997, order: 86 },
+    title: 'Blade hunts a vampire in Moscow',
+    text: ['In Moscow, [Blade](blade-eric-brooks) goes after a vampire who is luring a woman to a vampire club.'],
+    locations: ['moscow-vampire-club'],
+  },
+]);

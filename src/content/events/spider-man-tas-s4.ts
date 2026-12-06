@@ -11,10 +11,11 @@ export default defineEvents('spider-man-tas-s4', [
       'Still grieving for Mary Jane, [Spider-Man](spider-man) and a sleuthing [J. Jonah Jameson](j-jonah-jameson) clear [Robbie Robertson](robbie-robertson-noir), framed by [the Kingpin](wilson-fisk-kingpin) at the request of his son, [Richard Fisk](richard-fisk). [Kraven](kraven-the-hunter) returns for [Mariah Crawford](mariah-crawford), turned feral by a virus and by his serum, and leaves with her, the two now kindred spirits.',
       '[Michael Morbius](michael-morbius) wakes from hibernation and feeds again, and [Blade](blade-eric-brooks) chases the vampire [Miriam](miriam), who he has learned is his mother, to New York and back to Europe. The Kingpin gives [Hobie Brown](prowler-hobie-brown) a stealth suit to become the Prowler, but Hobie teams up with Spider-Man to break free of him and gives up crime.',
     ],
-    cast: ['tombstone-noir', 'herbert-landon', 'may-parker', 'harry-osborn', 'felicia-hardy', 'flash-thompson', 'curt-connors-lizard', 'anastasia-hardy', 'shocker', 'terri-lee', 'mary-jane-clone'],
+    cast: ['tombstone-noir', 'herbert-landon', 'may-parker', 'harry-osborn', 'felicia-hardy', 'flash-thompson', 'curt-connors-lizard', 'anastasia-hardy', 'shocker', 'terri-lee', 'mary-jane-clone', 'abraham-whistler'],
     locations: ['daily-bugle-headquarters', 'new-york-supreme-court-and-fisk-tower', 'chrysler-building', 'rookers-island', 'aunt-mays-house', 'hardy-foundation-research-center', 'central-park-zoo', 'connors-home', 'harry-osborn-apartment', 'jamaica-bay-cave', 'empire-state-university-and-daily-bugle', 'miriam-castle'],
     objects: [{ id: 'blade-sword', at: ['miriam-castle'] }],
     whereabouts: {
+      'abraham-whistler': [],
       'spider-man': ['daily-bugle-headquarters', 'rookers-island', 'aunt-mays-house', 'hardy-foundation-research-center', 'central-park-zoo', 'harry-osborn-apartment', 'empire-state-university-and-daily-bugle', 'chrysler-building'],
       'j-jonah-jameson': ['daily-bugle-headquarters', 'new-york-supreme-court-and-fisk-tower'],
       'robbie-robertson-noir': ['daily-bugle-headquarters', 'new-york-supreme-court-and-fisk-tower', 'rookers-island'],

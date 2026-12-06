@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (36 producciones auditadas, 36 verificadas, 49 legacy de la v1).
+Estado actual: `npm run content -- status` (37 producciones auditadas, 37 verificadas, 49 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como *Stark Expo 1974*: se auditan en ese mismo orden.
 
@@ -49,6 +49,7 @@ Estado actual: `npm run content -- status` (36 producciones auditadas, 36 verifi
 - [x] *The Incredible Hulk* T2
 - [x] *X-Men '97* T2
 - [x] *Legion* T1–T3 (FX), universo nuevo: Earth-19264
+- [x] *Blade* (1998, New Line), universo nuevo: Earth-26320
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 
@@ -59,6 +60,7 @@ Estado actual: `npm run content -- status` (36 producciones auditadas, 36 verifi
 - **Lugares que faltan:** hay escenas que importan en sitios que el evento no tiene, y esos personajes quedan sin parada.
   - *X-Men '97* T1: el escondite de los Friends of Humanity donde liberan a Roberto (E1); la Casa Blanca, el palacio de Wakanda, la calle de Nueva York y el Manhattan Memorial (E10); la batalla Shi'ar contra los Kree (E6), que deja a Ronan sin lugar.
   - *X-Men '97* T2: el Helicarrier sobre Washington (E2 y E9).
+  - *Spider-Man* animado T2 y T4: la guarida de Whistler, donde se lo ve (T2 E9, T4 E6–E7). Por ahora va con `[]`.
   - *X-Men: TAS*:
     - T1: el segundo banco donde pelean con el Juggernaut (E8) y la pelea en las calles de París (E10).
     - T2: el edificio de cuarentena mutante (E7–E8).

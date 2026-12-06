@@ -12,6 +12,17 @@ export const characters = {
     origin: 'Augsburg, Germany',
     bio: 'German biochemist who fled Nazi Germany and developed the legendary Super-Soldier Serum, selecting Steve Rogers for his good heart.',
   },
+  'abraham-whistler': {
+    name: 'Abraham Whistler',
+    color: '#a8a29e',
+    role: 'hero',
+    status: 'presumably-dead',
+    factions: ['vampire-hunters'],
+    bio: "Weaponsmith and mentor of Blade, whom he found at 13 living on the streets, and who hunts vampires since one killed his wife and two daughters. Frost's crew bites him in their hideout in 1997, and he asks Blade for his gun so as not to turn.",
+    variants: {
+      'earth-92131': 'In the animated series he works with Blade against Morbius, tells Terri Lee how Blade came to be, and keeps the serum that holds back his thirst.',
+    },
+  },
   achilles: {
     name: 'Achilles',
     color: '#c2410c',
@@ -419,6 +430,9 @@ export const characters = {
     status: 'alive',
     factions: ['vampire-hunters'],
     bio: 'Vampire hunter, trained by Whistler, who is slowly turning into a vampire himself. He comes to New York to kill Morbius, teams up with Spider-Man and falls for Detective Terri Lee; later he learns that the vampire Miriam is his mother, follows her to Europe to cure her and fights her in Transylvania.',
+    variants: {
+      'earth-26320': 'In the Blade films he is Eric Brooks, born in 1967 to Vanessa Brooks after Deacon Frost bit her, and raised by Whistler from the age of 13. Half vampire, he lives on a serum against the thirst; in 1997 he stops Frost from awakening La Magra in Los Angeles, then goes on hunting in Moscow.',
+    },
   },
   blastaar: {
     name: 'Blastaar',
@@ -676,6 +690,14 @@ export const characters = {
     origin: 'Manitowoc, Wisconsin',
     bio: 'Heart of S.H.I.E.L.D., architect of the Avengers Initiative and director of the underground agency.',
   },
+  crease: {
+    name: 'Crease',
+    color: '#64748b',
+    role: 'villain',
+    status: 'presumably-dead',
+    factions: ['house-of-erebus'],
+    bio: "One of Deacon Frost's men. He loses a hand grabbing Blade's booby-trapped sword in Pearl's archive, and is there when Whistler blows it up.",
+  },
   'crimson-dynamo': {
     name: 'Yuri Bezukhov',
     alias: 'Crimson Dynamo',
@@ -714,6 +736,14 @@ export const characters = {
     status: 'alive',
     factions: ['esu-science-faculty'],
     bio: "ESU professor and Peter Parker's teacher. He uses his Neogenic Recombinator to regrow his missing arm and turns into the Lizard, until Spider-Man turns him back; later he turns again and leads a band of lizards from the sewers, until a genetic bomb cures him. He gives the bride away at Peter's wedding, and on the Beyonder's planet, the Lizard once more, he joins the heroes when Mister Fantastic wakes his mind.",
+  },
+  'curtis-webb': {
+    name: 'Curtis Webb',
+    color: '#84cc16',
+    role: 'civilian',
+    status: 'presumably-dead',
+    factions: [],
+    bio: "Karen Jenson's colleague, and once her boyfriend, whom Quinn bites in the hospital morgue. He does not turn but rots into a ghoul, and Frost throws Karen into his pit in the Temple of Eternal Night.",
   },
   'cyclops-scott-summers': {
     name: 'Scott Summers',
@@ -799,6 +829,14 @@ export const characters = {
     factions: ['summerland', 'mutants'],
     origin: 'Upstate New York',
     bio: 'Son of Charles Xavier and Gabrielle, given up for adoption as a baby and raised by the Hallers, while the Shadow King hid in his mind and haunted him for three decades. Diagnosed with schizophrenia, he is perhaps the most powerful mutant alive; in the end he goes back to his infancy and erases his own first life.',
+  },
+  'deacon-frost': {
+    name: 'Deacon Frost',
+    color: '#e2e8f0',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['house-of-erebus'],
+    bio: 'A turned vampire who runs blood clubs and wants vampires to rule humans instead of hiding among them. In 1967 he bites the pregnant Vanessa Brooks and later takes her as his own; in 1997 he becomes the vessel of the blood god La Magra, and Blade kills him with EDTA.',
   },
   deathbird: {
     name: 'Deathbird',
@@ -1286,6 +1324,14 @@ export const characters = {
     factions: ['spirits-of-vengeance', 'midnight-sons'],
     origin: 'Brooklyn, New York',
     bio: 'Spirit of vengeance on a flaming motorcycle, summoned when innocent blood is shed. He makes Galactus feel the torment of the souls he has devoured, and later, taking the Hulk for the threat at a fire in Chicago, attacks him.',
+  },
+  'gitano-dragonetti': {
+    name: 'Gitano Dragonetti',
+    color: '#ca8a04',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['house-of-erebus'],
+    bio: 'Pure-blood elder who leads the House of Erebus and wants vampires to stay hidden. Deacon Frost has his fangs pulled out and leaves him to the sunrise on the coast.',
   },
   'gladiator-kallark': {
     name: 'Kallark',
@@ -1840,6 +1886,14 @@ export const characters = {
     factions: [],
     bio: 'Time traveler who says he has many names: "Nathaniel, Victor, Kang." Around 3000 BC he rules Egypt as the pharaoh Rama-Tut, with machines and robots from the future, and searches for a lost temple of beings from the stars. When En Sabah Nur takes its power and becomes Apocalypse, he leaves in his time machine for another age: "This time is no longer mine to conquer."',
   },
+  'karen-jenson': {
+    name: 'Karen Jenson',
+    color: '#14b8a6',
+    role: 'hero',
+    status: 'alive',
+    factions: ['vampire-hunters'],
+    bio: "Hematologist bitten by Quinn in her hospital's morgue. She cures herself with a gene therapy of her own, finds that EDTA makes vampire blood explode, and helps Blade stop Deacon Frost.",
+  },
   karnak: {
     name: 'Karnak Mander-Azur',
     alias: 'Karnak',
@@ -1917,6 +1971,14 @@ export const characters = {
     factions: ['kree-empire'],
     bio: "Robot that the Kree left for millennia to guard their space port on Tivu Island, in the South Pacific. It attacks two scientists and the Fantastic Four, and is lost when the island's volcano erupts.",
   },
+  krieger: {
+    name: 'Krieger',
+    color: '#3b82f6',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['familiars'],
+    bio: 'Police officer and familiar of Deacon Frost, who comes to kill Karen Jenson at her home. Frost kills him for his failure.',
+  },
   kuda: {
     name: 'Kuda',
     color: '#c084fc',
@@ -1925,6 +1987,14 @@ export const characters = {
     factions: ['hatut-zeraze', 'wakanda'],
     origin: 'Wakanda',
     bio: 'Veteran War Dog of the Mining Tribe, sent with Prince Tafari to recover a Vibranium ax during the 1896 Battle of Adwa.',
+  },
+  'la-magra': {
+    name: 'La Magra',
+    color: '#7f1d1d',
+    role: 'cosmic',
+    status: 'deceased',
+    factions: [],
+    bio: 'The blood god of the vampires, a legend of the Book of Erebus. With the blood of the daywalker and the lives of twelve pure-blood elders, Deacon Frost awakens it in the Temple of Eternal Night and becomes its vessel, until Blade destroys him with EDTA.',
   },
   'lady-deathstrike-yuriko-oyama': {
     name: 'Yuriko Oyama',
@@ -2224,6 +2294,14 @@ export const characters = {
     factions: ['hatut-zeraze', 'myrmidons', 'wakanda'],
     origin: 'Wakanda',
     bio: 'War Dog who spent nine years undercover as Memnon among the Myrmidons to recover a Vibranium pendant during the Trojan War. He takes it from Helen as Troy falls, kills his friend Achilles and later returns to the field.',
+  },
+  mercury: {
+    name: 'Mercury',
+    color: '#a855f7',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['house-of-erebus'],
+    bio: "Deacon Frost's lover. She takes Gitano Dragonetti to the coast to die in the sun, and Karen Jenson kills her with Whistler's garlic spray in the Temple of Eternal Night.",
   },
   'michael-carter': {
     name: 'Michael Carter',
@@ -2539,6 +2617,14 @@ export const characters = {
     origin: 'New York City',
     bio: 'Private investigator who shoots Jimmy Addison dead, tries to squeeze Silvermane for money and is tortured to death in 1933.',
   },
+  pearl: {
+    name: 'Pearl',
+    color: '#fde68a',
+    role: 'villain',
+    status: 'presumably-dead',
+    factions: ['house-of-erebus'],
+    bio: 'Obese vampire who keeps the archives of the House of Erebus and decodes the prophecy of La Magra for Deacon Frost. Blade burns him with a UV lamp, and Whistler blows up his archive.',
+  },
   'peggy-carter': {
     name: 'Peggy Carter',
     alias: 'Agent Carter',
@@ -2646,6 +2732,14 @@ export const characters = {
     origin: 'Outside Washington, D.C.',
     bio: 'Playful and hyper-accelerated mutant capable of moving and reacting at extreme hypersonic speeds, making bullets and physical environments appear virtually frozen in time.',
   },
+  quinn: {
+    name: 'Quinn',
+    color: '#f97316',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['house-of-erebus'],
+    bio: "Deacon Frost's right-hand man, who keeps coming back after Blade burns him and cuts off his hands. He bites Karen Jenson and Curtis Webb, and Blade kills him in the Temple of Eternal Night.",
+  },
   'rachel-carpenter': {
     name: 'Rachel Carpenter',
     color: '#fda4af',
@@ -2653,6 +2747,14 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: 'Daughter of Julia Carpenter. Hypnotia lures her to trap Iron Man, and the recording of a Van Cliburn concert that she carries powers his armor.',
+  },
+  racquel: {
+    name: 'Racquel',
+    color: '#ec4899',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['house-of-erebus'],
+    bio: "Vampire who lures a young man to Deacon Frost's blood club. Blade kills her there with his shotgun.",
   },
   rakim: {
     name: 'Rakim',
@@ -3441,6 +3543,14 @@ export const characters = {
     factions: ['valkyrior', 'asgard', 'revengers'],
     origin: 'Asgard (Cosmic / Asgard)',
     bio: 'Legendary Asgardian warrior who survived the slaughter by Hela and later became King of New Asgard.',
+  },
+  'vanessa-brooks': {
+    name: 'Vanessa Brooks',
+    color: '#9f1239',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['house-of-erebus'],
+    bio: "Blade's mother. Bitten by Deacon Frost while pregnant in 1967, she gives birth and seems to die, but comes back that same night as a vampire, and Frost takes her in. Thirty years later her son kills her in the Temple of Eternal Night.",
   },
   'vanessa-fisk': {
     name: 'Vanessa Fisk',

@@ -37,7 +37,7 @@ export interface Strand {
 }
 
 /** Vertical place of each main strand; the Sacred Timeline runs through the middle. */
-const LANES: Record<string, number> = { 'earth-10005': 170, 'earth-616': 345, 'earth-92131': 560, 'earth-62533': 650, 'earth-19264': 770 };
+const LANES: Record<string, number> = { 'earth-10005': 170, 'earth-616': 345, 'earth-92131': 560, 'earth-62533': 650, 'earth-19264': 770, 'earth-26320': 440 };
 /** Height of each branch, chosen by eye. A branch missing here takes the nearest free height (`freeLane`). */
 const BRANCH_LANES: Record<string, number> = { 'fox-original': 92, 'chronicom-war': 262, 'shattered-earth-2091': 428, 'last-panther-future': 482, 'first-1993': 518, 'bishop-future': 632, 'legion-original': 730, 'world-killer-future': 775, 'moscow-ambush-2023': 52, 'cable-future': 535, 'destroyed-universe-1997': 512, 'spider-carnage-world': 575, 'armored-spider-man-world': 592, 'actor-world': 609 };
 /** Branches whose label goes under their last bead instead of over the line: their strand drops into it, or the room above is taken. Chosen by eye. */
