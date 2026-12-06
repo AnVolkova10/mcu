@@ -8,10 +8,11 @@ export default defineEvents('x-men-tas-s4', [
     segment: 'E20–E21',
     title: "The X-Men destroy Apocalypse's Lazarus Chamber in ancient Egypt",
     text: [
-      "With Cable's time machine, the X-Men strike at the Lazarus Chamber of [Apocalypse](en-sabah-nur-apocalypse) in ancient Egypt, where he must return every hundred years to stay immortal. Apocalypse takes [Charles Xavier](charles-xavier) away to the Axis of Time, and [Cable](cable-nathan-summers) destroys the chamber, but Apocalypse tells him that the Axis of Time now sustains him.",
+      "With [Cable's time machine](object:time-machines), the X-Men strike at the Lazarus Chamber of [Apocalypse](en-sabah-nur-apocalypse) in ancient Egypt, where he must return every hundred years to stay immortal. Apocalypse takes [Charles Xavier](charles-xavier) away to the Axis of Time, and [Cable](cable-nathan-summers) destroys the chamber, but Apocalypse tells him that the Axis of Time now sustains him.",
     ],
     cast: ['cyclops-scott-summers', 'gambit-remy-lebeau', 'archangel-warren-worthington', 'hank-mccoy', 'logan-wolverine'],
     locations: ['apocalypse-pyramid-cairo'],
+    objects: [{ id: 'time-machines', at: ['apocalypse-pyramid-cairo'] }],
   },
   {
     id: 'fitzroy-kills-young-xavier',
@@ -34,9 +35,10 @@ export default defineEvents('x-men-tas-s4', [
     segment: 'E10',
     title: "Bishop and two time-lost X-Men save young Xavier from Fitzroy's bomb",
     text: [
-      '[Bishop](bishop-lucas-bishop) and the [Wolverine](logan-wolverine) and [Storm](storm-ororo-munroe) of the erased present return to Bard College a few minutes before the blast and save the young [Charles Xavier](charles-xavier): won over by a message from his future self, [Trevor Fitzroy](trevor-fitzroy) lets them go, and Wolverine throws the detonator out of the window. Wolverine and Storm kiss and take off their bracelets, wiping themselves from existence.',
+      '[Bishop](bishop-lucas-bishop) and the [Wolverine](logan-wolverine) and [Storm](storm-ororo-munroe) of the erased present return to Bard College a few minutes before the blast and save the young [Charles Xavier](charles-xavier): won over by a message from his future self, [Trevor Fitzroy](trevor-fitzroy) lets them go, and Wolverine throws the detonator out of the window. Wolverine and Storm kiss and take off their [bracelets](object:time-machines), wiping themselves from existence.',
     ],
     locations: ['rip-van-winkle-coffee-house', 'oxford-university-campus-and-country-road'],
+    objects: [{ id: 'time-machines', at: ['rip-van-winkle-coffee-house', 'oxford-university-campus-and-country-road'] }],
     whereabouts: {
       'trevor-fitzroy': ['oxford-university-campus-and-country-road'],
     },
@@ -57,11 +59,12 @@ export default defineEvents('x-men-tas-s4', [
     segment: 'E1–E2, E5, E7–E8, E11–E12, E15, E17',
     title: 'The Juggernaut, Omega Red, Proteus and the Silver Samurai strike',
     text: [
-      "A stranger takes the power of the [Juggernaut](juggernaut-cain-marko) with the Crimson Gem of Cyttorak, and once he gets it back, Cain throws the gem into space. [Omega Red](omega-red-arkady-rossovich) aims the missiles of a sunken submarine at the world's cities until [Rogue](rogue-anna-marie) stops them, and the [Shadow King](shadow-king-amahl-farouk) takes over the body of [Charles Xavier](charles-xavier) until [Jean Grey](jean-grey) helps seal him back in the astral plane.",
+      "A stranger takes the power of the [Juggernaut](juggernaut-cain-marko) with the [Crimson Gem of Cyttorak](object:crimson-gem-of-cyttorak), and once he gets it back, Cain throws the gem into space. [Omega Red](omega-red-arkady-rossovich) aims the missiles of a sunken submarine at the world's cities until [Rogue](rogue-anna-marie) stops them, and the [Shadow King](shadow-king-amahl-farouk) takes over the body of [Charles Xavier](charles-xavier) until [Jean Grey](jean-grey) helps seal him back in the astral plane.",
       "[Cyclops](cyclops-scott-summers) frees a desert town from [Solarr](solarr)'s gang; in a Bavarian monastery [Wolverine](logan-wolverine), Rogue and [Gambit](gambit-remy-lebeau) meet [Nightcrawler](nightcrawler-kurt-wagner), a mutant who looks like a demon and has given his life to God; and Xavier calms [Proteus](proteus-kevin-mactaggert), the reality-warping son of [Moira MacTaggert](moira-mactaggert), who has escaped Muir Island to find his father. In Japan Wolverine beats the [Silver Samurai](silver-samurai), and at Christmas his blood saves Leech, a dying young Morlock.",
     ],
     cast: ['hank-mccoy', 'eugene-turbot-weiderspan', 'storm-ororo-munroe', 'jubilee-jubilation-lee', 'taylor-prescott', 'darrell-tanaka', 'toad-mortimer-toynbee', 'mary-jane-watson', 'doctor-strange', 'sean-cassidy', 'joseph-mactaggert', 'morph-kevin-sydney', 'callisto'],
     locations: ['xaviers-school-for-gifted-youngsters', 'caucasus-mountains', 'sunken-soviet-submarine', 'astral-plane', 'skull-mesa', 'neuherzl-monastery', 'notre-dame-de-paris', 'muir-island-mutant-research-facility', 'holyrood-abbey', 'union-hall-edinburgh', 'okus-temple', 'rockefeller-center', 'morlock-subterranean-tunnels-and-nyc-sewers'],
+    objects: [{ id: 'crimson-gem-of-cyttorak', at: [] }],
     whereabouts: {
       'juggernaut-cain-marko': ['xaviers-school-for-gifted-youngsters', 'astral-plane'],
       'omega-red-arkady-rossovich': ['caucasus-mountains', 'sunken-soviet-submarine'],
@@ -218,7 +221,10 @@ export default defineEvents('x-men-tas-s4', [
     ],
     cast: ['jubilee-jubilation-lee', 'logan-wolverine', 'storm-ororo-munroe', 'rogue-anna-marie', 'gambit-remy-lebeau', 'hank-mccoy', 'morph-kevin-sydney', 'lilandra-neramani', 'psylocke-betsy-braddock', 'archangel-warren-worthington', 'victor-creed', 'emma-frost', 'shadow-king-amahl-farouk', 'mastermind-jason-wyngarde', 'gladiator-kallark'],
     locations: ['xaviers-school-for-gifted-youngsters', 'shiar-imperial-crown-world-chandilar', 'castle-worthington', 'the-axis-of-time', 'astral-plane'],
-    objects: [{ id: 'cerebro', at: ['xaviers-school-for-gifted-youngsters'] }],
+    objects: [
+      { id: 'cerebro', at: ['xaviers-school-for-gifted-youngsters'] },
+      { id: 'time-machines', at: ['xaviers-school-for-gifted-youngsters', 'the-axis-of-time', 'xaviers-school-for-gifted-youngsters'] },
+    ],
     whereabouts: {
       'cyclops-scott-summers': ['xaviers-school-for-gifted-youngsters'],
       'jean-grey': ['xaviers-school-for-gifted-youngsters', 'the-axis-of-time'],
@@ -255,9 +261,10 @@ export default defineEvents('x-men-tas-s4', [
     title: 'Forge sends Bishop and Shard to 1959, and later Shard to find Bishop',
     branch: 'bishop-future',
     text: [
-      '[Forge](forge) detects that [Trevor Fitzroy](trevor-fitzroy), on the orders of Master Mold, has gone back to 1959 to kill the young Charles Xavier, and sends [Bishop](bishop-lucas-bishop) and his sister [Shard](shard-bishop) after him with bracelets that keep them in existence while history changes. Later, when the leap of Apocalypse to the Axis of Time throws Bishop out of his own time, Forge sends Shard back to the 1990s to look for him.',
+      '[Forge](forge) detects that [Trevor Fitzroy](trevor-fitzroy), on the orders of Master Mold, has gone back to 1959 to kill the young Charles Xavier, and sends [Bishop](bishop-lucas-bishop) and his sister [Shard](shard-bishop) after him with [bracelets](object:time-machines) that keep them in existence while history changes. Later, when the leap of Apocalypse to the Axis of Time throws Bishop out of his own time, Forge sends Shard back to the 1990s to look for him.',
     ],
     locations: ['sentinel-mutant-internment-camp-and-subway-bunker', 'the-axis-of-time'],
+    objects: [{ id: 'time-machines', at: ['sentinel-mutant-internment-camp-and-subway-bunker'] }],
     whereabouts: {
       'forge': ['sentinel-mutant-internment-camp-and-subway-bunker'],
       'trevor-fitzroy': [],
@@ -271,9 +278,10 @@ export default defineEvents('x-men-tas-s4', [
     title: "In Master Mold's 2055, a Forge who never met them fixes the portal",
     branch: 'xavier-dies-1959',
     text: [
-      'After failing in 1959, [Bishop](bishop-lucas-bishop), [Shard](shard-bishop) and the married [Wolverine](logan-wolverine) and [Storm](storm-ororo-munroe) jump to a 2055 ruled by [Master Mold](master-mold), where a [Forge](forge) who has never met them repairs his portal, and the [Trevor Fitzroy](trevor-fitzroy) of this future gives Bishop a message for his younger self before Nimrod blasts him. Shard, hurt protecting Forge, urges the others on, and they leap back to 1959 as Nimrod moves in on her and Forge.',
+      'After failing in 1959, [Bishop](bishop-lucas-bishop), [Shard](shard-bishop) and the married [Wolverine](logan-wolverine) and [Storm](storm-ororo-munroe) jump to a 2055 ruled by [Master Mold](master-mold), where a [Forge](forge) who has never met them repairs his [portal](object:time-machines), and the [Trevor Fitzroy](trevor-fitzroy) of this future gives Bishop a message for his younger self before Nimrod blasts him. Shard, hurt protecting Forge, urges the others on, and they leap back to 1959 as Nimrod moves in on her and Forge.',
     ],
     locations: ['sentinel-mutant-internment-camp-and-subway-bunker'],
+    objects: [{ id: 'time-machines', at: ['sentinel-mutant-internment-camp-and-subway-bunker'] }],
     deaths: [{ character: 'shard-bishop', presumed: true }, { character: 'forge', presumed: true }],
   },
   {
@@ -283,8 +291,9 @@ export default defineEvents('x-men-tas-s4', [
     title: 'Cable loses his time computer to Apocalypse and steals a time ship',
     branch: 'cable-future',
     text: [
-      'In Cairo, [Apocalypse](en-sabah-nur-apocalypse) traps [Cable](cable-nathan-summers) and the Clan Chosen and takes his time computer to reach the Axis of Time. Cable steals a time machine to go back and fight him, and Apocalypse diverts the trip so that Cable lands in the present.',
+      'In Cairo, [Apocalypse](en-sabah-nur-apocalypse) traps [Cable](cable-nathan-summers) and the Clan Chosen and takes his [time computer](object:time-machines) to reach the Axis of Time. Cable steals a time machine to go back and fight him, and Apocalypse diverts the trip so that Cable lands in the present.',
     ],
     locations: ['apocalypse-pyramid-cairo'],
+    objects: [{ id: 'time-machines', at: ['apocalypse-pyramid-cairo'] }],
   },
 ]);

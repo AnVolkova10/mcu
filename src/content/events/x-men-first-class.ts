@@ -115,7 +115,7 @@ export default defineEvents('x-men-first-class', [
     title: 'Hank McCoy becomes Beast as the team trains at the Xavier mansion',
     text: [
       "[Charles Xavier](charles-xavier) takes the survivors to his family mansion in Westchester to train for a week, helped by [Erik Lehnsherr](erik-lehnsherr) and [Moira MacTaggert](moira-mactaggert). [Hank McCoy](hank-mccoy) builds a chest unit that lets [Alex Summers](alex-summers) aim his energy and a flight suit that carries [Sean Cassidy](sean-cassidy) on his own scream. Charles reaches a forgotten memory of Erik with his mother, lighting the Hanukkah candles, and it lets Erik turn a satellite dish from afar.",
-      "President Kennedy declares an embargo around Cuba as the Soviet missile ship sails. [Raven](raven-darkholme), who has accepted her blue skin thanks to Erik, turns down the cure Hank has made from her blood. Hank takes it alone and it goes wrong: it covers him in blue fur, and Alex names him Beast.",
+      "President Kennedy declares an embargo around Cuba as the Soviet missile ship sails. [Raven](raven-darkholme), who has accepted her blue skin thanks to Erik, turns down the [cure](object:hank-mccoy-serum) Hank has made from her blood. Hank takes it alone and it goes wrong: it covers him in blue fur, and Alex names him Beast.",
     ],
     locations: ['xaviers-school-for-gifted-youngsters'],
   },
@@ -152,7 +152,7 @@ export default defineEvents('x-men-first-class', [
     date: { year: 1962, order: 70 },
     title: "Charles wipes Moira's memory as Erik becomes Magneto",
     text: [
-      "Four weeks later, in Thanksgiving week, [Charles Xavier](charles-xavier) is back at his mansion in a wheelchair, planning a school for mutants. [Moira MacTaggert](moira-mactaggert) tells him that he and his team are X-Men now and promises not to reveal where they are. He kisses her and erases her memory of them.",
+      "Four weeks later, in Thanksgiving week, [Charles Xavier](charles-xavier) is back at his mansion in a [wheelchair](object:xavier-chair), planning a school for mutants. [Moira MacTaggert](moira-mactaggert) tells him that he and his team are X-Men now and promises not to reveal where they are. He kisses her and erases her memory of them.",
       "At CIA Headquarters, Moira can tell [William Stryker Sr.](william-stryker-sr) and the others nothing. In her cell, [Emma Frost](emma-frost) gets a visit from [Erik Lehnsherr](erik-lehnsherr), in costume and wearing the [helmet](object:magneto-helmet), with [Raven](raven-darkholme), [Azazel](azazel), [Riptide](janos-quested) and [Angel Salvadore](angel-salvadore) behind him. He asks her to join them. When she calls him Erik, he answers: \"I prefer Magneto.\"",
     ],
     locations: ['xaviers-school-for-gifted-youngsters', 'cia-headquarters'],

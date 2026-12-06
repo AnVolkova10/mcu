@@ -10,10 +10,14 @@ export default defineEvents('legion-s2', [
     title: 'David returns from a year in the orb and helps the Shadow King',
     text: [
       "After 362 days, which to him are a few hours, [David](david-haller) turns up in a nightclub. Summerland has joined the Division 3 of [Admiral Fukyama](admiral-fukyama), who speaks through his androids, the Vermillion, and together they hunt [Farouk](shadow-king-amahl-farouk), who travels the world in [Oliver](oliver-bird)'s body looking for his own. Meanwhile a psychic plague, the Catalyst, freezes people inside their minds.",
-      'David makes a pact with Farouk and visits the [Syd](syd-barrett) of the future in her own time: there, she tells him, about a week from now he kills Farouk in the desert and goes on to end the world. The last monk of the Mi-Go order, which hid Farouk\'s body, throws himself off the roof of the headquarters to keep the secret, and the frozen people wake up.',
+      'David makes a pact with Farouk and visits the [Syd](syd-barrett) of the future in her own time: there, she tells him, about a week from now he kills Farouk in the desert and goes on to end the world. The last monk of the Mi-Go order, which hid [Farouk\'s body](object:farouks-body), throws himself off the roof of the headquarters to keep the secret, and the frozen people wake up.',
     ],
     cast: ['lenny-busker', 'melanie-bird', 'ptonomy-wallace', 'cary-loudermilk', 'kerry-loudermilk', 'clark-debussy'],
     locations: ['division-3-headquarters'],
+    objects: [
+      { id: 'farouks-body', at: [] },
+      'fukyama-basket',
+    ],
     deaths: [{ name: 'Division 3 soldiers', note: "eleven, in Farouk's attack" }, { name: 'The last Mi-Go monk' }],
   },
   {
@@ -50,12 +54,13 @@ export default defineEvents('legion-s2', [
     branch: 'legion-original',
     title: 'Farouk regains his body and David turns against Division 3',
     text: [
-      '[Ptonomy](ptonomy-wallace) finds the hiding place: Le Désolé, "this no place", where time and space shift. [Farouk](shadow-king-amahl-farouk) reaches the monastery first and, through [Melanie](melanie-bird), takes back his body. [Kerry](kerry-loudermilk) kills the Minotaur born of Melanie\'s mind, and [Oliver](oliver-bird) survives David\'s torture.',
+      '[Ptonomy](ptonomy-wallace) finds the hiding place: Le Désolé, "this no place", where time and space shift. [Farouk](shadow-king-amahl-farouk) reaches the monastery first and, through [Melanie](melanie-bird), takes back [his body](object:farouks-body). [Kerry](kerry-loudermilk) kills the Minotaur born of Melanie\'s mind, and [Oliver](oliver-bird) survives David\'s torture.',
       'On the hill, [David](david-haller) defeats Farouk. [Syd](syd-barrett), convinced that David is the one who ends the world, stops him at gunpoint; [Lenny](lenny-busker) deflects the bullet, and David erases Syd\'s memory and sleeps with her.',
       "At what was meant to be Farouk's trial, Division 3 locks up David instead. Syd accuses him, and David escapes with Lenny.",
     ],
     cast: ['cary-loudermilk', 'clark-debussy', 'admiral-fukyama'],
     locations: ['le-desole', 'division-3-headquarters'],
+    objects: [{ id: 'farouks-body', at: ['le-desole'] }],
     whereabouts: {
       'ptonomy-wallace': ['division-3-headquarters'],
       'oliver-bird': ['le-desole'],

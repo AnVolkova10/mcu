@@ -36,6 +36,7 @@ export default defineEvents('x-men-tas-s5', [
     ],
     cast: ['justine-cocteau', 'fury', 'dum-dum-dugan'],
     locations: ['nazi-gestapo-fortress-and-subterranean-lab'],
+    objects: [{ id: 'captain-america-shield', at: ['nazi-gestapo-fortress-and-subterranean-lab'] }],
   },
   {
     id: 'beast-phalanx-alliance',

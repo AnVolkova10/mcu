@@ -13,6 +13,7 @@ export default defineEvents('spider-man-tas-s4', [
     ],
     cast: ['tombstone-noir', 'herbert-landon', 'may-parker', 'harry-osborn', 'felicia-hardy', 'flash-thompson', 'curt-connors-lizard', 'anastasia-hardy', 'shocker', 'terri-lee', 'mary-jane-clone'],
     locations: ['daily-bugle-headquarters', 'new-york-supreme-court-and-fisk-tower', 'chrysler-building', 'rookers-island', 'aunt-mays-house', 'hardy-foundation-research-center', 'central-park-zoo', 'connors-home', 'harry-osborn-apartment', 'jamaica-bay-cave', 'empire-state-university-and-daily-bugle', 'miriam-castle'],
+    objects: [{ id: 'blade-sword', at: ['miriam-castle'] }],
     whereabouts: {
       'spider-man': ['daily-bugle-headquarters', 'rookers-island', 'aunt-mays-house', 'hardy-foundation-research-center', 'central-park-zoo', 'harry-osborn-apartment', 'empire-state-university-and-daily-bugle', 'chrysler-building'],
       'j-jonah-jameson': ['daily-bugle-headquarters', 'new-york-supreme-court-and-fisk-tower'],

@@ -61,7 +61,10 @@ export default defineEvents('eyes-of-wakanda-s1', [
       "During the Battle of Adwa, [Kuda](kuda) and [Prince Tafari](prince-tafari) recover a [Vibranium ax](object:vibranium-ax) from a merchant's house. On the way home they are ambushed by a Black Panther from 500 years in the future, [the last queen of Wakanda](last-black-panther), who shows them its fall and says the ax must stay so a forgotten son of Wakanda can find it one day. Convinced when she knows the queen's secret pregnancy, they take it back under fire. Tafari answers for the decision before the council, while [Uatu](uatu-the-watcher) watches.",
     ],
     locations: ['adwa-mountain-pass', 'wakandan-borderlands-and-outer-pastoral-villages', 'birnin-zana-citadel'],
-    objects: [{ id: 'vibranium-ax', at: ['adwa-mountain-pass', 'wakandan-borderlands-and-outer-pastoral-villages', 'adwa-mountain-pass'] }],
+    objects: [
+      { id: 'vibranium-ax', at: ['adwa-mountain-pass', 'wakandan-borderlands-and-outer-pastoral-villages', 'adwa-mountain-pass'] },
+      { id: 'panther-habit', at: ['wakandan-borderlands-and-outer-pastoral-villages'] },
+    ],
     whereabouts: {
       'last-black-panther': ['wakandan-borderlands-and-outer-pastoral-villages'],
       'uatu-the-watcher': ['adwa-mountain-pass'],
@@ -92,6 +95,7 @@ export default defineEvents('eyes-of-wakanda-s1', [
     objects: [
       { id: 'quantum-scanner', at: ['birnin-zana-citadel'] },
       { id: 'vibranium-ax', at: [] },
+      { id: 'panther-habit', at: ['birnin-zana-citadel'] },
     ],
     deaths: [{ character: 'last-black-panther', presumed: true }],
   },

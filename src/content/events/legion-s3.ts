@@ -19,12 +19,15 @@ export default defineEvents('legion-s3', [
     branch: 'legion-original',
     title: 'The Shadow King hides in baby David, who is given up for adoption',
     text: [
-      "[Charles Xavier](charles-xavier) uses a machine, a forerunner of [Cerebro](object:cerebro), to find another telepath like him in Morocco: [Amahl Farouk](shadow-king-amahl-farouk). He fights him on the astral plane and drives him out of his body, which ends up hidden with the Mi-Go monks; but Farouk's mind slips into baby [David](david-haller), at the Xavier house.",
+      "[Charles Xavier](charles-xavier) uses a machine, a forerunner of [Cerebro](object:cerebro), to find another telepath like him in Morocco: [Amahl Farouk](shadow-king-amahl-farouk). He fights him on the astral plane and drives him out of [his body](object:farouks-body), which ends up hidden with the Mi-Go monks; but Farouk's mind slips into baby [David](david-haller), at the Xavier house.",
       'The adult David and [Switch](switch-jia-yi), arrived from 1988, watch almost unseen and cannot stop it. [Gabrielle](gabrielle-xavier) collapses.',
       'To protect him, they give him up for adoption. At night a man takes him to the Haller house, and four-year-old [Amy](amy-haller) watches from the stairs.',
     ],
     locations: ['xaviers-school-for-gifted-youngsters', 'farouks-palace', 'astral-plane', 'le-desole', 'haller-house'],
-    objects: [{ id: 'cerebro', at: ['xaviers-school-for-gifted-youngsters'] }],
+    objects: [
+      { id: 'cerebro', at: ['xaviers-school-for-gifted-youngsters'] },
+      { id: 'farouks-body', at: ['farouks-palace', 'le-desole'] },
+    ],
     alsoIn: ['legion-s1', 'legion-s2'],
     whereabouts: {
       'charles-xavier': ['xaviers-school-for-gifted-youngsters'],

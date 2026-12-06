@@ -7,10 +7,11 @@ export default defineEvents('captain-marvel', [
     date: { year: 1989, order: 10 },
     title: 'Yon-Rogg kills Mar-Vell, and Carol absorbs the power of her engine',
     text: [
-      "At Project Pegasus, Air Force pilots [Carol Danvers](carol-danvers) and [Maria Rambeau](maria-rambeau) test the light-speed engine of Dr. Wendy Lawson, in truth the Kree scientist [Mar-Vell](mar-vell-wendy-lawson), whose engine runs on the energy of the [Tesseract](stone:space). On the morning of the test Lawson, agitated, tries to fly it herself, and Carol pilots her toward her laboratory until a Kree fighter shoots them down by a lake.",
+      "At Project Pegasus, Air Force pilots [Carol Danvers](carol-danvers) and [Maria Rambeau](maria-rambeau) test the [light-speed engine](object:light-speed-engine) of Dr. Wendy Lawson, in truth the Kree scientist [Mar-Vell](mar-vell-wendy-lawson), whose engine runs on the energy of the [Tesseract](stone:space). On the morning of the test Lawson, agitated, tries to fly it herself, and Carol pilots her toward her laboratory until a Kree fighter shoots them down by a lake.",
       "Dying, Lawson reveals her real name, and [Yon-Rogg](yon-rogg) kills her and demands the core; Carol shoots the engine with Mar-Vell's pistol and absorbs its power, and when [Minn-Erva](minn-erva) asks to kill her, Yon-Rogg takes her instead. She reaches Hala near death and without memory, Yon-Rogg gives her his blood, and her broken dog tag leaves her only the name \"Vers\".",
     ],
     locations: ['project-pegasus', 'project-pegasus-mojave-crash-range', 'hala-imperial-city'],
+    objects: [{ id: 'light-speed-engine', at: ['project-pegasus', 'project-pegasus-mojave-crash-range'] }],
     deaths: ['mar-vell-wendy-lawson'],
     stones: ['space'],
     whereabouts: {
@@ -27,9 +28,10 @@ export default defineEvents('captain-marvel', [
     title: 'The Skrulls capture Vers on Torfa and search her memories',
     text: [
       'On Hala, [Vers](carol-danvers), a warrior of the Kree Starforce haunted by dreams she cannot place, spars with her commander, [Yon-Rogg](yon-rogg), and the [Supreme Intelligence](supreme-intelligence) appears to her in the shape of a woman she cannot remember. Sent with [Minn-Erva](minn-erva), [Korath](korath) and the rest of Starforce to rescue a spy on the border planet Torfa, she falls into an ambush of the Skrull general [Talos](talos).',
-      'On the Skrull ship, Talos searches her memories for a light-speed engine and finds Pegasus, Dr. Wendy Lawson and the planet the Kree call C-53. Vers breaks free and escapes in a pod that falls to Earth.',
+      'On the Skrull ship, Talos searches her memories for a [light-speed engine](object:light-speed-engine) and finds Pegasus, Dr. Wendy Lawson and the planet the Kree call C-53. Vers breaks free and escapes in a pod that falls to Earth.',
     ],
     locations: ['hala-imperial-city', 'torfa-border-world-outpost', 'low-earth-orbit-and-exosphere-space'],
+    objects: [{ id: 'light-speed-engine', at: [] }],
     whereabouts: {
       'yon-rogg': ['hala-imperial-city', 'torfa-border-world-outpost'],
       'supreme-intelligence': ['hala-imperial-city'],
@@ -75,7 +77,10 @@ export default defineEvents('captain-marvel', [
     ],
     cast: ['korath', 'monica-rambeau'],
     locations: ['mar-vells-cloaked-orbital-laboratory', 'mojave-desert', 'low-earth-orbit-and-exosphere-space', 'rambeau-residence-and-louisiana-bayou'],
-    objects: [{ id: 'furys-pager', at: ['rambeau-residence-and-louisiana-bayou'] }],
+    objects: [
+      { id: 'furys-pager', at: ['rambeau-residence-and-louisiana-bayou'] },
+      { id: 'universal-weapon', at: ['low-earth-orbit-and-exosphere-space'] },
+    ],
     deaths: [{ name: 'Norex' }, 'minn-erva'],
     stones: ['space'],
     whereabouts: {

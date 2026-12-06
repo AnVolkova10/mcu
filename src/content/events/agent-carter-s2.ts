@@ -53,9 +53,10 @@ export default defineEvents('agent-carter-s2', [
     title: 'Peggy Carter strips Whitney Frost of Zero Matter',
     text: [
       "At a campaign event, [Whitney Frost](whitney-frost) destroys [Calvin Chadwick](calvin-chadwick) and half of the Council of Nine and takes over the rest, with [Joseph Manfredi](joseph-manfredi) at her side. She shoots [Ana Jarvis](ana-jarvis), who survives, and kidnaps [Jason Wilkes](jason-wilkes), who is drawn into a rift opened by an atomic bomb in the Mojave and comes back full of [Zero Matter](object:zero-matter). Frost kills [Vernon Masters](vernon-masters) and absorbs it all.",
-      "[Peggy Carter](peggy-carter) and [Howard Stark](howard-stark) open a new rift at Stark Pictures and a gamma cannon drives the Zero Matter out of her, leaving her insane in an asylum. Peggy stays in Los Angeles with [Daniel Sousa](daniel-sousa), and [Jack Thompson](jack-thompson) is shot in his hotel room by someone who takes her file.",
+      "[Peggy Carter](peggy-carter) and [Howard Stark](howard-stark) open a new rift at Stark Pictures and a [gamma cannon](object:gamma-cannon) drives the Zero Matter out of her, leaving her insane in an asylum. Peggy stays in Los Angeles with [Daniel Sousa](daniel-sousa), and [Jack Thompson](jack-thompson) is shot in his hotel room by someone who takes her file.",
     ],
     locations: ['macarthur-grand-hotel', 'isodyne-test-site', 'stark-pictures-motion-picture-studio', 'ssr-west-coast-branch'],
+    objects: [{ id: 'gamma-cannon', at: ['stark-pictures-motion-picture-studio'] }],
     cast: ['edwin-jarvis'],
     deaths: ['calvin-chadwick', 'vernon-masters'],
     whereabouts: {

@@ -113,7 +113,7 @@ Un dato que no aparece en dos fuentes es una duda y va a la ficha. Si la memoria
 
 ### Objetos
 
-- **Ficha solo para objetos con nombre que cambian la trama o pasan de mano, y que importan al multiverso.** Lo que solo pesa en su serie se queda en el texto, sin marca, aunque decida un capítulo. En *Spider-Noir* entra el traje, y no el antídoto ni los billetes marcados. Ante la duda, sin ficha.
+- **Ficha para los objetos con nombre que mueven la trama, aunque solo pesen en su serie; para las armas y los trajes especiales, los que ves y sabés de quién son; y para lo icónico de cómo se ve alguien (`cosmetic`).** El vestuario común y lo que aparece en una sola escena se quedan en el texto, sin marca. En *Spider-Noir* entra el traje, y no el antídoto ni los billetes marcados. Ante la duda, a las dudas de la ficha.
 - Tipos: `weapon`, `relic`, `technology`, `material` y `record`. Si ninguno encaja, elegí el más cercano y decilo en la ficha: el traje de la Spider es ropa y quedó como `weapon`.
 - **El recorrido sale de `at`: solo los lugares donde estuvo.** Si solo se lo ve o se lo nombra, va con `at: []`. En 2396 el hacha aparece en el escáner, pero no está en Birnin Zana.
 - **Seguí cada objeto hasta su última escena.** Si alguien se lo lleva, el recorrido sigue: el hacha de Adwa vuelve a su lugar en 1896 y reaparece en el Museo de Gran Bretaña en 2016.

@@ -25,7 +25,7 @@ export default defineEvents('x-men-days-of-future-past', [
     date: { year: 1973, order: 40 },
     title: 'Quicksilver springs Magneto from the Pentagon',
     text: [
-      '[Logan](logan-wolverine) wakes up in his body of 1973, in the bed of Gwen, the daughter of the mobster he guards, and drives to the Xavier mansion. The school has been closed for years. [Hank McCoy](hank-mccoy) looks after a drunk [Charles Xavier](charles-xavier), who takes a serum that lets him walk but shuts off his telepathy. They agree to help Logan, hoping to get Raven back.',
+      '[Logan](logan-wolverine) wakes up in his body of 1973, in the bed of Gwen, the daughter of the mobster he guards, and drives to the Xavier mansion. The school has been closed for years. [Hank McCoy](hank-mccoy) looks after a drunk [Charles Xavier](charles-xavier), who takes a [serum](object:hank-mccoy-serum) that lets him walk but shuts off his telepathy. They agree to help Logan, hoping to get Raven back.',
       'To free [Erik Lehnsherr](erik-lehnsherr), held a hundred floors under the Pentagon for the death of Kennedy, they recruit [Peter Maximoff](quicksilver-peter-maximoff), a teenager from outside Washington who moves faster than anyone can see. Peter gets them in and out of the prison. Erik says he was trying to save Kennedy, who was one of them.',
     ],
     locations: ['xaviers-school-for-gifted-youngsters', 'maximoff-family-residence', 'the-pentagon-subterranean-incarceration-facility'],
@@ -61,7 +61,7 @@ export default defineEvents('x-men-days-of-future-past', [
     date: { year: 1973, order: 60 },
     title: 'Mystique spares Trask and rewrites the future',
     text: [
-      'At the mansion, [Charles Xavier](charles-xavier) stops taking the serum and, through the mind of [Logan](logan-wolverine), talks with his future self, who asks him to hope again. With [Cerebro](object:cerebro) he reaches [Mystique](raven-darkholme) and asks her to come home. In the Rogue Cut she does: [Hank McCoy](hank-mccoy) treats her wound, and at night she wrecks Cerebro and leaves. Either way they head for Washington, where the Sentinels will be unveiled.',
+      'At the mansion, [Charles Xavier](charles-xavier) stops taking the [serum](object:hank-mccoy-serum) and, through the mind of [Logan](logan-wolverine), talks with his future self, who asks him to hope again. With [Cerebro](object:cerebro) he reaches [Mystique](raven-darkholme) and asks her to come home. In the Rogue Cut she does: [Hank McCoy](hank-mccoy) treats her wound, and at night she wrecks Cerebro and leaves. Either way they head for Washington, where the Sentinels will be unveiled.',
       'On the White House lawn, President Nixon presents the [Sentinels](object:sentinels). [Erik Lehnsherr](erik-lehnsherr), wearing his [helmet](object:magneto-helmet), lifts RFK Stadium and drops it around the White House, takes control of the Sentinels, runs Logan through with steel bars and throws him into the Potomac. Then he tears the presidential bunker out of the building.',
       "Mystique, disguised as Nixon, shoots Erik in the neck with a plastic gun. She aims it at [Bolivar Trask](bolivar-trask), but Charles talks her out of it, and the world sees a mutant save the President. The Sentinel program is shut down and Trask is arrested for selling military secrets; in the Rogue Cut he ends up in Erik's old cell under the Pentagon. In the Potomac, Mystique, disguised as Stryker, pulls Logan out of the water.",
     ],
@@ -110,11 +110,14 @@ export default defineEvents('x-men-days-of-future-past', [
     branch: 'fox-original',
     text: [
       'In a remote monastery in China, the survivors meet [Charles Xavier](charles-xavier), [Erik Lehnsherr](erik-lehnsherr), [Storm](storm-ororo-munroe) and [Logan](logan-wolverine). Charles explains that the Sentinels were born in 1973, when Mystique killed Bolivar Trask and was captured, and her DNA let them adapt to any power. Only Logan can survive a jump of fifty years, so [Kitty Pryde](kitty-pryde) sends his mind back. When he sees Stryker in Paris, his body lashes out and wounds Kitty.',
-      'In the Rogue Cut, Charles, Erik and [Iceman](iceman-bobby-drake) fly to the Xavier mansion, where the Sentinels keep [Rogue](rogue-anna-marie) inside Cerebro, and free her. Iceman dies covering their escape, and Rogue takes over from Kitty.',
+      'In the Rogue Cut, Charles, Erik and [Iceman](iceman-bobby-drake) fly to the Xavier mansion, where the Sentinels keep [Rogue](rogue-anna-marie) inside [Cerebro](object:cerebro), and free her. Iceman dies covering their escape, and Rogue takes over from Kitty.',
       'The [Sentinels](object:sentinels) storm the monastery. Storm, [Bishop](bishop-lucas-bishop), [Warpath](warpath-james-proudstar), [Sunspot](sunspot-roberto-da-costa), [Colossus](colossus-piotr-rasputin) and [Blink](blink-clarice-ferguson) are killed, and so is Iceman in the theatrical cut, while Erik is badly hurt. When Mystique spares Trask in 1973, this future is gone.',
     ],
-    locations: ['wulin-mountain-sanctuary-and-monastery', 'xaviers-school-for-gifted-youngsters'],
-    objects: [{ id: 'sentinels', at: ['xaviers-school-for-gifted-youngsters', 'wulin-mountain-sanctuary-and-monastery'] }],
+    locations: ['wulin-mountain-sanctuary-and-monastery', 'xaviers-school-for-gifted-youngsters'],
+    objects: [
+      { id: 'sentinels', at: ['xaviers-school-for-gifted-youngsters', 'wulin-mountain-sanctuary-and-monastery'] },
+      { id: 'cerebro', at: ['xaviers-school-for-gifted-youngsters'] },
+    ],
     deaths: ['storm-ororo-munroe', 'bishop-lucas-bishop', 'warpath-james-proudstar', 'sunspot-roberto-da-costa', 'colossus-piotr-rasputin', 'blink-clarice-ferguson', 'iceman-bobby-drake'],
     whereabouts: {
       'storm-ororo-munroe': ['wulin-mountain-sanctuary-and-monastery'],

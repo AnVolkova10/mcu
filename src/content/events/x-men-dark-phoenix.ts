@@ -21,6 +21,7 @@ export default defineEvents('x-men-dark-phoenix', [
       'Back at the mansion the X-Men are celebrated, and Jean finds her powers harder to control. Raven, angry that Charles risks their lives for applause, tells him that the women are always saving the men and he might want to call them X-Women.',
     ],
     locations: ['low-earth-orbit-and-exosphere-space', 'xaviers-school-for-gifted-youngsters'],
+    objects: ['cyclops-visor'],
     whereabouts: {
       'charles-xavier': ['xaviers-school-for-gifted-youngsters'],
     },
@@ -59,6 +60,7 @@ export default defineEvents('x-men-dark-phoenix', [
     ],
     cast: ['storm-ororo-munroe'],
     locations: ['genosha-island-mutant-sanctuary', 'manhattan-brownstone-district', 'mcu-armored-prisoner-train-route', 'low-earth-orbit-and-exosphere-space', 'xaviers-school-for-gifted-youngsters', 'cafe-de-la-paix'],
+    objects: [{ id: 'inhibitor-collars', at: ['mcu-armored-prisoner-train-route'] }],
     deaths: ['vuk-dbari', { name: 'Selene Gallio' }, { name: 'Ariki' }],
     whereabouts: {
       'hank-mccoy': ['xaviers-school-for-gifted-youngsters', 'genosha-island-mutant-sanctuary', 'manhattan-brownstone-district', 'mcu-armored-prisoner-train-route'],

@@ -33,6 +33,10 @@ export default defineEvents('incredible-hulk-tas-s1', [
     ],
     cast: ['thaddeus-ross', 'glenn-talbot', 'doc-samson', 'gabe-jones', 'hulk', 'betty-ross', 'rick-jones', 'war-machine', 'homer-ai', 'the-leader-samuel-sterns', 'gargoyle', 'emil-blonsky-abomination'],
     locations: ['gamma-base-and-desert-badlands', 'nevada-nuclear-research-facility', 'hoover-dam', 'stark-enterprises-and-force-works-compound', 'chicago', 'banner-desert-lab', 'langkowski-lab', 'mount-rushmore', 'detroit-salt-mines', 'redwood-national-forest'],
+    objects: [
+      { id: 'hulkbuster-armor', at: ['stark-enterprises-and-force-works-compound'] },
+      { id: 'mjolnir', at: ['mount-rushmore', 'detroit-salt-mines'] },
+    ],
     deaths: ['wendigo'],
     whereabouts: {
       'zzzax': ['nevada-nuclear-research-facility', 'hoover-dam'],
@@ -61,10 +65,14 @@ export default defineEvents('incredible-hulk-tas-s1', [
     segment: 'E7–E8',
     title: 'Doctor Doom holds Washington, and Jennifer Walters becomes She-Hulk',
     text: [
-      "[Doctor Doom](victor-von-doom), who wants the Hulk as his weapon, seals Washington under a dome, and his robots wound [Bruce Banner](hulk)'s cousin, the lawyer [Jennifer Walters](jennifer-walters-she-hulk). Bruce saves her with his blood: she becomes She-Hulk, breaks Doom's control over the Hulk and, after beating the Leader's Gamma Warriors with the Hulk and [the Thing](ben-grimm), stays in New York.",
+      "[Doctor Doom](victor-von-doom), who wants the Hulk as his weapon, seals Washington under a dome, and [his robots](object:doombots) wound [Bruce Banner](hulk)'s cousin, the lawyer [Jennifer Walters](jennifer-walters-she-hulk). Bruce saves her with his blood: she becomes She-Hulk, breaks Doom's control over the Hulk and, after beating the Leader's Gamma Warriors with the Hulk and [the Thing](ben-grimm), stays in New York.",
     ],
     cast: ['reed-richards', 'ogress', 'rick-jones', 'sue-storm', 'johnny-storm', 'thaddeus-ross', 'glenn-talbot', 'the-leader-samuel-sterns', 'gargoyle'],
     locations: ['jennifer-walters-apartment', 'doom-washington-estate', 'united-states-capitol-building', 'central-park-zoo', 'four-freedoms-plaza', 'statue-of-liberty'],
+    objects: [
+      { id: 'doombots', at: ['jennifer-walters-apartment', 'doom-washington-estate'] },
+      { id: 'doctor-doom-armor', at: ['doom-washington-estate'] },
+    ],
     whereabouts: {
       'victor-von-doom': ['doom-washington-estate'],
       'hulk': ['jennifer-walters-apartment', 'doom-washington-estate', 'central-park-zoo', 'four-freedoms-plaza', 'statue-of-liberty'],

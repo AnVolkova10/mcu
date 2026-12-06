@@ -8,9 +8,13 @@ export default defineEvents('spider-man-tas-s5', [
     segment: 'E4–E5',
     title: 'Captain America pushes the Red Skull into the Doomsday vortex',
     text: [
-      'In World War II, five more super soldiers are made after [Captain America](steve-rogers), with powers that only work with rings: [the Whizzer](whizzer-robert-frank), [Miss America](miss-america-madeline-joyce), [the Thunderer](thunderer-jerry-carstairs), [the Destroyer](destroyer-keene-marlowe) and the Black Marvel, secretly [Omar Mosely](black-marvel-omar-mosely). In their last adventure they raid the Doomsday Complex of the [Red Skull](red-skull) in the Bronx, where Captain America pushes the Skull into the field of its vortex and both are trapped; the Warriors divide its keys among themselves and are forgotten.',
+      'In World War II, five more super soldiers are made after [Captain America](steve-rogers), with powers that only work with rings: [the Whizzer](whizzer-robert-frank), [Miss America](miss-america-madeline-joyce), [the Thunderer](thunderer-jerry-carstairs), [the Destroyer](destroyer-keene-marlowe) and the Black Marvel, secretly [Omar Mosely](black-marvel-omar-mosely). In their last adventure they raid the Doomsday Complex of the [Red Skull](red-skull) in the Bronx, where Captain America pushes the Skull into the field of its vortex and both are trapped; the Warriors divide its [keys](object:doomsday-device-keys) among themselves and are forgotten.',
     ],
     locations: ['red-skulls-doomsday-device-subterranean-bunker'],
+    objects: [
+      { id: 'doomsday-device-keys', at: ['red-skulls-doomsday-device-subterranean-bunker'] },
+      { id: 'captain-america-shield', at: ['red-skulls-doomsday-device-subterranean-bunker'] },
+    ],
   },
   {
     id: 'peter-mary-jane-wedding',
@@ -46,11 +50,15 @@ export default defineEvents('spider-man-tas-s5', [
     segment: 'E2–E6',
     title: 'The Six Forgotten Warriors reunite against the Red Skull and Electro',
     text: [
-      "In Moscow, where Peter goes to clear his parents of being called spies, [Spider-Man](spider-man) is caught between [Silver Sable](silver-sable), the Insidious Six of [the Kingpin](wilson-fisk-kingpin) and a Red Skull who is really the Moscow police chief [Rheinholt Kragov](electro-rheinholt-kragov), the Skull's son. Back in New York, Spider-Man finds the old Six American Warriors, who fought beside [Captain America](steve-rogers) in World War II and kept the keys of the Red Skull's Doomsday Device.",
+      "In Moscow, where Peter goes to clear his parents of being called spies, [Spider-Man](spider-man) is caught between [Silver Sable](silver-sable), the Insidious Six of [the Kingpin](wilson-fisk-kingpin) and a Red Skull who is really the Moscow police chief [Rheinholt Kragov](electro-rheinholt-kragov), the Skull's son. Back in New York, Spider-Man finds the old Six American Warriors, who fought beside [Captain America](steve-rogers) in World War II and kept the [keys of the Red Skull's Doomsday Device](object:doomsday-device-keys).",
       '[The Chameleon](chameleon) helps Kragov free their father, the [Red Skull](red-skull), and Captain America from the vortex. The Device turns Kragov into Electro, who takes over the S.H.I.E.L.D. Helicarrier and demands to rule the world, until Captain America goes back into the vortex with the Red Skull, Electro is drawn in after them, and Spider-Man and the Warriors destroy it.',
     ],
     cast: ['destroyer-keene-marlowe', 'may-parker', 'robbie-robertson-noir', 'adrian-toomes', 'black-marvel-omar-mosely', 'j-jonah-jameson', 'doctor-octopus', 'rhino', 'shocker', 'scorpion-mac-gargan', 'whizzer-robert-frank', 'miss-america-madeline-joyce', 'thunderer-jerry-carstairs', 'fury', 'herbert-landon', 'mary-jane-clone'],
     locations: ['aunt-mays-house', 'daily-bugle-headquarters', 'chrysler-building', 'moscow-police-headquarters', 'illyena-groitzig-apartment', 'manhattan-chapel-and-chernobyl-nuclear-complex', 'omar-mosely-home', 'red-skulls-doomsday-device-subterranean-bunker', 'helicarrier-over-new-york-harbor', 'united-nations-headquarters'],
+    objects: [
+      { id: 'doomsday-device-keys', at: ['red-skulls-doomsday-device-subterranean-bunker'] },
+      { id: 'captain-america-shield', at: ['red-skulls-doomsday-device-subterranean-bunker'] },
+    ],
     whereabouts: {
       'spider-man': ['aunt-mays-house', 'daily-bugle-headquarters', 'moscow-police-headquarters', 'illyena-groitzig-apartment', 'manhattan-chapel-and-chernobyl-nuclear-complex', 'omar-mosely-home', 'red-skulls-doomsday-device-subterranean-bunker'],
       'silver-sable': ['manhattan-chapel-and-chernobyl-nuclear-complex', 'red-skulls-doomsday-device-subterranean-bunker'],
@@ -110,6 +118,12 @@ export default defineEvents('spider-man-tas-s5', [
     ],
     cast: ['madame-web', 'reed-richards', 'sue-storm', 'johnny-storm', 'ben-grimm', 'michael-morbius', 'blade-eric-brooks', 'miriam'],
     locations: ['battleworld-proving-ground', 'miriam-castle'],
+    objects: [
+      { id: 'doctor-octopus-arms', at: ['battleworld-proving-ground'] },
+      { id: 'doctor-doom-armor', at: ['battleworld-proving-ground'] },
+      { id: 'iron-man-armor', at: ['battleworld-proving-ground'] },
+      { id: 'captain-america-shield', at: ['battleworld-proving-ground'] },
+    ],
     whereabouts: {
       'the-beyonder': ['battleworld-proving-ground'],
       'doctor-octopus': ['battleworld-proving-ground'],

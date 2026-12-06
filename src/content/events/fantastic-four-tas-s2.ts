@@ -48,6 +48,7 @@ export default defineEvents('fantastic-four-tas-s2', [
     ],
     cast: ['trapster-peter-petruski', 'hydro-man', 'reed-richards', 'johnny-storm', 'sue-storm', 'gorgon', 'lockjaw', 'karnak', 'the-seeker', 'triton'],
     locations: ['four-freedoms-plaza', { id: 'attilan', note: 'The Great Refuge' }],
+    objects: ['terrigen-mist'],
     whereabouts: {
       'the-wizard': [],
       'alicia-masters': [],
@@ -70,11 +71,15 @@ export default defineEvents('fantastic-four-tas-s2', [
     segment: 'E6, E8',
     title: 'Galactus destroys Ego, and Frankie Raye becomes his herald, Nova',
     text: [
-      '[Ego](ego), the living planet, comes at Earth to draw out [Galactus](galactus), who once exiled it. [Reed Richards](reed-richards) and [Thor](thor) reach Galactus, and to win his help Reed frees him from his vow to spare Earth; his blast, powered by Mjolnir, destroys Ego.',
+      '[Ego](ego), the living planet, comes at Earth to draw out [Galactus](galactus), who once exiled it. [Reed Richards](reed-richards) and [Thor](thor) reach Galactus, and to win his help Reed frees him from his vow to spare Earth; his blast, powered by [Mjolnir](object:mjolnir), destroys Ego.',
       "Later [Terrax](terrax), the herald who poisoned Galactus, lifts Manhattan into the sky, and Galactus turns him into a worm but must feed on Earth. [Frankie Raye](frankie-raye), a fan of [Johnny Storm](johnny-storm) who bursts into flame after kissing him, offers to be Galactus's herald if he spares the planet, and leaves with him as Nova while he renews his pledge.",
     ],
     cast: ['tony-stark', 'sue-storm', 'ben-grimm', 'ghost-rider-danny-ketch'],
     locations: ['four-freedoms-plaza', 'ego-the-living-planet-orbit', 'manhattan-stratosphere-and-taa-ii-worldship'],
+    objects: [
+      { id: 'mjolnir', at: ['ego-the-living-planet-orbit', 'manhattan-stratosphere-and-taa-ii-worldship'] },
+      { id: 'terrax-axe', at: ['manhattan-stratosphere-and-taa-ii-worldship'] },
+    ],
     deaths: ['ego'],
     whereabouts: {
       'ego': ['ego-the-living-planet-orbit'],
@@ -161,6 +166,7 @@ export default defineEvents('fantastic-four-tas-s2', [
     ],
     cast: ['ben-grimm', 'crystal', 'johnny-storm', 'tony-stark', 'reed-richards', 'sue-storm'],
     locations: ['latverian-royal-forest', 'four-freedoms-plaza', 'richards-lake-cabin', 'castle-doom-and-haasenstadt-citadel'],
+    objects: [{ id: 'silver-surfer-board', at: ['latverian-royal-forest'] }],
     whereabouts: {
       'silver-surfer': ['latverian-royal-forest'],
       'ben-grimm': ['four-freedoms-plaza'],

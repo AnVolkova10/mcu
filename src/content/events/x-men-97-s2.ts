@@ -37,7 +37,10 @@ export default defineEvents('x-men-97-s2', [
       "Apocalypse's Horsemen take Scott, Jean and Nathan to make the boy his new vessel, but Storm powers the living starship [Ship](object:ship) with a solar storm, the X-Men free the slaves of his citadel, and Apocalypse flees to the 1990s. Ship bonds with Nathan, setting him on the path to becoming Cable, and Nathan sends the X-Men back to their own time.",
     ],
     locations: ['clan-askani-sanctuary-citadel', 'apocalypse-pyramid-cairo'],
-    objects: [{ id: 'ship', at: ['clan-askani-sanctuary-citadel', 'apocalypse-pyramid-cairo'] }],
+    objects: [
+      { id: 'ship', at: ['clan-askani-sanctuary-citadel', 'apocalypse-pyramid-cairo'] },
+      'techno-organic-virus',
+    ],
     alsoIn: ['x-men-97-s1'],
     whereabouts: {
       'mother-askani-rachel-summers': ['clan-askani-sanctuary-citadel'],

@@ -24,6 +24,10 @@ export default defineEvents('incredible-hulk-tas-s2', [
     ],
     cast: ['emil-blonsky-abomination', 'ogress', 'crusher-creel'],
     locations: ['jennifer-walters-hometown', 'sanctum-sanctorum', 'chicago', 'chateau-de-shae', 'hollywood', 'low-earth-orbit-and-exosphere-space', 'caraclah-village', 'anavrin'],
+    objects: [
+      { id: 'cloak-of-levitation', at: ['sanctum-sanctorum'] },
+      { id: 'eye-of-agamotto', at: ['sanctum-sanctorum'] },
+    ],
     whereabouts: {
       'jennifer-walters-she-hulk': ['jennifer-walters-hometown', 'sanctum-sanctorum', 'chicago', 'chateau-de-shae', 'hollywood', 'caraclah-village', 'anavrin'],
       'gargoyle': ['jennifer-walters-hometown', 'chateau-de-shae'],

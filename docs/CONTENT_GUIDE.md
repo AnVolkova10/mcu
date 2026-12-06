@@ -265,12 +265,12 @@ Para contar algo particular de ese lugar en este evento: `locations: [{ id: 'san
 
 ### Paso 10 · Objetos
 
-Un objeto lleva ficha si tiene nombre, **cambia la trama o pasa de mano** y **le importa al multiverso**. Un arma de fondo o una pista que solo pesa en su serie, no. Buscalo con `npm run content -- find "ax"`. Si no existe, agregalo a `src/content/catalog/objects.ts` **en orden alfabético por id**:
+Un objeto lleva ficha si tiene nombre y **mueve la trama**: alguien lo busca, lo roba, lo usa para algo grande o vuelve en varios episodios, aunque solo pese en su serie. También las **armas y los trajes especiales**, los que ves y sabés de quién son, y lo **icónico de cómo se ve alguien**, como `cosmetic`: el visor de Cyclops, la canasta de Fukyama. El vestuario común, un arma de fondo y lo que aparece en una sola escena, no. Va en los eventos donde hace algo, no en cada aparición. Buscalo con `npm run content -- find "ax"`. Si no existe, agregalo a `src/content/catalog/objects.ts` **en orden alfabético por id**:
 
 ```ts
   'vibranium-ax': {
     name: 'Vibranium Ax',
-    kind: 'weapon',            // 'weapon' | 'relic' | 'technology' | 'material' | 'record'
+    kind: 'weapon',            // 'weapon' | 'relic' | 'technology' | 'material' | 'record' | 'cosmetic'
     description: 'Una o dos oraciones en inglés: qué es y dónde termina.',
   },
 ```
@@ -287,7 +287,9 @@ Cada evento dice **dónde está cada objeto**, para que su recorrido solo pase p
     ],
 ```
 
-Un objeto que está en la escena y el texto no nombra también va en `objects`, y aparece al pie del evento. Un `material`, como el Vibranium, no tiene recorrido: se enlaza y listo.
+Un objeto que está en la escena y el texto no nombra también va en `objects`, y aparece al pie del evento. Un `material`, como el Vibranium, y un `cosmetic`, como el visor de Cyclops, no tienen recorrido: se enlazan, o van en `objects` sin `at`: `objects: ['cyclops-visor']`.
+
+Varios aparatos que hacen lo mismo van en una sola ficha, y su descripción dice cuántos son y cuáles, como las máquinas del tiempo. Su recorrido es el de la familia: pasa por donde estuvo cualquiera de ellos.
 
 ### Paso 11 · Muertes, gemas y extras (opcional)
 

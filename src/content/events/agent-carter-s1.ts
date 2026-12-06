@@ -19,9 +19,10 @@ export default defineEvents('agent-carter-s1', [
     segment: 'E1–E4',
     title: 'Peggy Carter secretly helps a fugitive Howard Stark',
     text: [
-      "Accused of selling weapons to America's enemies, [Howard Stark](howard-stark) flees and asks [Peggy Carter](peggy-carter) to clear his name, with his butler [Edwin Jarvis](edwin-jarvis) at her side and behind the backs of [Roger Dooley](roger-dooley), [Jack Thompson](jack-thompson) and [Daniel Sousa](daniel-sousa) at the SSR. Her roommate Colleen is murdered, a Roxxon refinery is destroyed by one of Howard's stolen bombs, and the trail leads to a group called **Leviathan**. Its men Leet Brannis and Sasha Demidov die on a road in New Jersey, and an unknown killer shoots Agent Krzeminski. Among Howard's inventions Peggy finds a vial of Steve Rogers' blood and hides it, while [Dottie Underwood](dottie-underwood), her new neighbor at the Griffith Hotel, turns out to be a killer.",
+      "Accused of selling weapons to America's enemies, [Howard Stark](howard-stark) flees and asks [Peggy Carter](peggy-carter) to clear his name, with his butler [Edwin Jarvis](edwin-jarvis) at her side and behind the backs of [Roger Dooley](roger-dooley), [Jack Thompson](jack-thompson) and [Daniel Sousa](daniel-sousa) at the SSR. Her roommate Colleen is murdered, a Roxxon refinery is destroyed by [one of Howard's stolen bombs](object:nitramene), and the trail leads to a group called **Leviathan**. Its men Leet Brannis and Sasha Demidov die on a road in New Jersey, and an unknown killer shoots Agent Krzeminski. Among Howard's inventions Peggy finds [a vial of Steve Rogers' blood](object:steve-rogers-blood) and hides it, while [Dottie Underwood](dottie-underwood), her new neighbor at the Griffith Hotel, turns out to be a killer.",
     ],
     locations: ['ssr-new-york-field-headquarters', 'roxxon-refinery', 'cedar-grove-new-jersey', 'griffith-hotel'],
+    objects: [{ id: 'steve-rogers-blood', at: ['ssr-new-york-field-headquarters', 'griffith-hotel'] }],
     cast: ['angie-martinelli'],
     deaths: [{ name: "Colleen O'Brien" }, { name: 'Leet Brannis' }, { name: 'Sasha Demidov' }, { name: 'Ray Krzeminski' }],
     whereabouts: {
@@ -56,10 +57,11 @@ export default defineEvents('agent-carter-s1', [
     segment: 'E7–E8',
     title: 'Peggy Carter clears Howard Stark and foils Leviathan',
     text: [
-      "[Peggy Carter](peggy-carter) wins over the SSR, but [Johann Fennhoff](johann-fennhoff) hypnotizes [Roger Dooley](roger-dooley), who dies leaping from a window in a bomb vest to save his agents, and tries Midnight Oil, a gas made by [Howard Stark](howard-stark), on a cinema audience with [Dottie Underwood](dottie-underwood) (*Dottie I love you*). Fennhoff wants revenge for the Soviet soldiers the gas destroyed at Finow, and hypnotizes Howard into flying it over Times Square. [Daniel Sousa](daniel-sousa) catches him, Peggy beats Dottie, who gets away, and talks Howard down over the radio.",
-      "Fennhoff ends up in a cell next to [Arnim Zola](arnim-zola), and Peggy pours the last of Steve Rogers' blood into the East River from the Brooklyn Bridge.",
+      "[Peggy Carter](peggy-carter) wins over the SSR, but [Johann Fennhoff](johann-fennhoff) hypnotizes [Roger Dooley](roger-dooley), who dies leaping from a window in a bomb vest to save his agents, and tries [Midnight Oil](object:midnight-oil), a gas made by [Howard Stark](howard-stark), on a cinema audience with [Dottie Underwood](dottie-underwood) (*Dottie I love you*). Fennhoff wants revenge for the Soviet soldiers the gas destroyed at Finow, and hypnotizes Howard into flying it over Times Square. [Daniel Sousa](daniel-sousa) catches him, Peggy beats Dottie, who gets away, and talks Howard down over the radio.",
+      "Fennhoff ends up in a cell next to [Arnim Zola](arnim-zola), and Peggy pours [the last of Steve Rogers' blood](object:steve-rogers-blood) into the East River from the Brooklyn Bridge.",
     ],
     locations: ['ssr-new-york-field-headquarters', 'howard-stark-hangar', 'times-square', 'brooklyn-bridge'],
+    objects: [{ id: 'steve-rogers-blood', at: ['brooklyn-bridge'] }],
     cast: ['edwin-jarvis', 'jack-thompson'],
     deaths: ['roger-dooley'],
     whereabouts: {

@@ -8,9 +8,10 @@ export default defineEvents('fantastic-four-tas-s1', [
     segment: 'E10',
     title: 'Reed, Johnny and Ben fight beside the Greeks at Thermopylae',
     text: [
-      'Sent back in time by [Doctor Doom](victor-von-doom) to find a coffin, [Reed Richards](reed-richards), [Johnny Storm](johnny-storm) and [Ben Grimm](ben-grimm) land at the Battle of Thermopylae and fight beside the Greeks against the invading Persians. The Oracle of Delphi tells them where the coffin is, and the grateful Greeks ask them to stay, but the Time Platform pulls the three back to the present.',
+      'Sent back in time by [Doctor Doom](victor-von-doom) to find a coffin, [Reed Richards](reed-richards), [Johnny Storm](johnny-storm) and [Ben Grimm](ben-grimm) land at the Battle of Thermopylae and fight beside the Greeks against the invading Persians. The Oracle of Delphi tells them where the coffin is, and the grateful Greeks ask them to stay, but the [Time Platform](object:dooms-time-platform) pulls the three back to the present.',
     ],
     locations: ['ancient-aegean-battlegrounds', 'mycenaean-citadel-and-aegean-coastal-ruins'],
+    objects: [{ id: 'dooms-time-platform', at: [] }],
     whereabouts: {
       'victor-von-doom': [],
     },
@@ -26,6 +27,7 @@ export default defineEvents('fantastic-four-tas-s1', [
     ],
     cast: ['lady-dorma', 'alicia-masters'],
     locations: ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'skrull-mothership', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom', 'the-negative-zone'],
+    objects: [{ id: 'cosmic-control-rod', at: ['baxter-building-and-upper-manhattan', 'the-negative-zone'] }],
     whereabouts: {
       'reed-richards': ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'skrull-mothership', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom'],
       'sue-storm': ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom'],
@@ -51,6 +53,7 @@ export default defineEvents('fantastic-four-tas-s1', [
     ],
     cast: ['reed-richards', 'ben-grimm', 'firelord', 'terrax', 'sue-storm'],
     locations: ['baxter-building-and-upper-manhattan', 'manhattan-stratosphere-and-taa-ii-worldship'],
+    objects: [{ id: 'silver-surfer-board', at: ['baxter-building-and-upper-manhattan'] }],
     whereabouts: {
       'uatu-the-watcher': ['baxter-building-and-upper-manhattan'],
       'silver-surfer': ['baxter-building-and-upper-manhattan'],
@@ -69,10 +72,15 @@ export default defineEvents('fantastic-four-tas-s1', [
     segment: 'E8–E10',
     title: 'Doom holds Sue while Reed, Johnny and Ben fetch a coffin from the past',
     text: [
-      "[Victor von Doom](victor-von-doom), Reed's old college classmate, traps the four in his castle in Latveria and holds [Sue Storm](sue-storm) hostage: [Reed](reed-richards), [Johnny](johnny-storm) and [Ben](ben-grimm) must travel back in time on his Time Platform and bring him a coffin lost centuries ago. The coffin they bring back turns out to be a fake, and in the confusion the four escape in the Fantasticar.",
+      "[Victor von Doom](victor-von-doom), Reed's old college classmate, traps the four in his castle in Latveria and holds [Sue Storm](sue-storm) hostage: [Reed](reed-richards), [Johnny](johnny-storm) and [Ben](ben-grimm) must travel back in time on his [Time Platform](object:dooms-time-platform) and bring him a coffin lost centuries ago. The coffin they bring back turns out to be a fake, and in the confusion the four escape in the Fantasticar.",
     ],
     cast: ['alicia-masters'],
     locations: ['baxter-building-and-upper-manhattan', 'castle-doom-and-haasenstadt-citadel'],
+    objects: [
+      { id: 'dooms-time-platform', at: ['castle-doom-and-haasenstadt-citadel'] },
+      { id: 'doctor-doom-armor', at: ['castle-doom-and-haasenstadt-citadel'] },
+      { id: 'doombots', at: ['castle-doom-and-haasenstadt-citadel'] },
+    ],
     whereabouts: {
       'alicia-masters': ['baxter-building-and-upper-manhattan'],
     },

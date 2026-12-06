@@ -36,10 +36,11 @@ export default defineEvents('legion-s1', [
     text: [
       "The thing that lives in [David](david-haller) takes over his body and kills the agents holding [Amy](amy-haller). It traps the group in a fake Clockworks on the astral plane, run by \"Dr. Lenny Busker\", while time freezes in David's childhood home.",
       "[Oliver](oliver-bird) and [Cary](cary-loudermilk) get them out, and the parasite, wearing Lenny's face, kills [Walter](walter-the-eye). Cary gives it a name: [Amahl Farouk](shadow-king-amahl-farouk), the Shadow King, who has lived off David since he was a baby, disguised as his dog King and as the Devil with the Yellow Eyes.",
-      "In a truce with [Clark](clark-debussy), Cary's machine pulls him out. Farouk jumps from David to [Syd](syd-barrett), from Syd to [Kerry](kerry-loudermilk) and from Kerry to Oliver, and heads south with \"Lenny\" to find his body. That night an orb takes David away; inside it, a Syd from the future, older and unable to speak, draws for him what she needs: that he help Farouk find his body.",
+      "In a truce with [Clark](clark-debussy), Cary's machine pulls him out. Farouk jumps from David to [Syd](syd-barrett), from Syd to [Kerry](kerry-loudermilk) and from Kerry to Oliver, and heads south with \"Lenny\" to find [his body](object:farouks-body). That night an orb takes David away; inside it, a Syd from the future, older and unable to speak, draws for him what she needs: that he help Farouk find his body.",
     ],
     cast: ['melanie-bird', 'ptonomy-wallace'],
     locations: ['haller-house', 'division-3-headquarters', 'astral-plane', 'summerland'],
+    objects: [{ id: 'farouks-body', at: [] }],
     deaths: ['walter-the-eye', { name: 'Division 3 agents' }],
     alsoIn: ['legion-s2'],
     whereabouts: {

@@ -12,7 +12,12 @@ export default defineEvents('x-men-tas-s1', [
     ],
     cast: ['storm-ororo-munroe', 'rogue-anna-marie', 'gambit-remy-lebeau', 'cyclops-scott-summers', 'logan-wolverine', 'jean-grey', 'senator-robert-kelly'],
     locations: ['jubilee-foster-home', 'galleria-shopping-mall', 'xaviers-school-for-gifted-youngsters', 'mutant-control-agency-mainframe-vaults', 'the-white-house-lawn-and-rfk-stadium', 'detroit-sentinel-factory'],
-    objects: [{ id: 'sentinels', at: ['jubilee-foster-home', 'galleria-shopping-mall', 'xaviers-school-for-gifted-youngsters', 'mutant-control-agency-mainframe-vaults', 'detroit-sentinel-factory'] }],
+    objects: [
+      { id: 'sentinels', at: ['jubilee-foster-home', 'galleria-shopping-mall', 'xaviers-school-for-gifted-youngsters', 'mutant-control-agency-mainframe-vaults', 'detroit-sentinel-factory'] },
+      { id: 'mutant-registration-act', at: ['mutant-control-agency-mainframe-vaults'] },
+      'cyclops-visor',
+      'xavier-chair',
+    ],
     whereabouts: {
       'jubilee-jubilation-lee': ['jubilee-foster-home', 'galleria-shopping-mall', 'xaviers-school-for-gifted-youngsters', 'detroit-sentinel-factory'],
       'charles-xavier': ['xaviers-school-for-gifted-youngsters'],
@@ -66,12 +71,15 @@ export default defineEvents('x-men-tas-s1', [
     segment: 'E6–E7',
     title: "Storm, Gambit and Jubilee break free of Genosha's slave camp",
     text: [
-      '[Gambit](gambit-remy-lebeau), [Storm](storm-ororo-munroe) and [Jubilee](jubilee-jubilation-lee) visit Genosha, an island that welcomes mutants, and are enslaved, with collars that block their powers, to build a dam for the Sentinel factory of [Bolivar Trask](bolivar-trask), where [Master Mold](master-mold) makes [Sentinels](object:sentinels) on its own. With a key from the mercenary [Cable](cable-nathan-summers) the slaves break free, Storm brings down the dam, and its flood sweeps away the factory and Master Mold.',
+      '[Gambit](gambit-remy-lebeau), [Storm](storm-ororo-munroe) and [Jubilee](jubilee-jubilation-lee) visit Genosha, an island that welcomes mutants, and are enslaved, with [collars](object:inhibitor-collars) that block their powers, to build a dam for the Sentinel factory of [Bolivar Trask](bolivar-trask), where [Master Mold](master-mold) makes [Sentinels](object:sentinels) on its own. With a key from the mercenary [Cable](cable-nathan-summers) the slaves break free, Storm brings down the dam, and its flood sweeps away the factory and Master Mold.',
       'Meanwhile, in the Canadian Arctic, [Wolverine](logan-wolverine) saves an Inuit camp from [Sabretooth](victor-creed). Back home, the X-Men find the mansion destroyed.',
     ],
     cast: ['henry-gyrich', 'charles-xavier', 'cyclops-scott-summers', 'jean-grey', 'rogue-anna-marie', 'fred-dukes'],
     locations: ['xaviers-school-for-gifted-youngsters', 'tuktoyaktuk-arctic-outpost', 'genosha-beach-inn', 'the-great-hydroelectric-dam-and-slave-complex'],
-    objects: [{ id: 'sentinels', at: ['genosha-beach-inn', 'the-great-hydroelectric-dam-and-slave-complex'] }],
+    objects: [
+      { id: 'sentinels', at: ['genosha-beach-inn', 'the-great-hydroelectric-dam-and-slave-complex'] },
+      { id: 'inhibitor-collars', at: ['the-great-hydroelectric-dam-and-slave-complex'] },
+    ],
     whereabouts: {
       'gambit-remy-lebeau': ['xaviers-school-for-gifted-youngsters', 'genosha-beach-inn', 'the-great-hydroelectric-dam-and-slave-complex'],
       'storm-ororo-munroe': ['xaviers-school-for-gifted-youngsters', 'genosha-beach-inn', 'the-great-hydroelectric-dam-and-slave-complex'],
@@ -127,7 +135,11 @@ export default defineEvents('x-men-tas-s1', [
     ],
     cast: ['hank-mccoy', 'charles-xavier', 'logan-wolverine', 'avalanche', 'pyro', 'fred-dukes', 'cyclops-scott-summers', 'storm-ororo-munroe', 'jean-grey', 'jubilee-jubilation-lee'],
     locations: ['washington-detention-center', 'xaviers-school-for-gifted-youngsters', 'united-states-capitol-building'],
-    objects: [{ id: 'cerebro', at: ['xaviers-school-for-gifted-youngsters'] }, { id: 'sentinels', at: [] }],
+    objects: [
+      { id: 'cerebro', at: ['xaviers-school-for-gifted-youngsters'] },
+      { id: 'sentinels', at: [] },
+      { id: 'time-machines', at: ['xaviers-school-for-gifted-youngsters', 'united-states-capitol-building'] },
+    ],
     whereabouts: {
       'bishop-lucas-bishop': ['xaviers-school-for-gifted-youngsters', 'united-states-capitol-building'],
       'raven-darkholme': ['united-states-capitol-building'],
@@ -186,7 +198,10 @@ export default defineEvents('x-men-tas-s1', [
       'When Bishop returns, his future is as grim as he left it, and Forge decides they can try again: "The one thing we have plenty of, is time."',
     ],
     locations: ['mutant-termination-center', 'sentinel-mutant-internment-camp-and-subway-bunker'],
-    objects: [{ id: 'sentinels', at: ['mutant-termination-center', 'sentinel-mutant-internment-camp-and-subway-bunker'] }],
+    objects: [
+      { id: 'sentinels', at: ['mutant-termination-center', 'sentinel-mutant-internment-camp-and-subway-bunker'] },
+      { id: 'time-machines', at: ['sentinel-mutant-internment-camp-and-subway-bunker'] },
+    ],
     whereabouts: {
       'forge': ['sentinel-mutant-internment-camp-and-subway-bunker'],
     },

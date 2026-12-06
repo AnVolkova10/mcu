@@ -75,7 +75,7 @@ export default defineEvents('x-men-tas-s2', [
     title: 'Bishop destroys the plague too soon and Apocalypse kills the X-Men',
     branch: 'first-1993',
     text: [
-      'In the first version of 1993, [Bishop](bishop-lucas-bishop) arrives from 2055 to stop the plague and tricks [Apocalypse](en-sabah-nur-apocalypse), the scientist behind the virus of [Graydon Creed](graydon-creed), into blowing up his laboratory and the virus, but Apocalypse grows to a giant and kills the X-Men, Bishop and Creed. With the virus destroyed before it could make antibodies, mankind has no defense against the plagues to come, and the change reaches the year 3999 as a time storm.',
+      'In the first version of 1993, [Bishop](bishop-lucas-bishop) arrives from 2055 to stop the [plague](object:legacy-virus) and tricks [Apocalypse](en-sabah-nur-apocalypse), the scientist behind the virus of [Graydon Creed](graydon-creed), into blowing up his laboratory and the virus, but Apocalypse grows to a giant and kills the X-Men, Bishop and Creed. With the virus destroyed before it could make antibodies, mankind has no defense against the plagues to come, and the change reaches the year 3999 as a time storm.',
     ],
     cast: ['hank-mccoy', 'fury', 'war-machine', 'cyclops-scott-summers', 'jean-grey', 'logan-wolverine', 'storm-ororo-munroe', 'rogue-anna-marie', 'gambit-remy-lebeau', 'jubilee-jubilation-lee'],
     locations: ['xaviers-school-for-gifted-youngsters', 'united-states-capitol-building', 'friends-of-humanity-laboratory'],
@@ -101,7 +101,7 @@ export default defineEvents('x-men-tas-s2', [
     segment: 'E7–E8',
     title: "Cable lets Wolverine catch Apocalypse's plague to make the antibodies",
     text: [
-      '[Graydon Creed](graydon-creed) has a scientist make a plague to blame on mutants, not knowing that the scientist is [Apocalypse](en-sabah-nur-apocalypse). [Bishop](bishop-lucas-bishop) arrives from 2055 to destroy it, and [Cable](cable-nathan-summers), from 3999, comes to stop him: if the virus is destroyed before it makes antibodies, his world disappears.',
+      '[Graydon Creed](graydon-creed) has a scientist make a [plague](object:legacy-virus) to blame on mutants, not knowing that the scientist is [Apocalypse](en-sabah-nur-apocalypse). [Bishop](bishop-lucas-bishop) arrives from 2055 to destroy it, and [Cable](cable-nathan-summers), from 3999, comes to stop him: if the virus is destroyed before it makes antibodies, his world disappears.',
       "At Creed's laboratory in Virginia, Apocalypse throws [Wolverine](logan-wolverine) into the virus and Cable keeps Bishop away, so that Wolverine's healing makes the antibodies mutants will need, and Apocalypse leaves promising revenge.",
     ],
     cast: ['jubilee-jubilation-lee', 'storm-ororo-munroe', 'hank-mccoy', 'jean-grey', 'cyclops-scott-summers', 'rogue-anna-marie', 'gambit-remy-lebeau'],
@@ -179,9 +179,10 @@ export default defineEvents('x-men-tas-s2', [
     title: 'Bishop finds 2055 ravaged by a plague, then a 2055 without it',
     branch: 'bishop-future',
     text: [
-      'Back from the 1990s, [Bishop](bishop-lucas-bishop) finds 2055 ravaged by a plague that kills mutants and humans alike, and a [Forge](forge) who has never heard of the X-Men, so he goes back to 1993 to stop it. When he returns, New York is still a wasteland, but Forge has no memory of any plague.',
+      'Back from the 1990s, [Bishop](bishop-lucas-bishop) finds 2055 ravaged by a [plague](object:legacy-virus) that kills mutants and humans alike, and a [Forge](forge) who has never heard of the X-Men, so he goes back to 1993 to stop it. When he returns, New York is still a wasteland, but Forge has no memory of any plague.',
     ],
     locations: ['sentinel-mutant-internment-camp-and-subway-bunker'],
+    objects: [{ id: 'time-machines', at: ['sentinel-mutant-internment-camp-and-subway-bunker'] }],
   },
   {
     id: 'cable-undoes-bishop-intervention',
@@ -190,8 +191,9 @@ export default defineEvents('x-men-tas-s2', [
     title: "Cable races back to undo Bishop's change, and his son Tyler is saved",
     branch: 'cable-future',
     text: [
-      "In 3999, ruled by [Apocalypse](en-sabah-nur-apocalypse), a time storm erases fighters on both sides of [Cable](cable-nathan-summers)'s war: Bishop has destroyed the plague of 1993 before it could make the antibodies mutants will need. Cable watches his son Tyler vanish and goes back to stop him, and when he returns his world is saved and Tyler greets him.",
+      "In 3999, ruled by [Apocalypse](en-sabah-nur-apocalypse), a time storm erases fighters on both sides of [Cable](cable-nathan-summers)'s war: Bishop has destroyed the [plague](object:legacy-virus) of 1993 before it could make the antibodies mutants will need. Cable watches his son Tyler vanish and goes back to stop him, and when he returns his world is saved and Tyler greets him.",
     ],
     locations: ['clan-chosen-high-citadel-and-temporal-hangar'],
+    objects: [{ id: 'time-machines', at: ['clan-chosen-high-citadel-and-temporal-hangar'] }],
   },
 ]);

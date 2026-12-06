@@ -57,6 +57,7 @@ export default defineEvents('x-men-origins-wolverine', [
       'Team X flies to Lagos: [Logan](logan-wolverine), [Victor Creed](victor-creed), [Agent Zero](agent-zero), [Wade Wilson](wade-wilson), [John Wraith](john-wraith), [Fred Dukes](fred-dukes) and Chris Bradley, under [William Stryker](william-stryker). They storm the office of a diamond trafficker to take a meteorite, from which Stryker will later make [Adamantium](object:adamantium). In the village where it fell, Stryker orders the villagers killed when they will not say where it came from, and Logan leaves the team for good.',
     ],
     locations: ['lagos-warlord-compound-and-adamantium-extraction-site', 'meteorite-village'],
+    objects: [{ id: 'deadpool-katanas', at: ['lagos-warlord-compound-and-adamantium-extraction-site'] }],
   },
   {
     id: 'creed-stages-kayla-death',
@@ -101,6 +102,7 @@ export default defineEvents('x-men-origins-wolverine', [
       'In New Orleans, Logan finds [Gambit](gambit-remy-lebeau), who takes him for an enemy, while Victor kills Wraith outside and takes his blood. Gambit agrees to fly Logan to the Island.',
     ],
     locations: ['las-vegas-underground-boxing-gym', 'french-quarter-underground-poker-club'],
+    objects: [{ id: 'gambit-staff', at: ['french-quarter-underground-poker-club'] }],
     deaths: ['john-wraith'],
     whereabouts: {
       'fred-dukes': ['las-vegas-underground-boxing-gym'],

@@ -20,30 +20,195 @@ export const objects = {
     kind: 'material',
     description: 'Nearly unbreakable metal that William Stryker makes from a meteorite Team X finds in Nigeria. He bonds it to the skeleton of Logan, arms Weapon XI with it and uses it in the bullets that take Logan\'s memory. In the animated series, Wolverine\'s skeleton is laced with it too, and Canada\'s Department H wants to learn how, or cut it out of him.',
   },
+  'alien-costume': {
+    name: 'Alien Costume',
+    kind: 'weapon',
+    description: 'A living alien symbiote that comes back from space with John Jameson and bonds with Peter Parker as a black suit, until a church bell tears it off and it joins Eddie Brock as Venom. Baron Mordo brings it back from space, and its offspring becomes Carnage.',
+  },
+  'blade-sword': {
+    name: "Blade's Sword",
+    kind: 'weapon',
+    description: 'The sword Blade carries as he hunts vampires: Morbius in New York, and his own mother, Miriam, back to her castle in Europe.',
+  },
   'captain-america-shield': {
     name: "Captain America's Shield",
     kind: 'weapon',
-    description: 'Round Vibranium shield that Howard Stark gives Steve Rogers in London in 1943. It goes down with him in the Valkyrie and is found in the ice in 2011.',
+    description: "Round Vibranium shield that Howard Stark gives Steve Rogers in London in 1943. It goes down with him in the Valkyrie and is found in the ice in 2011. In the animated universe Captain America carries it in occupied France, against the Red Skull's Doomsday Device and on the Beyonder's Battleworld.",
   },
   cerebro: {
     name: 'Cerebro',
     kind: 'technology',
     description: "Machine built by Hank McCoy that amplifies Charles Xavier's telepathy to locate mutants. The first one he builds, at Division X, is destroyed in Sebastian Shaw's attack. In the animated series, Xavier uses it to show Bishop's memories of 2055, and Jean Grey wears one of its helmets to break into the Juggernaut's mind. With Xavier gone, Jean uses it to find a tear in the astral plane, to search for him and to calm Rogue's mind, and a portable projector shows Graydon Creed a hologram of his father. Later it picks up the signal of a Shi'ar prison ship buried under Manhattan. In the reality of Legion, around 1955, Charles uses a machine of his own, a forerunner of it, to find Amahl Farouk in Morocco.",
   },
+  'cloak-of-levitation': {
+    name: 'Cloak of Levitation',
+    kind: 'relic',
+    description: 'The cloak of Doctor Strange, worn when he and Spider-Man stop Baron Mordo from freeing Dormammu and when he leads She-Hulk into the mind of Bruce Banner.',
+  },
+  'cosmic-control-rod': {
+    name: 'Cosmic Control Rod',
+    kind: 'technology',
+    description: 'The rod of Annihilus, one of the two warlords who come out of the Negative Zone through a portal Reed Richards opens by accident and fight their war over the Earth.',
+  },
+  'crimson-gem-of-cyttorak': {
+    name: 'Crimson Gem of Cyttorak',
+    kind: 'relic',
+    description: 'The gem that gives Cain Marko the power of the Juggernaut. A stranger takes that power with it, and once Cain gets it back he throws the gem into space.',
+  },
+  'cyclops-visor': {
+    name: "Cyclops' Visor",
+    kind: 'cosmetic',
+    description: 'The ruby-quartz visor and glasses that hold back the optic blasts of Scott Summers, Cyclops. He is almost never seen without one.',
+  },
+  'deadpool-katanas': {
+    name: "Deadpool's Katanas",
+    kind: 'weapon',
+    description: 'The two katanas of Wade Wilson, the mercenary of Team X, who fights with them when the team storms the office of a diamond trafficker in Lagos.',
+  },
+  'doctor-doom-armor': {
+    name: "Doctor Doom's Armor",
+    kind: 'weapon',
+    description: "The armor and mask of Victor von Doom, ruler of Latveria. He wears it as he traps the Fantastic Four in his castle, seals Washington under a dome and fights on the Beyonder's Battleworld.",
+  },
+  'doctor-octopus-arms': {
+    name: "Doctor Octopus' Arms",
+    kind: 'weapon',
+    description: "The four mechanical arms of Doctor Octopus, Spider-Man's enemy from the kidnapping of Felicia Hardy to the Beyonder's Battleworld.",
+  },
+  doombots: {
+    name: 'Doombots',
+    kind: 'technology',
+    description: 'Robot doubles of Doctor Doom that fight for him or stand in for him. They guard his castle in Latveria, and they attack Bruce Banner and his cousin Jennifer Walters.',
+  },
+  'dooms-time-platform': {
+    name: "Doom's Time Platform",
+    kind: 'technology',
+    description: "The time machine in Doctor Doom's castle in Latveria. With it he sends Reed, Johnny and Ben to ancient Greece for a coffin, then pulls them back.",
+  },
+  'doomsday-device-keys': {
+    name: 'Doomsday Device Keys',
+    kind: 'technology',
+    description: "The keys to the Red Skull's Doomsday Device, which the Six American Warriors divide among themselves in World War II after Captain America and the Skull are trapped in its vortex. Decades later the Device is opened again.",
+  },
+  'eye-of-agamotto': {
+    name: 'Eye of Agamotto',
+    kind: 'relic',
+    description: 'The amulet of Doctor Strange, worn when he and Spider-Man stop Baron Mordo and when he leads She-Hulk into the mind of Bruce Banner. In Earth-616 it holds the Time Stone.',
+  },
+  'farouks-body': {
+    name: "Farouk's Body",
+    kind: 'relic',
+    description: 'The body of Amahl Farouk, the Shadow King. Charles Xavier drives him out of it in Morocco and the Mi-Go monks hide it; Farouk searches for it from mind to mind until he takes it back at Le Désolé.',
+  },
+  'fukyama-basket': {
+    name: "Fukyama's Basket",
+    kind: 'cosmetic',
+    description: 'The basket that Admiral Fukyama, head of Division 3, wears over his head, speaking through his androids, the Vermillion.',
+  },
   'furys-pager': {
     name: "Fury's Pager",
     kind: 'technology',
     description: 'Two-way pager that Nick Fury carries in 1995. Carol Danvers takes it at Pegasus, then upgrades it to reach her across galaxies and gives it back for emergencies only. In 2018 the Avengers find it after the Snap, and Carol answers.',
+  },
+  'gambit-staff': {
+    name: "Gambit's Staff",
+    kind: 'weapon',
+    description: 'The bo staff that Remy LeBeau, Gambit, fights with alongside his charged cards.',
+  },
+  'gamma-cannon': {
+    name: 'Gamma Cannon',
+    kind: 'weapon',
+    description: 'The cannon that Peggy Carter and Howard Stark fire at Stark Pictures to drive the Zero Matter out of Whitney Frost.',
+  },
+  'hank-mccoy-serum': {
+    name: "Hank McCoy's Serum",
+    kind: 'material',
+    description: "The cure Hank McCoy makes from Raven's blood; when he takes it alone it covers him in blue fur. In 1973 Charles Xavier takes a serum of his that lets him walk but shuts off his telepathy, until he stops.",
+  },
+  'hawkeye-bow': {
+    name: "Hawkeye's Bow",
+    kind: 'weapon',
+    description: 'The bow of Clint Barton, Hawkeye, who fights with Force Works.',
+  },
+  'heart-of-darkness': {
+    name: 'Heart of Darkness',
+    kind: 'relic',
+    description: "A crystal in the Mandarin's lair that, fed by his ten rings, covers Manhattan in a mist that kills all power, until Iron Man destroys it.",
+  },
+  'hulkbuster-armor': {
+    name: 'Hulkbuster Armor',
+    kind: 'weapon',
+    description: 'The heavy armor Tony Stark wears against the Hulk in Los Angeles and to stop the neutron bomb of Firepower.',
+  },
+  'inhibitor-collars': {
+    name: 'Inhibitor Collars',
+    kind: 'technology',
+    description: "Collars that shut off a mutant's powers. Genosha puts them on the mutants it enslaves, and in 1992 the soldiers who take the X-Men away put them on their prisoners.",
+  },
+  'iron-man-armor': {
+    name: 'Iron Man Armor',
+    kind: 'weapon',
+    description: 'The armor of Tony Stark, Iron Man, rebuilt again and again. Its stolen designs end up in the armors of his enemies, and the Mandarin learns who he is when it fails at the Heart of Darkness.',
+  },
+  'legacy-virus': {
+    name: 'Legacy Virus',
+    kind: 'material',
+    description: "The plague that Apocalypse brews for Graydon Creed in 1993, to be blamed on mutants. Bishop comes from 2055 to destroy it and Cable from 3999 to stop him, because the antibodies Wolverine makes against it save mutants in Cable's future.",
+  },
+  'light-speed-engine': {
+    name: 'Light-Speed Engine',
+    kind: 'technology',
+    description: 'The engine Mar-Vell builds at Project Pegasus as Dr. Wendy Lawson, powered by the Tesseract. Carol Danvers shoots it in 1989 and absorbs its energy, and the Skrulls later search her memories for it.',
   },
   'magneto-helmet': {
     name: "Magneto's Helmet",
     kind: 'technology',
     description: 'Helmet made by the Soviets for Sebastian Shaw that blocks telepathy. Erik Lehnsherr takes it from him in Cuba and keeps it.',
   },
+  'mandarins-rings': {
+    name: "Mandarin's Rings",
+    kind: 'relic',
+    description: "The ten rings of the Mandarin. He loses them when Fin Fang Foom's portal is destroyed, hunts them down one by one, and with all ten feeds the Heart of Darkness.",
+  },
+  'midnight-oil': {
+    name: 'Midnight Oil',
+    kind: 'material',
+    description: 'A gas made by Howard Stark that destroyed Soviet soldiers at Finow. Johann Fennhoff tries it on a cinema audience and hypnotizes Howard into flying it over Times Square.',
+  },
+  mjolnir: {
+    name: 'Mjolnir',
+    kind: 'weapon',
+    description: 'The hammer of Thor. Its power fuels the blast of Galactus that destroys Ego, and Thor carries it when he and the Hulk stop a gamma plague under Detroit.',
+  },
   'mkraan-crystal': {
     name: "M'Kraan Crystal",
     kind: 'relic',
     description: "Shi'ar crystal with a whole galaxy inside. Lilandra steals it to keep it from her brother D'Ken, the Starjammers take it from her ship, D'Ken breaches it, and the Phoenix carries it into the heart of the Sun, where no one can reach it again.",
+  },
+  'mutant-registration-act': {
+    name: 'Mutant Registration Act',
+    kind: 'record',
+    description: "The registration of mutants run by Henry Gyrich's Mutant Control Agency. The X-Men break into the agency and destroy its files, and the President shuts the program down.",
+  },
+  'neogenic-recombinator': {
+    name: 'Neogenic Recombinator',
+    kind: 'technology',
+    description: "Curt Connors' machine for rewriting DNA. It turns him into the Lizard and Mac Gargan into the Scorpion and makes Michael Morbius a living vampire, until Farley Stillwell blows up all neogenic research.",
+  },
+  neutralizer: {
+    name: 'Neutralizer',
+    kind: 'weapon',
+    description: "A weapon that takes a mutant's powers away, built by the Defense Department from Forge's early designs. The X-Cutioner fires one at Magneto at the United Nations, and Storm takes the blast.",
+  },
+  nitramene: {
+    name: 'Nitramene',
+    kind: 'material',
+    description: 'An explosive among the inventions stolen from Howard Stark; one destroys a Roxxon refinery.',
+  },
+  'panther-habit': {
+    name: 'Panther Habit',
+    kind: 'weapon',
+    description: 'The suit of the Black Panther, worn by the last queen of Wakanda five centuries ahead and when she comes back to 1896 to change history.',
   },
   'quantum-scanner': {
     name: 'Quantum Scanner',
@@ -60,15 +225,65 @@ export const objects = {
     kind: 'technology',
     description: 'Living starship of beings from the stars, buried in the Egyptian desert as a lost temple. In the animated series, around 3000 BC, it gives En Sabah Nur the power that makes him Apocalypse. In 3960 it bonds with the young Nathan Summers and sends the X-Men home, and in 1998 Rogue wakes it again to save Gambit.',
   },
+  'silver-surfer-board': {
+    name: "Silver Surfer's Board",
+    kind: 'technology',
+    description: 'The board on which the Silver Surfer, herald of Galactus, crosses space. He comes to Earth on it, and later Doctor Doom drains his Power Cosmic in Latveria.',
+  },
+  'spider-slayers': {
+    name: 'Spider-Slayers',
+    kind: 'technology',
+    description: "Robots built to hunt Spider-Man: Spencer Smythe's first Slayer, paid for by Norman Osborn, and the ones his son Alistair builds for the Kingpin.",
+  },
   'spider-suit': {
     name: 'Spider Suit',
     kind: 'weapon',
     description: "Masked black suit that Ben Reilly wears as The Spider. He walls it up in his apartment when Ruby dies in 1928, takes it back five years later, and Robbie Robertson wears it once to pass for him.",
   },
+  'steve-rogers-blood': {
+    name: "Vial of Steve Rogers' Blood",
+    kind: 'relic',
+    description: "A vial of Steve Rogers' blood that Howard Stark kept among his inventions. Peggy Carter finds it and hides it, and pours the last of it into the East River from the Brooklyn Bridge.",
+  },
   'super-soldier-serum': {
     name: 'Super Soldier Serum',
     kind: 'material',
     description: 'Formula created by Dr. Abraham Erskine. An imperfect version turns Johann Schmidt into the Red Skull, the finished one makes Steve Rogers a super-soldier, and the last vial is lost the day Erskine is killed.',
+  },
+  'tablet-of-time': {
+    name: 'Tablet of Time',
+    kind: 'relic',
+    description: 'An ancient tablet whose secret can give back youth. Silvermane and the Kingpin fight over it until it turns Silvermane into a baby, and with its technology Adrian Toomes becomes the Vulture.',
+  },
+  'techno-organic-virus': {
+    name: 'Techno-Organic Virus',
+    kind: 'material',
+    description: 'A virus that turns flesh into machine. Mister Sinister infects baby Nathan Summers with it, and Bastion makes his Prime Sentinels with it.',
+  },
+  'terrax-axe': {
+    name: "Terrax's Axe",
+    kind: 'weapon',
+    description: 'The cosmic axe of Terrax, the herald of Galactus who lifts Manhattan into the sky.',
+  },
+  'terrigen-mist': {
+    name: 'Terrigen Mist',
+    kind: 'material',
+    description: 'The mist that gives the Inhumans of Attilan their powers.',
+  },
+  'time-dilation-accelerator': {
+    name: 'Time-Dilation Accelerator',
+    kind: 'technology',
+    description: "A machine that opens portals between dimensions, first shown by Tony Stark as an inter-dimensional probe. Carnage steals it to open the way for Dormammu, and in the hands of the Green Goblin it drops Mary Jane Watson into limbo from the George Washington Bridge.",
+  },
+  'time-machines': {
+    name: 'Time Machines',
+    kind: 'technology',
+    description: "Machines for crossing time. In the X-Men's animated series, four of them carry Bishop, Cable and their enemies: Forge's Time Portal, which sends Bishop and his sister Shard from 2055 into the past; the Temporal Transceivers, the travelers' bracelets, which keep them in existence while history changes and, if broken, send them home; Cable's time computer, which Apocalypse takes in 3999 to reach the Axis of Time; and the time ship Cable steals to follow him.",
+  },
+  'universal-weapon': {
+    name: 'Universal Weapon',
+    kind: 'weapon',
+    description: 'The hammer of the Kree Accusers, carried by Ronan when Carol Danvers destroys his warheads and he retreats.',
   },
   vibranium: {
     name: 'Vibranium',
@@ -80,10 +295,25 @@ export const objects = {
     kind: 'weapon',
     description: 'Ancient Wakandan mining tool. Left in Adwa on purpose in 1896, it passes through Benin and British soldiers to the Museum of Great Britain, where Killmonger finds it in 2016.',
   },
+  'web-shooters': {
+    name: 'Web-Shooters',
+    kind: 'weapon',
+    description: "The devices on Peter Parker's wrists that shoot his webs as Spider-Man.",
+  },
+  'xavier-chair': {
+    name: "Xavier's Chair",
+    kind: 'cosmetic',
+    description: 'The chair of Charles Xavier: a wheelchair after the bullet that costs him his legs in 1962, and a hoverchair in the animated series.',
+  },
   'zero-matter': {
     name: 'Zero Matter',
     kind: 'material',
     description: 'Extra-dimensional black substance found by Isodyne Energy. It freezes and consumes what it touches, leaves Jason Wilkes intangible and gives Whitney Frost her powers, until a rift sends it back in 1947.',
+  },
+  zodiac: {
+    name: 'Zodiac',
+    kind: 'material',
+    description: 'A formula the SSR hunts a year after Steve Rogers is lost, whose vial Peggy Carter recovers alone.',
   },
 } as const satisfies Record<string, ObjectInput>;
 

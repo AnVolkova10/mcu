@@ -14,6 +14,11 @@ export default defineEvents('spider-man-tas-s3', [
     ],
     cast: ['wong', 'may-parker', 'harry-osborn', 'j-jonah-jameson', 'anastasia-hardy', 'felicia-hardy', 'hobgoblin', 'chameleon', 'terri-lee', 'herbert-landon', 'norman-osborn', 'alisa-silvermane', 'tony-stark', 'curt-connors-lizard'],
     locations: ['sanctum-sanctorum', 'center-for-reunification', 'the-dark-dimension', 'hardy-foundation-research-center', 'daily-bugle-headquarters', 'chrysler-building', 'new-york-supreme-court-and-fisk-tower', 'matt-murdock-apartment', 'aunt-mays-house', 'fisk-tronics-building', 'oscorp-industries', 'spaulding-chemical-plant', 'coney-island', 'statue-of-liberty', 'interdimensional-limbo'],
+    objects: [
+      { id: 'cloak-of-levitation', at: ['sanctum-sanctorum', 'center-for-reunification', 'the-dark-dimension'] },
+      { id: 'eye-of-agamotto', at: ['sanctum-sanctorum', 'center-for-reunification', 'the-dark-dimension'] },
+      { id: 'doctor-octopus-arms', at: ['hardy-foundation-research-center', 'chrysler-building'] },
+    ],
     whereabouts: {
       'doctor-strange': ['sanctum-sanctorum', 'center-for-reunification', 'the-dark-dimension'],
       'spider-man': ['aunt-mays-house', 'sanctum-sanctorum', 'center-for-reunification', 'the-dark-dimension', 'hardy-foundation-research-center', 'daily-bugle-headquarters', 'new-york-supreme-court-and-fisk-tower', 'fisk-tronics-building', 'matt-murdock-apartment', 'chrysler-building', 'spaulding-chemical-plant', 'coney-island', 'interdimensional-limbo', 'statue-of-liberty'],
@@ -66,10 +71,15 @@ export default defineEvents('spider-man-tas-s3', [
     segment: 'E10–E11',
     title: 'Venom returns, and Carnage drains New York for Dormammu',
     text: [
-      "[Baron Mordo](baron-mordo) brings the Venom symbiote back from space for [Dormammu](dormammu) and returns it to [Eddie Brock](eddie-brock-venom), and its offspring bonds with [Cletus Kasady](cletus-kasady-carnage), who becomes Carnage and drains the life force of many New Yorkers to free Dormammu. Venom joins [Spider-Man](spider-man) and [Iron Man](tony-stark), the life force returns to its owners, and Venom drags Carnage through the portal into Dormammu's realm before it closes.",
+      "[Baron Mordo](baron-mordo) brings the [Venom symbiote](object:alien-costume) back from space for [Dormammu](dormammu) and returns it to [Eddie Brock](eddie-brock-venom), and its offspring bonds with [Cletus Kasady](cletus-kasady-carnage), who becomes Carnage and drains the life force of many New Yorkers to free Dormammu. Venom joins [Spider-Man](spider-man) and [Iron Man](tony-stark), the life force returns to its owners, and Venom drags Carnage through the portal into Dormammu's realm before it closes.",
     ],
     cast: ['terri-lee', 'ashley-kafka', 'war-machine', 'madame-web', 'curt-connors-lizard', 'j-jonah-jameson', 'mary-jane-watson', 'may-parker', 'robbie-robertson-noir'],
     locations: ['central-park', 'ravencroft', 'stark-enterprise-nyc-labs-and-george-washington-bridge', 'aunt-mays-house', 'daily-bugle-headquarters', 'empire-state-university-and-daily-bugle', 'the-dark-dimension'],
+    objects: [
+      { id: 'alien-costume', at: ['ravencroft', 'stark-enterprise-nyc-labs-and-george-washington-bridge', 'aunt-mays-house', 'daily-bugle-headquarters', 'empire-state-university-and-daily-bugle'] },
+      { id: 'time-dilation-accelerator', at: ['stark-enterprise-nyc-labs-and-george-washington-bridge'] },
+      { id: 'iron-man-armor', at: ['daily-bugle-headquarters', 'empire-state-university-and-daily-bugle'] },
+    ],
     whereabouts: {
       'baron-mordo': ['ravencroft', 'stark-enterprise-nyc-labs-and-george-washington-bridge', 'central-park'],
       'dormammu': ['the-dark-dimension'],
@@ -94,10 +104,11 @@ export default defineEvents('spider-man-tas-s3', [
     segment: 'E13–E14',
     title: 'The Goblin unmasks Spider-Man, and Mary Jane falls into limbo',
     text: [
-      "The Green Goblin, the second self of [Norman Osborn](norman-osborn), learns that Spider-Man is [Peter Parker](spider-man), while [Jason Phillips](hobgoblin) is exposed as the Hobgoblin and arrested. On the George Washington Bridge the Goblin's falling portal machine drops [Mary Jane Watson](mary-jane-watson) into limbo, a last portal swallows Norman, and [Madame Web](madame-web) refuses to bring them back: \"The woman I love is gone. Gone. Forever.\"",
+      "The Green Goblin, the second self of [Norman Osborn](norman-osborn), learns that Spider-Man is [Peter Parker](spider-man), while [Jason Phillips](hobgoblin) is exposed as the Hobgoblin and arrested. On the George Washington Bridge the Goblin's falling [portal machine](object:time-dilation-accelerator) drops [Mary Jane Watson](mary-jane-watson) into limbo, a last portal swallows Norman, and [Madame Web](madame-web) refuses to bring them back: \"The woman I love is gone. Gone. Forever.\"",
     ],
     cast: ['wilson-fisk-kingpin', 'felicia-hardy', 'harry-osborn', 'herbert-landon', 'j-jonah-jameson', 'flash-thompson', 'may-parker'],
     locations: ['chrysler-building', 'oscorp-industries', 'osborn-mansion', 'george-washington-bridge-and-manhattan-skyline', 'aunt-mays-house', 'interdimensional-limbo'],
+    objects: [{ id: 'time-dilation-accelerator', at: ['george-washington-bridge-and-manhattan-skyline', 'aunt-mays-house', 'george-washington-bridge-and-manhattan-skyline'] }],
     whereabouts: {
       'norman-osborn': ['oscorp-industries', 'chrysler-building', 'osborn-mansion', 'george-washington-bridge-and-manhattan-skyline', 'aunt-mays-house'],
       'spider-man': ['chrysler-building', 'oscorp-industries', 'osborn-mansion', 'george-washington-bridge-and-manhattan-skyline', 'aunt-mays-house'],
