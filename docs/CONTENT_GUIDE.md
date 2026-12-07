@@ -151,6 +151,8 @@ Reglas del evento:
 | Más de 10.000 años atrás, como lo dice la obra | `{ year: -998000, label: '1,000,000 years ago' }` | 1,000,000 years ago |
 | Mítico, sin fecha | `{ year: -1000000000, label: 'Eons ago' }` | Eons ago |
 
+**`approx` solo si no llegás al 60 % de seguridad del año.** Si la obra dice "hace dos años" desde una fecha firme, el año va exacto. Cuándo lleva "c." y cuándo no, en `docs/AUDIT_GUIDE.md` (Fechas).
+
 **`label` es solo para fechas de más de 10.000 años.** Todo lo más reciente se escribe con el año, aunque la obra lo diga en relativo: "hace 5.000 años" es `{ year: -3000, approx: true }`. Así una misma época nunca tiene dos nombres. En las producciones auditadas, el validador lo exige.
 
 Las eras (Ancient Era, Age of Empires, World Wars, Cold War, Mutant Age, Heroic Age, Multiverse) salen solas del año. Están en `periods`, en `src/domain/dates.ts`.

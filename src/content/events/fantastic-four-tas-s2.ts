@@ -4,7 +4,7 @@ import { defineEvents } from '@/domain/define';
 export default defineEvents('fantastic-four-tas-s2', [
   {
     id: 'klaw-kills-tchaka',
-    date: { year: 1985, order: 10, approx: true },
+    date: { year: 1985, order: 10 },
     segment: 'E7',
     title: "Ulysses Klaw kills T'Chaka for Wakanda's vibranium",
     text: [

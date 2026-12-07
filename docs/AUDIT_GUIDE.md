@@ -78,10 +78,11 @@ Un dato que no aparece en dos fuentes es una duda y va a la ficha. Si la memoria
 
 ### Fechas
 
-- **Siempre exacta si se puede.** Si las fuentes sostienen un año, va sin `approx`, aunque no aparezca en un cartel: la muerte de Ruby es 1928 por su tumba y por "hace cinco años".
+- **Siempre exacta si se puede.** Si estamos al menos 60 % seguros del año, va sin `approx`, aunque no aparezca en un cartel: la muerte de Ruby es 1928 por su tumba y por "hace cinco años", y *Blade II* es 1999 porque a Whistler se lo llevaron "hace dos años", en 1997.
 - Año dicho en pantalla: exacto, sin `approx`.
-- **El guion manda, no el año de estreno.** Si la obra nunca dice el año, se deduce de lo que muestra y dice (épocas, edades, "hace 30 años") y de cómo la lee la gente (wikis, TV Tropes), con `approx: true`. El año de estreno no es la fecha por defecto: *Legion* se ve de posguerra y va en c. 1955 y c. 1986–1988, aunque se estrenó en 2017.
-- Fecha relativa (*500 años después*): se calcula desde una fecha firme y lleva `approx: true`. Se escribe el año calculado, no un número redondo: *Eyes of Wakanda* tiene 1896 + 500 = `{ year: 2396, approx: true }`.
+- **El guion manda, no el año de estreno.** Si la obra nunca dice el año, se deduce de lo que muestra y dice (épocas, edades, "hace 30 años") y de cómo la lee la gente (wikis, TV Tropes). El año de estreno no es la fecha por defecto: *Legion* se ve de posguerra y va en c. 1955 y c. 1986–1988, aunque se estrenó en 2017.
+- **`approx: true` queda para lo que no llega a ese 60 %:** una época sin año, como *Legion*; un número grande y redondo, como "500 años después"; o un año que da una sola wiki y la obra contradice, como el c. 2004 de *X-Men*.
+- Fecha relativa: se calcula desde una fecha firme y se escribe el año calculado, no un número redondo. Un número chico dicho en la obra da el año exacto: "hace diez años" pone la muerte de T'Chaka en 1985. Uno grande y redondo lleva `approx`: *Eyes of Wakanda* tiene 1896 + 500 = `{ year: 2396, approx: true }`.
 
 ### Lugares
 
