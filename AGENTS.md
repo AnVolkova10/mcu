@@ -82,7 +82,7 @@ docs/ROADMAP.md         lo que falta
 - `three` está fijo en `0.186.1` porque `postprocessing` exige `<0.187`. No lo actualices sin revisar eso.
 - `.env.local` guarda el token de TMDB. Nunca lo imprimas, lo copies ni lo subas; la app publicada no lo necesita.
 - Estilos: tokens en `src/styles/global.css` (`bg`, `surface`, `ink`, `accent`…). Reutilizá `src/shared/ui` antes de crear componentes nuevos.
-- Cada página que lista cosas de varios universos lleva el filtro de universos (`UniverseToggles`, con `u` en la URL). La elección sigue de página en página (`useUniverses`, en `src/shared/lib/realities.ts`): una dirección con `u` manda, y si no la tiene, vale la última elegida.
+- Cada página que lista cosas de varios universos lleva el filtro de universos (`UniverseToggles`, con `u` en la URL). La elección sigue de página en página (`useUniverses`, en `src/shared/lib/realities.ts`): una dirección con `u` manda, y si no la tiene, vale la última elegida. Va siempre en un solo renglón: los universos se ordenan de más a menos eventos, y los que no entran pasan al menú «N more» del final (el mapa lo achica con `fit`). En el celular el renglón se desliza de costado, sin menú. Un universo que se suma después de una elección guardada arranca prendido (`known`, en `realities.ts`).
 - Todo lo que filtra u ordena es `FilterButton`, en todas las páginas: misma altura, radio y letra. `Chip` es una etiqueta, no un control.
 - Títulos: `font-display` es Bebas Neue, que solo tiene mayúsculas y una variante; no le pongas `font-bold`.
 - El footer es fijo y su alto es `--spacing-footer`. Todo lo que se fije abajo de la pantalla tiene que dejarle ese lugar.

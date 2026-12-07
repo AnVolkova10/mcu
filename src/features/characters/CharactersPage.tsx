@@ -84,8 +84,8 @@ export function CharactersPage() {
 
       <div className="sticky top-[104px] z-30 -mx-4 mt-4 space-y-2 border-b border-line/70 bg-bg/85 px-4 py-3 backdrop-blur-xl sm:-mx-6 sm:px-6 lg:top-16">
         <div className="flex flex-wrap items-center gap-2">
-          <SearchBox value={q} onChange={onSearch} placeholder="Search by name, alias or team…" label="Search characters" />
-          <UniverseToggles selected={universes} onToggle={toggleUniverse} className="order-last w-full lg:order-none lg:w-auto" />
+          <SearchBox value={q} onChange={onSearch} placeholder="Search by name, alias or team…" label="Search characters" className="lg:max-w-72" />
+          <UniverseToggles selected={universes} onToggle={toggleUniverse} className="order-last w-full lg:order-none lg:w-auto lg:flex-1" />
         </div>
         <div className="flex flex-wrap items-center gap-3">
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto">

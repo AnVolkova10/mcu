@@ -10,16 +10,20 @@ interface FilterButtonProps {
   /** Identity color: a dot before the label, and the tint while active. */
   color?: string;
   title?: string;
+  /** For a button that opens a menu: whether it is open. */
+  expanded?: boolean;
 }
 
 /** Control of a filter bar, the same on every page. For a label, use `Chip`. */
-export function FilterButton({ children, onClick, active, color, title }: FilterButtonProps) {
+export function FilterButton({ children, onClick, active, color, title, expanded }: FilterButtonProps) {
   return (
     <button
       type="button"
       onClick={onClick}
       title={title}
       aria-pressed={active}
+      aria-expanded={expanded}
+      aria-haspopup={expanded === undefined ? undefined : 'true'}
       className={cn(
         'inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-bold transition',
         !active && 'border-line text-ink-muted hover:border-line-strong hover:text-ink',

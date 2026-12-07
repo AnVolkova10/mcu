@@ -122,7 +122,7 @@ export function MapPage() {
         </Suspense>
       </ErrorBoundary>
 
-      <div className="pointer-events-none absolute inset-x-0 top-0 flex flex-wrap items-start gap-2 p-3">
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-20 flex flex-wrap items-start gap-2 p-3 sm:flex-nowrap">
         <ViewSwitch
           label="Map views"
           className="pointer-events-auto"
@@ -131,7 +131,7 @@ export function MapPage() {
         />
         {!trace && (
           <div className="pointer-events-auto flex min-w-0 max-w-full items-center gap-1.5 rounded-2xl border border-line bg-bg/80 p-1 backdrop-blur-xl">
-            <UniverseToggles selected={universes} onToggle={toggleUniverse} className="min-w-0" />
+            <UniverseToggles selected={universes} onToggle={toggleUniverse} fit />
             {view !== 'multiverse' && (
               <>
                 <span className="h-6 w-px shrink-0 bg-line" aria-hidden />

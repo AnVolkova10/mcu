@@ -55,8 +55,8 @@ export function FilterBar({ filters, onChange, onClear, resultCount }: FilterBar
   return (
     <div className="sticky top-[104px] z-30 -mx-4 border-b border-line/70 bg-bg/85 px-4 py-3 backdrop-blur-xl sm:-mx-6 sm:px-6 lg:top-16">
       <div className="flex flex-wrap items-center gap-2">
-        <SearchBox value={filters.q} onChange={onSearch} placeholder="Search events, characters, places…" label="Search the timeline" />
-        <UniverseToggles selected={filters.universes} onToggle={toggleUniverse} className="order-last w-full lg:order-none lg:w-auto" />
+        <SearchBox value={filters.q} onChange={onSearch} placeholder="Search events, characters, places…" label="Search the timeline" className="lg:max-w-72" />
+        <UniverseToggles selected={filters.universes} onToggle={toggleUniverse} className="order-last w-full lg:order-none lg:w-auto lg:flex-1" />
         <FilterButton onClick={() => setPanelOpen(true)}>
           <SlidersHorizontal className="size-4" />
           Filters
