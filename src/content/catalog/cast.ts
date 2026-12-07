@@ -114,6 +114,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Chuck McCann', universe: 'earth-92131', productions: ['fantastic-four-tas-s1', 'fantastic-four-tas-s2'], voice: true, photo: '/s3qNTQbRHRfbLd2rdtEl0Lmh2va.jpg' },
     { actor: 'Patrick Pinney', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/RHR9Tp3pZR1R58TCJzmcKtihGC.jpg' },
   ],
+  'ben-parker': [
+    { actor: 'Cliff Robertson', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/8pH2RWCPtXKzT9P33MbzgnzPlF0.jpg' },
+  ],
   'ben-reilly-noir': [
     { actor: 'Nicolas Cage', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/y1RtezurZYveYkVNRht7CwEgSYY.jpg' },
   ],
@@ -159,7 +162,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Brett Halsey', universe: 'earth-92131', productions: ['x-men-tas-s1'], voice: true, photo: '/mPfkWXhMJTiNEOAGVBNxngM9YW9.jpg' },
   ],
   'bucky-barnes': [
-    { actor: 'Sebastian Stan', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'captain-america-civil-war', 'black-panther', 'avengers-infinity-war'], photo: '/v20RLWst39klatsqUgSrwHxhwee.jpg' },
+    { actor: 'Sebastian Stan', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'captain-america-civil-war', 'black-panther', 'avengers-infinity-war'], photo: '/mLqE91qUnE8fbfMvsXD7BcWJKNK.jpg' },
   ],
   'cable-nathan-summers': [
     { actor: 'Lawrence Bayne', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s2'], voice: true, photo: '/mfb2WumVLTAHFE0FVvKWvEjgmV5.jpg' },
@@ -269,6 +272,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'deathbird': [
     { actor: 'Cari Kabinoff', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true },
   ],
+  'dennis-carradine': [
+    { actor: 'Michael Papajohn', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/hdTJBfIXfvRdlD1p8y6rra207UP.jpg' },
+  ],
   'destroyer-keene-marlowe': [
     { actor: 'Roy Dotrice', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/etXS22XFmYmHiQ7RDYf72pPO4fp.jpg' },
   ],
@@ -372,6 +378,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Alan Oppenheimer', universe: 'earth-92131', productions: ['fantastic-four-tas-s1'], voice: true, photo: '/5UAa7wSnoh6JwiAKciCCKB9dnro.jpg' },
   ],
   'flash-thompson': [
+    { actor: 'Joe Manganiello', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/mTdACmitdrwor0Nrv5sr0u123vZ.jpg' },
     { actor: 'Patrick Labyorteaux', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/dTuCfBnVH8csjSo8FrOdaOjpegA.jpg' },
   ],
   'forge': [
@@ -420,6 +427,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'general-logos': [
     { actor: 'Chris Britton', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/aglAvk5ctIPWVWsGHX5T41Cna2V.jpg' },
   ],
+  'general-slocum': [
+    { actor: 'Stanley Anderson', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/6kHp1SlLRw0NobVdY8X6DbBAPt8.jpg' },
+  ],
   'genevieve': [
     { actor: "Laurie O'Brien", universe: 'earth-92131', productions: ['spider-man-tas-s2'], voice: true, photo: '/jP81kDJDwP6TQ17UedkSkYNCJfp.jpg' },
   ],
@@ -454,6 +464,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'George Buza', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1', 'x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/dQ3auD3785T0o5kJK67HmocMQR2.jpg' },
   ],
   'harry-osborn': [
+    { actor: 'James Franco', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/bjmAntHGiibLZixH8nTNVBzaFQn.jpg' },
     { actor: 'Gary Imhoff', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/hm3JDtO1CTbC5aHdV94QRmcMI4C.jpg' },
   ],
   'hawkeye': [
@@ -465,6 +476,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'helen': [
     { actor: 'Joanna Kalafatis', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/vv1VsMlQWmXC53MRMKtEalBzTdz.jpg' },
+  ],
+  'henry-balkan': [
+    { actor: 'Jack Betts', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/aC8uOwxVW2NJ5sYUvQImFZuVKQ7.jpg' },
   ],
   'henry-gyrich': [
     { actor: 'Matthew Sharp', universe: 'earth-10005', productions: ['x-men-2000'], photo: '/r4YpRV7mTuuDx6esAVQKYkPHpUL.jpg' },
@@ -511,6 +525,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Finn Jones', universe: 'earth-616', productions: ['the-defenders-s1', 'iron-fist-s1', 'luke-cage-s2', 'iron-fist-s2'], photo: '/rKzzQ7oc80xDYDmZykBjmXWt0VZ.jpg' },
   ],
   'j-jonah-jameson': [
+    { actor: 'J.K. Simmons', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg' },
     { actor: 'Ed Asner', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/AeVizz1AfAB2TbsfyzgBvqeSR3G.jpg' },
   ],
   'jack-thompson': [
@@ -695,10 +710,14 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Sara Ballantine', universe: 'earth-92131', productions: ['spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/1U5cbBlLEWGvtFY0fCgevwVNWQ4.jpg' },
   ],
   'mary-jane-watson': [
+    { actor: 'Kirsten Dunst', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/yhLKGjuiMMdbGnFrR8AREkCZcVF.jpg' },
     { actor: 'Sara Ballantine', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3'], voice: true, photo: '/1U5cbBlLEWGvtFY0fCgevwVNWQ4.jpg' },
   ],
   'master-mold': [
     { actor: 'David Fox', universe: 'earth-92131', productions: ['x-men-tas-s1'], voice: true, photo: '/kgdBv3Pk68oolH0DA39rpmUai47.jpg' },
+  ],
+  'maximilian-fargas': [
+    { actor: 'Gerry Becker', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/il1r1Iym5WFJyo8SQon60aqu4nC.jpg' },
   ],
   'maximus': [
     { actor: 'Mark Hamill', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg' },
@@ -707,6 +726,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Ming-Na Wen', universe: 'earth-616', productions: ['agents-of-shield-s7', 'agents-of-shield-s1', 'agents-of-shield-s2', 'agents-of-shield-s3', 'agents-of-shield-slingshot', 'agents-of-shield-s4', 'agents-of-shield-s5', 'agents-of-shield-s6'], photo: '/eqCzFF83It56cUdjpskzvg8jgq.jpg' },
   ],
   'may-parker': [
+    { actor: 'Rosemary Harris', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/3Mu02enwaF8dFuT195f7esILXns.jpg' },
     { actor: 'Linda Gary', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3'], voice: true, photo: '/6HVYuYlTJ5KsAV5ivXgjxcEocMp.jpg' },
     { actor: 'Julie Bennett', universe: 'earth-92131', productions: ['spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/eUq768AdZsXCa7UTyaUV7Yx4VLq.jpg' },
   ],
@@ -721,6 +741,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'memnon': [
     { actor: 'Larry Herron', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/mihVPLvkS7AQynQM81i4hPXiysJ.jpg' },
+  ],
+  'mendel-stromm': [
+    { actor: 'Ron Perkins', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/ld3OJ0WpMv0Rcml59WuVzKoQWaB.jpg' },
   ],
   'mercury': [
     { actor: 'Arly Jover', universe: 'earth-26320', productions: ['blade-1998'], photo: '/zmznPrQ9GSZwcOIUT0c3GyETwrP.jpg' },
@@ -800,6 +823,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Winnie Harlow', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/gW2RPaNOPcOl3PksCjE8twDsiDd.jpg' },
   ],
   'norman-osborn': [
+    { actor: 'Willem Dafoe', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg' },
     { actor: 'Neil Ross', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/pNgkQKw5k6z9kscDnOAwstcmNnt.jpg' },
     { actor: 'Gary Imhoff', universe: 'earth-92131', productions: ['spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/hm3JDtO1CTbC5aHdV94QRmcMI4C.jpg' },
   ],
@@ -906,6 +930,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'robbie-robertson-noir': [
     { actor: 'Lamorne Morris', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/9qPDnMsF7JbYSSn1K9yryFBmmXl.jpg' },
+    { actor: 'Bill Nunn', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/trxNvS6g5yvwbXzx2LK6JqutE5z.jpg' },
     { actor: 'Rodney Saulsberry', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/oq8ppTU9gFt6pju7Kkxd2CfuciJ.jpg' },
   ],
   'robert-hendry': [
@@ -1004,11 +1029,13 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'spider-man': [
     { actor: 'Tom Holland', universe: 'earth-616', productions: ['captain-america-civil-war', 'spider-man-homecoming', 'avengers-infinity-war'], photo: '/jXNUz2higjqhQhf10TV9lMyJSce.jpg' },
+    { actor: 'Tobey Maguire', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/s6PwSvq6gC7PGEjIku69tPbvR8M.jpg' },
     { actor: 'Christopher Daniel Barnes', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/dE99eEJ9F8RweONabFIzb2p57iK.jpg' },
   ],
   'stan-lee-creator': [
     { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
+    { actor: 'Stan Lee', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
   ],
   'star-lord': [

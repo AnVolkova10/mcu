@@ -58,7 +58,8 @@ export type Network =
   | 'Syndication'
   | 'UPN'
   | 'Marvel One-Shot'
-  | 'New Line Cinema';
+  | 'New Line Cinema'
+  | 'Columbia Pictures';
 
 export type Phase = 'Phase 1' | 'Phase 2' | 'Phase 3' | 'Phase 4' | 'Phase 5' | 'Phase 6';
 

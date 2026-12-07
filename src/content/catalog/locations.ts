@@ -534,6 +534,13 @@ export const locations = {
     kind: 'earth',
     coords: [32.95, -112.65],
   },
+  'columbia-university': {
+    name: 'Columbia University',
+    place: 'Morningside Heights, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.8082, -73.9618],
+  },
   'coney-island': {
     name: 'Coney Island',
     place: 'Brooklyn, New York',
@@ -569,12 +576,26 @@ export const locations = {
     kind: 'earth',
     coords: [21.85, -81.05],
   },
+  'cypress-hills-cemetery': {
+    name: 'Cypress Hills Cemetery',
+    place: 'Cypress Hills, Brooklyn and Queens',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.6974, -73.8786],
+  },
   'da-costa-home': {
     name: 'Da Costa Home',
     place: 'Ipanema, Rio de Janeiro',
     country: 'Brazil',
     kind: 'earth',
     coords: [-22.985, -43.205],
+  },
+  'daily-bugle-flatiron': {
+    name: 'Daily Bugle',
+    place: 'Flatiron Building, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7414, -73.9895],
   },
   'daily-bugle-headquarters': {
     name: 'Daily Bugle Building',
@@ -1089,6 +1110,13 @@ export const locations = {
     kind: 'earth',
     coords: [51.24, -115.18],
   },
+  'hudson-pier-warehouse': {
+    name: 'Pier Warehouse',
+    place: 'Hudson River, West Village, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7399, -74.0108],
+  },
   'hydra-107th-prison-facility': {
     name: 'Hydra Factory',
     place: 'Krausberg',
@@ -1583,6 +1611,13 @@ export const locations = {
     kind: 'dimension',
     node: 'quantum-realm',
   },
+  'midtown-high-school': {
+    name: 'Midtown High School',
+    place: 'East New York, Brooklyn',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.6737, -73.896],
+  },
   'midtown-manhattan-construction-site': {
     name: 'Construction Site',
     place: 'Manhattan, New York City',
@@ -1643,6 +1678,13 @@ export const locations = {
     country: 'Mojoverse',
     kind: 'dimension',
     node: 'mojoverse',
+  },
+  'moondance-diner': {
+    name: 'Moondance Diner',
+    place: 'Sixth Avenue, SoHo, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7228, -74.0049],
   },
   'morlock-subterranean-tunnels-and-nyc-sewers': {
     name: 'Morlock Tunnels',
@@ -1792,6 +1834,13 @@ export const locations = {
     coords: [40.757, -73.9806],
     approximate: true,
   },
+  'new-york-public-library': {
+    name: 'New York Public Library',
+    place: 'Fifth Avenue, Midtown Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7533, -73.9822],
+  },
   'new-york-supreme-court-and-fisk-tower': {
     name: 'Manhattan Courthouse',
     place: 'Foley Square, Lower Manhattan',
@@ -1892,12 +1941,26 @@ export const locations = {
     kind: 'earth',
     coords: [40.9, -73.911],
   },
+  'osborn-penthouse': {
+    name: 'Osborn Penthouse',
+    place: 'Tudor City, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7486, -73.9705],
+  },
   'oscorp-industries': {
     name: 'Oscorp Industries',
     place: 'Williamsburg waterfront, Brooklyn',
     country: 'United States',
     kind: 'earth',
     coords: [40.7215, -73.9605],
+  },
+  'oscorp-tower-57': {
+    name: 'Oscorp Building',
+    place: 'East 57th Street, Midtown Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7614, -73.9696],
   },
   'outcasts-cave': {
     name: "The Outcasts' Cave",
@@ -1934,6 +1997,13 @@ export const locations = {
     kind: 'earth',
     coords: [50.0901, 14.419],
   },
+  'parker-house-69th-road': {
+    name: 'Parker House',
+    place: '69th Road, Forest Hills, Queens',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7104, -73.855],
+  },
   'pearls-archive': {
     name: "Pearl's Archive",
     place: 'Los Angeles, California',
@@ -1968,6 +2038,13 @@ export const locations = {
     country: 'Peru',
     kind: 'earth',
     coords: [-12.07, -75.2],
+  },
+  'peter-and-harry-apartment': {
+    name: "Peter and Harry's Apartment",
+    place: 'Broadway, NoHo, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7287, -73.9937],
   },
   'peter-parker-science-foundation': {
     name: 'Peter Parker Science Foundation',
@@ -2053,6 +2130,13 @@ export const locations = {
     kind: 'earth',
     coords: [57.3, -1.2],
   },
+  'queens-general-hospital': {
+    name: 'Queens General Hospital',
+    place: 'Jamaica, Queens',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7177, -73.806],
+  },
   'queens-va-hospital': {
     name: 'VA Hospital',
     place: 'Queens, New York',
@@ -2060,6 +2144,20 @@ export const locations = {
     kind: 'earth',
     coords: [40.7282, -73.7949],
     approximate: true,
+  },
+  'queensboro-bridge': {
+    name: 'Queensboro Bridge',
+    place: 'East River, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7584, -73.957],
+  },
+  'quest-aerospace-test-site': {
+    name: 'Quest Aerospace Test Site',
+    place: 'Calverton, Long Island',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.915, -72.7935],
   },
   'radio-city-music-hall': {
     name: 'Radio City Music Hall',
@@ -2311,6 +2409,13 @@ export const locations = {
     coords: [40.7736, -73.9566],
     approximate: true,
   },
+  'sixty-ninth-regiment-armory': {
+    name: '69th Regiment Armory',
+    place: 'Lexington Avenue, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7413, -73.9842],
+  },
   'skrull-emperor-palace': {
     name: "Skrull Emperor's Palace",
     country: 'Skrull Homeworld',
@@ -2329,6 +2434,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [37.75, -117.1],
+  },
+  'smallpox-hospital-ruins': {
+    name: 'Smallpox Hospital Ruins',
+    place: 'Roosevelt Island, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7517, -73.9594],
   },
   'smithsonian-institution-national-museum': {
     name: 'Smithsonian Institution National Museum',

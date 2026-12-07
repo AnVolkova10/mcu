@@ -327,6 +327,14 @@ export const characters = {
     factions: ['fantastic-four'],
     bio: "Member of the Fantastic Four whom the cosmic rays turned into the Thing, a hulking man of rock, and Alicia Masters's love. In ancient Greece he agrees to stay with the grateful Greeks, until Doom's Time Platform pulls him back. Doom's bomb makes him human for a while, and the Wizard turns him against Reed. On the Beyonder's planet Doctor Doom captures him and gives him a device that turns him human at will.",
   },
+  'ben-parker': {
+    name: 'Ben Parker',
+    color: '#a16207',
+    role: 'civilian',
+    status: 'deceased',
+    factions: [],
+    bio: "Peter Parker's uncle and May's husband, an electrician laid off at 68 after 35 years at his plant. In 2002 he tells Peter that with great power comes great responsibility, and that night he is shot in a carjacking outside the New York Public Library.",
+  },
   'ben-reilly-noir': {
     name: 'Ben Reilly',
     alias: 'The Spider',
@@ -752,7 +760,11 @@ export const characters = {
     role: 'anti-hero',
     status: 'alive',
     factions: ['esu-science-faculty'],
-    bio: "ESU professor and Peter Parker's teacher. He uses his Neogenic Recombinator to regrow his missing arm and turns into the Lizard, until Spider-Man turns him back; later he turns again and leads a band of lizards from the sewers, until a genetic bomb cures him. He gives the bride away at Peter's wedding, and on the Beyonder's planet, the Lizard once more, he joins the heroes when Mister Fantastic wakes his mind.",
+    bio: "Scientist who lost an arm, and Peter Parker's teacher.",
+    variants: {
+      'earth-92131': "In the animated series he is an ESU professor and Peter Parker's teacher. He uses his Neogenic Recombinator to regrow his missing arm and turns into the Lizard, until Spider-Man turns him back; later he turns again and leads a band of lizards from the sewers, until a genetic bomb cures him. He gives the bride away at Peter's wedding, and on the Beyonder's planet, the Lizard once more, he joins the heroes when Mister Fantastic wakes his mind.",
+      'earth-96283': 'In the Raimi films, in 2002, he fires Peter Parker from his job for coming in late.',
+    },
   },
   'curtis-webb': {
     name: 'Curtis Webb',
@@ -862,6 +874,14 @@ export const characters = {
     status: 'alive',
     factions: ['shiar-imperium'],
     bio: "Lilandra's sister. With Apocalypse she saves Fabian Cortez from the falling Asteroid M, and later, with his help, she attacks Lilandra's empire. In 1997 she beats the Kree and demands that Xavier purge his memories of Earth before marrying Lilandra.",
+  },
+  'dennis-carradine': {
+    name: 'Dennis Carradine',
+    color: '#52525b',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: "Thief who robs a wrestling promoter in 2002 while Peter Parker, cheated of his prize, lets him go. That night he steals Ben Parker's car outside the New York Public Library, where Ben is shot; Spider-Man corners him in a pier warehouse, and he falls from a window to his death.",
   },
   'destroyer-keene-marlowe': {
     name: 'Keene Marlowe',
@@ -1197,7 +1217,11 @@ export const characters = {
     role: 'civilian',
     status: 'alive',
     factions: [],
-    bio: "Peter Parker's college classmate, who dates Felicia Hardy. Dressed as Spider-Man for a frat party, he is carried off by the Spider-Slayer and unmasked on live television.",
+    bio: "Peter Parker's classmate and rival.",
+    variants: {
+      'earth-92131': "In the animated series he is Peter Parker's college classmate and dates Felicia Hardy. Dressed as Spider-Man for a frat party, he is carried off by the Spider-Slayer and unmasked on live television.",
+      'earth-96283': "In the Raimi films he is Peter Parker's classmate at Midtown High and Mary Jane's boyfriend. In 2002 Peter, newly bitten, beats him in a fight in the cafeteria, and Mary Jane leaves him at graduation.",
+    },
   },
   forge: {
     name: 'Forge',
@@ -1332,6 +1356,14 @@ export const characters = {
     factions: [],
     bio: 'General of the pharaoh Rama-Tut around 3000 BC and once the slave master of the young En Sabah Nur. Captured by the Sandstormers, he is spared on the word of Magneto, until Nur kills him: "He was not fit to survive."',
   },
+  'general-slocum': {
+    name: 'General Slocum',
+    color: '#854d0e',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['us-military'],
+    bio: "U.S. military general who gives Oscorp two weeks to prove its performance enhancers on a human or lose its contract to Quest Aerospace. In 2002 the Green Goblin kills him at Quest's exoskeleton test.",
+  },
   genevieve: {
     name: 'Genevieve',
     color: '#f0abfc',
@@ -1457,7 +1489,11 @@ export const characters = {
     role: 'civilian',
     status: 'alive',
     factions: [],
-    bio: "Norman Osborn's son and Peter Parker's friend and flatmate, kidnapped by the Hobgoblin and for a while engaged to Mary Jane. Called by his father from limbo, he becomes the second Green Goblin to avenge him and ends up at Ravencroft; he escapes to attack Peter's wedding, until Liz Allan talks him into giving himself up.",
+    bio: "Norman Osborn's son and Peter Parker's best friend.",
+    variants: {
+      'earth-92131': "In the animated series he is Peter Parker's flatmate, is kidnapped by the Hobgoblin and is for a while engaged to Mary Jane. Called by his father from limbo, he becomes the second Green Goblin to avenge him and ends up at Ravencroft; he escapes to attack Peter's wedding, until Liz Allan talks him into giving himself up.",
+      'earth-96283': 'In the Raimi films he shares an apartment in Manhattan with Peter from 2002 and dates Mary Jane. When Spider-Man brings home the body of his father, Norman, Harry blames him and swears revenge.',
+    },
   },
   hawkeye: {
     name: 'Clint Barton',
@@ -1488,6 +1524,14 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "At the center of the Trojan War, she wears the Vibranium pendant that B'Kai was sent to recover. He takes it and lets her flee Troy with Paris.",
+  },
+  'henry-balkan': {
+    name: 'Henry Balkan',
+    color: '#6d28d9',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['oscorp-board'],
+    bio: "Member of Oscorp's board of directors, which in 2002 agrees to sell the company to Quest Aerospace if Norman Osborn resigns. The Green Goblin kills him with the rest of the board at the World Unity Festival in Times Square.",
   },
   'henry-gyrich': {
     name: 'Henry Peter Gyrich',
@@ -1642,7 +1686,11 @@ export const characters = {
     role: 'civilian',
     status: 'alive',
     factions: ['daily-bugle'],
-    bio: "Publisher of the Daily Bugle, who hates Spider-Man yet buys Peter Parker's photos of him. He pays for the experiment that turns Mac Gargan into the Scorpion, his son John is an astronaut, and his old detective skills help clear Robbie Robertson.",
+    bio: "Publisher of the Daily Bugle, who hates Spider-Man yet buys Peter Parker's photos of him.",
+    variants: {
+      'earth-92131': 'In the animated series he pays for the experiment that turns Mac Gargan into the Scorpion, his son John is an astronaut, and his old detective skills help clear Robbie Robertson.',
+      'earth-96283': "In the Raimi films he runs the Bugle from the Flatiron Building. In 2002 he calls Spider-Man a menace, buys Peter Parker's photos as a freelancer, names the Green Goblin and survives the Goblin's attack on the Bugle.",
+    },
   },
   'jack-the-ripper': {
     name: 'Jack the Ripper',
@@ -2275,7 +2323,11 @@ export const characters = {
     status: 'alive',
     factions: ['spider-man-allies'],
     origin: 'New York City',
-    bio: "Anna Watson's niece and an aspiring actress, whom Aunt May sets up on a blind date with Peter Parker. Baron Mordo's cult holds her for a while, and in the Green Goblin's attack on the George Washington Bridge she falls through a portal into limbo. A clone takes her place, and after the Spider Wars Madame Web takes Spider-Man to find her; by the end of 1997 they are together again in New York.",
+    bio: 'Aspiring actress whom Peter Parker loves.',
+    variants: {
+      'earth-92131': "In the animated series she is Anna Watson's niece, whom Aunt May sets up on a blind date with Peter Parker. Baron Mordo's cult holds her for a while, and in the Green Goblin's attack on the George Washington Bridge she falls through a portal into limbo. A clone takes her place, and after the Spider Wars Madame Web takes Spider-Man to find her; by the end of 1997 they are together again in New York.",
+      'earth-96283': "In the Raimi films she grows up next door to Peter Parker in Forest Hills. In 2002 she moves to Manhattan to act, waits tables at the Moondance Diner and dates Harry Osborn; Spider-Man saves her three times, the last on the Queensboro Bridge, and at Norman Osborn's funeral Peter tells her they can only be friends.",
+    },
   },
   'master-mold': {
     name: 'Master Mold',
@@ -2294,6 +2346,14 @@ export const characters = {
     status: 'alive',
     factions: ['hellfire-club'],
     bio: "Illusionist of the Inner Circle of the Circle Club who plants a false life in Jean Grey's mind to win the Phoenix for the club, until the Phoenix breaks free when he orders her to kill Cyclops.",
+  },
+  'maximilian-fargas': {
+    name: 'Maximilian Fargas',
+    color: '#ca8a04',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['oscorp-board'],
+    bio: "Member of Oscorp's board of directors, whom Norman Osborn calls Max, and who votes with the rest of the board in 2002 to sell the company and oust him. The Green Goblin kills him at the World Unity Festival in Times Square.",
   },
   maximus: {
     name: 'Maximus',
@@ -2319,7 +2379,11 @@ export const characters = {
     role: 'civilian',
     status: 'alive',
     factions: [],
-    bio: "Peter Parker's aunt, who lives with him in Forest Hills, Queens, and hides the bills she cannot pay. She sets Peter up on a blind date with Mary Jane Watson, and is hurt when the Hobgoblin kidnaps Harry Osborn. She gives Peter her and Uncle Ben's wedding rings, and tells him that his parents were accused of being Russian spies.",
+    bio: "Peter Parker's aunt, who raises him in Forest Hills, Queens.",
+    variants: {
+      'earth-92131': "In the animated series she lives with Peter and hides the bills she cannot pay. She sets him up on a blind date with Mary Jane Watson, and is hurt when the Hobgoblin kidnaps Harry Osborn. She gives Peter her and Uncle Ben's wedding rings, and tells him that his parents were accused of being Russian spies.",
+      'earth-96283': 'In the Raimi films her husband, Ben, is killed in 2002. That autumn the Green Goblin attacks her at home while she prays, and she ends up in the hospital.',
+    },
   },
   medusa: {
     name: 'Medusalith Amaquelin',
@@ -2361,6 +2425,14 @@ export const characters = {
     factions: ['hatut-zeraze', 'myrmidons', 'wakanda'],
     origin: 'Wakanda',
     bio: 'War Dog who spent nine years undercover as Memnon among the Myrmidons to recover a Vibranium pendant during the Trojan War. He takes it from Helen as Troy falls, kills his friend Achilles and later returns to the field.',
+  },
+  'mendel-stromm': {
+    name: 'Mendel Stromm',
+    color: '#0e7490',
+    role: 'civilian',
+    status: 'deceased',
+    factions: [],
+    bio: 'Oscorp scientist who works on the performance enhancers and is the only one of the staff against testing them on people. In 2002 Norman Osborn makes him run the test on Osborn himself, and the vapor drives Osborn mad enough to kill him.',
   },
   mercury: {
     name: 'Mercury',
@@ -2597,9 +2669,13 @@ export const characters = {
     alias: 'Green Goblin',
     color: '#15803d',
     role: 'villain',
-    status: 'alive',
+    status: 'variable',
     factions: ['oscorp-board'],
-    bio: "Head of Oscorp, in debt to the Kingpin. He pays for Spencer Smythe's Spider-Slayer and hires the Hobgoblin to kill Wilson Fisk. A gas explosion at Oscorp makes him the Green Goblin, a second self who learns that Peter Parker is Spider-Man and falls into limbo with Mary Jane; from there he calls his son Harry to become the Goblin, and watches Peter's wedding in rage.",
+    bio: 'Founder and head of Oscorp and father of Harry Osborn, who becomes the Green Goblin.',
+    variants: {
+      'earth-92131': "In the animated series he heads Oscorp, in debt to the Kingpin. He pays for Spencer Smythe's Spider-Slayer and hires the Hobgoblin to kill Wilson Fisk. A gas explosion at Oscorp makes him the Green Goblin, a second self who learns that Peter Parker is Spider-Man and falls into limbo with Mary Jane; from there he calls his son Harry to become the Goblin, and watches Peter's wedding in rage.",
+      'earth-96283': "In the Raimi films, in 2002, he tests Oscorp's performance enhancers on himself to save a military contract, and they give him a second self, the Green Goblin, who kills Oscorp's rivals and its board. He learns that Peter Parker is Spider-Man and dies on Roosevelt Island, impaled by his own glider, asking Peter not to tell Harry.",
+    },
   },
   'nyssa-damaskinos': {
     name: 'Nyssa Damaskinos',
@@ -2919,6 +2995,7 @@ export const characters = {
     bio: 'Daily Bugle reporter and the friend who knows Ben Reilly is The Spider. He cures Lonnie Lincoln with a dose in the eye, wears the suit to save Ben, and leaves the Bugle to run the Harlem Herald.',
     variants: {
       'earth-92131': "In the animated series he works at the Daily Bugle and buys Peter Parker's photos of Spider-Man. Kraven takes him as bait to make Spider-Man hand over Mariah Crawford; later the Kingpin frames him as a crime mastermind, and Jameson clears him. He is best man at Peter's wedding and goes with him to Moscow to clear Peter's parents.",
+      'earth-96283': 'In the Raimi films he is an editor at the Daily Bugle who, in 2002, tells Jameson that Spider-Man is a hero, not a menace.',
     },
   },
   'robert-hendry': {
@@ -3238,9 +3315,10 @@ export const characters = {
     status: 'alive',
     factions: ['avengers', 'street-level-heroes'],
     origin: 'Queens, New York',
-    bio: 'Friendly neighborhood web-slinger empowered by a radioactive spider bite.',
+    bio: 'Friendly neighborhood web-slinger empowered by a spider bite.',
     variants: {
       'earth-92131': 'In the animated series he is a college student who sells photos of Spider-Man to the Daily Bugle. In 1994 an alien suit bonds with him for a few days and makes him stronger and angrier, until the bell of an old church tears it off. In 1995 his mutation turns him into the Man-Spider until Mariah Crawford brings him back, and the Vulture steals his youth for a while. In 1996 he loses Mary Jane in limbo and proposes to the Mary Jane who comes back. In 1997 he marries her, learns that she is a clone, leads the heroes of the Secret Wars and the Spider-Men against Spider-Carnage, and sets off with Madame Web to find the real Mary Jane; by the end of the year they are together again in New York.',
+      'earth-96283': "In the Raimi films, a genetically engineered spider bites him on a school trip to Columbia University in 2002, and the death of his uncle Ben teaches him that with great power comes great responsibility. That autumn, as Spider-Man, he defeats the Green Goblin, his best friend's father, and tells Mary Jane they can only be friends to keep her safe.",
     },
   },
   'stan-lee-creator': {
@@ -3254,6 +3332,7 @@ export const characters = {
       'earth-616': 'In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard.',
       'earth-10005': 'Around 2004, in the original timeline of the Fox films, he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.',
       'earth-92131': "In a reality where Spider-Man is a comic-book character, he is his creator. After Spider-Carnage's defeat Spider-Man visits him there and takes him web-swinging to thank him.",
+      'earth-96283': 'In the Raimi films, in 2002, he pulls a girl out of the way of falling debris when the Green Goblin attacks the World Unity Festival in Times Square.',
     },
   },
   'star-lord': {

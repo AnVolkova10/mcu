@@ -14,6 +14,7 @@ export const studios = {
   'new-line': { label: 'New Line Cinema', color: '#22c5e6' },
   'one-shot': { label: 'One-Shot', color: '#2ccfb8' },
   'prime-video': { label: 'Prime Video', color: '#33b5f0' },
+  sony: { label: 'Sony', color: '#3f7df5' },
 } as const satisfies Record<string, StudioInput>;
 
 export type StudioId = keyof typeof studios;
@@ -23,6 +24,7 @@ export const studioOfNetwork: Record<Network, StudioId> = {
   'Marvel Studios': 'marvel-studios',
   'Marvel One-Shot': 'one-shot',
   'New Line Cinema': 'new-line',
+  'Columbia Pictures': 'sony',
   ABC: 'abc',
   Netflix: 'netflix',
   Freeform: 'freeform',
@@ -1084,6 +1086,18 @@ export const productions = {
     description: 'In 1999 Blade rescues Whistler in Prague and leads the Bloodpack, a vampire squad trained to kill him, against the Reapers, a strain that feeds on vampires. Their carrier, Nomak, turns out to be the son of Eli Damaskinos, the vampire overlord who made them.',
     tmdbId: 36586,
     poster: '/wAn6VYamKbnOtfyTZ6arVtkMzDv.jpg',
+  },
+  'spider-man-2002': {
+    kind: 'movie',
+    title: 'Spider-Man',
+    released: '2002',
+    network: 'Columbia Pictures',
+    universe: 'earth-96283',
+    status: 'audited',
+    verified: true,
+    description: "In 2002 a genetically engineered spider bites Peter Parker, and his uncle Ben's death teaches him that with great power comes great responsibility. As Spider-Man he faces the Green Goblin, the second self of Norman Osborn, the father of his best friend, Harry.",
+    tmdbId: 557,
+    poster: '/or6XJBVpcEbIkma0V9zshnbEtx4.jpg',
   },
 } as const satisfies Record<string, ProductionInput>;
 

@@ -44,6 +44,13 @@ export const universes = {
     color: '#dc2626',
     description: 'The reality of the New Line Blade films, where vampires rule the night from the shadows and the half-vampire Blade hunts them.',
   },
+  'earth-96283': {
+    name: 'Earth-96283',
+    label: 'Raimi Spider-Man',
+    short: '96283',
+    color: '#2563eb',
+    description: "The reality of Sam Raimi's Spider-Man films, where a genetically engineered spider makes Peter Parker Spider-Man and Norman Osborn becomes the Green Goblin.",
+  },
 } as const satisfies Record<string, UniverseInput>;
 
 export type UniverseId = keyof typeof universes;

@@ -225,7 +225,12 @@ export const objects = {
   'goblin-glider': {
     name: 'Goblin Glider',
     kind: 'aircraft',
-    description: "The glider of the Goblins. The Hobgoblin flies one when Norman Osborn hires him to kill the Kingpin, and the Green Goblin, Osborn's second self, tows a tied-up Peter Parker behind his to the George Washington Bridge.",
+    description: "The glider of the Goblins. The Hobgoblin flies one when Norman Osborn hires him to kill the Kingpin, and the Green Goblin, Osborn's second self, tows a tied-up Peter Parker behind his to the George Washington Bridge. In the Raimi films it is a military prototype built by Oscorp; in 2002 Norman Osborn takes it as the Green Goblin, and on Roosevelt Island it impales him when Spider-Man dodges it.",
+  },
+  'green-goblin-armor': {
+    name: 'Green Goblin Armor',
+    kind: 'weapon',
+    description: 'Flight armor that Oscorp builds for the military, with a monstrous green helmet that Norman Osborn puts in place of the original. In 2002 it disappears from Oscorp the night the performance enhancers give him his second self, and he wears it as the Green Goblin until he dies on Roosevelt Island.',
   },
   'hank-mccoy-serum': {
     name: "Hank McCoy's Serum",
@@ -347,6 +352,16 @@ export const objects = {
     kind: 'weapon',
     description: 'The suit of the Black Panther, worn by the last queen of Wakanda five centuries ahead and when she comes back to 1896 to change history.',
   },
+  'performance-enhancers': {
+    name: 'Performance Enhancers',
+    kind: 'material',
+    description: "Oscorp's human performance enhancers, a vapor that gives rats an 800 percent increase in strength and, in one trial, drives a rat to violence and insanity. In 2002 Norman Osborn breathes it to save Oscorp's military contract, and it makes him stronger and gives him a second self, the Green Goblin.",
+  },
+  'pumpkin-bombs': {
+    name: 'Pumpkin Bombs',
+    kind: 'weapon',
+    description: "The Green Goblin's jack-o'-lantern bombs in the Raimi films: some explode, some reduce people to bones and some open into blades. In 2002 he kills Oscorp's board with them in Times Square, slices Spider-Man's arm with the blades at a burning building, and blows off half of his mask on Roosevelt Island.",
+  },
   'punisher-battle-van': {
     name: "Punisher's Battle Van",
     kind: 'land-vehicle',
@@ -396,6 +411,11 @@ export const objects = {
     name: 'Skrull Mothership',
     kind: 'spacecraft',
     description: 'The ship of the Skrull Emperor, behind the Moon. While Skrull impostors frame the Fantastic Four, Reed Richards scares the Emperor away from Earth with clips of old monster movies.',
+  },
+  'spider-man-suit': {
+    name: 'Spider-Man Suit',
+    kind: 'weapon',
+    description: "Red and blue suit with a raised silver web that Peter Parker designs and wears as Spider-Man in the Raimi films. Its first version, in 2002, is a homemade wrestling costume with a red mask, which he still wears when he chases Ben Parker's carjacker; that autumn a Green Goblin bomb blows off half of the mask on Roosevelt Island.",
   },
   'spider-slayers': {
     name: 'Spider-Slayers',

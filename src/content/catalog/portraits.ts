@@ -104,6 +104,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'ben-grimm': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d1/Thing_Season_One.jpg/revision/latest/scale-to-width-down/300?cb=20161231032859',
   },
+  'ben-parker': {
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/f/fe/Uncle_Ben.jpg/revision/latest/scale-to-width-down/300?cb=20090610190347',
+  },
   'ben-reilly-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/9/9f/The_Spider_Infobox.jpg/revision/latest/scale-to-width-down/204?cb=20260308201758',
   },
@@ -239,6 +242,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'curt-connors-lizard': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/2/29/Lizard.jpg/revision/latest/scale-to-width-down/300?cb=20160614070002',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b5/004SPT_Dylan_Baker_002.jpg/revision/latest/scale-to-width-down/245?cb=20191030114147',
   },
   'curtis-webb': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/5/5f/Marvel-_Tim_Guinee_in_Blade.jpg/revision/latest/scale-to-width-down/300?cb=20150214014409',
@@ -271,6 +275,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'deathbird': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/5/55/Cal28Earth-921312797_Concept_Art_001.webp/revision/latest/scale-to-width-down/197?cb=20241217044015',
+  },
+  'dennis-carradine': {
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b1/Carradine.png/revision/latest/scale-to-width-down/194?cb=20261001222031',
   },
   'destroyer-keene-marlowe': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/da/Destroyer.jpg/revision/latest/scale-to-width-down/300?cb=20080720223136',
@@ -369,6 +376,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'flash-thompson': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/cf/Flash_Thompson.jpg/revision/latest/scale-to-width-down/172?cb=20131015193030',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/c/cf/Flash_Thompson.jpg/revision/latest?cb=20261003211018',
   },
   'forge': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d7/Forge.jpg/revision/latest/scale-to-width-down/300?cb=20100822153656',
@@ -406,6 +414,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'gargoyle': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/1/1f/Gargoyle.jpg/revision/latest/scale-to-width-down/300?cb=20160619054257',
+  },
+  'general-slocum': {
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/e/e6/Slocum.jpg/revision/latest/scale-to-width-down/300?cb=20181110155858',
   },
   'ghost': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/02/Ghost.PNG/revision/latest/scale-to-width-down/300?cb=20170812165017',
@@ -446,6 +457,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'harry-osborn': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/79/GGharry.jpg/revision/latest/scale-to-width-down/300?cb=20080729011743',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/d/d5/Harry_Osborn.jpg/revision/latest/scale-to-width-down/231?cb=20080414075452',
   },
   'hawkeye': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5b/Hawkeye_Infobox.jpg/revision/latest/scale-to-width-down/256?cb=20240222145717',
@@ -456,6 +468,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'helen': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ab/Helen_of_Troy_Infobox.png/revision/latest/scale-to-width-down/206?cb=20250807175258',
+  },
+  'henry-balkan': {
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/7/7d/Henry_Balkan.png/revision/latest/scale-to-width-down/300?cb=20181111150033',
   },
   'henry-gyrich': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/9b/Henry_Peter_Gyrich.jpg/revision/latest/scale-to-width-down/300?cb=20160429040638',
@@ -508,6 +523,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'j-jonah-jameson': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/60/J_Jonah_Jameson.jpg/revision/latest/scale-to-width-down/300?cb=20160613055419',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/6/60/J_Jonah_Jameson.jpg/revision/latest/scale-to-width-down/229?cb=20080414081535',
   },
   'jack-thompson': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6c/Jack_Thompson.jpg/revision/latest/window-crop/width/300/x-offset/275/y-offset/0/window-width/407/window-height/407?cb=20200408133141',
@@ -698,12 +714,16 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'mary-jane-watson': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d6/Mary_Jane_Watson.jpg/revision/latest/scale-to-width-down/157?cb=20170317070609',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/6/61/Mary_Jane_Watson_thumb.jpg/revision/latest/scale-to-width-down/289?cb=20110521235446',
   },
   'master-mold': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/0e/Master_Mold.jpg/revision/latest/scale-to-width-down/300?cb=20170713004615',
   },
   'mastermind-jason-wyngarde': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/c0/Jason_Wyngarde.jpg/revision/latest/scale-to-width-down/241?cb=20131018180242',
+  },
+  'maximilian-fargas': {
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/b/be/Max_Fargas_S.png/revision/latest/scale-to-width-down/244?cb=20220310214913',
   },
   'maximus': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/2/24/Maximus.jpg/revision/latest/scale-to-width-down/300?cb=20150321052817',
@@ -713,6 +733,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'may-parker': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/ae/Auntmay.jpg/revision/latest/scale-to-width-down/300?cb=20080720215521',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/d/d0/Aunt_May.jpg/revision/latest/scale-to-width-down/300?cb=20090609215046',
   },
   'medusa': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/e/eb/Medusa.jpg/revision/latest/scale-to-width-down/300?cb=20150321045439',
@@ -725,6 +746,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'memnon': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3c/B%27Kai_Infobox.png/revision/latest/scale-to-width-down/270?cb=20250728193059',
+  },
+  'mendel-stromm': {
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/e/ea/Mendel_Stromm_S.png/revision/latest/scale-to-width-down/245?cb=20250903051553',
   },
   'mercury': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/c/c5/Mercury.jpg/revision/latest/scale-to-width-down/194?cb=20090528210921',
@@ -799,6 +823,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'norman-osborn': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/96/GG.jpg/revision/latest/scale-to-width-down/300?cb=20100227112648',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/7/73/Goblin_Poster_Textless.jpg/revision/latest/scale-to-width-down/168?cb=20221206034902',
   },
   'nyssa-damaskinos': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/5/56/Nyssa.jpg/revision/latest/scale-to-width-down/204?cb=20090529184318',
@@ -904,6 +929,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'robbie-robertson-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/9/99/Robbie_Robertson_Infobox.jpg/revision/latest/scale-to-width-down/252?cb=20260210165557',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/a2/Joseph_Robertson.jpg/revision/latest/scale-to-width-down/300?cb=20170930002845',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/1/13/Robbie.png/revision/latest/scale-to-width-down/300?cb=20190927032322',
   },
   'robert-hendry': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/1/1b/Xmen-first-class-movie-2207.jpg/revision/latest/scale-to-width-down/251?cb=20140617192537',
@@ -1002,11 +1028,13 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'spider-man': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/41/Spider-Man_Infobox.jpg/revision/latest/scale-to-width-down/225?cb=20261016004855',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/dc/Spider-Peter.jpg/revision/latest/scale-to-width-down/300?cb=20170930005036',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/e/ee/Spider-Man_No_Way_Home_209.jpg/revision/latest/scale-to-width-down/300?cb=20220306001313',
   },
   'stan-lee-creator': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/5/53/Stan_Lee.jpg/revision/latest/scale-to-width-down/300?cb=20181112210422',
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/53/Stan_Lee.jpg/revision/latest/scale-to-width-down/219?cb=20170702110336',
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/d/d8/Stan_Lee_X3.jpg/revision/latest/scale-to-width-down/227?cb=20120512074750',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/6/6b/Stan_Lee_S3.png/revision/latest/scale-to-width-down/220?cb=20250918025038',
   },
   'star-lord': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6c/Star-Lord_Infobox.jpg/revision/latest/scale-to-width-down/230?cb=20241126002144',
