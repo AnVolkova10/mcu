@@ -1073,6 +1073,18 @@ export const productions = {
     tmdbId: 36657,
     poster: '/bRDAc4GogyS9ci3ow7UnInOcriN.jpg',
   },
+  'blade-ii': {
+    kind: 'movie',
+    title: 'Blade II',
+    released: '2002',
+    network: 'New Line Cinema',
+    universe: 'earth-26320',
+    status: 'audited',
+    verified: true,
+    description: 'In 1999 Blade rescues Whistler in Prague and leads the Bloodpack, a vampire squad trained to kill him, against the Reapers, a strain that feeds on vampires. Their carrier, Nomak, turns out to be the son of Eli Damaskinos, the vampire overlord who made them.',
+    tmdbId: 36586,
+    poster: '/wAn6VYamKbnOtfyTZ6arVtkMzDv.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

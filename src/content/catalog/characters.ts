@@ -16,9 +16,9 @@ export const characters = {
     name: 'Abraham Whistler',
     color: '#a8a29e',
     role: 'hero',
-    status: 'presumably-dead',
+    status: 'alive',
     factions: ['vampire-hunters'],
-    bio: "Weaponsmith and mentor of Blade, whom he found at 13 living on the streets, and who hunts vampires since one killed his wife and two daughters. Frost's crew bites him in their hideout in 1997, and he asks Blade for his gun so as not to turn.",
+    bio: "Weaponsmith and mentor of Blade, whom he found at 13 living on the streets, and who hunts vampires since one killed his wife and two daughters. Frost's crew bites him in 1997 and he asks Blade for his gun so as not to turn; he shoots himself but turns anyway, and vampires keep him for two years, until Blade finds him in Prague in 1999 and cures him in one night.",
     variants: {
       'earth-92131': 'In the animated series he works with Blade against Morbius, tells Terri Lee how Blade came to be, and keeps the serum that holds back his thirst.',
     },
@@ -249,6 +249,14 @@ export const characters = {
     origin: 'Switzerland / Germany',
     bio: "Brilliant HYDRA biochemist and geneticist who harnessed the Tesseract energy and later secretly planted HYDRA's parasite inside S.H.I.E.L.D.",
   },
+  asad: {
+    name: 'Asad',
+    color: '#0d9488',
+    role: 'anti-hero',
+    status: 'deceased',
+    factions: ['bloodpack'],
+    bio: "Vampire of the Bloodpack and trusted servant of Eli Damaskinos, who brings Blade the Vampire Nation's offer of a truce in Prague in 1999. The Reapers kill him in their nest in the sewers.",
+  },
   'ashley-kafka': {
     name: 'Ashley Kafka',
     color: '#a78bfa',
@@ -431,7 +439,7 @@ export const characters = {
     factions: ['vampire-hunters'],
     bio: 'Vampire hunter, trained by Whistler, who is slowly turning into a vampire himself. He comes to New York to kill Morbius, teams up with Spider-Man and falls for Detective Terri Lee; later he learns that the vampire Miriam is his mother, follows her to Europe to cure her and fights her in Transylvania.',
     variants: {
-      'earth-26320': 'In the Blade films he is Eric Brooks, born in 1967 to Vanessa Brooks after Deacon Frost bit her, and raised by Whistler from the age of 13. Half vampire, he lives on a serum against the thirst; in 1997 he stops Frost from awakening La Magra in Los Angeles, then goes on hunting in Moscow.',
+      'earth-26320': 'In the Blade films he is Eric Brooks, born in 1967 to Vanessa Brooks after Deacon Frost bit her, and raised by Whistler from the age of 13. Half vampire, he lives on a serum against the thirst; in 1997 he stops Frost from awakening La Magra in Los Angeles, then goes on hunting in Moscow. In 1999 he rescues Whistler in Prague, leads the Bloodpack against the Reapers and kills their carrier, Nomak, then finds Rush in London.',
     },
   },
   blastaar: {
@@ -620,6 +628,14 @@ export const characters = {
     factions: ['ssr', 'us-military', 'shield'],
     origin: 'United States',
     bio: 'No-nonsense US Army colonel and military head of the Strategic Scientific Reserve during World War II.',
+  },
+  chupa: {
+    name: 'Chupa',
+    color: '#d97706',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['bloodpack'],
+    bio: "Vampire of the Bloodpack who blames Whistler for Priest's death. In the sewers of Prague he turns on him, Whistler releases Reaper pheromones, and the Reapers devour him.",
   },
   'clark-debussy': {
     name: 'Clark DeBussy',
@@ -856,6 +872,14 @@ export const characters = {
     factions: ['six-forgotten-warriors', 'shield'],
     bio: "One of the five super soldiers made after Captain America in World War II, and Ben Parker's best friend. Still a S.H.I.E.L.D. commander fifty years later, he visits May Parker and leads the Warriors when they reunite against the Kingpin and the Red Skull.",
   },
+  'dieter-reinhardt': {
+    name: 'Dieter Reinhardt',
+    color: '#2563eb',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['bloodpack'],
+    bio: "Vampire of the Bloodpack who challenges Blade when they meet in Prague in 1999, and wears a bomb on the back of his head from then on. At Damaskinos's stronghold he turns Blade's own sword on him, and Blade cuts him in half.",
+  },
   'doc-samson': {
     name: 'Leonard Samson',
     alias: 'Doc Samson',
@@ -1013,6 +1037,14 @@ export const characters = {
     factions: ['the-hand', 'chaste'],
     origin: 'New York City',
     bio: 'Lethal sai-wielding assassin resurrected by The Hand as the ultimate living weapon known as the Black Sky.',
+  },
+  'eli-damaskinos': {
+    name: 'Eli Damaskinos',
+    color: '#64748b',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: 'Pureblood overlord of the Vampire Nation, centuries old, and father of Nyssa and Nomak. To rid vampires of their weaknesses he creates the Reapers, with Nomak as their first, failed carrier; in 1999 he uses Blade to hunt them in Prague, and Nomak kills him.',
   },
   'emil-blonsky-abomination': {
     name: 'Emil Blonsky',
@@ -1684,6 +1716,14 @@ export const characters = {
     factions: ['hellfire-club', 'brotherhood-of-mutants', 'mutants'],
     bio: 'Silent mutant who spins the air into tornadoes. He serves Sebastian Shaw in the Hellfire Club and leaves with Erik Lehnsherr when Shaw dies.',
   },
+  'jared-nomak': {
+    name: 'Jared Nomak',
+    color: '#a1a1aa',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: "Son of Eli Damaskinos, whose experiments make him the first carrier of the Reaper strain: he feeds on vampires as well as humans, and the vampires he bites become Reapers. In 1999 he takes his revenge on his father in Prague and dies on Blade's sword.",
+  },
   'jason-wilkes': {
     name: 'Dr. Jason Wilkes',
     color: '#2dd4bf',
@@ -1894,6 +1934,14 @@ export const characters = {
     factions: [],
     bio: 'Time traveler who says he has many names: "Nathaniel, Victor, Kang." Around 3000 BC he rules Egypt as the pharaoh Rama-Tut, with machines and robots from the future, and searches for a lost temple of beings from the stars. When En Sabah Nur takes its power and becomes Apocalypse, he leaves in his time machine for another age: "This time is no longer mine to conquer."',
   },
+  'karel-kounen': {
+    name: 'Karel Kounen',
+    color: '#57534e',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['familiars'],
+    bio: "Human lawyer and familiar of Eli Damaskinos, who explains the Reaper strain to Blade in Prague in 1999. He drains Blade's blood after his capture, and Whistler shoots him.",
+  },
   'karen-jenson': {
     name: 'Karen Jenson',
     color: '#14b8a6',
@@ -2042,6 +2090,14 @@ export const characters = {
     status: 'variable',
     factions: [],
     bio: "A patient at Clockworks and David's friend, killed when Syd unleashes her power in David's body. The Shadow King wears her face until he gives her a new body made from Amy's; she ends up at David's side in his commune and takes her own life.",
+  },
+  lighthammer: {
+    name: 'Lighthammer',
+    color: '#65a30d',
+    role: 'anti-hero',
+    status: 'deceased',
+    factions: ['bloodpack'],
+    bio: "Vampire of the Bloodpack and Verlaine's lover. A Reaper bites him at the House of Pain and he hides it, until he turns in the sewers and kills Snowman; Verlaine takes him with her into the sunlight.",
   },
   'lilandra-neramani': {
     name: 'Lilandra Neramani',
@@ -2545,6 +2601,14 @@ export const characters = {
     factions: ['oscorp-board'],
     bio: "Head of Oscorp, in debt to the Kingpin. He pays for Spencer Smythe's Spider-Slayer and hires the Hobgoblin to kill Wilson Fisk. A gas explosion at Oscorp makes him the Green Goblin, a second self who learns that Peter Parker is Spider-Man and falls into limbo with Mary Jane; from there he calls his son Harry to become the Goblin, and watches Peter's wedding in rage.",
   },
+  'nyssa-damaskinos': {
+    name: 'Nyssa Damaskinos',
+    color: '#db2777',
+    role: 'anti-hero',
+    status: 'deceased',
+    factions: ['bloodpack'],
+    bio: "Pureblood vampire of the Bloodpack and daughter of Eli Damaskinos, who comes to respect Blade as they hunt the Reapers together in 1999. When she learns her father made them, she locks him in with Nomak, who bites her, and she dies in Blade's arms at sunrise.",
+  },
   odin: {
     name: 'Odin Borson',
     color: '#fbbf24',
@@ -2667,6 +2731,14 @@ export const characters = {
     status: 'alive',
     factions: ['x-factor', 'x-men', 'mutants'],
     bio: "Mutant with power over magnetism, Magneto's daughter, raised by Charles Xavier and once an X-Man. As a member of X-Factor, the government's team of mutants, she is found there by Iceman and later held by the Phalanx. In 1998 Val Cooper dismisses her from X-Factor, she destroys Danger, and she fights beside the X-Men again.",
+  },
+  priest: {
+    name: 'Priest',
+    color: '#9a3412',
+    role: 'anti-hero',
+    status: 'deceased',
+    factions: ['bloodpack'],
+    bio: 'Vampire of the Bloodpack and the first of them to fall: a Reaper bites him at the House of Pain, and as he turns, Blade puts him down with the sunlight.',
   },
   'prince-tafari': {
     name: 'Prince Tafari',
@@ -2920,6 +2992,14 @@ export const characters = {
     origin: 'New York City',
     bio: 'Fiancée of Ben Reilly, who told him that with great power comes great responsibility. She drowns in 1928, chained to a car by a man Ben had sent to prison.',
   },
+  rush: {
+    name: 'Rush',
+    color: '#eab308',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: 'Vampire whom Blade forces to lead him to Whistler in Prague in 1999, and lets go with a promise to come back for him. Later that year Blade finds him in a peep show in London and kills him.',
+  },
   'rusty-collins-firefist': {
     name: 'Rusty Collins',
     alias: 'Firefist',
@@ -2980,6 +3060,15 @@ export const characters = {
     status: 'alive',
     factions: ['insidious-six'],
     bio: "Private investigator whom J. Jonah Jameson hires to learn how Peter Parker gets his photos of Spider-Man. Jameson then pays Farley Stillwell to turn him into the Scorpion, who keeps mutating, turns on Jameson and goes to jail. Later he steals May Parker's wedding rings for his own wedding and attacks Peter's with the Green Goblin.",
+  },
+  scud: {
+    name: 'Josh',
+    alias: 'Scud',
+    color: '#06b6d4',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['familiars'],
+    bio: "Blade's young weaponsmith while Whistler is missing, who makes his gadgets and fits his Charger with nitrous. He is secretly a familiar of Eli Damaskinos, and Blade, who suspected him, kills him with the bomb he built.",
   },
   'sean-cassidy': {
     name: 'Sean Cassidy',
@@ -3107,6 +3196,14 @@ export const characters = {
     factions: ['shield', 'secret-warriors', 'inhumans'],
     origin: 'Hunan, China',
     bio: 'Inhuman seismic agent, hacker, and director of the Secret Warriors.',
+  },
+  snowman: {
+    name: 'Snowman',
+    color: '#bae6fd',
+    role: 'anti-hero',
+    status: 'deceased',
+    factions: ['bloodpack'],
+    bio: "Master swordsman of the Bloodpack, who never says a word. In the Reapers' nest in the sewers of Prague, Lighthammer turns and kills him.",
   },
   solarr: {
     name: 'Bill Braddock',
@@ -3592,6 +3689,14 @@ export const characters = {
     factions: [],
     origin: 'New York City',
     bio: 'Widow of Jimmy Addison, who spends his arson money in a hotel. Ben Reilly pays her to leave town, with bills that end up exposing Winston.',
+  },
+  verlaine: {
+    name: 'Verlaine',
+    color: '#a855f7',
+    role: 'anti-hero',
+    status: 'deceased',
+    factions: ['bloodpack'],
+    bio: "Vampire of the Bloodpack and Lighthammer's lover. When he turns into a Reaper in the sewers of Prague, she pushes a manhole cover open to the sunlight and dies with him.",
   },
   'vernon-masters': {
     name: 'Vernon Masters',

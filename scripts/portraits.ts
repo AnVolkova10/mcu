@@ -52,6 +52,7 @@ const PAGES: Record<string, Record<string, string>> = {
   hulk: { 'earth-92131': 'Hulk' },
   'jean-grey': { 'earth-10005': 'Jean Grey/Revised Timeline', 'earth-92131': 'Jean Grey' },
   jorani: { 'earth-616': 'Jorani' },
+  'karel-kounen': { 'earth-26320': 'Karl Kounen' },
   'kayla-silverfox': { 'earth-92131': 'Silver Fox' },
   'mary-jane-clone': { 'earth-92131': 'Mary Jane Watson (Clone)' },
   'kraven-the-hunter': { 'earth-92131': 'Kraven the Hunter' },

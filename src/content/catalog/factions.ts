@@ -15,6 +15,7 @@ export const factions = {
   automata: { name: 'Automata' },
   avengers: { name: 'Avengers' },
   'black-order': { name: 'Black Order' },
+  bloodpack: { name: 'Bloodpack' },
   'british-armed-forces': { name: 'British Armed Forces' },
   'brotherhood-of-mutants': { name: 'Brotherhood of Mutants' },
   'captain-britain-corps': { name: 'Captain Britain Corps' },

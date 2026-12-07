@@ -45,7 +45,7 @@ export const objects = {
   'blade-dodge-charger': {
     name: "Blade's Dodge Charger",
     kind: 'land-vehicle',
-    description: "Blade's car: a modified 1968 Dodge Charger with blacked-out windows, in which he takes Karen Jenson home from his hideout.",
+    description: "Blade's car: a modified 1968 Dodge Charger with blacked-out windows, in which he takes Karen Jenson home from his hideout. In 1999, in Prague, Scud fits it with nitrous.",
   },
   'blade-machine-pistol': {
     name: "Blade's Machine Pistol",
@@ -70,7 +70,12 @@ export const objects = {
   'blade-sword': {
     name: "Blade's Sword",
     kind: 'weapon',
-    description: "The sword Blade carries as he hunts vampires. In the animated series he goes after Morbius in New York, and after his own mother, Miriam, back to her castle in Europe. In the Blade films it is titanium and acid-etched, with a trap in its hilt that costs Crease a hand, and in the Temple of Eternal Night Deacon Frost takes it for himself.",
+    description: "The sword Blade carries as he hunts vampires. In the animated series he goes after Morbius in New York, and after his own mother, Miriam, back to her castle in Europe. In the Blade films it is titanium and acid-etched, with a trap in its hilt that costs Crease a hand, and in the Temple of Eternal Night Deacon Frost takes it for himself. In 1999, in Prague, Nomak drives it into his own heart, and in London Blade kills Rush with it.",
+  },
+  'blade-uv-bomb': {
+    name: 'UV Bomb',
+    kind: 'weapon',
+    description: "A bomb of ultraviolet light, which the Reapers cannot take, built by Scud and Whistler at Blade's hideout in Prague in 1999. Blade sets it off in their nest in the sewers and wipes them out, all but Nomak.",
   },
   'book-of-erebus': {
     name: 'Book of Erebus',
@@ -116,6 +121,11 @@ export const objects = {
     name: "Cyclops' Visor",
     kind: 'cosmetic',
     description: 'The ruby-quartz visor and glasses that hold back the optic blasts of Scott Summers, Cyclops. He is almost never seen without one.',
+  },
+  'damaskinos-ring': {
+    name: 'Damaskinos Ring',
+    kind: 'relic',
+    description: "The family ring of the Damaskinos, a gift from Eli Damaskinos to his son Nomak. In 1999 Nomak hands it to Whistler in the sewers of Prague, so that Blade will learn the truth: the Reapers are Damaskinos's work.",
   },
   'deadpool-katanas': {
     name: "Deadpool's Katanas",
@@ -170,7 +180,7 @@ export const objects = {
   edta: {
     name: 'EDTA',
     kind: 'material',
-    description: 'An anticoagulant that Karen Jenson finds makes vampire blood explode. Blade kills Deacon Frost with syringes of it.',
+    description: 'An anticoagulant that Karen Jenson finds makes vampire blood explode. Blade kills Deacon Frost with syringes of it. In 1999 Scud builds it into a punch that injects it.',
   },
   'eye-of-agamotto': {
     name: 'Eye of Agamotto',
@@ -351,6 +361,16 @@ export const objects = {
     name: 'Quantum Scanner',
     kind: 'technology',
     description: 'Device of a future Wakanda that looks across history and other realities. The last Black Panther uses it to find the moment that could save her world.',
+  },
+  'reaper-pheromones': {
+    name: 'Reaper Pheromones',
+    kind: 'material',
+    description: "Pheromones harvested from a Reaper's adrenal glands, which draw the others in. In the sewers of Prague, in 1999, Whistler releases them when Chupa turns on him, and the Reapers devour Chupa.",
+  },
+  'reinhardt-head-bomb': {
+    name: "Reinhardt's Bomb",
+    kind: 'weapon',
+    description: "A silver nitrate explosive built by Scud, which Blade sticks to the back of Reinhardt's head in Prague in 1999 to keep the Bloodpack in line. Scud says it is a dud, but when Reinhardt pulls it off and tosses it to him, Blade sets it off and kills him.",
   },
   sentinels: {
     name: 'Sentinels',

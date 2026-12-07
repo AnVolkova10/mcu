@@ -226,6 +226,13 @@ export const locations = {
     kind: 'earth',
     coords: [34.043, -118.233],
   },
+  'blade-hideout-prague': {
+    name: "Blade's Hideout",
+    place: 'Karlín, Prague',
+    country: 'Czech Republic',
+    kind: 'earth',
+    coords: [50.0925, 14.4525],
+  },
   'blockbuster-video-crash-site-and-metro-transit': {
     name: 'Blockbuster Video',
     place: 'Los Angeles, California',
@@ -305,6 +312,13 @@ export const locations = {
     country: 'France',
     kind: 'earth',
     coords: [48.8693, 2.3313],
+  },
+  'caliban-industries': {
+    name: 'Caliban Industries',
+    place: 'Pankrác, Prague',
+    country: 'Czech Republic',
+    kind: 'earth',
+    coords: [50.0515, 14.4385],
   },
   'camp-lehigh-military-training-base': {
     name: 'Camp Lehigh',
@@ -1046,6 +1060,13 @@ export const locations = {
     kind: 'earth',
     coords: [34.056, -118.2525],
   },
+  'house-of-pain': {
+    name: 'House of Pain',
+    place: 'Žižkov, Prague',
+    country: 'Czech Republic',
+    kind: 'earth',
+    coords: [50.0815, 14.4545],
+  },
   'howard-stark-hangar': {
     name: "Howard Stark's Hangar",
     place: 'Queens, New York',
@@ -1353,6 +1374,13 @@ export const locations = {
     kind: 'earth',
     coords: [-20, 80],
     approximate: true,
+  },
+  'london-peep-show': {
+    name: 'Peep Show',
+    place: 'Soho, London',
+    country: 'United Kingdom',
+    kind: 'earth',
+    coords: [51.5133, -0.133],
   },
   'london-skywatch': {
     name: 'Big Ben',
@@ -1899,6 +1927,13 @@ export const locations = {
     kind: 'earth',
     coords: [34.8642, -118.1634],
   },
+  'parizska-blood-bank': {
+    name: 'Blood Bank',
+    place: 'Pařížská, Prague',
+    country: 'Czech Republic',
+    kind: 'earth',
+    coords: [50.0901, 14.419],
+  },
   'pearls-archive': {
     name: "Pearl's Archive",
     place: 'Los Angeles, California',
@@ -1983,6 +2018,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.885, -77.055],
+  },
+  'prague-sewers': {
+    name: 'Sewers',
+    place: 'Nové Město, Prague',
+    country: 'Czech Republic',
+    kind: 'earth',
+    coords: [50.079, 14.4235],
   },
   'project-pegasus': {
     name: 'Project Pegasus',
@@ -2902,6 +2944,13 @@ export const locations = {
     kind: 'earth',
     coords: [51.5115, -0.1205],
     approximate: true,
+  },
+  'whistler-halfway-house': {
+    name: 'Halfway House',
+    place: 'Holešovice, Prague',
+    country: 'Czech Republic',
+    kind: 'earth',
+    coords: [50.1047, 14.4545],
   },
   whitechapel: {
     name: 'Whitechapel',
