@@ -132,6 +132,14 @@ export const characters = {
     factions: ['kingpin-syndicate'],
     bio: "Spencer Smythe's son, who moves in a hoverchair and builds Spider-Slayers for the Kingpin to destroy Spider-Man and the people he blames for his father's loss. The Kingpin has him turned into a cyborg, and he turns on him when he learns his father is alive. Later he gives Harry Osborn robots to attack Peter's wedding, and is one of the five villains the Beyonder sets loose in the Secret Wars.",
   },
+  amaria: {
+    name: 'Amaria',
+    color: '#94a3b8',
+    role: 'villain',
+    status: 'alive',
+    factions: [],
+    bio: "Ezekiel Sims's accomplice, who in 2003 uses the NSA's surveillance to find the three girls from his visions and to follow them across New York.",
+  },
   'amelia-voght': {
     name: 'Amelia Voght',
     color: '#e879f9',
@@ -209,6 +217,14 @@ export const characters = {
     factions: ['avengers', 'pym-technologies', 'quantum-explorers'],
     origin: 'San Francisco, California',
     bio: 'Master thief turned size-changing Avenger and explorer of the Quantum Realm.',
+  },
+  'anya-corazon': {
+    name: 'Anya Corazón',
+    color: '#34d399',
+    role: 'hero',
+    status: 'alive',
+    factions: [],
+    bio: 'One of the three teenagers Ezekiel Sims has long seen killing him in his visions. In 2003 Cassie Webb saves her at Grand Central and hides her with Julia and Mattie, and at an abandoned Pepsi-Cola bottling plant guides the three of them out of his reach. Cassie foresees that they will become heroes.',
   },
   'archangel-warren-worthington': {
     name: 'Warren Worthington III',
@@ -331,9 +347,13 @@ export const characters = {
     name: 'Ben Parker',
     color: '#a16207',
     role: 'civilian',
-    status: 'deceased',
+    status: 'variable',
     factions: [],
-    bio: "Peter Parker's uncle and May's husband, an electrician laid off at 68 after 35 years at his plant. In 2002 he tells Peter that with great power comes great responsibility, and that night he is shot in a carjacking outside the New York Public Library.",
+    bio: "Peter Parker's uncle.",
+    variants: {
+      'earth-688': "In 2003 he is a New York paramedic and Cassie Webb's partner, who brings her back after she drowns. While his brother, Richard, is away he stays with Richard's wife, Mary, hides Julia, Mattie and Anya there for Cassie, and is beside Mary when her son, Peter, is born.",
+      'earth-96283': "In the Raimi films he is May's husband, an electrician laid off at 68 after 35 years at his plant. In 2002 he tells Peter that with great power comes great responsibility, and that night he is shot in a carjacking outside the New York Public Library.",
+    },
   },
   'ben-reilly-noir': {
     name: 'Ben Reilly',
@@ -712,6 +732,14 @@ export const characters = {
       'earth-10005': "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, who leads the other students to safety when William Stryker's soldiers raid it. In 2023 he dies fighting the Sentinels.",
       'earth-92131': "In the animated series he helps the X-Men stop the Juggernaut and Omega Red, and twice turns down a place on the team to stay with his family. His sister Illyana dies when Genosha falls in 1997; in 1998 he presides over the Acolytes' trial of Graydon Creed in the Savage Land and then moves to the X-Men's school.",
     },
+  },
+  'constance-webb': {
+    name: 'Constance Webb',
+    color: '#ca8a04',
+    role: 'civilian',
+    status: 'deceased',
+    factions: [],
+    bio: 'Spider researcher and the mother of Cassandra Webb. In 1973, pregnant, she searches the Peruvian Amazon for a spider that could cure her unborn daughter; her guard, Ezekiel Sims, shoots her and steals it, and she dies giving birth.',
   },
   'corsair-christopher-summers': {
     name: 'Christopher Summers',
@@ -1175,6 +1203,14 @@ export const characters = {
     status: 'presumably-dead',
     factions: ['acolytes', 'mutants'],
     bio: "Leader of the Acolytes, devoted to the late Magneto, who found Colossus in the darkest of places. In 1998 he carries off Graydon Creed to the Acolytes' fortress in the Savage Land and puts him on trial, then attacks him; Nightcrawler beats him in a sword duel, and Creed shoots him.",
+  },
+  'ezekiel-sims': {
+    name: 'Ezekiel Sims',
+    color: '#b91c1c',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: "Mercenary hired in 1973 to guard Constance Webb in the Peruvian Amazon, who shoots her and steals the spider she was looking for. With its powers he dreams for years that three women will kill him, and in 2003 he hunts them as teenagers, until Cassie Webb's last trap crushes him under a Pepsi sign.",
   },
   'fabian-cortez': {
     name: 'Fabian Cortez',
@@ -2028,6 +2064,14 @@ export const characters = {
     origin: 'Los Angeles, California',
     bio: 'Single mother and member of Force Works who can spin psionic webs. She marries Tony Stark, though the groom turns out to be a robot double that fools the Mandarin.',
   },
+  'julia-cornwall': {
+    name: 'Julia Cornwall',
+    color: '#f472b6',
+    role: 'hero',
+    status: 'alive',
+    factions: [],
+    bio: 'One of the three teenagers Ezekiel Sims has long seen killing him in his visions. In 2003 Cassie Webb saves her at Grand Central and hides her with Mattie and Anya, and at an abandoned Pepsi-Cola bottling plant guides the three of them out of his reach. Cassie foresees that they will become heroes.',
+  },
   'justin-hammer': {
     name: 'Justin Hammer',
     color: '#64748b',
@@ -2337,7 +2381,11 @@ export const characters = {
     role: 'cosmic',
     status: 'alive',
     factions: ['cosmic-entities'],
-    bio: 'Seer who speaks to Spider-Man from beyond and trains him for an ultimate battle with riddles and visions. When Mary Jane falls into limbo she refuses to bring her back, and Spider-Man sends her away. After the clone of Mary Jane dies she comes back with the Beyonder, sends Spider-Man to the Secret Wars and against Spider-Carnage, and as a reward takes him to find the real Mary Jane.',
+    bio: 'Seer who sees the threads of the future and guides the people who will become heroes.',
+    variants: {
+      'earth-688': "In Sony's Spider-Man Universe she is Cassandra Webb, Cassie, born in the Peruvian Amazon in 1973 as her mother dies. A New York paramedic, she drowns in 2003 and comes back seeing the future; she saves Julia Cornwall, Mattie Franklin and Anya Corazón from Ezekiel Sims, who dies in her last trap, and is left blind and unable to walk, with sharper visions than ever.",
+      'earth-92131': 'In the animated series she speaks to Spider-Man from beyond and trains him for an ultimate battle with riddles and visions. When Mary Jane falls into limbo she refuses to bring her back, and Spider-Man sends her away. After the clone of Mary Jane dies she comes back with the Beyonder, sends Spider-Man to the Secret Wars and against Spider-Carnage, and as a reward takes him to find the real Mary Jane.',
+    },
   },
   'madelyne-pryor-goblin-queen': {
     name: 'Madelyne Pryor',
@@ -2428,6 +2476,17 @@ export const characters = {
       'earth-96283': "In the Raimi films she grows up next door to Peter Parker in Forest Hills. In 2002 she moves to Manhattan to act, waits tables at the Moondance Diner and dates Harry Osborn; Spider-Man saves her three times, the last on the Queensboro Bridge, and at Norman Osborn's funeral Peter tells her they can only be friends.",
     },
   },
+  'mary-parker': {
+    name: 'Mary Parker',
+    color: '#fda4af',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: 'Mother of Peter Parker and wife of Richard Parker.',
+    variants: {
+      'earth-688': "In 2003 she is pregnant, and her brother-in-law, Ben, stays with her while her husband, Richard, is away. Four weeks early she goes into labor and, after Cassie Webb draws Ezekiel Sims away, gives birth to her son, Peter, at St. Timothy's, with Ben beside her.",
+    },
+  },
   'master-mold': {
     name: 'Master Mold',
     color: '#a855f7',
@@ -2445,6 +2504,14 @@ export const characters = {
     status: 'alive',
     factions: ['hellfire-club'],
     bio: "Illusionist of the Inner Circle of the Circle Club who plants a false life in Jean Grey's mind to win the Phoenix for the club, until the Phoenix breaks free when he orders her to kill Cyclops.",
+  },
+  'mattie-franklin': {
+    name: 'Mattie Franklin',
+    color: '#fb923c',
+    role: 'hero',
+    status: 'alive',
+    factions: [],
+    bio: 'One of the three teenagers Ezekiel Sims has long seen killing him in his visions. In 2003 Cassie Webb saves her at Grand Central and hides her with Julia and Anya, and at an abandoned Pepsi-Cola bottling plant guides the three of them out of his reach. Cassie foresees that they will become heroes.',
   },
   'maximilian-fargas': {
     name: 'Maximilian Fargas',
@@ -2800,6 +2867,14 @@ export const characters = {
     status: 'deceased',
     factions: ['bloodpack'],
     bio: "Pureblood vampire of the Bloodpack and daughter of Eli Damaskinos, who comes to respect Blade as they hunt the Reapers together in 1999. When she learns her father made them, she locks him in with Nomak, who bites her, and she dies in Blade's arms at sunrise.",
+  },
+  'o-neil': {
+    name: "O'Neil",
+    color: '#64748b',
+    role: 'secondary',
+    status: 'deceased',
+    factions: [],
+    bio: 'Paramedic who works with Cassie Webb and Ben Parker in New York. In 2003 he dies in a crash on the way back from a call at the old Pepsi-Cola bottling plant by the docks, a death Cassie foresaw but could not stop.',
   },
   odin: {
     name: 'Odin Borson',
@@ -3231,6 +3306,15 @@ export const characters = {
     origin: 'Brooklyn, New York',
     bio: "Former POW, Silvermane's enforcer, and bodyguard and lover of Cat Hardy, whose body turns to sand. The last dose of the antidote cures him.",
   },
+  santiago: {
+    name: 'Santiago',
+    color: '#4d7c0f',
+    role: 'secondary',
+    status: 'alive',
+    factions: [],
+    origin: 'Peru',
+    bio: "Leader of Las Arañas, the spider people of the Peruvian Amazon. In 1973 he tries to save Constance Webb and her baby, and in 2003 he shows the grown-up Cassie her mother's story and the power she carries.",
+  },
   'sauron-karl-lykos': {
     name: 'Dr. Karl Lykos',
     alias: 'Sauron',
@@ -3442,6 +3526,7 @@ export const characters = {
     origin: 'Queens, New York',
     bio: 'Friendly neighborhood web-slinger empowered by a spider bite.',
     variants: {
+      'earth-688': "In Sony's Spider-Man Universe he is born in 2003, four weeks early, at St. Timothy's hospital in Queens, the son of Richard and Mary Parker, with his uncle Ben beside his mother. The film never says his name.",
       'earth-92131': 'In the animated series he is a college student who sells photos of Spider-Man to the Daily Bugle. In 1994 an alien suit bonds with him for a few days and makes him stronger and angrier, until the bell of an old church tears it off. In 1995 his mutation turns him into the Man-Spider until Mariah Crawford brings him back, and the Vulture steals his youth for a while. In 1996 he loses Mary Jane in limbo and proposes to the Mary Jane who comes back. In 1997 he marries her, learns that she is a clone, leads the heroes of the Secret Wars and the Spider-Men against Spider-Carnage, and sets off with Madame Web to find the real Mary Jane; by the end of the year they are together again in New York.',
       'earth-96283': "In the Raimi films, a genetically engineered spider bites him on a school trip to Columbia University in 2002, and the death of his uncle Ben teaches him that with great power comes great responsibility. That autumn, as Spider-Man, he defeats the Green Goblin, his best friend's father, and tells Mary Jane they can only be friends to keep her safe.",
     },

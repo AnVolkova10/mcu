@@ -40,6 +40,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'alistair-smythe': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/fd/Smythehuman.jpg/revision/latest/window-crop/width/300/x-offset/139/y-offset/0/window-width/184/window-height/184?cb=20080801203413',
   },
+  'amaria': {
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/5/5f/Amaria_MW.png/revision/latest/scale-to-width-down/234?cb=20251217220717',
+  },
   'amelia-voght': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/8c/Voght.jpg/revision/latest/scale-to-width-down/260?cb=20131115211143',
   },
@@ -66,6 +69,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'ant-man': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/46/Ant-Man_Infobox.png/revision/latest/scale-to-width-down/199?cb=20231021014114',
+  },
+  'anya-corazon': {
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/6/69/Anya_Corazon_MW.png/revision/latest/scale-to-width-down/300?cb=20251221220954',
   },
   'archangel-warren-worthington': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/f/fb/Archangel-Xmen-Apocalypse.png/revision/latest/scale-to-width-down/199?cb=20240905140900',
@@ -106,6 +112,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'ben-parker': {
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/f/fe/Uncle_Ben.jpg/revision/latest/scale-to-width-down/300?cb=20090610190347',
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/a/ad/Ben_Parker_MW.png/revision/latest/scale-to-width-down/231?cb=20251215215429',
   },
   'ben-reilly-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/9/9f/The_Spider_Infobox.jpg/revision/latest/scale-to-width-down/204?cb=20260308201758',
@@ -227,6 +234,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'colossus-piotr-rasputin': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/4/4b/Colossus.jpg/revision/latest/scale-to-width-down/300?cb=20160630145900',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/1/18/Colossus_Metal.jpg/revision/latest/scale-to-width-down/300?cb=20100815215149',
+  },
+  'constance-webb': {
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/5/57/Constance_Webb_MW.png/revision/latest/scale-to-width-down/222?cb=20251214222659',
   },
   'corsair-christopher-summers': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/64/Corsair.PNG/revision/latest/scale-to-width-down/300?cb=20180120224746',
@@ -360,6 +370,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'erik-the-red': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d2/Eric_the_Red.jpg/revision/latest?cb=20131021132236',
+  },
+  'ezekiel-sims': {
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/4/43/Ezekiel_Sims_MW.png/revision/latest/scale-to-width-down/300?cb=20251217220751',
   },
   'fabian-cortez': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/ce/Fabian_Cortez.jpg/revision/latest/scale-to-width-down/300?cb=20131020175628',
@@ -628,6 +641,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'julia-carpenter-spider-woman': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/63/Spider-Woman.jpg/revision/latest/scale-to-width-down/300?cb=20140812021649',
   },
+  'julia-cornwall': {
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/e/e1/Julia_Cornwall_MW.png/revision/latest/scale-to-width-down/300?cb=20251221220335',
+  },
   'justin-hammer': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/2/24/Justin_Hammer.jpg/revision/latest/scale-to-width-down/300?cb=20160520053003',
   },
@@ -717,6 +733,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'madame-web': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/87/Madame_Web.png/revision/latest/scale-to-width-down/300?cb=20131015194110',
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/c/cc/Cassandra_Webb_MW.png/revision/latest/scale-to-width-down/300?cb=20251217215502',
   },
   'madelyne-pryor-goblin-queen': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/3/34/Goblin_Queen_%2897%29.jpg/revision/latest/scale-to-width-down/238?cb=20250826031201',
@@ -746,11 +763,17 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d6/Mary_Jane_Watson.jpg/revision/latest/scale-to-width-down/157?cb=20170317070609',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/6/61/Mary_Jane_Watson_thumb.jpg/revision/latest/scale-to-width-down/289?cb=20110521235446',
   },
+  'mary-parker': {
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/3/3a/Mary_Parker_MW.png/revision/latest/scale-to-width-down/220?cb=20251217214152',
+  },
   'master-mold': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/0e/Master_Mold.jpg/revision/latest/scale-to-width-down/300?cb=20170713004615',
   },
   'mastermind-jason-wyngarde': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/c0/Jason_Wyngarde.jpg/revision/latest/scale-to-width-down/241?cb=20131018180242',
+  },
+  'mattie-franklin': {
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b4/Mattie_Franklin_MW.jpg/revision/latest/scale-to-width-down/300?cb=20251221220434',
   },
   'maximilian-fargas': {
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/b/be/Max_Fargas_S.png/revision/latest/scale-to-width-down/244?cb=20220310214913',
@@ -863,6 +886,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'nyssa-damaskinos': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/5/56/Nyssa.jpg/revision/latest/scale-to-width-down/204?cb=20090529184318',
+  },
+  'o-neil': {
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/6/6a/O%27Neil_MW.png/revision/latest/scale-to-width-down/246?cb=20251217215107',
   },
   'odin': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/02/Odin_Infobox.png/revision/latest/scale-to-width-down/237?cb=20250203212940',
@@ -1000,6 +1026,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'sandman-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/5/5b/Sandman_Infobox.jpg/revision/latest/scale-to-width-down/222?cb=20260427195135',
+  },
+  'santiago': {
+    'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/8/84/Santiago_MW.png/revision/latest/scale-to-width-down/231?cb=20251215214608',
   },
   'sauron-karl-lykos': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/46/Sauron.png/revision/latest/scale-to-width-down/230?cb=20130914235611',

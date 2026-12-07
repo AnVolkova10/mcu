@@ -46,6 +46,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'alistair-smythe': [
     { actor: 'Maxwell Caulfield', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/90277SzouzHOAT4ZU3euYh6Sl0x.jpg' },
   ],
+  'amaria': [
+    { actor: 'Zosia Mamet', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/8G4n5CMVhzKfYworKrc9Pd2QjHm.jpg' },
+  ],
   'amelia-voght': [
     { actor: 'Susan Roman', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s5'], voice: true, photo: '/vyWyOdnKcoNf40ytZSy6qlIIr9p.jpg' },
   ],
@@ -71,6 +74,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'ant-man': [
     { actor: 'Paul Rudd', universe: 'earth-616', productions: ['ant-man', 'captain-america-civil-war'], photo: '/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg' },
+  ],
+  'anya-corazon': [
+    { actor: 'Isabela Merced', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/7O5GWIH8IHwU4kGZIhC3JkGDiZr.jpg' },
   ],
   'archangel-warren-worthington': [
     { actor: 'Ben Hardy', universe: 'earth-10005', productions: ['x-men-apocalypse'], photo: '/qCV3G1OHTJgPHX9kbWEBbS9RwVJ.jpg' },
@@ -116,6 +122,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'ben-parker': [
     { actor: 'Cliff Robertson', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/8pH2RWCPtXKzT9P33MbzgnzPlF0.jpg' },
+    { actor: 'Adam Scott', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/b82C29R6fGiPoqIglQ4lzS6q2YX.jpg' },
   ],
   'ben-reilly-noir': [
     { actor: 'Nicolas Cage', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/y1RtezurZYveYkVNRht7CwEgSYY.jpg' },
@@ -225,6 +232,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'colossus-piotr-rasputin': [
     { actor: 'Daniel Cudmore', universe: 'earth-10005', productions: ['x2', 'x-men-days-of-future-past'], photo: '/zX4bU9mIUNQqNqppF3GbvSzkNCo.jpg' },
     { actor: 'Robert Cait', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/jOAF5DUhynQyaYeywSINwjuPPM9.jpg' },
+  ],
+  'constance-webb': [
+    { actor: 'Kerry Bishé', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/2bUBBFrTgHxAhLS5OxutSrrTPja.jpg' },
   ],
   'coulson': [
     { actor: 'Clark Gregg', universe: 'earth-616', productions: ['agents-of-shield-s7', 'one-shot-a-funny-thing-happened', 'one-shot-the-consultant', 'the-avengers', 'agents-of-shield-s1', 'agents-of-shield-s2', 'agents-of-shield-s3', 'agents-of-shield-slingshot', 'agents-of-shield-s4', 'agents-of-shield-s5'], photo: '/7t2uHG5m4CN2lyYnGfZO54Hn3O0.jpg' },
@@ -362,6 +372,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'exodus': [
     { actor: 'Bohdan Poraj', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/uGtGvaTjqnXFzrMtnTieowW68oj.jpg' },
+  ],
+  'ezekiel-sims': [
+    { actor: 'Tahar Rahim', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/yG9Oahm683jcka0t5HqW1c82HIZ.jpg' },
   ],
   'fabian-cortez': [
     { actor: 'Lawrence Bayne', universe: 'earth-92131', productions: ['x-men-tas-s5'], voice: true, photo: '/mfb2WumVLTAHFE0FVvKWvEjgmV5.jpg' },
@@ -633,6 +646,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Jennifer Hale', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg' },
     { actor: 'Casey Defranco', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true },
   ],
+  'julia-cornwall': [
+    { actor: 'Sydney Sweeney', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/qYiaSl0Eb7G3VaxOg8PxExCFwon.jpg' },
+  ],
   'justin-hammer': [
     { actor: 'Tony Steedman', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true, photo: '/dG50B4tpFWVVWqjKLvpu2ydQu1V.jpg' },
     { actor: 'Efrem Zimbalist Jr.', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/d1xwCJUtKxddiO3r1WAZQehd0is.jpg' },
@@ -715,6 +731,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Lisa Zane', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/g4Q4T0masimLt6qWw2ZdPuSxMhR.jpg' },
   ],
   'madame-web': [
+    { actor: 'Dakota Johnson', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/bSfVBJ8S3F1MPpCmIWb8UJcUZGP.jpg' },
     { actor: 'Joan Lee', universe: 'earth-92131', productions: ['spider-man-tas-s3', 'spider-man-tas-s5'], voice: true, photo: '/ZIOy95J2tBe7ufNRmNQNrntvts.jpg' },
   ],
   'madelyne-pryor-goblin-queen': [
@@ -746,8 +763,14 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Kirsten Dunst', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/yhLKGjuiMMdbGnFrR8AREkCZcVF.jpg' },
     { actor: 'Sara Ballantine', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3'], voice: true, photo: '/1U5cbBlLEWGvtFY0fCgevwVNWQ4.jpg' },
   ],
+  'mary-parker': [
+    { actor: 'Emma Roberts', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/uywAcH9PkPgEF1tOBlNPqeqhVZL.jpg' },
+  ],
   'master-mold': [
     { actor: 'David Fox', universe: 'earth-92131', productions: ['x-men-tas-s1'], voice: true, photo: '/kgdBv3Pk68oolH0DA39rpmUai47.jpg' },
+  ],
+  'mattie-franklin': [
+    { actor: "Celeste O'Connor", universe: 'earth-688', productions: ['madame-web-2024'], photo: '/jI3pNOhj9Gr7ym9cUcv8vsI0lCF.jpg' },
   ],
   'maximilian-fargas': [
     { actor: 'Gerry Becker', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/il1r1Iym5WFJyo8SQon60aqu4nC.jpg' },
@@ -869,6 +892,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'nyssa-damaskinos': [
     { actor: 'Leonor Varela', universe: 'earth-26320', productions: ['blade-ii'], photo: '/ooZQvMganzssNGoTKaIgFXM38U7.jpg' },
+  ],
+  'o-neil': [
+    { actor: 'Mike Epps', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/kDI4E3ALm2rVkF38GwhWwXmDq0a.jpg' },
   ],
   'odin': [
     { actor: 'Anthony Hopkins', universe: 'earth-616', productions: ['thor', 'thor-the-dark-world', 'thor-ragnarok'], photo: '/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg' },
@@ -1005,6 +1031,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'sandman-noir': [
     { actor: 'Jack Huston', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/qWGoZaUbeuaOLbDvyP5txYr9Hct.jpg' },
+  ],
+  'santiago': [
+    { actor: 'José María Yázpik', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/GEV4PnIhxAAPxIHvsyhdLUjnSv.jpg' },
   ],
   'scarlet-witch': [
     { actor: 'Elizabeth Olsen', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg' },

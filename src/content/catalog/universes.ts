@@ -58,6 +58,13 @@ export const universes = {
     color: '#b5179e',
     description: "The reality of the Fox Daredevil and Elektra films, where Matt Murdock, blinded as a boy, defends Hell's Kitchen as Daredevil.",
   },
+  'earth-688': {
+    name: 'Earth-688',
+    label: "Sony's Spider-Man Universe",
+    short: '688',
+    color: '#22c55e',
+    description: "The reality of Sony's Spider-Man Universe films, where in 2003 Cassandra Webb, a New York paramedic, comes back from drowning able to see the future.",
+  },
 } as const satisfies Record<string, UniverseInput>;
 
 export type UniverseId = keyof typeof universes;

@@ -34,6 +34,7 @@ const PAGES: Record<string, Record<string, string>> = {
   achilles: { 'earth-616': 'Achilles' },
   'agent-zero': { 'earth-92131': 'Maverick' },
   akeya: { 'earth-616': 'Akeya' },
+  'anya-corazon': { 'earth-688': 'Anya Corazon' },
   basha: { 'earth-616': 'Basha (War Dog)' },
   'ben-parker': { 'earth-96283': 'Benjamin Parker (Earth-96283)' },
   'ben-urich': { 'earth-701306': 'Benjamin Urich (Earth-701306)' },
@@ -75,6 +76,7 @@ const PAGES: Record<string, Record<string, string>> = {
   'lilandra-neramani': { 'earth-92131': 'Lilandra' },
   'maria-rambeau': { 'earth-616': 'Maria Rambeau' },
   'mary-jane-watson': { 'earth-96283': 'Mary Jane Watson (Earth-96283)' },
+  'mary-parker': { 'earth-688': 'Mary Parker (Earth-688)' },
   'maximilian-fargas': { 'earth-96283': 'Maximillian Fargas' },
   'may-parker': { 'earth-96283': 'Maybelle Reilly (Earth-96283)' },
   'miss-allure': { 'earth-92131': 'Miss Allure' },
@@ -105,6 +107,7 @@ const FILES: Record<string, Record<string, FilePick>> = {
   'alistair-smythe': { 'earth-92131': ['Smythehuman.jpg', 0.38, 0, 0.5] },
   'ana-jarvis': { 'earth-616': ['Agent Carter Season 2 Promo 10.jpg', 0.32, 0.01, 0.34] },
   'angie-martinelli': { 'earth-616': ['Angie Martinelli.jpg', 0.45, 0, 0.34] },
+  'anya-corazon': { 'earth-688': 'Anya Corazon MW.png' },
   'bishop-lucas-bishop': { 'earth-10005': poster('Bishop') },
   'blink-clarice-ferguson': { 'earth-10005': poster('Blink') },
   'calvin-chadwick': { 'earth-616': ['Calvin Chadwick.jpg', 0.2, 0.03, 0.42] },
@@ -112,6 +115,7 @@ const FILES: Record<string, Record<string, FilePick>> = {
   'colossus-piotr-rasputin': { 'earth-10005': 'Colossus.jpg' },
   coulson: { 'earth-616': ['Phil Coulson Infobox.jpg', 0.2, 0.02, 0.6] },
   'daniel-sousa': { 'earth-616': ['Daniel Sousa.jpg', 0.25, 0.04, 0.5] },
+  'ezekiel-sims': { 'earth-688': 'Ezekiel Sims MW.png' },
   falcon: { 'earth-616': 'Falcon-DontThankMe.jpg' },
   'father-everett': { 'earth-701306': ['Father Everett.jpg', 0.6, 0.09, 0.375] },
   'high-evolutionary': { 'earth-92131': 'High Evolutionary XM.jpg' },
@@ -123,8 +127,11 @@ const FILES: Record<string, Record<string, FilePick>> = {
   'johann-fennhoff': { 'earth-616': 'Fennhoff-Controls-Dooley-Snafu.jpg' },
   'john-flynn': { 'earth-616': ['Flynn.jpg', 0.24, 0, 0.55] },
   'joseph-manfredi': { 'earth-616': ['Joseph Manfredi.jpg', 0.12, 0, 0.8] },
+  'julia-cornwall': { 'earth-688': 'Julia Cornwall MW.png' },
   'kitty-pryde': { 'earth-10005': poster('Kitty Pryde') },
   'logan-wolverine': { 'earth-10005': 'Logan at Alkali Lake (X2 - 2003).png' },
+  'madame-web': { 'earth-688': 'Cassandra Webb MW.png' },
+  'mattie-franklin': { 'earth-688': 'Mattie Franklin MW.jpg' },
   'mother-askani-rachel-summers': { 'earth-92131': ['Captive Psychics Attack.jpg', 0.79, 0.1, 0.2] },
   'oliver-bird': { 'earth-19264': 'OliverFX.png' },
   'psylocke-betsy-braddock': { 'earth-10005': 'Psylocke-XMen-Apocalypse.png' },
@@ -195,6 +202,7 @@ const bare = (name: string) => name.replace(/\s*\(.*?\)/g, '').replace(/\s['"‘
 const NONE: Record<string, readonly string[]> = {
   kang: ['earth-92131'], // marvelanimated's "Kang" is the one of The Avengers: United They Stand, not X-Men '97's Rama-Tut
   'la-magra': ['earth-26320'],
+  'spider-man': ['earth-688'], // a newborn in Madame Web: the wiki's images are of grown Spider-Men
 };
 
 const titlesOf = (c: Character, universe: string) => [...new Set([PAGES[c.id]?.[universe], c.alias, c.name, c.alias && bare(c.alias), bare(c.name)].filter((t): t is string => Boolean(t)))];

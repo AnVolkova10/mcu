@@ -207,6 +207,11 @@ export const objects = {
     kind: 'relic',
     description: 'The amulet of Doctor Strange, worn when he and Spider-Man stop Baron Mordo and when he leads She-Hulk into the mind of Bruce Banner. In Earth-616 it holds the Time Stone.',
   },
+  'ezekiel-suit': {
+    name: "Ezekiel's Suit",
+    kind: 'weapon',
+    description: 'The spider suit Ezekiel Sims wears in 2003 to hunt Julia Cornwall, Mattie Franklin and Anya Corazón, at Grand Central, at the 4 Star Diner and at the Pepsi-Cola bottling plant where he dies.',
+  },
   fantasticar: {
     name: 'Fantasticar',
     kind: 'aircraft',

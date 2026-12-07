@@ -49,7 +49,7 @@ Ejemplo: la temporada 1 de **Legion** (FX, 2017).
 
 ### Paso 2 · El universo
 
-Abrí `src/content/catalog/universes.ts` y elegí el universo donde pasa la historia (`earth-616`, `earth-10005`, `earth-92131`, `earth-62533`, `earth-19264`, `earth-26320`, `earth-96283`, `earth-701306`).
+Abrí `src/content/catalog/universes.ts` y elegí el universo donde pasa la historia (`earth-616`, `earth-10005`, `earth-92131`, `earth-62533`, `earth-19264`, `earth-26320`, `earth-96283`, `earth-701306`, `earth-688`).
 
 Si la producción es una realidad que todavía no está (como pasó con Legion, que abrió `earth-19264`), **preguntá a quien mantiene el proyecto qué universo usar.** Si hay que crear uno, agregalo así:
 

@@ -1123,6 +1123,18 @@ export const productions = {
     tmdbId: 36658,
     poster: '/bst4alFUXCxISwdRUKSMhhkrX1M.jpg',
   },
+  'madame-web-2024': {
+    kind: 'movie',
+    title: 'Madame Web',
+    released: '2024',
+    network: 'Columbia Pictures',
+    universe: 'earth-688',
+    status: 'audited',
+    verified: true,
+    description: 'In 2003 Cassandra Webb, a New York paramedic, comes back from drowning able to see the future and protects three teenage girls from Ezekiel Sims, the man who stole a miraculous spider in the Amazon in 1973 and left her mother to die.',
+    tmdbId: 634492,
+    poster: '/rULWuutDcN5NvtiZi4FRPzRYWSh.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

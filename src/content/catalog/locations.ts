@@ -378,6 +378,13 @@ export const locations = {
     kind: 'earth',
     coords: [53.8007, -9.5286],
   },
+  'cassie-webb-apartment': {
+    name: "Cassie's Apartment",
+    place: 'Astoria, Queens',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7672, -73.9215],
+  },
   'castle-doom-and-haasenstadt-citadel': {
     name: 'Castle Doom',
     place: 'Doomstadt',
@@ -830,6 +837,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.755, -73.9846],
   },
+  'four-star-diner': {
+    name: '4 Star Diner',
+    place: 'Church Hill, New Jersey',
+    country: 'United States',
+    kind: 'earth',
+    coords: [41.1774, -74.7902],
+  },
   'french-quarter-and-bayou-lafourche-caverns': {
     name: 'Thieves Guild',
     place: 'New Orleans, Louisiana',
@@ -935,6 +949,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.8017, -80.127],
+  },
+  'grand-central-terminal': {
+    name: 'Grand Central Terminal',
+    place: 'Midtown, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7527, -73.9773],
   },
   'griffith-hotel': {
     name: 'Griffith Hotel',
@@ -1383,6 +1404,13 @@ export const locations = {
     kind: 'earth',
     coords: [56.03, -129.95],
   },
+  'las-aranas-jungle': {
+    name: "Las Arañas' Jungle",
+    place: 'Manu, Madre de Dios',
+    country: 'Peru',
+    kind: 'earth',
+    coords: [-11.8877, -71.4075],
+  },
   'las-vegas-underground-boxing-gym': {
     name: 'Boxing Gym',
     place: 'Las Vegas, Nevada',
@@ -1591,6 +1619,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [32.3815, -88.7165],
+  },
+  'mary-and-richard-parker-house': {
+    name: "Mary and Richard's House",
+    place: 'Sunnyside Gardens, Queens',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7478, -73.9183],
   },
   'master-mold-subterranean-sentinel-foundry': {
     name: "Master Mold's Coal Mine",
@@ -2081,6 +2116,13 @@ export const locations = {
     kind: 'earth',
     coords: [38.8709, -77.0553],
   },
+  'pepsi-cola-bottling-plant': {
+    name: 'Pepsi-Cola Bottling Plant',
+    place: 'Long Island City, Queens',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7475, -73.9577],
+  },
   'pere-lachaise-cemetery': {
     name: 'Père Lachaise Cemetery',
     place: 'Paris',
@@ -2321,6 +2363,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [41.9951, -73.8752],
+  },
+  'robert-f-kennedy-bridge': {
+    name: 'Robert F. Kennedy Bridge',
+    place: 'East River, Astoria, Queens',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7796, -73.9268],
   },
   'rockefeller-center': {
     name: 'Rockefeller Center',
@@ -2563,6 +2612,13 @@ export const locations = {
     country: 'Canada',
     kind: 'earth',
     coords: [47.5615, -52.7126],
+  },
+  'st-timothys-hospital': {
+    name: "St. Timothy's Hospital",
+    place: 'Elmhurst, Queens',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7448, -73.8857],
   },
   'standard-oil-depot': {
     name: 'Standard Oil Depot',
