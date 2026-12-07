@@ -120,6 +120,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'ben-reilly-noir': [
     { actor: 'Nicolas Cage', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/y1RtezurZYveYkVNRht7CwEgSYY.jpg' },
   ],
+  'ben-urich': [
+    { actor: 'Joe Pantoliano', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg' },
+  ],
   'betty-ross': [
     { actor: 'Philece Sampler', universe: 'earth-92131', productions: ['incredible-hulk-tas-s1', 'incredible-hulk-tas-s2'], voice: true, photo: '/ixpsNGJUyZqfvvjY4WAf9Ak6CRm.jpg' },
     { actor: 'Genie Francis', universe: 'earth-92131', productions: ['incredible-hulk-tas-s1'], voice: true, photo: '/9x5NEX6GgcmPcucLCo5s693k3Tk.jpg' },
@@ -163,6 +166,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'bucky-barnes': [
     { actor: 'Sebastian Stan', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'captain-america-civil-war', 'black-panther', 'avengers-infinity-war'], photo: '/mLqE91qUnE8fbfMvsXD7BcWJKNK.jpg' },
+  ],
+  'bullseye': [
+    { actor: 'Colin Farrell', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg' },
   ],
   'cable-nathan-summers': [
     { actor: 'Lawrence Bayne', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s2'], voice: true, photo: '/mfb2WumVLTAHFE0FVvKWvEjgmV5.jpg' },
@@ -257,6 +263,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'daredevil': [
     { actor: 'Charlie Cox', universe: 'earth-616', productions: ['daredevil-s1', 'daredevil-s2', 'the-defenders-s1', 'daredevil-s3'], photo: '/91fFBazOvuNjwjcES2b199Ukspn.jpg' },
+    { actor: 'Ben Affleck', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/aTcqu8cI4wMohU17xTdqmXKTGrw.jpg' },
     { actor: 'Edward Albert', universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true, photo: '/a48LqHHjoqO4ObEeMhFBq7gsEL8.jpg' },
     { actor: 'Bill Smitrovich', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/dtLvDK5Z4PHzRj8ngtGake8YDsU.jpg' },
   ],
@@ -324,6 +331,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'elektra': [
     { actor: 'Élodie Yung', universe: 'earth-616', productions: ['daredevil-s2', 'the-defenders-s1'], photo: '/oRs65jexRkX8D4GRsHj5sb7E9Mx.jpg' },
+    { actor: 'Jennifer Garner', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/eiX083VOa0RCGSgwENZgVi5MgDi.jpg' },
   ],
   'eli-damaskinos': [
     { actor: 'Thomas Kretschmann', universe: 'earth-26320', productions: ['blade-ii'], photo: '/7M0P39a3CVA22dJyv5YQEkTThU7.jpg' },
@@ -362,8 +370,14 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'falcon': [
     { actor: 'Anthony Mackie', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'ant-man', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/vecvTm7SimizluJkyIwBxeLbvRm.jpg' },
   ],
+  'fallon': [
+    { actor: 'Mark Margolis', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/rT5TYJIPLBkTqsrUs00AixGeaMM.jpg' },
+  ],
   'farley-stillwell': [
     { actor: 'Michael Rye', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2'], voice: true, photo: '/wuwOnf53gJcUga04ZZBB1p5QrZz.jpg' },
+  ],
+  'father-everett': [
+    { actor: "Derrick O'Connor", universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/ujw2zrsPldMXgIXeXIEnCBBOw1o.jpg' },
   ],
   'felicia-hardy': [
     { actor: 'Jennifer Hale', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg' },
@@ -390,6 +404,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'frankie-raye': [
     { actor: 'Leeza Miller McGee', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true },
+  ],
+  'franklin-nelson': [
+    { actor: 'Jon Favreau', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg' },
   ],
   'franklin-storm': [
     { actor: 'Richard McGonagle', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/eso1WgiZiqwOb1vp2sOF6uJyJn1.jpg' },
@@ -528,6 +545,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'J.K. Simmons', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg' },
     { actor: 'Ed Asner', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/AeVizz1AfAB2TbsfyzgBvqeSR3G.jpg' },
   ],
+  'jack-murdock': [
+    { actor: 'David Keith', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/ayfqRXPc3GFUXIMQ4bkrIe1B6hs.jpg' },
+  ],
   'jack-thompson': [
     { actor: 'Chad Michael Murray', universe: 'earth-616', productions: ['agent-carter-s1', 'agent-carter-s2'], photo: '/jIkzUQUVLkgn3HFMFRJBDAD0OLj.jpg' },
   ],
@@ -589,6 +609,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'jorani': [
     { actor: 'Jona Xiao', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/bEd5FvgkrZloJ0Vb9A3ijEwEV5f.jpg' },
   ],
+  'jose-quesada': [
+    { actor: 'Paul Ben-Victor', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/l7aHF2lKW6VLLFOvMIsVfkCDl1z.jpg' },
+  ],
   'joseph-manfredi': [
     { actor: 'Ken Marino', universe: 'earth-616', productions: ['agent-carter-s2'], photo: '/wLYkhmy0Cp1MeLmc4l3FZRuWly4.jpg' },
   ],
@@ -617,6 +640,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'karen-jenson': [
     { actor: "N'Bushe Wright", universe: 'earth-26320', productions: ['blade-1998'], photo: '/jSXuSko6tZQ69LfJEMmNLiXEOS8.jpg' },
+  ],
+  'karen-page': [
+    { actor: 'Ellen Pompeo', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/yPd4G2RcjXQPNWkKUPbWh5v1flC.jpg' },
   ],
   'karnak': [
     { actor: 'Clyde Kusatsu', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/5dTSe1F9cnReZGHYzbCbVy7vbcf.jpg' },
@@ -814,6 +840,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'nightcrawler-kurt-wagner': [
     { actor: 'Kodi Smit-McPhee', universe: 'earth-10005', productions: ['x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/sesCWba9NwPDYDZzbVLs7OgLOti.jpg' },
     { actor: 'Adrian Hough', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1'], voice: true, photo: '/58REQAaSAbiAnCptqrhx6bDhTQc.jpg' },
+  ],
+  'nikolaos-natchios': [
+    { actor: 'Erick Avari', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/aO53uKgLUCID9rCI0SRAIEdsIex.jpg' },
   ],
   'nina-da-costa': [
     { actor: 'Christine Uhebe', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/gtz59ZOyHDK5TYmxOvTSJRL34j2.jpg' },
@@ -1035,6 +1064,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'stan-lee-creator': [
     { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
+    { actor: 'Stan Lee', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
   ],
@@ -1225,6 +1255,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'wasp': [
     { actor: 'Evangeline Lilly', universe: 'earth-616', productions: ['ant-man'], photo: '/pJHX2jd7ytre3NQbF9nlyWUqxH3.jpg' },
   ],
+  'wesley-welch': [
+    { actor: 'Leland Orser', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/vvVcWhActW8k2gQz95UatVP4Duf.jpg' },
+  ],
   'whitney-frost': [
     { actor: 'Wynn Everett', universe: 'earth-616', productions: ['agent-carter-s2'], photo: '/hWLWcoqXumM9NY9vfByvQmmcFdb.jpg' },
   ],
@@ -1239,6 +1272,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Don Creech', universe: 'earth-10005', productions: ['x-men-first-class'], photo: '/tNUnAKPneKllW5cdYVoesrhi0qf.jpg' },
   ],
   'wilson-fisk-kingpin': [
+    { actor: 'Michael Clarke Duncan', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/3RX8OBqt3gbvFwKYZqiom4O3Ta6.jpg' },
     { actor: 'Roscoe Lee Browne', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/zNOJbPMeQd5thNTA1dvb1ZT61mI.jpg' },
   ],
   'winston-noir': [

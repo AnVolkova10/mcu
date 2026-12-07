@@ -345,6 +345,14 @@ export const characters = {
     origin: 'New York City',
     bio: 'Army sergeant bitten by a mutated POW in 1918, who changed his name and fought crime in New York as The Spider until his fiancée Ruby died in 1928. Five years later, a broke private investigator, he puts the suit back on and helps bring down Silvermane.',
   },
+  'ben-urich': {
+    name: 'Ben Urich',
+    color: '#78716c',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: 'New York Post reporter who writes about urban legends, Daredevil and the Kingpin. In 2002 he works out that Matt Murdock is Daredevil, then decides not to publish it.',
+  },
   'betty-ross': {
     name: 'Betty Ross',
     color: '#f9a8d4',
@@ -507,6 +515,14 @@ export const characters = {
     factions: ['howling-commandos', 'hydra', 'avengers', 'wakanda'],
     origin: 'Brooklyn, New York',
     bio: 'Enhanced assassin who broke free from HYDRA mind control and found redemption in Wakanda.',
+  },
+  bullseye: {
+    name: 'Bullseye',
+    color: '#06b6d4',
+    role: 'villain',
+    status: 'alive',
+    factions: [],
+    bio: 'Irish assassin who never misses, hired by Wilson Fisk in 2002 to kill Nikolaos Natchios and his daughter, Elektra. Daredevil, the only target he ever missed, throws him from a church window after a police sniper shoots both his hands, and he ends up in a hospital bed.',
   },
   'cable-nathan-summers': {
     name: 'Nathan Summers',
@@ -831,6 +847,7 @@ export const characters = {
     bio: 'Blind lawyer turned vigilante Man Without Fear.',
     variants: {
       'earth-92131': 'In the animated series Matt Murdock, blinded as a boy by a truck of radioactive waste, is a friend of Alicia Masters. In 1995 Daredevil helps the powerless Fantastic Four against Doctor Doom, and in 1996 Murdock defends Peter Parker when Richard Fisk frames him, tells Spider-Man that Wilson Fisk is the Kingpin, and leaves for Washington on a mission for the Justice Department.',
+      'earth-701306': "In the Fox films, around 1982, radioactive waste blinds him as a boy and the mob kills his father, the boxer Jack Murdock. In 2002 he is a lawyer in Hell's Kitchen and Daredevil by night; Bullseye kills Elektra, whom he loves, and he sends Wilson Fisk to prison.",
     },
   },
   'dark-aegis': {
@@ -1056,7 +1073,11 @@ export const characters = {
     status: 'deceased',
     factions: ['the-hand', 'chaste'],
     origin: 'New York City',
-    bio: 'Lethal sai-wielding assassin resurrected by The Hand as the ultimate living weapon known as the Black Sky.',
+    bio: 'Sai-wielding fighter whom Matt Murdock loves.',
+    variants: {
+      'earth-616': 'In the Netflix series she is a lethal assassin, resurrected by The Hand as the ultimate living weapon known as the Black Sky.',
+      'earth-701306': "In the Fox films she is the daughter of Nikolaos Natchios, trained in martial arts since she was five. In 2002 she falls in love with Matt Murdock, blames Daredevil for her father's death and finds out who he is, and Bullseye kills her with her own sai.",
+    },
   },
   'eli-damaskinos': {
     name: 'Eli Damaskinos',
@@ -1169,6 +1190,14 @@ export const characters = {
     origin: 'Delacroix, Louisiana',
     bio: 'USAF pararescue veteran who took up the mantle and vibranium shield of Captain America.',
   },
+  fallon: {
+    name: 'Fallon',
+    color: '#4b5563',
+    role: 'villain',
+    status: 'alive',
+    factions: [],
+    bio: "Mob boss of Hell's Kitchen, who uses the boxer Jack Murdock as a debt collector and buys his comeback wins. When Jack refuses to take a fall, around 1982, Fallon's hitman, Wilson Fisk, kills him.",
+  },
   'farley-stillwell': {
     name: 'Farley Stillwell',
     color: '#14b8a6',
@@ -1176,6 +1205,14 @@ export const characters = {
     status: 'alive',
     factions: ['esu-science-faculty'],
     bio: "ESU scientist who ignored Curt Connors's warnings about Neogenic testing on people. Paid by J. Jonah Jameson, he gives Mac Gargan scorpion DNA inside a battle suit, a change he cannot undo; later, taken out of a mental hospital by the Scorpion, he blows up a lab to destroy all neogenic research.",
+  },
+  'father-everett': {
+    name: 'Father Everett',
+    color: '#7c3aed',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: "Priest of Matt Murdock's church in Hell's Kitchen, who hears his confession and warns him that vengeance is a sin. In 2002 he takes Matt in, wounded, when Bullseye comes after him.",
   },
   'felicia-hardy': {
     name: 'Felicia Hardy',
@@ -1248,6 +1285,15 @@ export const characters = {
     status: 'alive',
     factions: ['heralds-of-galactus'],
     bio: 'A fan of Johnny Storm who bursts into flame after kissing him: as a child she absorbed the chemicals her stepfather used for an android Human Torch. To save Earth she offers herself to Galactus and becomes his herald, Nova.',
+  },
+  'franklin-nelson': {
+    name: 'Franklin Nelson',
+    alias: 'Foggy',
+    color: '#d97706',
+    role: 'civilian',
+    status: 'alive',
+    factions: ['nelson-and-murdock'],
+    bio: "Matt Murdock's law partner at Nelson & Murdock, who would rather have clients who pay with money than with fish. In 2002 he goes with Matt to the Black & White Ball and introduces himself to Wilson Fisk.",
   },
   'franklin-storm': {
     name: 'Franklin Storm',
@@ -1692,6 +1738,14 @@ export const characters = {
       'earth-96283': "In the Raimi films he runs the Bugle from the Flatiron Building. In 2002 he calls Spider-Man a menace, buys Peter Parker's photos as a freelancer, names the Green Goblin and survives the Goblin's attack on the Bugle.",
     },
   },
+  'jack-murdock': {
+    name: 'Jack Murdock',
+    color: '#b45309',
+    role: 'civilian',
+    status: 'deceased',
+    factions: [],
+    bio: "Boxer from Hell's Kitchen known as The Devil and father of Matt Murdock, who collects debts for the mob boss Fallon. After Matt is blinded, around 1982, he goes back to the ring; he refuses to take a fall at the Olympic, and Fallon's hitman, Wilson Fisk, kills him.",
+  },
   'jack-the-ripper': {
     name: 'Jack the Ripper',
     color: '#7f1d1d',
@@ -1894,6 +1948,14 @@ export const characters = {
     origin: "K'un-Lun",
     bio: "Iron Fist of K'un-Lun in 1400. She stows away when Basha steals the head of the sacred statue of Shou-Lao, breaks into War Dogs headquarters and takes back what belongs to her people.",
   },
+  'jose-quesada': {
+    name: 'Jose Quesada',
+    color: '#65a30d',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: 'Man acquitted of rape in 2002, with a lawyer the Kingpin pays for. That night Daredevil beats him and leaves him on the subway tracks, where the C train kills him.',
+  },
   'joseph-mactaggert': {
     name: 'Joseph MacTaggert',
     color: '#475569',
@@ -2009,6 +2071,17 @@ export const characters = {
     bio: 'Inhuman martial artist and royal adviser who can perceive the weak point of any object or person.',
     variants: {
       'earth-92131': "In the animated series he is Crystal's cousin, who finds the weakest point in any object, though not in Maximus's barrier.",
+    },
+  },
+  'karen-page': {
+    name: 'Karen Page',
+    color: '#fde047',
+    role: 'civilian',
+    status: 'alive',
+    factions: ['nelson-and-murdock'],
+    bio: 'Secretary at Nelson & Murdock, the law office of Matt Murdock and Foggy Nelson.',
+    variants: {
+      'earth-701306': 'In the Fox films, in 2002, she brings Matt and Foggy an invitation to the Black & White Ball at The Grand Hotel.',
     },
   },
   'kayla-silverfox': {
@@ -2646,6 +2719,14 @@ export const characters = {
     variants: {
       'earth-92131': "In the animated series, Jean Grey first finds him through Cerebro while she searches for the missing Xavier. Wolverine, Rogue and Gambit meet him in a monastery in the Bavarian Alps, where he has given his life to God, and on Halloween he learns that Mystique is his mother. In 1997 he sits on Genosha's council for its communities of faith, survives its destruction and joins the X-Men, and is lost with them in ancient Egypt. In 1998 he defends his half-brother, Graydon Creed, at the Acolytes' trial in the Savage Land, and offers his own life to the presence in Ship's shrine so that Rogue may live; what becomes of him is not shown.",
     },
+  },
+  'nikolaos-natchios': {
+    name: 'Nikolaos Natchios',
+    color: '#1d4ed8',
+    role: 'secondary',
+    status: 'deceased',
+    factions: [],
+    bio: "Greek billionaire, owner of The Grand Hotel, father of Elektra and an old associate of Wilson Fisk. In 2002 he asks Fisk to buy him out, and Fisk has Bullseye kill him with Daredevil's billy club.",
   },
   'nina-da-costa': {
     name: 'Nina da Costa',
@@ -3333,6 +3414,7 @@ export const characters = {
       'earth-10005': 'Around 2004, in the original timeline of the Fox films, he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.',
       'earth-92131': "In a reality where Spider-Man is a comic-book character, he is his creator. After Spider-Carnage's defeat Spider-Man visits him there and takes him web-swinging to thank him.",
       'earth-96283': 'In the Raimi films, in 2002, he pulls a girl out of the way of falling debris when the Green Goblin attacks the World Unity Festival in Times Square.',
+      'earth-701306': 'In the Fox Daredevil films, around 1982, young Matt Murdock stops him from stepping into traffic.',
     },
   },
   'star-lord': {
@@ -3904,6 +3986,14 @@ export const characters = {
     factions: [],
     bio: 'Warrior of the Churok people, turned into the Wendigo by a medicine man many generations ago and freed only by defeat. The Hulk beats him in a redwood forest, and his humbled spirit is set free.',
   },
+  'wesley-welch': {
+    name: 'Wesley',
+    color: '#0f766e',
+    role: 'secondary',
+    status: 'alive',
+    factions: [],
+    bio: "Wilson Fisk's assistant. In 2002 he builds the paper trail that frames Nikolaos Natchios as the Kingpin.",
+  },
   whirlwind: {
     name: 'David Cannon',
     alias: 'Whirlwind',
@@ -3956,7 +4046,11 @@ export const characters = {
     role: 'villain',
     status: 'alive',
     factions: ['fisk-enterprises', 'insidious-six'],
-    bio: "In public one of New York's leading philanthropists, in secret the crime lord known as the Kingpin. He hires Alistair Smythe to build Spider-Slayers, forms the Insidious Six to destroy Spider-Man and wars with the crime lord Silvermane; his son Richard frames Peter Parker, and Daredevil reveals to Spider-Man who he is. He pays for Peter's wedding, then sends the Six after the Red Skull's Doomsday Device and loses it when the Chameleon betrays him.",
+    bio: 'Crime lord known as the Kingpin, who poses as a legitimate businessman.',
+    variants: {
+      'earth-92131': "In the animated series he is in public one of New York's leading philanthropists, in secret the Kingpin. He hires Alistair Smythe to build Spider-Slayers, forms the Insidious Six to destroy Spider-Man and wars with the crime lord Silvermane; his son Richard frames Peter Parker, and Daredevil reveals to Spider-Man who he is. He pays for Peter's wedding, then sends the Six after the Red Skull's Doomsday Device and loses it when the Chameleon betrays him.",
+      'earth-701306': 'In the Fox films he is the hitman of the mob boss Fallon, and around 1982 he kills Jack Murdock. In 2002, as the Kingpin, he has Bullseye kill Nikolaos Natchios and Elektra; Daredevil beats him in his office, and he is arrested.',
+    },
   },
   'winston-noir': {
     name: 'Winston',

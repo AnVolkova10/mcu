@@ -51,6 +51,13 @@ export const universes = {
     color: '#2563eb',
     description: "The reality of Sam Raimi's Spider-Man films, where a genetically engineered spider makes Peter Parker Spider-Man and Norman Osborn becomes the Green Goblin.",
   },
+  'earth-701306': {
+    name: 'Earth-701306',
+    label: 'Fox Daredevil',
+    short: '701306',
+    color: '#b5179e',
+    description: "The reality of the Fox Daredevil and Elektra films, where Matt Murdock, blinded as a boy, defends Hell's Kitchen as Daredevil.",
+  },
 } as const satisfies Record<string, UniverseInput>;
 
 export type UniverseId = keyof typeof universes;

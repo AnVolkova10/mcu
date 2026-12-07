@@ -127,6 +127,16 @@ export const objects = {
     kind: 'relic',
     description: "The family ring of the Damaskinos, a gift from Eli Damaskinos to his son Nomak. In 1999 Nomak hands it to Whistler in the sewers of Prague, so that Blade will learn the truth: the Reapers are Damaskinos's work.",
   },
+  'daredevil-billy-club': {
+    name: "Daredevil's Billy Club",
+    kind: 'weapon',
+    description: "Matt Murdock's white cane, which opens into the billy club he fights with as Daredevil in the Fox films. In 2002 Bullseye catches it and kills Nikolaos Natchios with it, so that Elektra blames Daredevil, and Ben Urich works out that the club is a blind man's cane.",
+  },
+  'daredevil-suit': {
+    name: 'Daredevil Suit',
+    kind: 'weapon',
+    description: 'Red leather suit with a horned mask that Matt Murdock wears as Daredevil in the Fox films. In 2002 he fights Bullseye and Wilson Fisk in it, and Elektra stabs him through it with her sai.',
+  },
   'deadpool-katanas': {
     name: "Deadpool's Katanas",
     kind: 'weapon',
@@ -181,6 +191,16 @@ export const objects = {
     name: 'EDTA',
     kind: 'material',
     description: 'An anticoagulant that Karen Jenson finds makes vampire blood explode. Blade kills Deacon Frost with syringes of it. In 1999 Scud builds it into a punch that injects it.',
+  },
+  'elektra-necklace': {
+    name: "Elektra's Necklace",
+    kind: 'relic',
+    description: "A pendant that Elektra Natchios's mother gave her before she died, which Elektra shows Matt Murdock on his rooftop. After Elektra's death in 2002 he finds it there, with her name in braille.",
+  },
+  'elektra-sai': {
+    name: "Elektra's Sai",
+    kind: 'weapon',
+    description: "Elektra Natchios's pair of sai. In 2002 she stabs Daredevil through the shoulder with one, and Bullseye kills her with one of them.",
   },
   'eye-of-agamotto': {
     name: 'Eye of Agamotto',

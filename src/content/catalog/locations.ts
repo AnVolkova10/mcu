@@ -761,6 +761,20 @@ export const locations = {
     kind: 'earth',
     coords: [31.6312, -7.9905],
   },
+  'father-everett-church': {
+    name: "Father Everett's Church",
+    place: "West 42nd Street, Hell's Kitchen, Manhattan",
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7578, -73.991],
+  },
+  'fiftieth-street-station': {
+    name: '50th Street Station',
+    place: 'Eighth Avenue, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7622, -73.9859],
+  },
   'first-national-bank': {
     name: 'First National Bank',
     place: 'Manhattan, New York City',
@@ -774,6 +788,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.746, -73.94],
+  },
+  'fisks-tower': {
+    name: "Fisk's Tower",
+    place: 'Midtown Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7552, -73.9742],
   },
   'forest-cottage-and-steel-foundry': {
     name: 'Pruszków',
@@ -1008,6 +1029,13 @@ export const locations = {
     kind: 'earth',
     coords: [36.1147, -115.1728],
   },
+  'hells-kitchen': {
+    name: "Hell's Kitchen",
+    place: 'Midtown West, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7618, -73.9925],
+  },
   'hidden-valley': {
     name: 'Hidden Valley',
     place: 'Wuyi Mountains',
@@ -1233,6 +1261,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.551, -121.364],
+  },
+  'josies-bar': {
+    name: "Josie's Bar",
+    place: "Hell's Kitchen, Manhattan",
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7687, -73.9905],
   },
   'jotunheim-glacial-fortress': {
     name: 'Jotunheim Glacial Fortress',
@@ -1833,6 +1868,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.757, -73.9806],
     approximate: true,
+  },
+  'new-york-post': {
+    name: 'New York Post',
+    place: 'Avenue of the Americas, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7587, -73.9824],
   },
   'new-york-public-library': {
     name: 'New York Public Library',
@@ -2754,6 +2796,13 @@ export const locations = {
     kind: 'dimension',
     node: 'dark-dimension',
   },
+  'the-grand-hotel': {
+    name: 'The Grand Hotel',
+    place: 'Fifth Avenue and 57th Street, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7629, -73.9747],
+  },
   'the-great-hydroelectric-dam-and-slave-complex': {
     name: 'Genoshan Dam',
     country: 'Genosha',
@@ -2779,6 +2828,13 @@ export const locations = {
     country: 'Negative Zone',
     kind: 'dimension',
     node: 'negative-zone',
+  },
+  'the-olympic': {
+    name: 'The Olympic',
+    place: "Hell's Kitchen, Manhattan",
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7585, -73.9975],
   },
   'the-pentagon-subterranean-incarceration-facility': {
     name: 'Pentagon Prison',

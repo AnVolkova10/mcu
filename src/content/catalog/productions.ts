@@ -1099,6 +1099,18 @@ export const productions = {
     tmdbId: 557,
     poster: '/or6XJBVpcEbIkma0V9zshnbEtx4.jpg',
   },
+  'daredevil-2003': {
+    kind: 'movie',
+    title: 'Daredevil',
+    released: '2003',
+    network: '20th Century Fox',
+    universe: 'earth-701306',
+    status: 'audited',
+    verified: true,
+    description: "In 2002 the blind lawyer Matt Murdock, Daredevil by night, falls for Elektra Natchios, whose father the Kingpin, Wilson Fisk, has killed by the assassin Bullseye. Around 1982 the mob had killed Matt's own father, the boxer Jack Murdock.",
+    tmdbId: 9480,
+    poster: '/oCDBwSkntYamuw8VJIxMRCtDBmi.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

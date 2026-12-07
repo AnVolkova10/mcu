@@ -110,6 +110,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'ben-reilly-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/9/9f/The_Spider_Infobox.jpg/revision/latest/scale-to-width-down/204?cb=20260308201758',
   },
+  'ben-urich': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/5/58/BenUrich.jpg/revision/latest/scale-to-width-down/300?cb=20161127201918',
+  },
   'betty-ross': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/86/Betty_Ross.jpg/revision/latest/scale-to-width-down/300?cb=20140901020811',
   },
@@ -160,6 +163,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'bucky-barnes': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/21/Winter_Soldier_Infobox.jpg/revision/latest/scale-to-width-down/225?cb=20250425194747',
+  },
+  'bullseye': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/1/11/BullseyePoster_cropped.jpg/revision/latest/scale-to-width-down/179?cb=20140202071640',
   },
   'cable-nathan-summers': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/0f/Cable.jpg/revision/latest/scale-to-width-down/300?cb=20150321041237',
@@ -263,6 +269,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'daredevil': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Daredevil_Infobox.jpg/revision/latest/scale-to-width-down/225?cb=20260319203044',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/7f/Daredevil.jpg/revision/latest/scale-to-width-down/300?cb=20091011201831',
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/7/7f/Daredevil.jpg/revision/latest/scale-to-width-down/255?cb=20100523183516',
   },
   'dark-aegis': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/f4/Dark_Aegis.jpg/revision/latest/scale-to-width-down/300?cb=20130915001854',
@@ -328,6 +335,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'elektra': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e3/Elektra_Infobox.png/revision/latest/scale-to-width-down/197?cb=20230629114045',
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/1/1f/Elektra_D%26W.png/revision/latest/scale-to-width-down/205?cb=20250316200145',
   },
   'eli-damaskinos': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/6/63/Eli_Damaskinos.jpg/revision/latest/scale-to-width-down/189?cb=20151102092148',
@@ -359,8 +367,14 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'falcon': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ac/Falcon-DontThankMe.jpg/revision/latest/scale-to-width-down/300?cb=20161215113509',
   },
+  'fallon': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/6/65/Fallon_D.png/revision/latest/scale-to-width-down/225?cb=20191125204325',
+  },
   'farley-stillwell': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/ff/Farley_Stillwell_%28Spider-Man%29.png/revision/latest/scale-to-width-down/300?cb=20170826215701',
+  },
+  'father-everett': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/6/6e/Father_Everett.jpg/revision/latest/window-crop/width/300/x-offset/176/y-offset/30/window-width/110/window-height/110?cb=20100509195902',
   },
   'felicia-hardy': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d1/Cat.jpg/revision/latest/scale-to-width-down/300?cb=20080817141144',
@@ -386,6 +400,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'frankie-raye': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/c3/Nova.jpg/revision/latest/scale-to-width-down/300?cb=20170411034919',
+  },
+  'franklin-nelson': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/d/d7/Foggy_Nelson_D.png/revision/latest/scale-to-width-down/239?cb=20191125210937',
   },
   'fred-dukes': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/8/80/469px-Frederick_Dukes_%28Earth-10005%29-1-.jpg/revision/latest/window-crop/width/300/x-offset/66/y-offset/0/window-width/211/window-height/211?cb=20110612090835',
@@ -525,6 +542,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/60/J_Jonah_Jameson.jpg/revision/latest/scale-to-width-down/300?cb=20160613055419',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/6/60/J_Jonah_Jameson.jpg/revision/latest/scale-to-width-down/229?cb=20080414081535',
   },
+  'jack-murdock': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/3/33/Jack_Murdock_D.png/revision/latest/scale-to-width-down/207?cb=20191124215753',
+  },
   'jack-thompson': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6c/Jack_Thompson.jpg/revision/latest/window-crop/width/300/x-offset/275/y-offset/0/window-width/407/window-height/407?cb=20200408133141',
   },
@@ -589,6 +609,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'jorani': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/77/Jorani_Infobox.png/revision/latest/scale-to-width-down/239?cb=20250810015951',
   },
+  'jose-quesada': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/1/1b/Jose_Quesada_D.png/revision/latest/scale-to-width-down/209?cb=20191125210938',
+  },
   'joseph-manfredi': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1e/Joseph_Manfredi.jpg/revision/latest/window-crop/width/300/x-offset/144/y-offset/0/window-width/962/window-height/962?cb=20190625181843',
   },
@@ -613,6 +636,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'karen-jenson': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/d/df/Karen_Jenson.jpg/revision/latest/scale-to-width-down/179?cb=20090528210204',
+  },
+  'karen-page': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/7/71/Karen_Page.jpg/revision/latest/scale-to-width-down/300?cb=20191126211504',
   },
   'karnak': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/8e/Karnak.jpg/revision/latest/scale-to-width-down/170?cb=20131015181710',
@@ -817,6 +843,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'nightcrawler-kurt-wagner': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/e/e6/Nightcrawler_06.jpg/revision/latest/scale-to-width-down/192?cb=20170904213608',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/93/Nightcrawler.jpg/revision/latest/scale-to-width-down/300?cb=20100815220023',
+  },
+  'nikolaos-natchios': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/8/80/Natchios.png/revision/latest/scale-to-width-down/300?cb=20191126205736',
   },
   'noni': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/af/Noni_Infobox.png/revision/latest/scale-to-width-down/225?cb=20250810020252',
@@ -1035,6 +1064,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/53/Stan_Lee.jpg/revision/latest/scale-to-width-down/219?cb=20170702110336',
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/d/d8/Stan_Lee_X3.jpg/revision/latest/scale-to-width-down/227?cb=20120512074750',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/6/6b/Stan_Lee_S3.png/revision/latest/scale-to-width-down/220?cb=20250918025038',
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b5/StanLee-DD.jpg/revision/latest/window-crop/width/300/x-offset/446/y-offset/0/window-width/158/window-height/158?cb=20140328203239',
   },
   'star-lord': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6c/Star-Lord_Infobox.jpg/revision/latest/scale-to-width-down/230?cb=20241126002144',
@@ -1203,6 +1233,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'wendigo': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/73/Wendigo001.png/revision/latest/scale-to-width-down/300?cb=20230618185432',
   },
+  'wesley-welch': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/b/bd/Wesley_Welch_D.png/revision/latest/scale-to-width-down/300?cb=20191126210125',
+  },
   'whirlwind': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/5/59/Whirlwind.jpg/revision/latest/scale-to-width-down/300?cb=20160519062311',
   },
@@ -1220,6 +1253,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'wilson-fisk-kingpin': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/b/bd/Kingpin.jpg/revision/latest/scale-to-width-down/300?cb=20120206024828',
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/4/46/Kingpin_D.png/revision/latest/scale-to-width-down/300?cb=20191127210951',
   },
   'winston-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/a/a6/Winston.png/revision/latest/scale-to-width-down/300?cb=20260529144232',
