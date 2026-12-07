@@ -11,10 +11,10 @@ La lista corta. Lo largo, con el porqué, está en [docs/ROADMAP.md](docs/ROADMA
 - [x] Piedras como objetos: son una vista de Objects.
 - [x] Cosmos: en Everything, la barra de fechas tapa los planetas de abajo (ya no en ventanas bajas; falta confirmarlo en tu pantalla).
 - [x] Filtro de universos en Objects y en Saved.
+- [x] Vehículos: la vista Vehicles entre Items e Infinity Stones, con 22 fichas en cuatro clases (tierra, agua, aire y espacio); las naves que son lugares también tienen la suya.
 
 ## Después
 
-- [ ] Vehículos y naves (el Dodge Charger de Blade, los jets, las naves): ¿una sección como Objects?
 - [ ] Imagen de los objetos, cuando la lista esté firme.
 - [ ] Años como 1943–1945: cómo mostrarlos, o dejarlos así.
 - [ ] ¿El orden del Cosmos está bien así?
