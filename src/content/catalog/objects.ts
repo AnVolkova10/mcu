@@ -25,7 +25,7 @@ export const objects = {
   adamantium: {
     name: 'Adamantium',
     kind: 'material',
-    description: 'Nearly unbreakable metal that William Stryker makes from a meteorite Team X finds in Nigeria. He bonds it to the skeleton of Logan, arms Weapon XI with it and uses it in the bullets that take Logan\'s memory. In the animated series, Wolverine\'s skeleton is laced with it too, and Canada\'s Department H wants to learn how, or cut it out of him.',
+    description: 'Nearly unbreakable metal that William Stryker makes from a meteorite Team X finds in Nigeria. He bonds it to the skeleton of Logan, arms Weapon XI with it and uses it in the bullets that take Logan\'s memory. Around 2004, in the original timeline, Logan kills Lady Deathstrike with it in liquid form in the lab where he got his skeleton. In the animated series, Wolverine\'s skeleton is laced with it too, and Canada\'s Department H wants to learn how, or cut it out of him.',
   },
   'alien-costume': {
     name: 'Alien Costume',
@@ -40,7 +40,7 @@ export const objects = {
   blackbird: {
     name: 'Blackbird',
     kind: 'aircraft',
-    description: "The X-Men's jet. In the animated series Charles Xavier flies it, packed with explosives, into Master Mold. In the Fox films it is the X-Jet that Hank McCoy designs: it crashes on a Cuban beach in 1962, in 1992 it takes the X-Men into space to rescue the shuttle Endeavour, and around 2004, in the original timeline, it flies them to the Statue of Liberty.",
+    description: "The X-Men's jet. In the animated series Charles Xavier flies it, packed with explosives, into Master Mold. In the Fox films it is the X-Jet that Hank McCoy designs: it crashes on a Cuban beach in 1962, in 1992 it takes the X-Men into space to rescue the shuttle Endeavour, and around 2004, in the original timeline, it flies them to the Statue of Liberty. Weeks later fighter jets shoot it down on its way back to the school and Magneto brings it down safely, and at Alkali Lake Jean Grey lifts it out of the flood before she dies.",
   },
   'blade-dodge-charger': {
     name: "Blade's Dodge Charger",
@@ -95,7 +95,7 @@ export const objects = {
   cerebro: {
     name: 'Cerebro',
     kind: 'technology',
-    description: "Machine built by Hank McCoy that amplifies Charles Xavier's telepathy to locate mutants. The first one he builds, at Division X, is destroyed in Sebastian Shaw's attack. Around 2004, in the original timeline, Mystique sabotages it and leaves Xavier in a coma, and Jean Grey uses it to find Magneto. In the animated series, Xavier uses it to show Bishop's memories of 2055, and Jean Grey wears one of its helmets to break into the Juggernaut's mind. With Xavier gone, Jean uses it to find a tear in the astral plane, to search for him and to calm Rogue's mind, and a portable projector shows Graydon Creed a hologram of his father. Later it picks up the signal of a Shi'ar prison ship buried under Manhattan. In the reality of Legion, around 1955, Charles uses a machine of his own, a forerunner of it, to find Amahl Farouk in Morocco.",
+    description: "Machine built by Hank McCoy that amplifies Charles Xavier's telepathy to locate mutants. The first one he builds, at Division X, is destroyed in Sebastian Shaw's attack. Around 2004, in the original timeline, Mystique sabotages it and leaves Xavier in a coma, and Jean Grey uses it to find Magneto. Weeks later William Stryker takes parts of it from the school and builds a copy at Alkali Lake, where he makes Xavier use it against every mutant and Magneto turns it against humans. In the animated series, Xavier uses it to show Bishop's memories of 2055, and Jean Grey wears one of its helmets to break into the Juggernaut's mind. With Xavier gone, Jean uses it to find a tear in the astral plane, to search for him and to calm Rogue's mind, and a portable projector shows Graydon Creed a hologram of his father. Later it picks up the signal of a Shi'ar prison ship buried under Manhattan. In the reality of Legion, around 1955, Charles uses a machine of his own, a forerunner of it, to find Amahl Farouk in Morocco.",
   },
   'cloak-of-levitation': {
     name: 'Cloak of Levitation',
@@ -115,7 +115,7 @@ export const objects = {
   'cyclops-motorcycle': {
     name: "Cyclops' Motorcycle",
     kind: 'land-vehicle',
-    description: 'The motorcycle of Scott Summers, Cyclops, kept at the Xavier mansion. Around 2004, in the original timeline, Logan takes it without asking to reach Rogue at the train station, and again when he leaves for Alkali Lake.',
+    description: 'The motorcycle of Scott Summers, Cyclops, kept at the Xavier mansion. Around 2004, in the original timeline, Logan takes it without asking to reach Rogue at the train station, and again when he leaves for Alkali Lake; he brings it back out of gas.',
   },
   'cyclops-visor': {
     name: "Cyclops' Visor",
@@ -315,7 +315,7 @@ export const objects = {
   'magneto-helmet': {
     name: "Magneto's Helmet",
     kind: 'technology',
-    description: 'Helmet made by the Soviets for Sebastian Shaw that blocks telepathy. Erik Lehnsherr takes it from him in Cuba and keeps it.',
+    description: 'Helmet made by the Soviets for Sebastian Shaw that blocks telepathy. Erik Lehnsherr takes it from him in Cuba and keeps it. Around 2004, in the original timeline, Mystique brings it to him after his escape from his plastic prison, and he wears it at Alkali Lake.',
   },
   'magneto-machine': {
     name: "Magneto's Machine",
@@ -336,6 +336,11 @@ export const objects = {
     name: 'Midnight Oil',
     kind: 'material',
     description: 'A gas made by Howard Stark that destroyed Soviet soldiers at Finow. Johann Fennhoff tries it on a cinema audience and hypnotizes Howard into flying it over Times Square.',
+  },
+  'mind-control-serum': {
+    name: 'Mind Control Serum',
+    kind: 'material',
+    description: 'Fluid drawn from the brain of Jason Stryker, which his father, William Stryker, uses to control mutants. Around 2004, in the original timeline of the Fox films, it sends Nightcrawler to attack the President, makes Magneto tell Stryker about Cerebro, and turns Cyclops and Lady Deathstrike into his soldiers.',
   },
   mjolnir: {
     name: 'Mjolnir',
@@ -530,7 +535,7 @@ export const objects = {
   'wolverine-dog-tag': {
     name: "Wolverine's Dog Tag",
     kind: 'record',
-    description: 'The military tag stamped "Wolverine" that Logan asks for before the Weapon X procedure in 1979, after a story Kayla told him. He still wears it once his memory is gone, and around 2004, in the original timeline, he leaves it with Rogue and promises to come back for it.',
+    description: 'The military tag stamped "Wolverine" that Logan asks for before the Weapon X procedure in 1979, after a story Kayla told him. He still wears it once his memory is gone, and around 2004, in the original timeline, he leaves it with Rogue and promises to come back for it. He has it again at Alkali Lake, where he gets rid of it after chaining Stryker to a helicopter.',
   },
   'xavier-chair': {
     name: "Xavier's Chair",

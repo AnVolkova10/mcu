@@ -569,6 +569,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'jared-nomak': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/c/c4/Jared_nomak.gif/revision/latest/scale-to-width-down/263?cb=20090320051027',
   },
+  'jason-stryker': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/0/0f/X2-Jason-Stryker.png/revision/latest/window-crop/width/300/x-offset/222/y-offset/29/window-width/267/window-height/267?cb=20241028202851',
+  },
   'jason-wilkes': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/8c/Jason_Wilkes.jpg/revision/latest/scale-to-width-down/225?cb=20160225173447',
   },
@@ -673,6 +676,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'lady-deathstrike-yuriko-oyama': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/e/ee/Lady_Deathstrike.jpg/revision/latest/scale-to-width-down/300?cb=20120331175058',
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/f/fb/Deathstrikex2.jpg/revision/latest/scale-to-width-down/200?cb=20200402120234',
   },
   'lady-dorma': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/af/Lady_Dorma.jpg/revision/latest/scale-to-width-down/226?cb=20170805204000',
@@ -806,6 +810,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'mister-sinister-nathaniel-essex': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/3/39/Mr._Sinister_X-men_97.webp/revision/latest/scale-to-width-down/235?cb=20241218174500',
   },
+  'mitchell-laurio': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/3/30/Mitchell_Laurio.jpg/revision/latest/scale-to-width-down/280?cb=20110613095558',
+  },
   'modok-george-tarleton': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/fe/MODOK.jpg/revision/latest/scale-to-width-down/300?cb=20170906022713',
   },
@@ -893,6 +900,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'polaris-lorna-dane': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/e/ec/Lorna.jpg/revision/latest/scale-to-width-down/300?cb=20110211003034',
+  },
+  'president-mckenna': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/4/4c/PresidentMcKenna-X2.png/revision/latest/scale-to-width-down/240?cb=20140609095721',
   },
   'priest': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b6/Priest.jpg/revision/latest/scale-to-width-down/293?cb=20090529184808',

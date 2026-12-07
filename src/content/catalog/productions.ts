@@ -1111,6 +1111,18 @@ export const productions = {
     tmdbId: 9480,
     poster: '/oCDBwSkntYamuw8VJIxMRCtDBmi.jpg',
   },
+  x2: {
+    kind: 'movie',
+    title: 'X2',
+    released: '2003',
+    network: '20th Century Fox',
+    universe: 'earth-10005',
+    status: 'audited',
+    verified: true,
+    description: "Around 2004, in the original timeline, Colonel William Stryker raids Xavier's school to build his own Cerebro and kill every mutant, and the X-Men join Magneto to stop him at Alkali Lake, where Jean Grey gives her life to save them.",
+    tmdbId: 36658,
+    poster: '/bst4alFUXCxISwdRUKSMhhkrX1M.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

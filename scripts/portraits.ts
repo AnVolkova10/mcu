@@ -119,6 +119,7 @@ const FILES: Record<string, Record<string, FilePick>> = {
   'iceman-bobby-drake': { 'earth-10005': ['740full-iceman-(shawn-ashmore).jpg', 0.3, 0.05, 0.4] },
   'iron-fist': { 'earth-616': 'DRand-AskingForFruitRollUps.png' },
   'jack-thompson': { 'earth-616': ['Jack Thompson.jpg', 0.27, 0, 0.4] },
+  'jason-stryker': { 'earth-10005': ['X2-Jason-Stryker.png', 0.35, 0.04, 0.42] },
   'johann-fennhoff': { 'earth-616': 'Fennhoff-Controls-Dooley-Snafu.jpg' },
   'john-flynn': { 'earth-616': ['Flynn.jpg', 0.24, 0, 0.55] },
   'joseph-manfredi': { 'earth-616': ['Joseph Manfredi.jpg', 0.12, 0, 0.8] },

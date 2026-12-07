@@ -247,6 +247,13 @@ export const locations = {
     kind: 'orbit',
     node: 'moon',
   },
+  'boston-church': {
+    name: 'Church',
+    place: 'Boston, Massachusetts',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.3407, -71.0695],
+  },
   'boudreaux-mansion': {
     name: 'Boudreaux Mansion',
     place: 'New Orleans, Louisiana',
@@ -677,6 +684,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [41.005, -73.885],
+  },
+  'drake-house': {
+    name: 'Drake House',
+    place: 'Boston, Massachusetts',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.2802, -71.1521],
   },
   'eagle-plaza-ranch-and-sacred-caverns': {
     name: "Forge's Ranch",

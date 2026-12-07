@@ -38,6 +38,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'herbert-landon': ['Landon'],
   'howard-walters-noir': ['Walters'],
   'jared-nomak': ['Nomak'],
+  'jason-stryker': ['Jason 143'],
   'jimmy-addison-noir': ['Addison'],
   'johann-fennhoff': ['Dr. Ivchenko'],
   'jose-quesada': ['Quesada'],
