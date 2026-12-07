@@ -31,7 +31,10 @@ export default defineEvents('captain-marvel', [
       'On the Skrull ship, Talos searches her memories for a [light-speed engine](object:light-speed-engine) and finds Pegasus, Dr. Wendy Lawson and the planet the Kree call C-53. Vers breaks free and escapes in a pod that falls to Earth.',
     ],
     locations: ['hala-imperial-city', 'torfa-border-world-outpost', 'low-earth-orbit-and-exosphere-space'],
-    objects: [{ id: 'light-speed-engine', at: [] }],
+    objects: [
+      { id: 'helion', at: ['torfa-border-world-outpost'] },
+      { id: 'light-speed-engine', at: [] },
+    ],
     whereabouts: {
       'yon-rogg': ['hala-imperial-city', 'torfa-border-world-outpost'],
       'supreme-intelligence': ['hala-imperial-city'],
@@ -46,12 +49,15 @@ export default defineEvents('captain-marvel', [
     title: 'Vers lands on Earth, joins Nick Fury and learns she is Carol Danvers',
     text: [
       '[Vers](carol-danvers) falls through the roof of a Blockbuster in Los Angeles, and S.H.I.E.L.D. agents [Nick Fury](fury) and [Phil Coulson](coulson) come to question her. She chases a shape-shifting Skrull onto a train, where [Stan Lee](stan-lee-creator) is rehearsing his lines, and Fury learns that the Coulson beside him is a Skrull, who dies when their car crashes; [Talos](talos) takes the shape of Fury\'s boss, Keller.',
-      'At Pancho\'s Bar, where her photo hangs, Fury and Vers test each other, and at Pegasus they meet the cat [Goose](goose) and find that Lawson died in a crash in 1989. When Talos arrives as Keller, Fury\'s "Havana" trick exposes him, Coulson lets them go, and the two fly off in a jet with Goose; Vers takes [Fury\'s pager](object:furys-pager).',
+      'At Pancho\'s Bar, where her photo hangs, Fury and Vers test each other, and at Pegasus they meet the cat [Goose](goose) and find that Lawson died in a crash in 1989. When Talos arrives as Keller, Fury\'s "Havana" trick exposes him, Coulson lets them go, and the two fly off in a [jet](object:quadjet) with Goose; Vers takes [Fury\'s pager](object:furys-pager).',
       'In Louisiana, [Maria Rambeau](maria-rambeau) and her daughter [Monica](monica-rambeau) tell her that she is Carol Danvers, believed dead for six years. Talos comes unarmed to say that the Skrulls are refugees and that Mar-Vell was helping them, and the coordinates in the plane\'s black box show that her laboratory is in orbit.',
     ],
     cast: ['yon-rogg', 'minn-erva', 'korath', 'ronan'],
     locations: ['blockbuster-video-crash-site-and-metro-transit', 'los-angeles-train', 'panchos-bar', 'project-pegasus', 'rambeau-residence-and-louisiana-bayou'],
-    objects: [{ id: 'furys-pager', at: ['project-pegasus'] }],
+    objects: [
+      { id: 'furys-pager', at: ['project-pegasus'] },
+      { id: 'quadjet', at: ['project-pegasus', 'rambeau-residence-and-louisiana-bayou'] },
+    ],
     deaths: [{ name: 'Skrull disguised as Coulson' }],
     whereabouts: {
       'coulson': ['blockbuster-video-crash-site-and-metro-transit', 'project-pegasus'],
@@ -71,7 +77,7 @@ export default defineEvents('captain-marvel', [
     date: { year: 1995, order: 14 },
     title: 'Carol unlocks her full power and saves the Skrull refugees',
     text: [
-      "[Yon-Rogg](yon-rogg) kills Norex, a Skrull disguised as Carol, and calls in the Accusers. [Carol](carol-danvers), Maria, [Fury](fury), [Talos](talos) and [Goose](goose) fly to Mar-Vell's cloaked laboratory in orbit, where Talos finds his wife and daughter among the Skrull refugees, and where the [Tesseract](stone:space) has been hidden for six years.",
+      "[Yon-Rogg](yon-rogg) kills Norex, a Skrull disguised as Carol, and calls in the Accusers. [Carol](carol-danvers), Maria, [Fury](fury), [Talos](talos) and [Goose](goose) fly to [Mar-Vell's cloaked laboratory](object:mar-vells-laboratory) in orbit, where Talos finds his wife and daughter among the Skrull refugees, and where the [Tesseract](stone:space) has been hidden for six years.",
       "Starforce captures them, and in Carol's mind the [Supreme Intelligence](supreme-intelligence), still in Lawson's shape, tells her she is only human; Carol tears out her Kree implant and unlocks her full power. Goose swallows the Tesseract, [Maria](maria-rambeau) shoots down [Minn-Erva](minn-erva) over the Mojave Desert, and Carol destroys the warheads of [Ronan](ronan), who retreats, then beats Yon-Rogg and sends him back to Hala with a message.",
       "Back on Earth, Goose scratches out Fury's left eye. Carol upgrades [Fury's pager](object:furys-pager) to reach her across galaxies, gives it back for emergencies only, asks Fury to keep the Tesseract hidden on Earth and leaves with the Skrulls to find them a new home.",
     ],
@@ -80,6 +86,9 @@ export default defineEvents('captain-marvel', [
     objects: [
       { id: 'furys-pager', at: ['rambeau-residence-and-louisiana-bayou'] },
       { id: 'universal-weapon', at: ['low-earth-orbit-and-exosphere-space'] },
+      { id: 'quadjet', at: ['rambeau-residence-and-louisiana-bayou', 'mar-vells-cloaked-orbital-laboratory', 'mojave-desert'] },
+      { id: 'mar-vells-laboratory', at: ['mar-vells-cloaked-orbital-laboratory'] },
+      { id: 'helion', at: ['mar-vells-cloaked-orbital-laboratory'] },
     ],
     deaths: [{ name: 'Norex' }, 'minn-erva'],
     stones: ['space'],

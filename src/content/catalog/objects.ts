@@ -1,7 +1,10 @@
 // Content of the MCU Archive. See docs/CONTENT_GUIDE.md before editing.
 import type { ObjectInput, ObjectKindInput } from '@/domain/schema';
 
-/** What an object is. Its color is the color of the object's underline in the text. */
+/**
+ * What an object is. Its color is the color of the object's underline in the text. The vehicles come in four classes,
+ * by what they are made to cross, and have their own view.
+ */
 export const objectKinds = {
   weapon: { label: 'Weapon', color: '#fb7185' },
   relic: { label: 'Relic', color: '#e8b94a' },
@@ -9,11 +12,15 @@ export const objectKinds = {
   material: { label: 'Material', color: '#a78bfa' },
   record: { label: 'Record', color: '#86efac' },
   cosmetic: { label: 'Cosmetic', color: '#e879f9' },
+  'land-vehicle': { label: 'Land vehicle', color: '#c37902', vehicle: true },
+  watercraft: { label: 'Watercraft', color: '#1b8abd', vehicle: true },
+  aircraft: { label: 'Aircraft', color: '#a6adba', vehicle: true },
+  spacecraft: { label: 'Spacecraft', color: '#5f5bf6', vehicle: true },
 } as const satisfies Record<string, ObjectKindInput>;
 
 export type ObjectKindId = keyof typeof objectKinds;
 
-/** Named objects that move the plot, special weapons and suits you know on sight, and iconic looks (cosmetics). Sorted by id. */
+/** Named objects that move the plot, special weapons and suits you know on sight, iconic looks (cosmetics) and the vehicles you know whose they are. Sorted by id. */
 export const objects = {
   adamantium: {
     name: 'Adamantium',
@@ -24,6 +31,21 @@ export const objects = {
     name: 'Alien Costume',
     kind: 'weapon',
     description: 'A living alien symbiote that comes back from space with John Jameson and bonds with Peter Parker as a black suit, until a church bell tears it off and it joins Eddie Brock as Venom. Baron Mordo brings it back from space, and its offspring becomes Carnage.',
+  },
+  'alistair-smythe-hoverchair': {
+    name: "Alistair Smythe's Hoverchair",
+    kind: 'cosmetic',
+    description: "The floating chair of Alistair Smythe, who cannot walk. Norman Osborn offers to build it if Alistair's father, Spencer, destroys Spider-Man, and Alistair moves in it as he builds Spider-Slayers for the Kingpin.",
+  },
+  blackbird: {
+    name: 'Blackbird',
+    kind: 'aircraft',
+    description: "The X-Men's jet. In the animated series Charles Xavier flies it, packed with explosives, into Master Mold. In the Fox films it is the X-Jet that Hank McCoy designs: it crashes on a Cuban beach in 1962, and in 1992 it takes the X-Men into space to rescue the shuttle Endeavour.",
+  },
+  'blade-dodge-charger': {
+    name: "Blade's Dodge Charger",
+    kind: 'land-vehicle',
+    description: "Blade's car: a modified 1968 Dodge Charger with blacked-out windows, in which he takes Karen Jenson home from his hideout.",
   },
   'blade-machine-pistol': {
     name: "Blade's Machine Pistol",
@@ -54,6 +76,11 @@ export const objects = {
     name: 'Book of Erebus',
     kind: 'record',
     description: "The vampires' bible, written in blood in a dead language. The archivist Pearl decodes its prophecy of La Magra for Deacon Frost; Blade takes some of its pages, and in them Whistler reads of the blood god and the twelve.",
+  },
+  'captain-america-motorcycle': {
+    name: "Captain America's Motorcycle",
+    kind: 'land-vehicle',
+    description: "The motorcycle Steve Rogers rides in the war. In March 1945 he rides it alone into Hydra's headquarters in the Alps and uses it to blow up the doors, and Colonel Phillips storms the base behind him.",
   },
   'captain-america-shield': {
     name: "Captain America's Shield",
@@ -95,6 +122,16 @@ export const objects = {
     kind: 'relic',
     description: 'A gift of the Celestial Eson the Searcher. Aboard Ship, in ancient Egypt, it gives En Sabah Nur the power that makes him Apocalypse.',
   },
+  'division-3-airship': {
+    name: 'Division 3 Airship',
+    kind: 'aircraft',
+    description: 'The airship from which Division 3 hunts David Haller, sure that he will end the world, until his other selves take it over.',
+  },
+  'dken-imperial-cruiser': {
+    name: "D'Ken's Imperial Cruiser",
+    kind: 'spacecraft',
+    description: "The ship of D'Ken, emperor of the Shi'ar, in orbit around the Moon. Aboard it he breaches the M'Kraan Crystal, until the Phoenix stops him.",
+  },
   'doctor-doom-armor': {
     name: "Doctor Doom's Armor",
     kind: 'weapon',
@@ -104,6 +141,11 @@ export const objects = {
     name: "Doctor Octopus' Arms",
     kind: 'weapon',
     description: "The four mechanical arms of Doctor Octopus, Spider-Man's enemy from the kidnapping of Felicia Hardy to the Beyonder's Battleworld.",
+  },
+  'doom-flying-fortress': {
+    name: "Doctor Doom's Flying Fortress",
+    kind: 'aircraft',
+    description: 'The flying fortress of Doctor Doom, ruler of Latveria. It appears while he holds Sue Storm at Castle Doom.',
   },
   doombots: {
     name: 'Doombots',
@@ -130,6 +172,11 @@ export const objects = {
     kind: 'relic',
     description: 'The amulet of Doctor Strange, worn when he and Spider-Man stop Baron Mordo and when he leads She-Hulk into the mind of Bruce Banner. In Earth-616 it holds the Time Stone.',
   },
+  fantasticar: {
+    name: 'Fantasticar',
+    kind: 'aircraft',
+    description: 'The flying car of the Fantastic Four. In it the four escape from Castle Doom, in Latveria.',
+  },
   'farouks-body': {
     name: "Farouk's Body",
     kind: 'relic',
@@ -145,6 +192,11 @@ export const objects = {
     kind: 'technology',
     description: 'Two-way pager that Nick Fury carries in 1995. Carol Danvers takes it at Pegasus, then upgrades it to reach her across galaxies and gives it back for emergencies only. In 2018 the Avengers find it after the Snap, and Carol answers.',
   },
+  'galactus-ship': {
+    name: "Galactus's Ship",
+    kind: 'spacecraft',
+    description: 'The ship in which Galactus crosses space. It appears over Manhattan when he comes for Earth, and the Human Torch reaches it to bring back the weapon that saves the planet.',
+  },
   'gambit-staff': {
     name: "Gambit's Staff",
     kind: 'weapon',
@@ -154,6 +206,11 @@ export const objects = {
     name: 'Gamma Cannon',
     kind: 'weapon',
     description: 'The cannon that Peggy Carter and Howard Stark fire at Stark Pictures to drive the Zero Matter out of Whitney Frost.',
+  },
+  'goblin-glider': {
+    name: 'Goblin Glider',
+    kind: 'aircraft',
+    description: "The glider of the Goblins. The Hobgoblin flies one when Norman Osborn hires him to kill the Kingpin, and the Green Goblin, Osborn's second self, tows a tied-up Peter Parker behind his to the George Washington Bridge.",
   },
   'hank-mccoy-serum': {
     name: "Hank McCoy's Serum",
@@ -169,6 +226,11 @@ export const objects = {
     name: 'Heart of Darkness',
     kind: 'relic',
     description: "A crystal in the Mandarin's lair that, fed by his ten rings, covers Manhattan in a mist that kills all power, until Iron Man destroys it.",
+  },
+  helion: {
+    name: 'Helion',
+    kind: 'spacecraft',
+    description: "The ship of the Kree Starforce. It takes the team to the ambush on Torfa and to Mar-Vell's laboratory in orbit, where the Quadjet destroys it on its way out of the hangar.",
   },
   'hulkbuster-armor': {
     name: 'Hulkbuster Armor',
@@ -190,6 +252,11 @@ export const objects = {
     kind: 'material',
     description: 'A gene therapy that Karen Jenson designs to cure vampirism caught from a bite. It cures her, but not Blade, who was born with it; he turns it down to keep his strength.',
   },
+  'kingpin-stealth-sky-ship': {
+    name: "Kingpin's Stealth Sky Ship",
+    kind: 'aircraft',
+    description: "The Kingpin's stealth airship. It carries John Hardesky away from S.H.I.E.L.D., and the Kingpin's men are about to execute the Black Cat and Spider-Man, disguised as Hardesky, aboard it when S.H.I.E.L.D. attacks; it goes down in the Hudson, and everyone aboard escapes.",
+  },
   'legacy-virus': {
     name: 'Legacy Virus',
     kind: 'material',
@@ -200,6 +267,11 @@ export const objects = {
     kind: 'technology',
     description: 'The engine Mar-Vell builds at Project Pegasus as Dr. Wendy Lawson, powered by the Tesseract. Carol Danvers shoots it in 1989 and absorbs its energy, and the Skrulls later search her memories for it.',
   },
+  'lilandra-starcruiser': {
+    name: "Lilandra's Starcruiser",
+    kind: 'spacecraft',
+    description: "The ship of Lilandra, princess and later Majestrix of the Shi'ar. In the Phoenix Saga the Starjammers take the M'Kraan Crystal from it, and on the Moon Jean Grey runs into its beam and dies.",
+  },
   'magneto-helmet': {
     name: "Magneto's Helmet",
     kind: 'technology',
@@ -209,6 +281,11 @@ export const objects = {
     name: "Mandarin's Rings",
     kind: 'relic',
     description: "The ten rings of the Mandarin. He loses them when Fin Fang Foom's portal is destroyed, hunts them down one by one, and with all ten feeds the Heart of Darkness.",
+  },
+  'mar-vells-laboratory': {
+    name: "Mar-Vell's Laboratory",
+    kind: 'spacecraft',
+    description: "Mar-Vell's Kree cruiser, cloaked in orbit around Earth, where she worked on the Tesseract and hid Skrull refugees. Carol Danvers finds it in 1995, with Talos's family and the Tesseract still aboard.",
   },
   'midnight-oil': {
     name: 'Midnight Oil',
@@ -250,6 +327,16 @@ export const objects = {
     kind: 'weapon',
     description: 'The suit of the Black Panther, worn by the last queen of Wakanda five centuries ahead and when she comes back to 1896 to change history.',
   },
+  'punisher-battle-van': {
+    name: "Punisher's Battle Van",
+    kind: 'land-vehicle',
+    description: "The Punisher's armored van, full of weapons, which he commands by voice. It drives into a burning warehouse to pull him away from the Man-Spider, and it blows up when the Man-Spider jumps on its hood and the Punisher drives it off a cliff.",
+  },
+  quadjet: {
+    name: 'Quadjet',
+    kind: 'aircraft',
+    description: "The S.H.I.E.L.D. jet that Vers and Nick Fury take from Project Pegasus to Louisiana. Refitted by Talos, it carries them to Mar-Vell's laboratory in orbit, and on the way back Maria Rambeau shoots down Minn-Erva from it over the Mojave.",
+  },
   'quantum-scanner': {
     name: 'Quantum Scanner',
     kind: 'technology',
@@ -260,15 +347,25 @@ export const objects = {
     kind: 'technology',
     description: "Robots designed by Bolivar Trask to hunt mutants. In the Fox films, Magneto laces the first ones with steel and turns them on the White House in 1973; in the future of 2023, built from Mystique's DNA, they adapt to any mutant power. In the animated series, Trask builds them for Henry Gyrich, Master Mold makes them on its own, and by 2055 they rule over mutants and humans.",
   },
+  'shield-helicarrier': {
+    name: 'S.H.I.E.L.D. Helicarrier',
+    kind: 'aircraft',
+    description: 'The flying aircraft carrier of S.H.I.E.L.D., over New York Harbor. Nick Fury runs his agents from it, and Electro takes it over and demands to rule the world.',
+  },
   ship: {
     name: 'Ship',
-    kind: 'technology',
+    kind: 'spacecraft',
     description: 'Living starship of beings from the stars, buried in the Egyptian desert as a lost temple. In the animated series, around 3000 BC, it gives En Sabah Nur the power that makes him Apocalypse. In 3960 it bonds with the young Nathan Summers and sends the X-Men home, and in 1998 Rogue wakes it again to save Gambit.',
   },
   'silver-surfer-board': {
     name: "Silver Surfer's Board",
-    kind: 'technology',
+    kind: 'spacecraft',
     description: 'The board on which the Silver Surfer, herald of Galactus, crosses space. He comes to Earth on it, and later Doctor Doom drains his Power Cosmic in Latveria.',
+  },
+  'skrull-mothership': {
+    name: 'Skrull Mothership',
+    kind: 'spacecraft',
+    description: 'The ship of the Skrull Emperor, behind the Moon. While Skrull impostors frame the Fantastic Four, Reed Richards scares the Emperor away from Earth with clips of old monster movies.',
   },
   'spider-slayers': {
     name: 'Spider-Slayers',
@@ -279,6 +376,16 @@ export const objects = {
     name: 'Spider Suit',
     kind: 'weapon',
     description: "Masked black suit that Ben Reilly wears as The Spider. He walls it up in his apartment when Ruby dies in 1928, takes it back five years later, and Robbie Robertson wears it once to pass for him.",
+  },
+  starcore: {
+    name: 'Starcore',
+    kind: 'spacecraft',
+    description: 'The space shuttle the X-Men take from Cape Canaveral to the Eagle One space station. On the way back Jean Grey shields it from radiation, and it crashes into Jamaica Bay, where she rises as the Phoenix.',
+  },
+  starjammer: {
+    name: 'Starjammer',
+    kind: 'spacecraft',
+    description: "The ship of Corsair and his space pirates, the Starjammers. In it they take the M'Kraan Crystal from Lilandra's ship, and later they crash it by the X-Men's mansion.",
   },
   'steve-rogers-blood': {
     name: "Vial of Steve Rogers' Blood",
@@ -324,6 +431,11 @@ export const objects = {
     name: 'Universal Weapon',
     kind: 'weapon',
     description: 'The hammer of the Kree Accusers, carried by Ronan when Carol Danvers destroys his warheads and he retreats.',
+  },
+  'valkyrie-bomber': {
+    name: 'Valkyrie',
+    kind: 'aircraft',
+    description: "Johann Schmidt's bomber, loaded with weapons for New York and other American cities. Steve Rogers crashes it in the Arctic in 1945, and in 2011 a team finds it buried in the ice, with him inside.",
   },
   vibranium: {
     name: 'Vibranium',

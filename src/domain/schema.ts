@@ -244,6 +244,8 @@ export interface ObjectKindInput {
   label: string;
   /** Color of the underline in the text. Text contrast is computed automatically. */
   color: string;
+  /** A class of vehicle, by what it is made to cross: its objects go in the Vehicles view, not in Items. */
+  vehicle?: true;
 }
 
 export interface ObjectInput {

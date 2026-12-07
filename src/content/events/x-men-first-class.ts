@@ -124,14 +124,17 @@ export default defineEvents('x-men-first-class', [
     date: { year: 1962, order: 60 },
     title: 'Charles and Erik stop Shaw but part as rivals',
     text: [
-      "The team flies to the embargo line off Cuba in the jet [Hank McCoy](hank-mccoy) designed. [Azazel](azazel) has killed the crew of the Soviet missile ship Aral Sea and set it on course to cross the line, so [Charles Xavier](charles-xavier) takes over the mind of a Soviet officer and has his own fleet sink it. [Sean Cassidy](sean-cassidy) finds the submarine of [Sebastian Shaw](sebastian-shaw) by sonar, [Erik Lehnsherr](erik-lehnsherr) lifts it out of the water, and the tornado of [Riptide](janos-quested) brings it down on the beach with the jet.",
+      "The team flies to the embargo line off Cuba in the [jet](object:blackbird) [Hank McCoy](hank-mccoy) designed. [Azazel](azazel) has killed the crew of the Soviet missile ship Aral Sea and set it on course to cross the line, so [Charles Xavier](charles-xavier) takes over the mind of a Soviet officer and has his own fleet sink it. [Sean Cassidy](sean-cassidy) finds the submarine of [Sebastian Shaw](sebastian-shaw) by sonar, [Erik Lehnsherr](erik-lehnsherr) lifts it out of the water, and the tornado of [Riptide](janos-quested) brings it down on the beach with the jet.",
       "Shaw is feeding on the submarine's reactor to turn himself into a bomb. Erik pulls off his [helmet](object:magneto-helmet) so that Charles can freeze him, puts it on, tells Shaw he agrees with him but that he killed his mother, and slowly forces the coin from Auschwitz through his head.",
       "Urged on by [William Stryker Sr.](william-stryker-sr), the American and Soviet fleets fire on the beach. Erik stops the missiles in the air and turns them back. [Moira MacTaggert](moira-mactaggert) shoots at him, and a bullet he deflects hits Charles in the spine. Erik lets the missiles fall and leaves with [Raven](raven-darkholme), [Angel Salvadore](angel-salvadore), Azazel and Riptide.",
     ],
     locations: ['cuban-missile-crisis-naval-quarantine-line', 'bay-of-pigs-beach', 'pentagon-war-room'],
     cast: ['alex-summers'],
     deaths: ['sebastian-shaw'],
-    objects: [{ id: 'magneto-helmet', at: ['bay-of-pigs-beach'] }],
+    objects: [
+      { id: 'blackbird', at: ['cuban-missile-crisis-naval-quarantine-line', 'bay-of-pigs-beach'] },
+      { id: 'magneto-helmet', at: ['bay-of-pigs-beach'] },
+    ],
     whereabouts: {
       'hank-mccoy': ['cuban-missile-crisis-naval-quarantine-line', 'bay-of-pigs-beach'],
       'azazel': ['cuban-missile-crisis-naval-quarantine-line', 'bay-of-pigs-beach'],

@@ -1206,6 +1206,13 @@ export const locations = {
     kind: 'earth',
     coords: [27.7172, 85.324],
   },
+  'kingpin-stealth-sky-ship': {
+    name: "Kingpin's Stealth Sky Ship",
+    place: 'Over the Hudson River',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.752, -74.013],
+  },
   'kirby-glen': {
     name: 'Kirby Glen',
     place: 'Washington, D.C.',
@@ -1373,6 +1380,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [34.0345, -118.683],
+  },
+  'man-spider-warehouse': {
+    name: 'Warehouse',
+    place: 'South Street Seaport, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7079, -74.0017],
   },
   'mandarins-volcanic-lair': {
     name: "The Mandarin's Base",

@@ -79,6 +79,7 @@ export default defineEvents('fantastic-four-tas-s2', [
     objects: [
       { id: 'mjolnir', at: ['ego-the-living-planet-orbit', 'manhattan-stratosphere-and-taa-ii-worldship'] },
       { id: 'terrax-axe', at: ['manhattan-stratosphere-and-taa-ii-worldship'] },
+      { id: 'galactus-ship', at: ['ego-the-living-planet-orbit', 'manhattan-stratosphere-and-taa-ii-worldship'] },
     ],
     deaths: ['ego'],
     whereabouts: {

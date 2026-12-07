@@ -101,6 +101,8 @@ export const objectKindList = Object.values(objectKinds) as ObjectKind[];
  * wears it goes, so events need not say where they are.
  */
 export const hasJourney = (kind: ObjectKindId) => kind !== 'material' && kind !== 'cosmetic';
+/** Whether a kind is a class of vehicle, whose objects go in the Vehicles view instead of Items. */
+export const isVehicleKind = (kind: ObjectKindId) => objectKinds[kind].vehicle === true;
 export const objectList = (Object.values(objects) as ArchiveObject[]).sort((a, b) => a.name.localeCompare(b.name));
 export const locationList = Object.values(locations) as Location[];
 /** What floats in Low Earth orbit in each event there. */

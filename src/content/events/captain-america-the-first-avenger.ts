@@ -127,11 +127,15 @@ export default defineEvents('captain-america-the-first-avenger', [
     date: { year: 1945, order: 10 },
     title: 'Steve Rogers plunges the Valkyrie into the Arctic ice',
     text: [
-      "In March 1945 [Steve Rogers](steve-rogers) rides into Hydra's headquarters in the Alps and [Colonel Phillips](chester-phillips) storms the base behind him. [Johann Schmidt](red-skull) takes off in the *Valkyrie*, a bomber carrying weapons for New York and other American cities, with Steve aboard.",
+      "In March 1945 [Steve Rogers](steve-rogers) rides into Hydra's headquarters in the Alps and [Colonel Phillips](chester-phillips) storms the base behind him. [Johann Schmidt](red-skull) takes off in the *[Valkyrie](object:valkyrie-bomber)*, a bomber carrying weapons for New York and other American cities, with Steve aboard.",
       "In their fight the [Tesseract](stone:space) comes loose, and when Schmidt grabs it a portal pulls him into space, while the cube burns through the hull and falls into the ocean. Unable to land without setting off the bombs, Steve says goodbye to [Peggy Carter](peggy-carter) over the radio, promising her a dance, and crashes in the Arctic. [Howard Stark](howard-stark) recovers the Tesseract from the ocean floor, but never finds Steve.",
     ],
     locations: ['kraussberg-hydra-central-fortress', 'valkyrie-crash-site-and-cryogenic-trench'],
-    objects: [{ id: 'captain-america-shield', at: ['kraussberg-hydra-central-fortress', 'valkyrie-crash-site-and-cryogenic-trench'] }],
+    objects: [
+      { id: 'captain-america-motorcycle', at: ['kraussberg-hydra-central-fortress'] },
+      { id: 'captain-america-shield', at: ['kraussberg-hydra-central-fortress', 'valkyrie-crash-site-and-cryogenic-trench'] },
+      { id: 'valkyrie-bomber', at: ['kraussberg-hydra-central-fortress', 'valkyrie-crash-site-and-cryogenic-trench'] },
+    ],
     cast: ['jim-morita'],
     deaths: [
       { character: 'red-skull', presumed: true },
@@ -151,10 +155,13 @@ export default defineEvents('captain-america-the-first-avenger', [
     date: { year: 2011 },
     title: 'Steve Rogers wakes up nearly seventy years later',
     text: [
-      "A team in the Arctic finds the *Valkyrie* buried in the ice, with the [shield](object:captain-america-shield) inside and [Steve Rogers](steve-rogers) frozen but alive. He wakes in a fake 1940s hospital room, recognizes the ballgame on the radio as one he saw in person in 1941, and breaks out into Times Square. [Nick Fury](fury) tells him he has been asleep for almost 70 years, and Steve answers that he had a date.",
+      "A team in the Arctic finds the *[Valkyrie](object:valkyrie-bomber)* buried in the ice, with the [shield](object:captain-america-shield) inside and [Steve Rogers](steve-rogers) frozen but alive. He wakes in a fake 1940s hospital room, recognizes the ballgame on the radio as one he saw in person in 1941, and breaks out into Times Square. [Nick Fury](fury) tells him he has been asleep for almost 70 years, and Steve answers that he had a date.",
     ],
     locations: ['valkyrie-crash-site-and-cryogenic-trench', 'shield-times-square-bunker'],
-    objects: [{ id: 'captain-america-shield', at: ['valkyrie-crash-site-and-cryogenic-trench'] }],
+    objects: [
+      { id: 'valkyrie-bomber', at: ['valkyrie-crash-site-and-cryogenic-trench'] },
+      { id: 'captain-america-shield', at: ['valkyrie-crash-site-and-cryogenic-trench'] },
+    ],
     whereabouts: {
       'steve-rogers': ['shield-times-square-bunker'],
       'fury': ['shield-times-square-bunker'],

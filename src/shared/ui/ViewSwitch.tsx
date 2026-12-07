@@ -9,8 +9,8 @@ export interface ViewLink {
 }
 
 /**
- * The pill that switches between the views of a page: Earth, Cosmos and Multiverse on the map, Objects and Infinity
- * Stones in Objects. Each view is a link, so the URL says which one is open. On narrow screens only the icons show,
+ * The pill that switches between the views of a page: Earth, Cosmos and Multiverse on the map; Items, Vehicles and
+ * Infinity Stones in Objects. Each view is a link, so the URL says which one is open. On narrow screens only the icons show,
  * unless `labels` asks to keep the names, where an icon alone would not say where it leads.
  */
 export function ViewSwitch({ label, views, active, labels = false, className }: { label: string; views: ViewLink[]; active: string; labels?: boolean; className?: string }) {

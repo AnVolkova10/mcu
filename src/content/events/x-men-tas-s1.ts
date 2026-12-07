@@ -163,12 +163,15 @@ export default defineEvents('x-men-tas-s1', [
     segment: 'E13',
     title: 'Master Mold turns on humans and the X-Men destroy it',
     text: [
-      '[Master Mold](master-mold) stops obeying [Bolivar Trask](bolivar-trask): since mutants are human, the [Sentinels](object:sentinels) must rule humans too, starting by replacing the brains of world leaders with computers. The X-Men rescue [Robert Kelly](senator-robert-kelly), and [Charles Xavier](charles-xavier) flies the Blackbird, packed with explosives and shielded by [Magneto](erik-lehnsherr), into Master Mold.',
+      '[Master Mold](master-mold) stops obeying [Bolivar Trask](bolivar-trask): since mutants are human, the [Sentinels](object:sentinels) must rule humans too, starting by replacing the brains of world leaders with computers. The X-Men rescue [Robert Kelly](senator-robert-kelly), and [Charles Xavier](charles-xavier) flies the [Blackbird](object:blackbird), packed with explosives and shielded by [Magneto](erik-lehnsherr), into Master Mold.',
       'Kelly changes his campaign and [Beast](hank-mccoy) walks free, and [Scott Summers](cyclops-scott-summers) and [Jean Grey](jean-grey) decide to marry while [Mister Sinister](mister-sinister-nathaniel-essex) watches them.',
     ],
     cast: ['gambit-remy-lebeau', 'henry-gyrich', 'logan-wolverine', 'storm-ororo-munroe', 'rogue-anna-marie', 'jubilee-jubilation-lee'],
     locations: ['sunken-freighter', 'xaviers-school-for-gifted-youngsters', 'master-mold-subterranean-sentinel-foundry', 'lincoln-memorial', 'washington-detention-center'],
-    objects: [{ id: 'sentinels', at: ['sunken-freighter', 'master-mold-subterranean-sentinel-foundry'] }],
+    objects: [
+      { id: 'sentinels', at: ['sunken-freighter', 'master-mold-subterranean-sentinel-foundry'] },
+      { id: 'blackbird', at: ['master-mold-subterranean-sentinel-foundry'] },
+    ],
     whereabouts: {
       'master-mold': ['master-mold-subterranean-sentinel-foundry'],
       'bolivar-trask': ['master-mold-subterranean-sentinel-foundry'],

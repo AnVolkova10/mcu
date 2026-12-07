@@ -21,7 +21,7 @@ export default defineEvents('x-men-dark-phoenix', [
       'Back at the mansion the X-Men are celebrated, and Jean finds her powers harder to control. Raven, angry that Charles risks their lives for applause, tells him that the women are always saving the men and he might want to call them X-Women.',
     ],
     locations: ['low-earth-orbit-and-exosphere-space', 'xaviers-school-for-gifted-youngsters'],
-    objects: ['cyclops-visor'],
+    objects: ['cyclops-visor', { id: 'blackbird', at: ['low-earth-orbit-and-exosphere-space'] }],
     whereabouts: {
       'charles-xavier': ['xaviers-school-for-gifted-youngsters'],
     },

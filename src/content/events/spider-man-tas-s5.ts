@@ -51,13 +51,14 @@ export default defineEvents('spider-man-tas-s5', [
     title: 'The Six Forgotten Warriors reunite against the Red Skull and Electro',
     text: [
       "In Moscow, where Peter goes to clear his parents of being called spies, [Spider-Man](spider-man) is caught between [Silver Sable](silver-sable), the Insidious Six of [the Kingpin](wilson-fisk-kingpin) and a Red Skull who is really the Moscow police chief [Rheinholt Kragov](electro-rheinholt-kragov), the Skull's son. Back in New York, Spider-Man finds the old Six American Warriors, who fought beside [Captain America](steve-rogers) in World War II and kept the [keys of the Red Skull's Doomsday Device](object:doomsday-device-keys).",
-      '[The Chameleon](chameleon) helps Kragov free their father, the [Red Skull](red-skull), and Captain America from the vortex. The Device turns Kragov into Electro, who takes over the S.H.I.E.L.D. Helicarrier and demands to rule the world, until Captain America goes back into the vortex with the Red Skull, Electro is drawn in after them, and Spider-Man and the Warriors destroy it.',
+      '[The Chameleon](chameleon) helps Kragov free their father, the [Red Skull](red-skull), and Captain America from the vortex. The Device turns Kragov into Electro, who takes over the [S.H.I.E.L.D. Helicarrier](object:shield-helicarrier) and demands to rule the world, until Captain America goes back into the vortex with the Red Skull, Electro is drawn in after them, and Spider-Man and the Warriors destroy it.',
     ],
     cast: ['destroyer-keene-marlowe', 'may-parker', 'robbie-robertson-noir', 'adrian-toomes', 'black-marvel-omar-mosely', 'j-jonah-jameson', 'doctor-octopus', 'rhino', 'shocker', 'scorpion-mac-gargan', 'whizzer-robert-frank', 'miss-america-madeline-joyce', 'thunderer-jerry-carstairs', 'fury', 'herbert-landon', 'mary-jane-clone'],
     locations: ['aunt-mays-house', 'daily-bugle-headquarters', 'chrysler-building', 'moscow-police-headquarters', 'illyena-groitzig-apartment', 'manhattan-chapel-and-chernobyl-nuclear-complex', 'omar-mosely-home', 'red-skulls-doomsday-device-subterranean-bunker', 'helicarrier-over-new-york-harbor', 'united-nations-headquarters'],
     objects: [
       { id: 'doomsday-device-keys', at: ['red-skulls-doomsday-device-subterranean-bunker'] },
       { id: 'captain-america-shield', at: ['red-skulls-doomsday-device-subterranean-bunker'] },
+      { id: 'shield-helicarrier', at: ['helicarrier-over-new-york-harbor'] },
     ],
     whereabouts: {
       'spider-man': ['aunt-mays-house', 'daily-bugle-headquarters', 'moscow-police-headquarters', 'illyena-groitzig-apartment', 'manhattan-chapel-and-chernobyl-nuclear-complex', 'omar-mosely-home', 'red-skulls-doomsday-device-subterranean-bunker'],

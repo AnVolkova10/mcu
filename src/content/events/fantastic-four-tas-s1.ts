@@ -27,7 +27,10 @@ export default defineEvents('fantastic-four-tas-s1', [
     ],
     cast: ['lady-dorma', 'alicia-masters'],
     locations: ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'skrull-mothership', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom', 'the-negative-zone'],
-    objects: [{ id: 'cosmic-control-rod', at: ['baxter-building-and-upper-manhattan', 'the-negative-zone'] }],
+    objects: [
+      { id: 'skrull-mothership', at: ['skrull-mothership'] },
+      { id: 'cosmic-control-rod', at: ['baxter-building-and-upper-manhattan', 'the-negative-zone'] },
+    ],
     whereabouts: {
       'reed-richards': ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'skrull-mothership', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom'],
       'sue-storm': ['telethon-studio', 'atlantis-sovereign-throne-and-abyssal-trenches', 'baxter-building-and-upper-manhattan', 'north-atlantic', 'super-skrull-volcano', 'rockefeller-center', 'subterranean-cavern-kingdom'],
@@ -49,11 +52,14 @@ export default defineEvents('fantastic-four-tas-s1', [
     segment: 'E5–E6',
     title: 'Galactus comes for Earth, and Alicia turns the Silver Surfer',
     text: [
-      '[Uatu the Watcher](uatu-the-watcher) tries to hide Earth from the [Silver Surfer](silver-surfer), herald of [Galactus](galactus), who drains whole worlds, but the Surfer finds it, and the ship of Galactus appears over Manhattan. [Alicia Masters](alicia-masters) takes in the unconscious Surfer and convinces him to turn on his master, while the Watcher boosts [Johnny Storm](johnny-storm) so that he can reach the ship and bring back the weapon the four need to save the Earth.',
+      '[Uatu the Watcher](uatu-the-watcher) tries to hide Earth from the [Silver Surfer](silver-surfer), herald of [Galactus](galactus), who drains whole worlds, but the Surfer finds it, and the [ship of Galactus](object:galactus-ship) appears over Manhattan. [Alicia Masters](alicia-masters) takes in the unconscious Surfer and convinces him to turn on his master, while the Watcher boosts [Johnny Storm](johnny-storm) so that he can reach the ship and bring back the weapon the four need to save the Earth.',
     ],
     cast: ['reed-richards', 'ben-grimm', 'firelord', 'terrax', 'sue-storm'],
     locations: ['baxter-building-and-upper-manhattan', 'manhattan-stratosphere-and-taa-ii-worldship'],
-    objects: [{ id: 'silver-surfer-board', at: ['baxter-building-and-upper-manhattan'] }],
+    objects: [
+      { id: 'silver-surfer-board', at: ['baxter-building-and-upper-manhattan'] },
+      { id: 'galactus-ship', at: ['manhattan-stratosphere-and-taa-ii-worldship'] },
+    ],
     whereabouts: {
       'uatu-the-watcher': ['baxter-building-and-upper-manhattan'],
       'silver-surfer': ['baxter-building-and-upper-manhattan'],
@@ -72,7 +78,7 @@ export default defineEvents('fantastic-four-tas-s1', [
     segment: 'E8–E10',
     title: 'Doom holds Sue while Reed, Johnny and Ben fetch a coffin from the past',
     text: [
-      "[Victor von Doom](victor-von-doom), Reed's old college classmate, traps the four in his castle in Latveria and holds [Sue Storm](sue-storm) hostage: [Reed](reed-richards), [Johnny](johnny-storm) and [Ben](ben-grimm) must travel back in time on his [Time Platform](object:dooms-time-platform) and bring him a coffin lost centuries ago. The coffin they bring back turns out to be a fake, and in the confusion the four escape in the Fantasticar.",
+      "[Victor von Doom](victor-von-doom), Reed's old college classmate, traps the four in his castle in Latveria and holds [Sue Storm](sue-storm) hostage: [Reed](reed-richards), [Johnny](johnny-storm) and [Ben](ben-grimm) must travel back in time on his [Time Platform](object:dooms-time-platform) and bring him a coffin lost centuries ago. The coffin they bring back turns out to be a fake, and in the confusion the four escape in the [Fantasticar](object:fantasticar).",
     ],
     cast: ['alicia-masters'],
     locations: ['baxter-building-and-upper-manhattan', 'castle-doom-and-haasenstadt-citadel'],
@@ -80,6 +86,8 @@ export default defineEvents('fantastic-four-tas-s1', [
       { id: 'dooms-time-platform', at: ['castle-doom-and-haasenstadt-citadel'] },
       { id: 'doctor-doom-armor', at: ['castle-doom-and-haasenstadt-citadel'] },
       { id: 'doombots', at: ['castle-doom-and-haasenstadt-citadel'] },
+      { id: 'fantasticar', at: ['castle-doom-and-haasenstadt-citadel'] },
+      { id: 'doom-flying-fortress', at: ['castle-doom-and-haasenstadt-citadel'] },
     ],
     whereabouts: {
       'alicia-masters': ['baxter-building-and-upper-manhattan'],
@@ -95,6 +103,7 @@ export default defineEvents('fantastic-four-tas-s1', [
     ],
     cast: ['reed-richards', 'sue-storm', 'johnny-storm', 'ben-grimm', 'alicia-masters'],
     locations: ['baxter-building-and-upper-manhattan', 'manhattan-stratosphere-and-taa-ii-worldship'],
+    objects: [{ id: 'galactus-ship', at: ['manhattan-stratosphere-and-taa-ii-worldship'] }],
     whereabouts: {
       'silver-surfer': [],
       'galactus': ['manhattan-stratosphere-and-taa-ii-worldship'],

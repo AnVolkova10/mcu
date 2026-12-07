@@ -41,6 +41,7 @@ export default defineEvents('blade-1998', [
       { id: 'blade-sword', at: ['frost-blood-club', 'city-hospital-los-angeles', 'pearls-archive', 'temple-of-eternal-night'] },
       { id: 'whistler-garlic-spray', at: ['blade-hideout', 'chester-williams-building', 'temple-of-eternal-night'] },
       { id: 'book-of-erebus', at: ['pearls-archive', 'blade-hideout'] },
+      { id: 'blade-dodge-charger', at: ['blade-hideout', 'chester-williams-building'] },
     ],
     deaths: [
       'racquel',

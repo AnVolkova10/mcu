@@ -108,7 +108,10 @@ export default defineEvents('spider-man-tas-s3', [
     ],
     cast: ['wilson-fisk-kingpin', 'felicia-hardy', 'harry-osborn', 'herbert-landon', 'j-jonah-jameson', 'flash-thompson', 'may-parker'],
     locations: ['chrysler-building', 'oscorp-industries', 'osborn-mansion', 'george-washington-bridge-and-manhattan-skyline', 'aunt-mays-house', 'interdimensional-limbo'],
-    objects: [{ id: 'time-dilation-accelerator', at: ['george-washington-bridge-and-manhattan-skyline', 'aunt-mays-house', 'george-washington-bridge-and-manhattan-skyline'] }],
+    objects: [
+      { id: 'goblin-glider', at: ['osborn-mansion', 'george-washington-bridge-and-manhattan-skyline'] },
+      { id: 'time-dilation-accelerator', at: ['george-washington-bridge-and-manhattan-skyline', 'aunt-mays-house', 'george-washington-bridge-and-manhattan-skyline'] },
+    ],
     whereabouts: {
       'norman-osborn': ['oscorp-industries', 'chrysler-building', 'osborn-mansion', 'george-washington-bridge-and-manhattan-skyline', 'aunt-mays-house'],
       'spider-man': ['chrysler-building', 'oscorp-industries', 'osborn-mansion', 'george-washington-bridge-and-manhattan-skyline', 'aunt-mays-house'],

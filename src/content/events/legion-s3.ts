@@ -67,12 +67,13 @@ export default defineEvents('legion-s3', [
     branch: 'legion-original',
     title: "David's commune recruits Switch, a time traveler",
     text: [
-      '[David](david-haller) runs a commune with [Lenny](lenny-busker), among blue drugs. Division 3, convinced that he will end the world, hunts him from an airship, with [Syd](syd-barrett), [Clark](clark-debussy), [Cary](cary-loudermilk), [Kerry](kerry-loudermilk) and [Farouk](shadow-king-amahl-farouk) as an ally.',
+      '[David](david-haller) runs a commune with [Lenny](lenny-busker), among blue drugs. Division 3, convinced that he will end the world, hunts him from an [airship](object:division-3-airship), with [Syd](syd-barrett), [Clark](clark-debussy), [Cary](cary-loudermilk), [Kerry](kerry-loudermilk) and [Farouk](shadow-king-amahl-farouk) as an ally.',
       '[Jia-yi](switch-jia-yi), a teenage time traveler, joins him as Switch. When Syd kills David in the raid, Switch rewinds the day twice, until David takes the whole house away.',
       'With Cary captured and won over to amplify her power, Switch leads David down her hallway of doors to his infancy.',
     ],
     cast: ['ptonomy-wallace'],
     locations: ['davids-commune', 'division-3-airship', 'astral-plane'],
+    objects: [{ id: 'division-3-airship', at: ['division-3-airship'] }],
     whereabouts: {
       'david-haller': ['davids-commune', 'astral-plane'],
       'lenny-busker': ['davids-commune'],
@@ -95,11 +96,12 @@ export default defineEvents('legion-s3', [
       '[Lenny](lenny-busker) watches her daughter Violet be born, grow up and die in a few minutes (*what happens to Lenny is terrible...*). The Time Eaters trap [David](david-haller) in an illusion: a cell in "the camps", where his mother was.',
       '[Farouk](shadow-king-amahl-farouk), [Clark](clark-debussy) and [Kerry](kerry-loudermilk) fight them in the Time Between Time, a rift in the astral plane where they sleep.',
       "Lenny, shattered, takes her own life :'(.",
-      'David\'s other selves, "Legion", take the airship. Clark dies thrown into space and [Syd](syd-barrett) is left without a mind. [Switch](switch-jia-yi) traps Farouk in the Time Between Time.',
+      'David\'s other selves, "Legion", take the [airship](object:division-3-airship). Clark dies thrown into space and [Syd](syd-barrett) is left without a mind. [Switch](switch-jia-yi) traps Farouk in the Time Between Time.',
       'Syd lives a second childhood on the astral plane with [Melanie](melanie-bird) and [Oliver](oliver-bird), in twenty minutes, and then follows David into the past with [Cary](cary-loudermilk) and Kerry.',
     ],
     cast: ['ptonomy-wallace'],
     locations: ['davids-commune', 'time-between-time', 'division-3-airship', 'astral-plane'],
+    objects: [{ id: 'division-3-airship', at: ['division-3-airship'] }],
     deaths: ['lenny-busker', 'clark-debussy', { name: 'Division 3 agents' }, { name: "David's followers" }],
     whereabouts: {
       'lenny-busker': ['davids-commune'],

@@ -19,6 +19,8 @@ export default defineEvents('spider-man-tas-s1', [
       { id: 'spider-slayers', at: ['oscorp-industries', 'chrysler-building'] },
       { id: 'doctor-octopus-arms', at: ['hardy-estate', 'abandoned-rocket-plant'] },
       { id: 'web-shooters', at: ['forest-hills-sewers', 'daily-bugle-headquarters', 'aunt-mays-house', 'empire-state-university-and-daily-bugle', 'connors-home', 'oscorp-industries', 'chrysler-building', 'jameson-penthouse', 'manhattan-bridge-and-our-lady-of-saints-church-bell-tower', 'hardy-estate', 'abandoned-rocket-plant', 'metropolitan-museum', 'brooklyn-bridge', 'wonder-studios', 'central-park-zoo', 'harry-osborn-apartment', 'helicarrier-over-new-york-harbor', 'united-nations-headquarters'] },
+      { id: 'goblin-glider', at: ['empire-state-university-and-daily-bugle', 'oscorp-industries', 'chrysler-building', 'harry-osborn-apartment'] },
+      { id: 'shield-helicarrier', at: ['helicarrier-over-new-york-harbor'] },
     ],
     whereabouts: {
       'curt-connors-lizard': ['forest-hills-sewers', 'empire-state-university-and-daily-bugle', 'connors-home'],
@@ -58,7 +60,10 @@ export default defineEvents('spider-man-tas-s1', [
     ],
     cast: ['rhino', 'wilson-fisk-kingpin', 'j-jonah-jameson', 'shocker', 'alistair-smythe', 'robbie-robertson-noir', 'felicia-hardy', 'flash-thompson'],
     locations: ['prometheum-x-asteroid', 'george-washington-bridge-and-manhattan-skyline', 'daily-bugle-headquarters', 'chrysler-building', 'aunt-mays-house', 'empire-state-university-and-daily-bugle', 'old-church', 'launch-site'],
-    objects: [{ id: 'alien-costume', at: ['prometheum-x-asteroid', 'george-washington-bridge-and-manhattan-skyline', 'empire-state-university-and-daily-bugle', 'old-church', 'aunt-mays-house', 'launch-site'] }],
+    objects: [
+      { id: 'alien-costume', at: ['prometheum-x-asteroid', 'george-washington-bridge-and-manhattan-skyline', 'empire-state-university-and-daily-bugle', 'old-church', 'aunt-mays-house', 'launch-site'] },
+      'alistair-smythe-hoverchair',
+    ],
     whereabouts: {
       'john-jameson': ['prometheum-x-asteroid', 'george-washington-bridge-and-manhattan-skyline', 'old-church', 'daily-bugle-headquarters', 'launch-site'],
       'spider-man': ['daily-bugle-headquarters', 'george-washington-bridge-and-manhattan-skyline', 'aunt-mays-house', 'empire-state-university-and-daily-bugle', 'old-church', 'launch-site'],

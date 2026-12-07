@@ -1,8 +1,8 @@
 import { useCallback, useMemo } from 'react';
-import { Box, Gem } from 'lucide-react';
+import { Box, Gem, Plane } from 'lucide-react';
 import { archive } from '@/content';
 import { normalize, type ArchiveEvent } from '@/domain/archive';
-import { getProduction, objectKindList, objectList, type ArchiveObject, type Production } from '@/domain/catalog';
+import { getProduction, isVehicleKind, objectKindList, objectList, type ArchiveObject, type ObjectKind, type Production } from '@/domain/catalog';
 import type { UniverseId } from '@/domain/schema';
 import { href, navigate, useRoute, withQuery } from '@/app/router';
 import { PanelLink } from '@/features/archive/PanelLink';
@@ -20,11 +20,56 @@ const ROW_HEIGHT = 58;
 /** The colored line and the name of a column, above its first object. */
 const HEADING_HEIGHT = 40;
 
-/** Objects has two views: the index by kind, and the six Infinity Stones, the most special objects, with their own layout. */
+/**
+ * Objects has three views: the items, one column per kind; the vehicles, one column per class (land, water, air and
+ * space); and the six Infinity Stones, the most special objects, with their own layout.
+ */
 const VIEWS: ViewLink[] = [
-  { id: 'objects', label: 'Objects', icon: <Box className="size-4" />, href: href('objects') },
+  { id: 'items', label: 'Items', icon: <Box className="size-4" />, href: href('objects') },
+  { id: 'vehicles', label: 'Vehicles', icon: <Plane className="size-4" />, href: href('objects', {}, ['vehicles']) },
   { id: 'stones', label: 'Infinity Stones', icon: <Gem className="size-4" />, href: href('objects', {}, ['stones']) },
 ];
+
+type Mode = 'items' | 'vehicles';
+
+interface ModeCopy {
+  /** The columns, one per kind. */
+  kinds: ObjectKind[];
+  objects: ArchiveObject[];
+  /** The grid of columns: written out whole, so Tailwind finds the classes. */
+  grid: string;
+  kicker: string;
+  title: string;
+  intro: string;
+  search: string;
+  one: string;
+  many: string;
+}
+
+const MODES: Record<Mode, ModeCopy> = {
+  items: {
+    kinds: objectKindList.filter((kind) => !isVehicleKind(kind.id)),
+    objects: objectList.filter((o) => !isVehicleKind(o.kind)),
+    grid: 'sm:grid-cols-3 lg:grid-cols-6',
+    kicker: 'Things that changed history',
+    title: 'Items',
+    intro: 'What changes the story or passes from hand to hand, the weapons and suits you know on sight, and the looks that say who is there.',
+    search: 'Search by name, kind or story…',
+    one: 'item',
+    many: 'items',
+  },
+  vehicles: {
+    kinds: objectKindList.filter((kind) => isVehicleKind(kind.id)),
+    objects: objectList.filter((o) => isVehicleKind(o.kind)),
+    grid: 'sm:grid-cols-2 lg:grid-cols-4',
+    kicker: 'Wheels, wings and starships',
+    title: 'Vehicles',
+    intro: 'The cars, jets and starships you know on sight, and the ships where the story happens, by land, water, air and space.',
+    search: 'Search by name, class or story…',
+    one: 'vehicle',
+    many: 'vehicles',
+  },
+};
 
 interface Entry {
   object: ArchiveObject;
@@ -47,16 +92,16 @@ function entryOf(object: ArchiveObject, events: readonly ArchiveEvent[]): Entry 
   };
 }
 
-const entries: Entry[] = objectList.map((object) => entryOf(object, archive.byObject.get(object.id) ?? []));
+const eventsOf = (object: ArchiveObject) => archive.byObject.get(object.id) ?? [];
 
 /**
  * With realities chosen, an object counts only its events there, so its dates and its count say what happened in
- * them, and an object that never appears in them leaves the index.
+ * them, and an object that never appears in them leaves the list.
  */
-function entriesIn(universes: readonly string[]): Entry[] {
-  if (!universes.length) return entries;
-  return objectList
-    .map((object) => entryOf(object, (archive.byObject.get(object.id) ?? []).filter((e) => universes.includes(e.universe.id))))
+function entriesIn(objects: readonly ArchiveObject[], universes: readonly string[]): Entry[] {
+  if (!universes.length) return objects.map((object) => entryOf(object, eventsOf(object)));
+  return objects
+    .map((object) => entryOf(object, eventsOf(object).filter((e) => universes.includes(e.universe.id))))
     .filter((e) => e.events > 0);
 }
 
@@ -78,26 +123,36 @@ const comparators: Record<string, (a: Entry, b: Entry) => number> = {
   events: (a, b) => b.events - a.events || byName(a, b),
 };
 
+interface Column {
+  id: string;
+  label: string;
+  color: string;
+  entries: Entry[];
+  /** What an empty column says: whether nothing matches, or there is nothing of its kind yet. */
+  empty: string;
+}
+
 export function ObjectsPage() {
   const route = useRoute();
-  const view = route.rest[0] === 'stones' ? 'stones' : 'objects';
+  const view = route.rest[0] === 'stones' ? 'stones' : route.rest[0] === 'vehicles' ? 'vehicles' : 'items';
 
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <ViewSwitch label="Objects views" views={VIEWS} active={view} labels className="mt-5" />
-      {view === 'stones' ? <StonesView /> : <ObjectIndex />}
+      {view === 'stones' ? <StonesView /> : <ObjectIndex key={view} mode={view} />}
     </div>
   );
 }
 
-/** Every object, one column per kind. */
-function ObjectIndex() {
+/** The items or the vehicles, one column per kind. */
+function ObjectIndex({ mode }: { mode: Mode }) {
   const route = useRoute();
   const index = useFitRows<HTMLDivElement>(ROW_HEIGHT, 0, Infinity, HEADING_HEIGHT);
   const q = route.query.get('q') ?? '';
   const universes: string[] = useUniverses(route.query);
   const production = getProduction(route.query.get('production'))?.id;
   const sort = route.query.get('sort') ?? 'story';
+  const copy = MODES[mode];
 
   const update = useCallback(
     (changes: Record<string, string | undefined>) => navigate(withQuery(route, changes), { replace: true }),
@@ -106,25 +161,32 @@ function ObjectIndex() {
   const onSearch = useCallback((value: string) => update({ q: value || undefined }), [update]);
   const toggleUniverse = (id: UniverseId) => update({ u: toggleReality(universes, id) });
 
-  const scoped = useMemo(() => entriesIn(universes), [universes]);
+  const scoped = useMemo(() => entriesIn(copy.objects, universes), [copy, universes]);
   const productionItems = useMemo(() => productionItemsOf(scoped), [scoped]);
-  const visible = useMemo(() => {
+  const columns = useMemo((): Column[] => {
     const term = normalize(q.trim());
-    return scoped
+    const visible = scoped
       .filter((e) => (!term || e.search.includes(term)) && (!production || e.productions.some((p) => p.id === production)))
       .sort(comparators[sort] ?? comparators.story);
-  }, [scoped, q, production, sort]);
+    return copy.kinds.map((kind) => ({
+      id: kind.id,
+      label: kind.label,
+      color: kind.color,
+      entries: visible.filter((e) => e.object.kind === kind.id),
+      empty: copy.objects.some((o) => o.kind === kind.id) ? 'No matches' : 'Nothing yet',
+    }));
+  }, [copy, scoped, q, production, sort]);
+  const count = columns.reduce((n, c) => n + c.entries.length, 0);
 
   return (
     <>
-      <PageHeader kicker="Things that changed history" title="Objects">
-        What changes the story or passes from hand to hand, the weapons and suits you know on sight, and the looks that
-        say who is there.
+      <PageHeader kicker={copy.kicker} title={copy.title}>
+        {copy.intro}
       </PageHeader>
 
       <div className="sticky top-[104px] z-30 -mx-4 mt-4 space-y-2 border-b border-line/70 bg-bg/85 px-4 py-3 backdrop-blur-xl sm:-mx-6 sm:px-6 lg:top-16">
         <div className="flex flex-wrap items-center gap-2">
-          <SearchBox value={q} onChange={onSearch} placeholder="Search by name, kind or story…" label="Search objects" />
+          <SearchBox value={q} onChange={onSearch} placeholder={copy.search} label={`Search ${copy.many}`} />
           <UniverseToggles selected={universes} onToggle={toggleUniverse} className="order-last w-full lg:order-none lg:w-auto" />
         </div>
         <div className="flex flex-wrap items-center gap-3">
@@ -139,43 +201,39 @@ function ObjectIndex() {
         </div>
       </div>
 
-      <p className="mt-3 text-xs text-ink-faint">{visible.length} {visible.length === 1 ? 'object' : 'objects'}</p>
+      <p className="mt-3 text-xs text-ink-faint">{count} {count === 1 ? copy.one : copy.many}</p>
 
       <div ref={index} className="mt-3">
-        {visible.length === 0 ? (
+        {count === 0 ? (
           <div className="rounded-3xl border border-dashed border-line p-12 text-center">
-            <Box className="mx-auto size-10 text-ink-faint" />
-            <p className="mt-4 text-ink-muted">No objects match these filters.</p>
-            <a href={href('objects')} onClick={() => rememberRealities([])} className="mt-4 inline-block text-sm font-semibold text-accent-strong hover:underline">Clear filters</a>
+            {mode === 'vehicles' ? <Plane className="mx-auto size-10 text-ink-faint" /> : <Box className="mx-auto size-10 text-ink-faint" />}
+            <p className="mt-4 text-ink-muted">No {copy.many} match these filters.</p>
+            <a href={href('objects', {}, mode === 'vehicles' ? ['vehicles'] : [])} onClick={() => rememberRealities([])} className="mt-4 inline-block text-sm font-semibold text-accent-strong hover:underline">Clear filters</a>
           </div>
         ) : (
-          <div className="grid gap-x-6 gap-y-6 sm:grid-cols-3 lg:grid-cols-6">
-            {objectKindList.map((kind) => {
-              const list = visible.filter((e) => e.object.kind === kind.id);
-              const exists = entries.some((e) => e.object.kind === kind.id);
-              return (
-                <section key={kind.id} className={list.length ? 'min-w-0' : 'min-w-0 max-lg:hidden'} style={{ borderTop: `2px solid ${kind.color}` }}>
-                  <h2 className="mb-1 mt-2.5 flex h-6 items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-ink-muted">
-                    {kind.label} <span className="text-ink-faint">{list.length}</span>
-                  </h2>
-                  {list.length === 0 && <p className="py-1.5 text-xs text-ink-faint">{exists ? 'No matches' : 'Nothing yet'}</p>}
-                  <ul>
-                    {list.map(({ object, dates, events }) => (
-                      <li key={object.id} className="lg:h-[var(--row)]">
-                        <PanelLink panel={{ kind: 'object', id: object.id }} className="group block py-1.5" title={object.name}>
-                          <span className="block truncate text-sm font-bold leading-7 text-ink">
-                            <span className="underline decoration-2 underline-offset-[5px] group-hover:decoration-[3px]" style={{ textDecorationColor: object.color }}>{object.name}</span>
-                          </span>
-                          <span className="mt-0.5 block truncate text-xs text-ink-faint transition group-hover:text-ink-muted">
-                            {[dates, `${events} ${events === 1 ? 'event' : 'events'}`].filter(Boolean).join(' · ')}
-                          </span>
-                        </PanelLink>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-              );
-            })}
+          <div className={`grid gap-x-6 gap-y-6 ${copy.grid}`}>
+            {columns.map((column) => (
+              <section key={column.id} className={column.entries.length ? 'min-w-0' : 'min-w-0 max-lg:hidden'} style={{ borderTop: `2px solid ${column.color}` }}>
+                <h2 className="mb-1 mt-2.5 flex h-6 items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-ink-muted">
+                  {column.label} <span className="text-ink-faint">{column.entries.length}</span>
+                </h2>
+                {column.entries.length === 0 && <p className="py-1.5 text-xs text-ink-faint">{column.empty}</p>}
+                <ul>
+                  {column.entries.map(({ object, dates, events }) => (
+                    <li key={object.id} className="lg:h-[var(--row)]">
+                      <PanelLink panel={{ kind: 'object', id: object.id }} className="group block py-1.5" title={object.name}>
+                        <span className="block truncate text-sm font-bold leading-7 text-ink">
+                          <span className="underline decoration-2 underline-offset-[5px] group-hover:decoration-[3px]" style={{ textDecorationColor: object.color }}>{object.name}</span>
+                        </span>
+                        <span className="mt-0.5 block truncate text-xs text-ink-faint transition group-hover:text-ink-muted">
+                          {[dates, `${events} ${events === 1 ? 'event' : 'events'}`].filter(Boolean).join(' · ')}
+                        </span>
+                      </PanelLink>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
           </div>
         )}
       </div>
