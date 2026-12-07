@@ -82,10 +82,11 @@ export default defineEvents('x-men-origins-wolverine', [
     title: 'Logan gets an Adamantium skeleton and kills Agent Zero',
     branch: 'fox-original',
     text: [
-      "To beat Victor, [Logan](logan-wolverine) accepts the offer of [William Stryker](william-stryker) and asks for new dog tags that say \"Wolverine\", after a story Kayla told him. In the Weapon X procedure at Alkali Lake, before General Munson and other officers, [Adamantium](object:adamantium) is bonded to his whole skeleton. When he hears Stryker order his memory erased, he breaks out and runs.",
+      "To beat Victor, [Logan](logan-wolverine) accepts the offer of [William Stryker](william-stryker) and asks for new [dog tags](object:wolverine-dog-tag) that say \"Wolverine\", after a story Kayla told him. In the Weapon X procedure at Alkali Lake, before General Munson and other officers, [Adamantium](object:adamantium) is bonded to his whole skeleton. When he hears Stryker order his memory erased, he breaks out and runs.",
       'An old couple, Travis and Heather Hudson, take him in at their farm. The next morning [Agent Zero](agent-zero) kills them, and Logan brings down his helicopter and kills him.',
     ],
     locations: ['alkali-lake-weapon-x-facility', 'hudson-farm'],
+    objects: [{ id: 'wolverine-dog-tag', at: ['alkali-lake-weapon-x-facility'] }],
     deaths: ['agent-zero', { name: 'Travis Hudson' }, { name: 'Heather Hudson' }],
     whereabouts: {
       'william-stryker': ['alkali-lake-weapon-x-facility'],

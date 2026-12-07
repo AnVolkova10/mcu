@@ -2,7 +2,7 @@
 
 La lista corta. Lo largo, con el porqué, está en [docs/ROADMAP.md](docs/ROADMAP.md).
 
-**Siempre:** cuando veas algo, o la lista de Aaron Perris llegue a algo que ya viste, lo auditamos juntos ([docs/AUDIT_GUIDE.md](docs/AUDIT_GUIDE.md)). *Blade* (1998), hecha.
+**Siempre:** cuando veas algo, o la lista de Aaron Perris llegue a algo que ya viste, lo auditamos juntos ([docs/AUDIT_GUIDE.md](docs/AUDIT_GUIDE.md)). *Blade* (1998) y *X-Men* (2000), hechas.
 
 ## Ahora
 
@@ -11,7 +11,7 @@ La lista corta. Lo largo, con el porqué, está en [docs/ROADMAP.md](docs/ROADMA
 - [x] Piedras como objetos: son una vista de Objects.
 - [x] Cosmos: en Everything, la barra de fechas tapa los planetas de abajo (ya no en ventanas bajas; falta confirmarlo en tu pantalla).
 - [x] Filtro de universos en Objects y en Saved.
-- [x] Vehículos: la vista Vehicles entre Items e Infinity Stones, con 22 fichas en cuatro clases (tierra, agua, aire y espacio); las naves que son lugares también tienen la suya.
+- [x] Vehículos: la vista Vehicles entre Items e Infinity Stones, con 23 fichas en cuatro clases (tierra, agua, aire y espacio); las naves que son lugares también tienen la suya.
 
 ## Después
 

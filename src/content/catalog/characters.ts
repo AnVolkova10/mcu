@@ -668,6 +668,7 @@ export const characters = {
     origin: 'Russia',
     bio: 'Heroic Russian mutant who can willingly convert his entire epidermis and muscular tissue into impervious organic steel, granting him godlike brute strength and near-impenetrable durability.',
     variants: {
+      'earth-10005': "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, and in 2023 he dies fighting the Sentinels.",
       'earth-92131': "In the animated series he helps the X-Men stop the Juggernaut and Omega Red, and twice turns down a place on the team to stay with his family. His sister Illyana dies when Genosha falls in 1997; in 1998 he presides over the Acolytes' trial of Graydon Creed in the Savage Land and then moves to the X-Men's school.",
     },
   },
@@ -1464,6 +1465,9 @@ export const characters = {
     factions: ['anti-mutant-coalition'],
     origin: 'United States',
     bio: "Government official who runs the Mutant Control Agency and secretly backs Bolivar Trask's Sentinels; when the President shuts the program down, he moves it to Genosha. He later shoots Charles Xavier and is killed by Bastion.",
+    variants: {
+      'earth-10005': "In the original timeline of the Fox films he is Senator Kelly's aide, spelled Guyrich in the credits. Around 2004 he has been dead for some time when Mystique takes his place to bring Kelly to Magneto, and his body turns up later, said to be mauled by a bear.",
+    },
   },
   'herbert-landon': {
     name: 'Herbert Landon',
@@ -1578,6 +1582,7 @@ export const characters = {
     origin: 'United States',
     bio: 'Mutant capable of lowering his thermal body temperature to absolute zero, transforming his physical form into solid organic ice and generating massive cryokinetic ice slides and frost blasts.',
     variants: {
+      'earth-10005': "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, where Rogue meets him and Mystique takes his face to talk her into running away. In 2023 he dies fighting the Sentinels.",
       'earth-92131': 'One of the first X-Men, who left the team. He breaks into a government complex looking for Lorna Dane, and when she stays with X-Factor he goes back to his civilian life as Bobby Drake.',
     },
   },
@@ -1827,6 +1832,9 @@ export const characters = {
     status: 'alive',
     factions: ['x-men', 'mutants'],
     bio: "Spirited young mutant capable of generating and detonating multi-colored pyrotechnic energy plasmoids ('fireworks') with explosive concussive force.",
+    variants: {
+      'earth-10005': "In the Fox films she is one of Xavier's students: in 1983, when Apocalypse takes him, and around 2004 in the original timeline.",
+    },
   },
   'juggernaut-cain-marko': {
     name: 'Cain Marko',
@@ -1935,6 +1943,9 @@ export const characters = {
     factions: ['x-men', 'mutants'],
     origin: 'United States',
     bio: "Mutant with the power of molecular phasing who developed a chronal phase-shift ability, allowing her to send a person's consciousness back through time to change historical events.",
+    variants: {
+      'earth-10005': "In the Fox films, around 2004 in the original timeline, she is a student at Xavier's school, and in 2023 she sends Logan's mind back to 1973.",
+    },
   },
   korath: {
     name: 'Korath the Pursuer',
@@ -2721,6 +2732,9 @@ export const characters = {
     status: 'alive',
     factions: ['brotherhood-of-mutants', 'mutants'],
     bio: "Mutant of Mystique's Brotherhood who controls fire. With Avalanche he kidnaps Mystique, disguised as Dr. Adler, for ransom on Muir Island, and he attacks the Senate hearing where she tries to kill Senator Kelly.",
+    variants: {
+      'earth-10005': "In the original timeline of the Fox films he is John, a student at Xavier's school who plays with fire in class around 2004.",
+    },
   },
   'quicksilver-peter-maximoff': {
     name: 'Peter Maximoff',
@@ -2880,6 +2894,9 @@ export const characters = {
     factions: ['x-men', 'mutants'],
     origin: 'Caldecott County, Mississippi',
     bio: 'Southern powerhouse mutant who absorbs memories, physical vitality, and superpowers through skin-to-skin touch, endowed with permanent flight and superhuman strength.',
+    variants: {
+      'earth-10005': 'In the Fox films she is Marie, from Meridian, Mississippi. Around 2004, in the original timeline, her first kiss puts a boy in a coma, and she runs away to Alberta, where she meets Logan; Magneto takes her to power his machine on the Statue of Liberty, and Logan saves her.',
+    },
   },
   ronan: {
     name: 'Ronan the Accuser',
@@ -2994,10 +3011,13 @@ export const characters = {
     alias: 'Senator Kelly',
     color: '#64748b',
     role: 'anti-hero',
-    status: 'alive',
+    status: 'variable',
     factions: [],
     origin: 'Washington D.C.',
     bio: 'Anti-mutant presidential candidate whose life was saved by the X-Men from Master Mold, leading him to advocate for peaceful human-mutant coexistence. As President in 1997 he fires missiles at Asteroid M under the Magneto Protocols. In 1998 he outlaws the X-Men and concedes the presidential election to Graydon Creed.',
+    variants: {
+      'earth-10005': 'In the original timeline of the Fox films, around 2004, he calls for a Mutant Registration Act in the Senate. Magneto turns him into a mutant with his machine; his body rejects the mutation, and he dies at the Xavier mansion, turned to water, while Mystique takes his place.',
+    },
   },
   'shadow-king-amahl-farouk': {
     name: 'Amahl Farouk',
@@ -3135,6 +3155,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616': 'In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard.',
+      'earth-10005': 'Around 2004, in the original timeline of the Fox films, he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.',
       'earth-92131': "In a reality where Spider-Man is a comic-book character, he is his creator. After Spider-Carnage's defeat Spider-Man visits him there and takes him web-swinging to thank him.",
     },
   },
@@ -3430,9 +3451,12 @@ export const characters = {
     alias: 'Toad',
     color: '#65a30d',
     role: 'villain',
-    status: 'alive',
+    status: 'variable',
     factions: ['mutants'],
     bio: 'Mutant of the Children of the Shadow who helps Solarr hold Skull Mesa, until the town drives them out.',
+    variants: {
+      'earth-10005': "In the original timeline of the Fox films he is one of Magneto's Brotherhood. Around 2004, posing as Senator Kelly's pilot, he helps bring him to Magneto, steals Cyclops' visor at the train station, and on Liberty Island Storm's lightning throws him into the water, apparently dead.",
+    },
   },
   'tombstone-noir': {
     name: 'Lonnie Lincoln',
@@ -3587,6 +3611,9 @@ export const characters = {
     factions: ['team-x', 'weapon-x', 'mutants'],
     origin: 'Northwest Territories, Canada',
     bio: 'Feral mutant predator possessing rapid cellular regeneration, feline fangs, razor-sharp claws, and an insatiable bloodlust; half-brother and eternal rival to Wolverine.',
+    variants: {
+      'earth-10005': "In the Fox films he is Logan's half-brother, at his side in every war until Team X, and in 1979 he hunts down its members for William Stryker. In the original timeline he later serves Magneto: around 2004 he ambushes Logan and Rogue in Alberta and helps take Rogue, and Cyclops blasts him off the Statue of Liberty.",
+    },
   },
   'victor-von-doom': {
     name: 'Victor Von Doom',

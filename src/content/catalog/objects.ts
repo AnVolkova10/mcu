@@ -40,7 +40,7 @@ export const objects = {
   blackbird: {
     name: 'Blackbird',
     kind: 'aircraft',
-    description: "The X-Men's jet. In the animated series Charles Xavier flies it, packed with explosives, into Master Mold. In the Fox films it is the X-Jet that Hank McCoy designs: it crashes on a Cuban beach in 1962, and in 1992 it takes the X-Men into space to rescue the shuttle Endeavour.",
+    description: "The X-Men's jet. In the animated series Charles Xavier flies it, packed with explosives, into Master Mold. In the Fox films it is the X-Jet that Hank McCoy designs: it crashes on a Cuban beach in 1962, in 1992 it takes the X-Men into space to rescue the shuttle Endeavour, and around 2004, in the original timeline, it flies them to the Statue of Liberty.",
   },
   'blade-dodge-charger': {
     name: "Blade's Dodge Charger",
@@ -90,7 +90,7 @@ export const objects = {
   cerebro: {
     name: 'Cerebro',
     kind: 'technology',
-    description: "Machine built by Hank McCoy that amplifies Charles Xavier's telepathy to locate mutants. The first one he builds, at Division X, is destroyed in Sebastian Shaw's attack. In the animated series, Xavier uses it to show Bishop's memories of 2055, and Jean Grey wears one of its helmets to break into the Juggernaut's mind. With Xavier gone, Jean uses it to find a tear in the astral plane, to search for him and to calm Rogue's mind, and a portable projector shows Graydon Creed a hologram of his father. Later it picks up the signal of a Shi'ar prison ship buried under Manhattan. In the reality of Legion, around 1955, Charles uses a machine of his own, a forerunner of it, to find Amahl Farouk in Morocco.",
+    description: "Machine built by Hank McCoy that amplifies Charles Xavier's telepathy to locate mutants. The first one he builds, at Division X, is destroyed in Sebastian Shaw's attack. Around 2004, in the original timeline, Mystique sabotages it and leaves Xavier in a coma, and Jean Grey uses it to find Magneto. In the animated series, Xavier uses it to show Bishop's memories of 2055, and Jean Grey wears one of its helmets to break into the Juggernaut's mind. With Xavier gone, Jean uses it to find a tear in the astral plane, to search for him and to calm Rogue's mind, and a portable projector shows Graydon Creed a hologram of his father. Later it picks up the signal of a Shi'ar prison ship buried under Manhattan. In the reality of Legion, around 1955, Charles uses a machine of his own, a forerunner of it, to find Amahl Farouk in Morocco.",
   },
   'cloak-of-levitation': {
     name: 'Cloak of Levitation',
@@ -106,6 +106,11 @@ export const objects = {
     name: 'Crimson Gem of Cyttorak',
     kind: 'relic',
     description: 'The gem that gives Cain Marko the power of the Juggernaut. A stranger takes that power with it, and once Cain gets it back he throws the gem into space.',
+  },
+  'cyclops-motorcycle': {
+    name: "Cyclops' Motorcycle",
+    kind: 'land-vehicle',
+    description: 'The motorcycle of Scott Summers, Cyclops, kept at the Xavier mansion. Around 2004, in the original timeline, Logan takes it without asking to reach Rogue at the train station, and again when he leaves for Alkali Lake.',
   },
   'cyclops-visor': {
     name: "Cyclops' Visor",
@@ -276,6 +281,11 @@ export const objects = {
     name: "Magneto's Helmet",
     kind: 'technology',
     description: 'Helmet made by the Soviets for Sebastian Shaw that blocks telepathy. Erik Lehnsherr takes it from him in Cuba and keeps it.',
+  },
+  'magneto-machine': {
+    name: "Magneto's Machine",
+    kind: 'technology',
+    description: 'Machine built by Magneto whose radiation turns humans into mutants, though their bodies reject the mutation and die, and which nearly kills him to run. Around 2004, in the original timeline, he tests it on Senator Kelly and sets it in the torch of the Statue of Liberty, with Rogue running it on his power, to turn the world leaders at Ellis Island; Logan breaks it.',
   },
   'mandarins-rings': {
     name: "Mandarin's Rings",
@@ -456,6 +466,11 @@ export const objects = {
     name: "Whistler's Garlic Spray",
     kind: 'weapon',
     description: 'Vampire mace of silver nitrate and garlic that Whistler gives Karen Jenson. She sprays Officer Krieger with it, and kills Mercury with it in the Temple of Eternal Night.',
+  },
+  'wolverine-dog-tag': {
+    name: "Wolverine's Dog Tag",
+    kind: 'record',
+    description: 'The military tag stamped "Wolverine" that Logan asks for before the Weapon X procedure in 1979, after a story Kayla told him. He still wears it once his memory is gone, and around 2004, in the original timeline, he leaves it with Rogue and promises to come back for it.',
   },
   'xavier-chair': {
     name: "Xavier's Chair",

@@ -447,6 +447,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'henry-gyrich': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/9b/Henry_Peter_Gyrich.jpg/revision/latest/scale-to-width-down/300?cb=20160429040638',
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/8/8f/Henry_Gyrich.jpg/revision/latest/scale-to-width-down/237?cb=20111202103944',
   },
   'herbert-landon': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/ce/Landon.jpg/revision/latest/scale-to-width-down/300?cb=20080803225456',
@@ -836,6 +837,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'pyro': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/49/Pyro.jpg/revision/latest/scale-to-width-down/209?cb=20131017233052',
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/e/ef/Pyro_%28X-Men-_The_Last_Stand%29.jpg/revision/latest/scale-to-width-down/225?cb=20150611182241',
   },
   'quicksilver-peter-maximoff': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/9/91/Xmen014.png/revision/latest/scale-to-width-down/261?cb=20140223071429',
@@ -924,6 +926,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'senator-robert-kelly': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/9c/PresidentKelly.jpg/revision/latest/scale-to-width-down/300?cb=20081105055005',
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/5/5e/RobertKelly-XM.png/revision/latest/scale-to-width-down/300?cb=20140608084202',
   },
   'shadow-king-amahl-farouk': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/cb/Shadow_King.jpg/revision/latest/scale-to-width-down/300?cb=20100115043247',
@@ -967,6 +970,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'stan-lee-creator': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/5/53/Stan_Lee.jpg/revision/latest/scale-to-width-down/300?cb=20181112210422',
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/53/Stan_Lee.jpg/revision/latest/scale-to-width-down/219?cb=20170702110336',
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/d/d8/Stan_Lee_X3.jpg/revision/latest/scale-to-width-down/227?cb=20120512074750',
   },
   'star-lord': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6c/Star-Lord_Infobox.jpg/revision/latest/scale-to-width-down/230?cb=20241126002144',
@@ -1050,6 +1054,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'toad-mortimer-toynbee': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/1/19/Toad.jpg/revision/latest?cb=20110214172134',
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/c/cc/Toad_Crop.png/revision/latest/scale-to-width-down/219?cb=20240823074513',
   },
   'tombstone-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/c/cb/Tombstone_Infobox.jpg/revision/latest/scale-to-width-down/274?cb=20260427181248',

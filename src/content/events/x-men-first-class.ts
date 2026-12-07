@@ -11,6 +11,7 @@ export default defineEvents('x-men-first-class', [
     ],
     locations: ['auschwitz-birkenau-concentration-camp'],
     deaths: [{ name: 'Edie Lehnsherr' }],
+    alsoIn: ['x-men-2000'],
   },
   {
     id: 'charles-meets-raven',

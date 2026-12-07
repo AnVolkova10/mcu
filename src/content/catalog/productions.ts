@@ -1061,6 +1061,18 @@ export const productions = {
     tmdbId: 36647,
     poster: '/oWT70TvbsmQaqyphCZpsnQR7R32.jpg',
   },
+  'x-men-2000': {
+    kind: 'movie',
+    title: 'X-Men',
+    released: '2000',
+    network: '20th Century Fox',
+    universe: 'earth-10005',
+    status: 'audited',
+    verified: true,
+    description: "Around 2004 the runaway Rogue and Logan, a mutant with no memory, are taken in at Charles Xavier's school. Magneto kidnaps Rogue to power a machine that would turn the world leaders into mutants, and the X-Men stop him on the Statue of Liberty.",
+    tmdbId: 36657,
+    poster: '/bRDAc4GogyS9ci3ow7UnInOcriN.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

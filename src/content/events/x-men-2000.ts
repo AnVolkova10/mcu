@@ -1,0 +1,98 @@
+// Content of the MCU Archive. See docs/CONTENT_GUIDE.md before editing.
+import { defineEvents } from '@/domain/define';
+
+export default defineEvents('x-men-2000', [
+  {
+    id: 'rogue-first-kiss',
+    date: { year: 2004, approx: true, order: 10 },
+    title: "Rogue's first kiss puts her boyfriend in a coma",
+    branch: 'fox-original',
+    text: [
+      'In Meridian, Mississippi, [Marie](rogue-anna-marie) tells her boyfriend, David, about her plan to travel after high school, from Niagara Falls through the Canadian Rockies to Anchorage. When they kiss, her touch drains him: he ends up in a coma for three weeks, and she runs away from home.',
+    ],
+    locations: ['maries-house'],
+  },
+  {
+    id: 'kelly-mutant-registration-hearing',
+    date: { year: 2004, approx: true, order: 20 },
+    title: 'Senator Kelly calls for a Mutant Registration Act',
+    branch: 'fox-original',
+    text: [
+      'At a Senate hearing in Washington, [Jean Grey](jean-grey) urges a vote against the registration of mutants, and [Senator Robert Kelly](senator-robert-kelly) answers with a list of mutants identified in the country, among them a girl in Illinois who walks through walls. Afterwards [Charles Xavier](charles-xavier) tells [Erik Lehnsherr](erik-lehnsherr) that he is looking for hope; Erik promises to bring it to him and asks only one thing in return: that Charles not get in his way.',
+    ],
+    locations: ['united-states-capitol-building'],
+  },
+  {
+    id: 'logan-meets-rogue-laughlin-city',
+    date: { year: 2004, approx: true, order: 30 },
+    title: 'Logan and Rogue meet, and the X-Men save them from Sabretooth',
+    branch: 'fox-original',
+    text: [
+      'In Laughlin City, in northern Alberta, the runaway [Marie](rogue-anna-marie) watches [Logan](logan-wolverine) win a cage fight as the Wolverine. When the man he beat pulls a knife on him in the bar, Logan bares his claws, and she hides in his trailer as he leaves town. He lets her ride with him: she introduces herself as Rogue, asks whether his [dog tag](object:wolverine-dog-tag) means he was in the army, and they trade their real names.',
+      "Back on the road they crash into a fallen tree, and [Sabretooth](victor-creed) attacks them for Magneto, until [Cyclops](cyclops-scott-summers), with his [visor](object:cyclops-visor), and [Storm](storm-ororo-munroe) drive him off and take the two of them to Xavier's school in New York.",
+    ],
+    locations: ['laughlin-city'],
+    objects: [{ id: 'wolverine-dog-tag', at: ['laughlin-city'] }],
+  },
+  {
+    id: 'x-men-stop-magneto-statue-of-liberty',
+    date: { year: 2004, approx: true, order: 40 },
+    title: "The X-Men stop Magneto's machine on the Statue of Liberty",
+    branch: 'fox-original',
+    text: [
+      "[Logan](logan-wolverine) wakes up at the Westchester school of [Charles Xavier](charles-xavier), who tells him he has lived almost fifteen years with no memory, introduces [Jean Grey](jean-grey), [Cyclops](cyclops-scott-summers) and [Storm](storm-ororo-munroe), and shows him the [X-Jet](object:blackbird). [Rogue](rogue-anna-marie) joins Storm\'s class with [Bobby Drake](iceman-bobby-drake), [John](pyro), [Kitty Pryde](kitty-pryde) and [Jubilee](jubilee-jubilation-lee); [Colossus](colossus-piotr-rasputin) is a student at the school too. Xavier, who met [Magneto](erik-lehnsherr) at 17, asks for 48 hours to learn what Magneto wants with Logan, and Jean finds [Adamantium](object:adamantium) bonded to his whole skeleton.",
+      "On his island, Magneto learns that [Sabretooth](victor-creed) has failed. Kelly's aide, [Henry Gyrich](henry-gyrich), has been dead for some time: [Mystique](raven-darkholme) has taken his place, and with [Toad](toad-mortimer-toynbee) as their pilot she flies [Senator Kelly](senator-robert-kelly) to the island, where Magneto tests on him a [machine](object:magneto-machine) whose radiation turns humans into mutants. That night Rogue tries to wake Logan from a nightmare, he stabs her with his claws, and she heals by absorbing his power, which nearly kills him.",
+      "The next day Kelly, whose body has turned liquid, slips out of his cell, falls into the sea and comes out of the water on a beach where [Stan Lee](stan-lee-creator) is at a hot dog stand. Mystique, with Bobby's face, tells Rogue to leave the school; Xavier finds her with [Cerebro](object:cerebro) at a train station a few miles west, and Mystique sabotages Cerebro. Logan gets there first on Cyclops' [motorcycle](object:cyclops-motorcycle) and talks Rogue into coming back, but Magneto, Toad and Sabretooth take her: Toad steals Cyclops' [visor](object:cyclops-visor), Magneto's [helmet](object:magneto-helmet) keeps Xavier, in a car outside with Jean, out of his mind, and Mystique picks them up in a helicopter.",
+      "At the mansion, Xavier reads in Kelly's mind that the machine nearly killed Magneto, and Cyclops works out that Magneto means to give his power to Rogue so that she runs it. Kelly's body rejects the mutation, and he dies, turned to water. Mystique's sabotage of Cerebro leaves Xavier in a coma, and Jean, using it herself, finds Magneto on Liberty Island, across from the United Nations summit on Ellis Island.",
+      "During the summit's opening gala, the X-Men fly the X-Jet to the statue. Storm's lightning throws Toad into the water, Logan stabs Mystique, and Cyclops, with Jean's help, blasts Sabretooth off the statue. Magneto gives his power to Rogue and the machine starts up in the torch; Cyclops shoots Magneto, Logan breaks the machine, and he saves the dying Rogue by letting her take his healing.",
+      "Xavier wakes up. On television Mystique, as Kelly, withdraws his support for the registration act, and the news reports that Gyrich's body has been found, mauled by a bear. Xavier tells Logan about an abandoned military compound at Alkali Lake, near where they found him, and Logan leaves on Cyclops' motorcycle after giving Rogue his [dog tag](object:wolverine-dog-tag) and promising to come back for it.",
+    ],
+    locations: [
+      'xaviers-school-for-gifted-youngsters',
+      'magnetos-island',
+      'kelly-beach',
+      'salem-center-train-station',
+      'statue-of-liberty',
+      'ellis-island',
+    ],
+    objects: [
+      { id: 'blackbird', at: ['xaviers-school-for-gifted-youngsters', 'statue-of-liberty'] },
+      { id: 'magneto-machine', at: ['magnetos-island', 'statue-of-liberty'] },
+      { id: 'cerebro', at: ['xaviers-school-for-gifted-youngsters'] },
+      { id: 'cyclops-motorcycle', at: ['xaviers-school-for-gifted-youngsters', 'salem-center-train-station', 'xaviers-school-for-gifted-youngsters'] },
+      { id: 'magneto-helmet', at: ['magnetos-island', 'salem-center-train-station'] },
+      { id: 'wolverine-dog-tag', at: ['xaviers-school-for-gifted-youngsters'] },
+    ],
+    deaths: ['senator-robert-kelly', { character: 'toad-mortimer-toynbee', presumed: true }],
+    whereabouts: {
+      'logan-wolverine': ['xaviers-school-for-gifted-youngsters', 'salem-center-train-station', 'xaviers-school-for-gifted-youngsters', 'statue-of-liberty', 'xaviers-school-for-gifted-youngsters'],
+      'charles-xavier': ['xaviers-school-for-gifted-youngsters', 'salem-center-train-station', 'xaviers-school-for-gifted-youngsters'],
+      'jean-grey': ['xaviers-school-for-gifted-youngsters', 'salem-center-train-station', 'xaviers-school-for-gifted-youngsters', 'statue-of-liberty', 'xaviers-school-for-gifted-youngsters'],
+      'cyclops-scott-summers': ['xaviers-school-for-gifted-youngsters', 'salem-center-train-station', 'xaviers-school-for-gifted-youngsters', 'statue-of-liberty', 'xaviers-school-for-gifted-youngsters'],
+      'storm-ororo-munroe': ['xaviers-school-for-gifted-youngsters', 'salem-center-train-station', 'xaviers-school-for-gifted-youngsters', 'statue-of-liberty', 'xaviers-school-for-gifted-youngsters'],
+      'rogue-anna-marie': ['xaviers-school-for-gifted-youngsters', 'salem-center-train-station', 'statue-of-liberty', 'xaviers-school-for-gifted-youngsters'],
+      'iceman-bobby-drake': ['xaviers-school-for-gifted-youngsters'],
+      pyro: ['xaviers-school-for-gifted-youngsters'],
+      'kitty-pryde': ['xaviers-school-for-gifted-youngsters'],
+      'jubilee-jubilation-lee': ['xaviers-school-for-gifted-youngsters'],
+      'colossus-piotr-rasputin': ['xaviers-school-for-gifted-youngsters'],
+      'erik-lehnsherr': ['magnetos-island', 'salem-center-train-station', 'statue-of-liberty'],
+      'victor-creed': ['magnetos-island', 'salem-center-train-station', 'statue-of-liberty'],
+      'henry-gyrich': [],
+      'raven-darkholme': ['magnetos-island', 'xaviers-school-for-gifted-youngsters', 'salem-center-train-station', 'statue-of-liberty'],
+      'toad-mortimer-toynbee': ['magnetos-island', 'salem-center-train-station', 'statue-of-liberty'],
+      'senator-robert-kelly': ['magnetos-island', 'kelly-beach', 'xaviers-school-for-gifted-youngsters'],
+      'stan-lee-creator': ['kelly-beach'],
+    },
+  },
+  {
+    id: 'xavier-visits-magneto-plastic-prison',
+    date: { year: 2004, approx: true, order: 50 },
+    title: 'Xavier visits Magneto in his plastic prison',
+    branch: 'fox-original',
+    text: [
+      '[Charles Xavier](charles-xavier) visits [Magneto](erik-lehnsherr) in the plastic prison where he is held, and they play chess. Magneto warns him that the prison will not hold him forever and that the war is still coming; Xavier answers that he will always be there.',
+    ],
+    locations: ['plastic-prison'],
+  },
+]);

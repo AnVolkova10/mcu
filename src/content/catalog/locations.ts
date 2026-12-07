@@ -677,6 +677,13 @@ export const locations = {
     kind: 'space',
     node: 'ego',
   },
+  'ellis-island': {
+    name: 'Ellis Island',
+    place: 'New York Harbor',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.6986, -74.042],
+  },
   elysian: {
     name: 'Elysian',
     country: 'A distant star system',
@@ -1206,6 +1213,13 @@ export const locations = {
     kind: 'earth',
     coords: [27.7172, 85.324],
   },
+  'kelly-beach': {
+    name: 'Beach',
+    place: 'Rye, Westchester County, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.9672, -73.669],
+  },
   'kingpin-stealth-sky-ship': {
     name: "Kingpin's Stealth Sky Ship",
     place: 'Over the Hudson River',
@@ -1292,6 +1306,13 @@ export const locations = {
     kind: 'earth',
     coords: [46.3, 22.7],
   },
+  'laughlin-city': {
+    name: 'Laughlin City',
+    place: 'Northern Alberta',
+    country: 'Canada',
+    kind: 'earth',
+    coords: [53.888, -119.135],
+  },
   'launch-site': {
     name: 'Launch Site',
     place: 'Near Kennedy Airport, Queens',
@@ -1374,6 +1395,13 @@ export const locations = {
     kind: 'earth',
     coords: [-75.2, 139.6],
   },
+  'magnetos-island': {
+    name: "Magneto's Island",
+    place: 'Long Island Sound, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.935, -73.645],
+  },
   'malibu-coast': {
     name: 'Malibu Coast',
     place: 'Malibu, California',
@@ -1451,6 +1479,13 @@ export const locations = {
     country: 'Space',
     kind: 'orbit',
     node: 'mar-vell-lab',
+  },
+  'maries-house': {
+    name: "Marie's House",
+    place: 'Meridian, Mississippi',
+    country: 'United States',
+    kind: 'earth',
+    coords: [32.3815, -88.7165],
   },
   'master-mold-subterranean-sentinel-foundry': {
     name: "Master Mold's Coal Mine",
@@ -1921,6 +1956,13 @@ export const locations = {
     coords: [40.6965, -74.0005],
     approximate: true,
   },
+  'plastic-prison': {
+    name: 'Plastic Prison',
+    place: 'Arlington, Virginia',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.8775, -77.0808],
+  },
   polemachus: {
     name: 'Polemachus',
     place: 'Imperion City',
@@ -2141,6 +2183,13 @@ export const locations = {
     country: 'Vietnam',
     kind: 'earth',
     coords: [10.8188, 106.6519],
+  },
+  'salem-center-train-station': {
+    name: 'Train Station',
+    place: 'Salem Center, Westchester County, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [41.3256, -73.659],
   },
   'sanctum-sanctorum': {
     name: 'Sanctum Sanctorum',

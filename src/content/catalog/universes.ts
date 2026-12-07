@@ -77,7 +77,7 @@ export const branches = {
     designation: 'Earth-41578',
     divergence: 1973,
     erased: true,
-    description: 'The timeline erased by Days of Future Past: Weapon X, Three Mile Island and the Sentinel apocalypse of 2023.',
+    description: "The timeline erased by Days of Future Past: Weapon X, Three Mile Island, Magneto's machine on the Statue of Liberty and the Sentinel apocalypse of 2023.",
   },
   'moscow-ambush-2023': {
     universe: 'earth-10005',
