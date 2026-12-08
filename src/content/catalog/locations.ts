@@ -219,6 +219,13 @@ export const locations = {
     kind: 'earth',
     coords: [22.064, -81.031],
   },
+  'bell-tower-church': {
+    name: 'Church',
+    place: 'Broadway, Greenwich Village, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.732, -73.9909],
+  },
   'biomedica-enterprises': {
     name: 'Biomedica Enterprises',
     place: 'Unnamed city (Vancouver)',
@@ -309,6 +316,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [36.6437, -93.2185],
+  },
+  'broadhurst-theatre': {
+    name: 'Broadhurst Theatre',
+    place: 'West 44th Street, Theater District, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7583, -73.9876],
   },
   'brooklyn-bridge': {
     name: 'Brooklyn Bridge',
@@ -838,6 +852,20 @@ export const locations = {
     kind: 'earth',
     coords: [40.7622, -73.9859],
   },
+  'financial-district-construction-site': {
+    name: 'Construction Site',
+    place: 'Financial District, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7078, -74.0093],
+  },
+  'first-eastern-bank': {
+    name: 'First Eastern Bank',
+    place: 'Trinity Place, Financial District, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7073, -74.0134],
+  },
   'first-national-bank': {
     name: 'First National Bank',
     place: 'Manhattan, New York City',
@@ -1332,6 +1360,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7476, -73.9724],
   },
+  'jazz-room': {
+    name: 'The Jazz Room',
+    place: 'East 12th Street, East Village, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7305, -73.9847],
+  },
   'jennifer-walters-apartment': {
     name: "Jennifer Walters's Apartment",
     place: 'Washington, D.C.',
@@ -1690,12 +1725,26 @@ export const locations = {
     kind: 'earth',
     coords: [32.3815, -88.7165],
   },
+  'marko-apartment': {
+    name: "Marko Family's Apartment",
+    place: 'Carroll Gardens, Brooklyn',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.6771, -73.9977],
+  },
   'mary-and-richard-parker-house': {
     name: "Mary and Richard's House",
     place: 'Sunnyside Gardens, Queens',
     country: 'United States',
     kind: 'earth',
     coords: [40.7478, -73.9183],
+  },
+  'mary-jane-apartment': {
+    name: "Mary Jane's Apartment",
+    place: 'Cobble Hill, Brooklyn',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.6851, -73.9949],
   },
   'master-mold-subterranean-sentinel-foundry': {
     name: "Master Mold's Coal Mine",
@@ -1724,6 +1773,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.8816, -77.105],
+  },
+  'may-parker-apartment': {
+    name: "May Parker's Apartment",
+    place: 'Kew Gardens, Queens',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7082, -73.828],
   },
   'mcu-armored-prisoner-train-route': {
     name: 'Prisoner Train',
@@ -2179,6 +2235,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7104, -73.855],
   },
+  'particle-physics-test-facility': {
+    name: 'Particle Physics Test Facility',
+    place: 'Meadowlands, New Jersey',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.763, -74.112],
+  },
   'pearls-archive': {
     name: "Pearl's Archive",
     place: 'Los Angeles, California',
@@ -2618,6 +2681,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7736, -73.9566],
     approximate: true,
+  },
+  'sixth-avenue-and-54th-street': {
+    name: 'Sixth Avenue and 54th Street',
+    place: 'Midtown, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.763, -73.9791],
   },
   'sixty-ninth-regiment-armory': {
     name: '69th Regiment Armory',

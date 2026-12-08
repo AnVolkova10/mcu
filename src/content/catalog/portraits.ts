@@ -198,6 +198,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'captain-britain': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/fd/Captain_Britain.jpg/revision/latest/scale-to-width-down/300?cb=20131015232727',
   },
+  'captain-stacy': {
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/b/bf/George_Stacy_S3.png/revision/latest/scale-to-width-down/218?cb=20250918044507',
+  },
   'carol-danvers': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3d/Captain_Marvel_Profile.png/revision/latest/scale-to-width-down/252?cb=20240120054800',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/c0/Ms_Marvel.jpg/revision/latest/scale-to-width-down/300?cb=20140223075904',
@@ -346,6 +349,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'eddie-brock-venom': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/fa/Venom.jpg/revision/latest/scale-to-width-down/300?cb=20080513040650',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/4/43/Eddie_Brock.jpg/revision/latest/scale-to-width-down/220?cb=20080414081535',
   },
   'edgar-vance': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/9/94/Edgar_Vance.jpg/revision/latest?cb=20090531215339',
@@ -493,6 +497,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'groot': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/57/Groot_Infobox.png/revision/latest/scale-to-width-down/215?cb=20260126002142',
+  },
+  'gwen-stacy': {
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/5/53/Gwen_Stacy.jpg/revision/latest/scale-to-width-down/217?cb=20080414081534',
   },
   'hammerhead': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/41/Hammerhead.jpg/revision/latest/scale-to-width-down/300?cb=20080805223122',
@@ -1055,6 +1062,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'sandman-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/5/5b/Sandman_Infobox.jpg/revision/latest/scale-to-width-down/222?cb=20260427195135',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/4/46/Flint_Marko_S3.png/revision/latest/scale-to-width-down/300?cb=20250903052211',
   },
   'santiago': {
     'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/8/84/Santiago_MW.png/revision/latest/scale-to-width-down/231?cb=20251215214608',

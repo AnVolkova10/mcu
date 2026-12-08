@@ -2,7 +2,7 @@
 
 La lista corta. Lo largo, con el porqué, está en [docs/ROADMAP.md](docs/ROADMAP.md).
 
-**Siempre:** cuando veas algo, o la lista de Aaron Perris llegue a algo que ya viste, lo auditamos juntos ([docs/AUDIT_GUIDE.md](docs/AUDIT_GUIDE.md)). *Blade* (1998), *X-Men* (2000), *Blade II*, *Spider-Man* (2002), *Daredevil* (2003), *X2*, *Madame Web*, *Spider-Man 2* y *Blade: Trinity*, hechas.
+**Siempre:** cuando veas algo, o la lista de Aaron Perris llegue a algo que ya viste, lo auditamos juntos ([docs/AUDIT_GUIDE.md](docs/AUDIT_GUIDE.md)). *Blade* (1998), *X-Men* (2000), *Blade II*, *Spider-Man* (2002), *Daredevil* (2003), *X2*, *Madame Web*, *Spider-Man 2*, *Blade: Trinity* y *Spider-Man 3*, hechas.
 
 ## Ahora
 

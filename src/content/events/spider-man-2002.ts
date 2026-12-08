@@ -11,7 +11,7 @@ export default defineEvents('spider-man-2002', [
       'Peter comes home sick to his uncle, [Ben](ben-parker), just laid off after 35 years as an electrician, and his aunt, [May](may-parker). That night Norman breathes the vapor himself against the advice of [Dr. Mendel Stromm](mendel-stromm); it makes him stronger and insane, and he kills Stromm.',
       "The next morning Peter no longer needs his glasses, and at school he catches Mary Jane when she slips and beats her boyfriend, [Flash Thompson](flash-thompson), in a fight. Norman wakes up on the floor of his penthouse remembering nothing, and learns that Stromm has been murdered and that Oscorp's flight [armor](object:green-goblin-armor) and [glider](object:goblin-glider) are gone. That evening Peter and Mary Jane talk over the fence: she wants to act, and Flash takes her for a ride in the car he got for his birthday.",
       "Ben drives Peter to the New York Public Library and tells him that with great power comes great responsibility, and Peter snaps at him. In a homemade [costume](object:spider-man-suit), Peter beats the wrestler Bone Saw McGraw in a cage match, and the announcer calls him the amazing Spider-Man, but the promoter pays him $100 instead of $3,000, so Peter lets a thief run off with the promoter's money.",
-      "Outside the library, Ben is shot in a carjacking and dies in Peter's arms. Peter chases the car to a warehouse on a pier, finds that the carjacker is the thief he let go, [Dennis Carradine](dennis-carradine), and Carradine falls from a window to his death.",
+      "Outside the library, [Flint Marko](sandman-noir) asks Ben for his car, and when his partner runs up with the promoter's money the gun goes off; Ben dies in Peter's arms. Peter chases the car to a warehouse on a pier, finds that the carjacker is the thief he let go, [Dennis Carradine](dennis-carradine), and Carradine falls from a window to his death.",
       "Two weeks after the field trip, Norman, in the stolen armor and on the glider, attacks Quest Aerospace's exoskeleton test at a military base outside the city, destroys the prototype and kills General Slocum and the test pilot, Captain Curtis.",
       'At graduation Peter wins the science award, Mary Jane breaks up with Flash, and Norman tells Peter he is family; Harry says his father has found them an apartment in Manhattan. That night May tells Peter that Ben never doubted the man he would become.',
     ],
@@ -51,7 +51,9 @@ export default defineEvents('spider-man-2002', [
       'mendel-stromm': ['oscorp-tower-57'],
       'flash-thompson': ['columbia-university', 'midtown-high-school', 'parker-house-69th-road', 'midtown-high-school'],
       'dennis-carradine': ['sixty-ninth-regiment-armory', 'new-york-public-library', 'hudson-pier-warehouse'],
+      'sandman-noir': ['new-york-public-library'],
     },
+    alsoIn: ['spider-man-3'],
   },
   {
     id: 'spider-man-defeats-green-goblin',

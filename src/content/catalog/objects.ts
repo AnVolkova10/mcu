@@ -35,7 +35,7 @@ export const objects = {
   'alien-costume': {
     name: 'Alien Costume',
     kind: 'weapon',
-    description: 'A living alien symbiote that comes back from space with John Jameson and bonds with Peter Parker as a black suit, until a church bell tears it off and it joins Eddie Brock as Venom. Baron Mordo brings it back from space, and its offspring becomes Carnage.',
+    description: 'A living alien symbiote that comes back from space with John Jameson and bonds with Peter Parker as a black suit, until a church bell tears it off and it joins Eddie Brock as Venom. Baron Mordo brings it back from space, and its offspring becomes Carnage. In the Raimi films it falls with a meteorite in Central Park in 2005, bonds with Peter Parker as a black suit and, after he tears it off in a bell tower, takes Eddie Brock as Venom, until a pumpkin bomb destroys it.',
   },
   'alistair-smythe-hoverchair': {
     name: "Alistair Smythe's Hoverchair",
@@ -260,7 +260,7 @@ export const objects = {
   'goblin-glider': {
     name: 'Goblin Glider',
     kind: 'aircraft',
-    description: "The glider of the Goblins. The Hobgoblin flies one when Norman Osborn hires him to kill the Kingpin, and the Green Goblin, Osborn's second self, tows a tied-up Peter Parker behind his to the George Washington Bridge. In the Raimi films it is a military prototype built by Oscorp; in 2002 Norman Osborn takes it as the Green Goblin, and on Roosevelt Island it impales him when Spider-Man dodges it. In 2004 Harry Osborn finds one in a secret room of the Osborn penthouse.",
+    description: "The glider of the Goblins. The Hobgoblin flies one when Norman Osborn hires him to kill the Kingpin, and the Green Goblin, Osborn's second self, tows a tied-up Peter Parker behind his to the George Washington Bridge. In the Raimi films it is a military prototype built by Oscorp; in 2002 Norman Osborn takes it as the Green Goblin, and on Roosevelt Island it impales him when Spider-Man dodges it. In 2004 Harry Osborn finds one in a secret room of the Osborn penthouse. In 2005 Harry Osborn rides a board-shaped one, and Venom impales him on it.",
   },
   'green-goblin-armor': {
     name: 'Green Goblin Armor',
@@ -400,12 +400,12 @@ export const objects = {
   'performance-enhancers': {
     name: 'Performance Enhancers',
     kind: 'material',
-    description: "Oscorp's human performance enhancers, a vapor that gives rats an 800 percent increase in strength and, in one trial, drives a rat to violence and insanity. In 2002 Norman Osborn breathes it to save Oscorp's military contract, and it makes him stronger and gives him a second self, the Green Goblin. In 2004 Harry Osborn finds them in his father's secret room.",
+    description: "Oscorp's human performance enhancers, a vapor that gives rats an 800 percent increase in strength and, in one trial, drives a rat to violence and insanity. In 2002 Norman Osborn breathes it to save Oscorp's military contract, and it makes him stronger and gives him a second self, the Green Goblin. In 2004 Harry Osborn finds them in his father's secret room. In 2005 Harry Osborn breathes them to fight Peter.",
   },
   'pumpkin-bombs': {
     name: 'Pumpkin Bombs',
     kind: 'weapon',
-    description: "The Green Goblin's jack-o'-lantern bombs in the Raimi films: some explode, some reduce people to bones and some open into blades. In 2002 he kills Oscorp's board with them in Times Square, slices Spider-Man's arm with the blades at a burning building, and blows off half of his mask on Roosevelt Island. In 2004 Harry Osborn finds them in a secret room of the Osborn penthouse.",
+    description: "The Green Goblin's jack-o'-lantern bombs in the Raimi films: some explode, some reduce people to bones and some open into blades. In 2002 he kills Oscorp's board with them in Times Square, slices Spider-Man's arm with the blades at a burning building, and blows off half of his mask on Roosevelt Island. In 2004 Harry Osborn finds them in a secret room of the Osborn penthouse. In 2005 one that Peter throws back scars Harry Osborn, and another destroys the symbiote and kills Eddie Brock.",
   },
   'punisher-battle-van': {
     name: "Punisher's Battle Van",
@@ -460,7 +460,7 @@ export const objects = {
   'spider-man-suit': {
     name: 'Spider-Man Suit',
     kind: 'weapon',
-    description: "Red and blue suit with a raised silver web that Peter Parker designs and wears as Spider-Man in the Raimi films. Its first version, in 2002, is a homemade wrestling costume with a red mask, which he still wears when he chases Ben Parker's carjacker; that autumn a Green Goblin bomb blows off half of the mask on Roosevelt Island. In 2004 Peter throws it in a trash can, a garbage man sells it to Jameson, and Peter takes it back from the Bugle to fight Doctor Octopus, losing the mask on an elevated train.",
+    description: "Red and blue suit with a raised silver web that Peter Parker designs and wears as Spider-Man in the Raimi films. Its first version, in 2002, is a homemade wrestling costume with a red mask, which he still wears when he chases Ben Parker's carjacker; that autumn a Green Goblin bomb blows off half of the mask on Roosevelt Island. In 2004 Peter throws it in a trash can, a garbage man sells it to Jameson, and Peter takes it back from the Bugle to fight Doctor Octopus, losing the mask on an elevated train. In 2005 Peter falls asleep in it the night the symbiote bonds with him, and wears it again for the last fight with Venom and the Sandman.",
   },
   'spider-slayers': {
     name: 'Spider-Slayers',

@@ -1159,6 +1159,18 @@ export const productions = {
     tmdbId: 36648,
     poster: '/6f7iXvPOnf83MaLB1JmPzUor1rr.jpg',
   },
+  'spider-man-3': {
+    kind: 'movie',
+    title: 'Spider-Man 3',
+    released: '2007',
+    network: 'Columbia Pictures',
+    universe: 'earth-96283',
+    status: 'audited',
+    verified: true,
+    description: "In 2005 an alien symbiote bonds with Peter Parker as a black suit, Flint Marko turns into the Sandman, and Harry Osborn takes up his father's war; Peter learns that Marko shot Ben, and Harry dies saving him from Venom.",
+    tmdbId: 559,
+    poster: '/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

@@ -70,7 +70,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'ruby-williams-noir': ['Ruby'],
   'silvermane-noir': ['Finn Byrne'],
   'spider-carnage': ['Peter Parker'],
-  'stan-lee-creator': ['The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris'],
+  'stan-lee-creator': ['The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris', 'Man in Times Square'],
   'sunspot-roberto-da-costa': ['Roberto'],
   'syd-barrett': ['Sydney Barrett'],
   taina: ['Maria Taina Elizando'],
@@ -86,6 +86,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
 
 /** Credits that name the character but are not them: child versions, doubles, other people under the same title. */
 const NOT_THEM: Record<string, readonly string[]> = {
+  'captain-stacy': ['Becky Ann Baker'], // Mrs. Stacy: without titles, both read "stacy"
   'charles-xavier': ['Laurence Belcher', 'Beth Goddard'],
   'david-haller': ['Luke Roessler'],
   'en-sabah-nur-apocalypse': ['Brendan Pedder'],

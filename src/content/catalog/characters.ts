@@ -379,7 +379,7 @@ export const characters = {
       'earth-688':
         "In 2003 he is a New York paramedic and Cassie Webb's partner, who brings her back after she drowns. While his brother, Richard, is away he stays with Richard's wife, Mary, hides Julia, Mattie and Anya there for Cassie, and is beside Mary when her son, Peter, is born.",
       'earth-96283':
-        "In the Raimi films he is May's husband, an electrician laid off at 68 after 35 years at his plant. In 2002 he tells Peter that with great power comes great responsibility, and that night he is shot in a carjacking outside the New York Public Library. In 2004 Peter tells him, in a dream, that he is Spider-Man no more.",
+        "In the Raimi films he is May's husband, an electrician laid off at 68 after 35 years at his plant. In 2002 he tells Peter that with great power comes great responsibility, and that night, outside the New York Public Library, Flint Marko's gun goes off by accident while Marko takes his car, and Ben dies. In 2004 Peter tells him, in a dream, that he is Spider-Man no more.",
     },
   },
   'ben-reilly-noir': {
@@ -639,6 +639,17 @@ export const characters = {
     origin: 'Maldon, Essex / London',
     bio: 'Hero of Britain who, in London, feels the shockwave of the Phoenix leaving Earth.',
   },
+  'captain-stacy': {
+    name: 'Captain Stacy',
+    color: '#1d4ed8',
+    role: 'secondary',
+    status: 'alive',
+    factions: [],
+    bio: 'New York police captain and the father of Gwen Stacy.',
+    variants: {
+      'earth-96283': "In the Raimi films, in 2005, he tells Peter and May Parker that Flint Marko, not Dennis Carradine, shot Ben Parker. He is at the crane accident that nearly kills Gwen and at Harry Osborn's funeral.",
+    },
+  },
   'carol-danvers': {
     name: 'Carol Danvers',
     alias: 'Captain Marvel',
@@ -851,7 +862,7 @@ export const characters = {
       'earth-92131':
         "In the animated series he is an ESU professor and Peter Parker's teacher. He uses his Neogenic Recombinator to regrow his missing arm and turns into the Lizard, until Spider-Man turns him back; later he turns again and leads a band of lizards from the sewers, until a genetic bomb cures him. He gives the bride away at Peter's wedding, and on the Beyonder's planet, the Lizard once more, he joins the heroes when Mister Fantastic wakes his mind.",
       'earth-96283':
-        "In the Raimi films, in 2002, he fires Peter Parker from his job for coming in late. In 2004 he is Peter's physics professor at Columbia and a friend of Otto Octavius, and warns Peter that he will fail him.",
+        "In the Raimi films, in 2002, he fires Peter Parker from his job for coming in late. In 2004 he is Peter's physics professor at Columbia and a friend of Otto Octavius, and warns Peter that he will fail him. In 2005 he examines the black substance Peter brings him and finds it is a symbiote that amplifies its host.",
     },
   },
   'curtis-webb': {
@@ -984,7 +995,7 @@ export const characters = {
     role: 'villain',
     status: 'deceased',
     factions: [],
-    bio: "Thief who robs a wrestling promoter in 2002 while Peter Parker, cheated of his prize, lets him go. That night he steals Ben Parker's car outside the New York Public Library, where Ben is shot; Spider-Man corners him in a pier warehouse, and he falls from a window to his death.",
+    bio: "Thief who robs a wrestling promoter in 2002 while Peter Parker, cheated of his prize, lets him go. That night his partner, Flint Marko, shoots Ben Parker by accident while taking his car outside the New York Public Library, and Carradine flees in it; Spider-Man corners him in a pier warehouse, and he falls from a window to his death.",
   },
   'destroyer-keene-marlowe': {
     name: 'Keene Marlowe',
@@ -1120,9 +1131,13 @@ export const characters = {
     alias: 'Venom',
     color: '#e5e7eb',
     role: 'villain',
-    status: 'alive',
+    status: 'variable',
     factions: ['daily-bugle', 'symbiotes'],
-    bio: "Daily Bugle reporter and Peter Parker's rival, whom Jameson fires for lying about Spider-Man. The alien symbiote that Spider-Man sheds makes him Venom, who knows that Peter is Spider-Man; held at Ravencroft, he bonds with it again, then helps Spider-Man against Carnage and is banished with him into Dormammu's realm.",
+    bio: 'Rival of Peter Parker whom the alien symbiote turns into Venom.',
+    variants: {
+      'earth-92131': "In the animated series he is a Daily Bugle reporter and Peter Parker's rival, whom Jameson fires for lying about Spider-Man. The alien symbiote that Spider-Man sheds makes him Venom, who knows that Peter is Spider-Man; held at Ravencroft, he bonds with it again, then helps Spider-Man against Carnage and is banished with him into Dormammu's realm.",
+      'earth-96283': 'In the Raimi films, in 2005, he is a photographer who competes with Peter for a staff job at the Bugle and loses it when Peter exposes his faked photo. The symbiote Peter tears off in a bell tower falls on him; as Venom he joins the Sandman against Spider-Man, and dies with the symbiote when a pumpkin bomb destroys it.',
+    },
   },
   'edgar-vance': {
     name: 'Dr. Edgar Vance',
@@ -1385,7 +1400,7 @@ export const characters = {
       'earth-92131':
         "In the animated series he is Peter Parker's college classmate and dates Felicia Hardy. Dressed as Spider-Man for a frat party, he is carried off by the Spider-Slayer and unmasked on live television.",
       'earth-96283':
-        "In the Raimi films he is Peter Parker's classmate at Midtown High and Mary Jane's boyfriend. In 2002 Peter, newly bitten, beats him in a fight in the cafeteria, and Mary Jane leaves him at graduation.",
+        "In the Raimi films he is Peter Parker's classmate at Midtown High and Mary Jane's boyfriend. In 2002 Peter, newly bitten, beats him in a fight in the cafeteria, and Mary Jane leaves him at graduation. In 2005 he is at Harry Osborn's funeral.",
     },
   },
   forge: {
@@ -1643,6 +1658,17 @@ export const characters = {
     origin: 'Planet X (Cosmic)',
     bio: 'Flora colossus and loyal Guardian of the Galaxy.',
   },
+  'gwen-stacy': {
+    name: 'Gwen Stacy',
+    color: '#fde047',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: "Peter Parker's classmate and the daughter of Captain Stacy.",
+    variants: {
+      'earth-96283': "In the Raimi films she is Peter's lab partner in Dr. Connors's class at Columbia and a model. In 2005 Spider-Man saves her from a runaway crane, she gives him the key to the city and kisses him, and Peter, in the black suit, takes her to the jazz club where Mary Jane sings.",
+    },
+  },
   hammerhead: {
     name: 'Hammerhead',
     color: '#a1a1aa',
@@ -1677,14 +1703,14 @@ export const characters = {
     name: 'Harry Osborn',
     color: '#2dd4bf',
     role: 'civilian',
-    status: 'alive',
+    status: 'variable',
     factions: [],
     bio: "Norman Osborn's son and Peter Parker's best friend.",
     variants: {
       'earth-92131':
         "In the animated series he is Peter Parker's flatmate, is kidnapped by the Hobgoblin and is for a while engaged to Mary Jane. Called by his father from limbo, he becomes the second Green Goblin to avenge him and ends up at Ravencroft; he escapes to attack Peter's wedding, until Liz Allan talks him into giving himself up.",
       'earth-96283':
-        "In the Raimi films he shares an apartment in Manhattan with Peter from 2002 and dates Mary Jane. When Spider-Man brings home the body of his father, Norman, Harry blames him and swears revenge. In 2004, as head of special projects at Oscorp, he funds Otto Octavius and trades him tritium for Spider-Man. He unmasks Peter, sees his father's image in a mirror and finds the Green Goblin's gear.",
+        "In the Raimi films he shares an apartment in Manhattan with Peter from 2002 and dates Mary Jane. When Spider-Man brings home the body of his father, Norman, Harry blames him and swears revenge. In 2004, as head of special projects at Oscorp, he funds Otto Octavius and trades him tritium for Spider-Man. He unmasks Peter, sees his father's image in a mirror and finds the Green Goblin's gear. In 2005, with his father's gear, he attacks Peter, loses his memory and gets it back, forces Mary Jane to leave Peter and is scarred by his own bomb; told the truth about Norman's death, he saves Peter from Venom and dies.",
     },
   },
   hawkeye: {
@@ -1888,7 +1914,7 @@ export const characters = {
       'earth-92131':
         'In the animated series he pays for the experiment that turns Mac Gargan into the Scorpion, his son John is an astronaut, and his old detective skills help clear Robbie Robertson.',
       'earth-96283':
-        "In the Raimi films he runs the Bugle from the Flatiron Building. In 2002 he calls Spider-Man a menace, buys Peter Parker's photos as a freelancer, names the Green Goblin and survives the Goblin's attack on the Bugle. In 2004 he names Doctor Octopus, buys Spider-Man's discarded suit from a garbage man, and sees his son, John, left at the altar.",
+        "In the Raimi films he runs the Bugle from the Flatiron Building. In 2002 he calls Spider-Man a menace, buys Peter Parker's photos as a freelancer, names the Green Goblin and survives the Goblin's attack on the Bugle. In 2004 he names Doctor Octopus, buys Spider-Man's discarded suit from a garbage man, and sees his son, John, left at the altar. In 2005 he hires Eddie Brock and then Peter as staff photographers and prints his first retraction in 20 years.",
     },
   },
   'jack-murdock': {
@@ -2619,7 +2645,7 @@ export const characters = {
       'earth-92131':
         "In the animated series she is Anna Watson's niece, whom Aunt May sets up on a blind date with Peter Parker. Baron Mordo's cult holds her for a while, and in the Green Goblin's attack on the George Washington Bridge she falls through a portal into limbo. A clone takes her place, and after the Spider Wars Madame Web takes Spider-Man to find her; by the end of 1997 they are together again in New York.",
       'earth-96283':
-        "In the Raimi films she grows up next door to Peter Parker in Forest Hills. In 2002 she moves to Manhattan to act, waits tables at the Moondance Diner and dates Harry Osborn; Spider-Man saves her three times, the last on the Queensboro Bridge, and at Norman Osborn's funeral Peter tells her they can only be friends. In 2004 she stars in The Importance of Being Earnest and gets engaged to John Jameson; after Doctor Octopus kidnaps her and she learns that Peter is Spider-Man, she leaves John at the altar.",
+        "In the Raimi films she grows up next door to Peter Parker in Forest Hills. In 2002 she moves to Manhattan to act, waits tables at the Moondance Diner and dates Harry Osborn; Spider-Man saves her three times, the last on the Queensboro Bridge, and at Norman Osborn's funeral Peter tells her they can only be friends. In 2004 she stars in The Importance of Being Earnest and gets engaged to John Jameson; after Doctor Octopus kidnaps her and she learns that Peter is Spider-Man, she leaves John at the altar. In 2005 she debuts on Broadway and is let go, Harry forces her to leave Peter, and Venom and the Sandman take her hostage; after Harry dies, she and Peter dance at the jazz club where she sings.",
     },
   },
   'mary-parker': {
@@ -2697,7 +2723,7 @@ export const characters = {
       'earth-92131':
         "In the animated series she lives with Peter and hides the bills she cannot pay. She sets him up on a blind date with Mary Jane Watson, and is hurt when the Hobgoblin kidnaps Harry Osborn. She gives Peter her and Uncle Ben's wedding rings, and tells him that his parents were accused of being Russian spies.",
       'earth-96283':
-        "In the Raimi films her husband, Ben, is killed in 2002. That autumn the Green Goblin attacks her at home while she prays, and she ends up in the hospital. In 2004 the bank takes her house, Doctor Octopus takes her hostage during a robbery, and Spider-Man saves her; Peter confesses to her that he let Ben's killer go.",
+        "In the Raimi films her husband, Ben, is killed in 2002. That autumn the Green Goblin attacks her at home while she prays, and she ends up in the hospital. In 2004 the bank takes her house, Doctor Octopus takes her hostage during a robbery, and Spider-Man saves her; Peter confesses to her that he let Ben's killer go. In 2005 she gives Peter her engagement ring for Mary Jane and tells him that revenge is like a poison.",
     },
   },
   medusa: {
@@ -3012,7 +3038,7 @@ export const characters = {
       'earth-92131':
         "In the animated series he heads Oscorp, in debt to the Kingpin. He pays for Spencer Smythe's Spider-Slayer and hires the Hobgoblin to kill Wilson Fisk. A gas explosion at Oscorp makes him the Green Goblin, a second self who learns that Peter Parker is Spider-Man and falls into limbo with Mary Jane; from there he calls his son Harry to become the Goblin, and watches Peter's wedding in rage.",
       'earth-96283':
-        "In the Raimi films, in 2002, he tests Oscorp's performance enhancers on himself to save a military contract, and they give him a second self, the Green Goblin, who kills Oscorp's rivals and its board. He learns that Peter Parker is Spider-Man and dies on Roosevelt Island, impaled by his own glider, asking Peter not to tell Harry. In 2004 his image appears to Harry in a mirror and asks him to avenge him.",
+        "In the Raimi films, in 2002, he tests Oscorp's performance enhancers on himself to save a military contract, and they give him a second self, the Green Goblin, who kills Oscorp's rivals and its board. He learns that Peter Parker is Spider-Man and dies on Roosevelt Island, impaled by his own glider, asking Peter not to tell Harry. In 2004 his image appears to Harry in a mirror and asks him to avenge him. In 2005 his image comes back to set Harry against Peter.",
     },
   },
   'nyssa-damaskinos': {
@@ -3359,7 +3385,7 @@ export const characters = {
       'earth-92131':
         "In the animated series he works at the Daily Bugle and buys Peter Parker's photos of Spider-Man. Kraven takes him as bait to make Spider-Man hand over Mariah Crawford; later the Kingpin frames him as a crime mastermind, and Jameson clears him. He is best man at Peter's wedding and goes with him to Moscow to clear Peter's parents.",
       'earth-96283':
-        'In the Raimi films he is an editor at the Daily Bugle who, in 2002, tells Jameson that Spider-Man is a hero, not a menace. He is still at the Bugle in 2004.',
+        'In the Raimi films he is an editor at the Daily Bugle who, in 2002, tells Jameson that Spider-Man is a hero, not a menace. He is still at the Bugle in 2004 and 2005.',
     },
   },
   'robert-hendry': {
@@ -3478,7 +3504,11 @@ export const characters = {
     status: 'alive',
     factions: ['silvermane-syndicate'],
     origin: 'Brooklyn, New York',
-    bio: "Former POW, Silvermane's enforcer, and bodyguard and lover of Cat Hardy, whose body turns to sand. The last dose of the antidote cures him.",
+    bio: 'Criminal whose body turns to sand.',
+    variants: {
+      'earth-62533': "In Spider-Noir he is a former POW, Silvermane's enforcer, and bodyguard and lover of Cat Hardy, whose body turns to sand. The last dose of the antidote cures him.",
+      'earth-96283': "In the Raimi films he is the man who, in 2002, shot Ben Parker by accident while taking his car. In 2005 he escapes from Rikers to pay for his daughter Penny's treatment, falls into a particle physics experiment that fuses him with sand, robs banks as the Sandman and joins Venom against Spider-Man, and Peter forgives him.",
+    },
   },
   santiago: {
     name: 'Santiago',
@@ -3719,7 +3749,7 @@ export const characters = {
       'earth-92131':
         'In the animated series he is a college student who sells photos of Spider-Man to the Daily Bugle. In 1994 an alien suit bonds with him for a few days and makes him stronger and angrier, until the bell of an old church tears it off. In 1995 his mutation turns him into the Man-Spider until Mariah Crawford brings him back, and the Vulture steals his youth for a while. In 1996 he loses Mary Jane in limbo and proposes to the Mary Jane who comes back. In 1997 he marries her, learns that she is a clone, leads the heroes of the Secret Wars and the Spider-Men against Spider-Carnage, and sets off with Madame Web to find the real Mary Jane; by the end of the year they are together again in New York.',
       'earth-96283':
-        "In the Raimi films, a genetically engineered spider bites him on a school trip to Columbia University in 2002, and the death of his uncle Ben teaches him that with great power comes great responsibility. That autumn, as Spider-Man, he defeats the Green Goblin, his best friend's father, and tells Mary Jane they can only be friends to keep her safe. In 2004 he starts losing his powers, gives up being Spider-Man for a while, and gets them back to stop Doctor Octopus on an elevated train and at his pier; Harry and Mary Jane learn who he is.",
+        "In the Raimi films, a genetically engineered spider bites him on a school trip to Columbia University in 2002, and the death of his uncle Ben teaches him that with great power comes great responsibility. That autumn, as Spider-Man, he defeats the Green Goblin, his best friend's father, and tells Mary Jane they can only be friends to keep her safe. In 2004 he starts losing his powers, gives up being Spider-Man for a while, and gets them back to stop Doctor Octopus on an elevated train and at his pier; Harry and Mary Jane learn who he is. In 2005 an alien symbiote bonds with him as a black suit and brings out his worst, until he tears it off in a bell tower; he forgives Flint Marko, who shot Ben, and loses Harry.",
     },
   },
   'stan-lee-creator': {
@@ -3737,7 +3767,7 @@ export const characters = {
       'earth-92131':
         "In a reality where Spider-Man is a comic-book character, he is his creator. After Spider-Carnage's defeat Spider-Man visits him there and takes him web-swinging to thank him.",
       'earth-96283':
-        "In the Raimi films, in 2002, he pulls a girl out of the way of falling debris when the Green Goblin attacks the World Unity Festival in Times Square. In 2004 he pulls a woman away from falling debris during Spider-Man's fight with Doctor Octopus at a bank.",
+        "In the Raimi films, in 2002, he pulls a girl out of the way of falling debris when the Green Goblin attacks the World Unity Festival in Times Square. In 2004 he pulls a woman away from falling debris during Spider-Man's fight with Doctor Octopus at a bank. In 2005 he tells Peter in Times Square that one person can make a difference.",
       'earth-701306':
         'In the Fox Daredevil films, around 1982, young Matt Murdock stops him from stepping into traffic.',
     },
