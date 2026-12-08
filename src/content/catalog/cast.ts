@@ -127,7 +127,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Patrick Pinney', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/RHR9Tp3pZR1R58TCJzmcKtihGC.jpg' },
   ],
   'ben-parker': [
-    { actor: 'Cliff Robertson', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-3', 'spider-man-2'], photo: '/8pH2RWCPtXKzT9P33MbzgnzPlF0.jpg' },
+    { actor: 'Cliff Robertson', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-3'], photo: '/8pH2RWCPtXKzT9P33MbzgnzPlF0.jpg' },
     { actor: 'Adam Scott', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/b82C29R6fGiPoqIglQ4lzS6q2YX.jpg' },
   ],
   'ben-reilly-noir': [
@@ -921,7 +921,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Winnie Harlow', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/gW2RPaNOPcOl3PksCjE8twDsiDd.jpg' },
   ],
   'norman-osborn': [
-    { actor: 'Willem Dafoe', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-3', 'spider-man-2'], photo: '/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg' },
+    { actor: 'Willem Dafoe', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-3'], photo: '/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg' },
     { actor: 'Neil Ross', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/pNgkQKw5k6z9kscDnOAwstcmNnt.jpg' },
     { actor: 'Gary Imhoff', universe: 'earth-92131', productions: ['spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/hm3JDtO1CTbC5aHdV94QRmcMI4C.jpg' },
   ],

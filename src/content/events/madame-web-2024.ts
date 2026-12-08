@@ -59,14 +59,11 @@ export default defineEvents('madame-web-2024', [
     title: 'Cassie meets Las Arañas in the Amazon',
     text: [
       '[Cassie](madame-web) flies to Peru and, deep in the forest, finds [Santiago](santiago), who promised her mother he would be there when she came back looking for answers. He shows her where Constance died and Cassie was born, and tells her that Ezekiel used her mother to find Las Arañas and has been running from his fate ever since he stole the spider.',
-      "In a ritual Cassie leaves her body and sees her mother, [Constance](constance-webb), in her last months. She learns that Constance went to the Amazon to cure her: before she was born, Cassie had been diagnosed with myasthenia gravis, and the spider's bite healed her. Santiago tells her that when she takes on the responsibility, great power will come.",
+      "In a ritual Cassie leaves her body and sees her mother, Constance, in her last months. She learns that Constance went to the Amazon to cure her: before she was born, Cassie had been diagnosed with myasthenia gravis, and the spider's bite healed her. Santiago tells her that when she takes on the responsibility, great power will come.",
     ],
     locations: [
       'las-aranas-jungle',
     ],
-    whereabouts: {
-      'constance-webb': [],
-    },
   },
   {
     id: 'cassie-defeats-ezekiel',
