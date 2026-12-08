@@ -125,7 +125,13 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: [],
-    bio: "Sculptor and friend of the Fantastic Four, and Ben Grimm's love. She takes in the Silver Surfer after the Thing knocks him off the Baxter Building, and persuades him to turn against Galactus. Her friend Matt Murdock sends Daredevil to help the powerless team, her words break the Wizard's hold on Ben, and she calms the Hulk.",
+    bio: "Artist, friend of the Fantastic Four and Ben Grimm's love.",
+    variants: {
+      'earth-92131':
+        "In the animated series she is a sculptor. She takes in the Silver Surfer after the Thing knocks him off the Baxter Building, and persuades him to turn against Galactus. Her friend Matt Murdock sends Daredevil to help the powerless team, her words break the Wizard's hold on Ben, and she calms the Hulk.",
+      'earth-121698':
+        "In the Fox films she is a blind artist. In 2005 she meets Ben, already the Thing, at his usual bar, and is with him at the team's party on a boat.",
+    },
   },
   'alisa-silvermane': {
     name: 'Alisa Silvermane',
@@ -366,7 +372,13 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['fantastic-four'],
-    bio: "Member of the Fantastic Four whom the cosmic rays turned into the Thing, a hulking man of rock, and Alicia Masters's love. In ancient Greece he agrees to stay with the grateful Greeks, until Doom's Time Platform pulls him back. Doom's bomb makes him human for a while, and the Wizard turns him against Reed. On the Beyonder's planet Doctor Doom captures him and gives him a device that turns him human at will.",
+    bio: "Member of the Fantastic Four whom cosmic energy turned into the Thing, a hulking man of rock, and Alicia Masters's love.",
+    variants: {
+      'earth-92131':
+        "In the animated series, in ancient Greece he agrees to stay with the grateful Greeks, until Doom's Time Platform pulls him back. Doom's bomb makes him human for a while, and the Wizard turns him against Reed. On the Beyonder's planet Doctor Doom captures him and gives him a device that turns him human at will.",
+      'earth-121698':
+        "In the Fox films he is an astronaut from Brooklyn and Reed Richards's friend. In 2005 the cosmic storm catches him outside Victor von Doom's space station and turns him to rock; his fiancée, Debbie, leaves him, and he meets Alicia Masters. Victor uses Reed's machine to make him human, but Ben goes back into it to fight Doom, and chooses to stay as he is.",
+    },
   },
   'ben-parker': {
     name: 'Ben Parker',
@@ -988,6 +1000,14 @@ export const characters = {
     status: 'alive',
     factions: ['shiar-imperium'],
     bio: "Lilandra's sister. With Apocalypse she saves Fabian Cortez from the falling Asteroid M, and later, with his help, she attacks Lilandra's empire. In 1997 she beats the Kree and demands that Xavier purge his memories of Earth before marrying Lilandra.",
+  },
+  'debbie-mcilvane': {
+    name: 'Debbie McIlvane',
+    color: '#fda4af',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: "Ben Grimm's fiancée in the Fox Fantastic Four films. In 2005, when he comes back from Victor von Doom's space station turned to rock, she runs from him, and on the Brooklyn Bridge she silently ends their engagement.",
   },
   'dennis-carradine': {
     name: 'Dennis Carradine',
@@ -2140,7 +2160,13 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['fantastic-four'],
-    bio: "Member of the Fantastic Four and Sue Storm's brother, who bursts into flame and flies as the Human Torch. He seals the Super-Skrull inside a volcano and falls for the Inhuman Crystal, who later joins the team. Summoned by Spider-Man to the Beyonder's planet, he and the Thing attack him at first.",
+    bio: "Member of the Fantastic Four and Sue Storm's brother, who bursts into flame and flies as the Human Torch.",
+    variants: {
+      'earth-92131':
+        "In the animated series he seals the Super-Skrull inside a volcano and falls for the Inhuman Crystal, who later joins the team. Summoned by Spider-Man to the Beyonder's planet, he and the Thing attack him at first.",
+      'earth-121698':
+        "In the Fox films he is a pilot who washed out of NASA under Ben Grimm's command. In 2005 he flies Victor von Doom's mission, catches fire skiing during the quarantine, names the team on television at the X Games and draws Doom's heat-seeking missile away from the Baxter Building.",
+    },
   },
   jorani: {
     name: 'Jorani',
@@ -2435,6 +2461,14 @@ export const characters = {
     status: 'variable',
     factions: [],
     bio: "A patient at Clockworks and David's friend, killed when Syd unleashes her power in David's body. The Shadow King wears her face until he gives her a new body made from Amy's; she ends up at David's side in his commune and takes her own life.",
+  },
+  'leonard-kirk': {
+    name: 'Leonard',
+    color: '#94a3b8',
+    role: 'secondary',
+    status: 'alive',
+    factions: [],
+    bio: "Victor von Doom's assistant in the Fox Fantastic Four films. In 2005 he handles Victor's press while the four are in quarantine, and Victor sends him to bring Ben Grimm to the Baxter Building.",
   },
   lighthammer: {
     name: 'Lighthammer',
@@ -2985,6 +3019,14 @@ export const characters = {
     origin: 'Luphom Prime (Cosmic)',
     bio: 'Cybernetically enhanced assassin daughter of Thanos who broke free to become a Guardian of the Galaxy.',
   },
+  'ned-cecil': {
+    name: 'Ned Cecil',
+    color: '#a8a29e',
+    role: 'civilian',
+    status: 'deceased',
+    factions: [],
+    bio: "Banker whose investors back Von Doom Industries in the Fox Fantastic Four films. In 2005, after Victor von Doom's failed space mission, he gives Victor a week, pulls the bank out and tells him to go back to Latveria, and Victor kills him in a parking garage.",
+  },
   'nightcrawler-kurt-wagner': {
     name: 'Kurt Wagner',
     alias: 'Nightcrawler',
@@ -3347,7 +3389,13 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['fantastic-four'],
-    bio: "Scientist and leader of the Fantastic Four, who can stretch his body into any shape since cosmic rays struck the four. Victor von Doom was his classmate in college. After Doom wrecks the Baxter Building the team moves to the Four Freedoms Plaza, and to stop Ego he frees Galactus from his vow to spare Earth. On the Beyonder's planet he fights in Spider-Man's Secret Wars and wakes Curt Connors's mind inside the Lizard.",
+    bio: 'Scientist and leader of the Fantastic Four, who can stretch his body into any shape since cosmic energy struck the four in space. Victor von Doom was his college classmate.',
+    variants: {
+      'earth-92131':
+        "In the animated series cosmic rays gave the four their powers. After Doom wrecks the Baxter Building the team moves to the Four Freedoms Plaza, and to stop Ego he frees Galactus from his vow to spare Earth. On the Beyonder's planet he fights in Spider-Man's Secret Wars and wakes Curt Connors's mind inside the Lizard.",
+      'earth-121698':
+        'In the Fox films he is a broke physicist with a fourth mortgage on the Baxter Building. In 2005 he talks his M.I.T. classmate Victor von Doom into lending him his space station, where a cosmic storm gives the four their powers; he builds a machine to cure them, Victor freezes him, and after the four turn Victor into a statue he proposes to Sue.',
+    },
   },
   rhino: {
     name: 'Rhino',
@@ -3768,6 +3816,8 @@ export const characters = {
         "In a reality where Spider-Man is a comic-book character, he is his creator. After Spider-Carnage's defeat Spider-Man visits him there and takes him web-swinging to thank him.",
       'earth-96283':
         "In the Raimi films, in 2002, he pulls a girl out of the way of falling debris when the Green Goblin attacks the World Unity Festival in Times Square. In 2004 he pulls a woman away from falling debris during Spider-Man's fight with Doctor Octopus at a bank. In 2005 he tells Peter in Times Square that one person can make a difference.",
+      'earth-121698':
+        'In the Fox Fantastic Four films, in 2005, he is Willie Lumpkin, the mailman who welcomes Reed Richards back to the Baxter Building.',
       'earth-701306':
         'In the Fox Daredevil films, around 1982, young Matt Murdock stops him from stepping into traffic.',
     },
@@ -3824,7 +3874,13 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['fantastic-four'],
-    bio: "Member of the Fantastic Four, Johnny Storm's sister and Reed Richards's wife, who can turn invisible since the cosmic rays. Namor kidnaps her to make her his queen, Doctor Doom holds her hostage in his castle, and Psycho-Man turns her into Malice; her father, Franklin, dies saving her and Johnny. On the Beyonder's planet she fights in Spider-Man's Secret Wars and, with Storm, restores the power of the heroes' base.",
+    bio: "Member of the Fantastic Four, Johnny Storm's sister and the love of Reed Richards, who can turn invisible since cosmic energy struck the four in space.",
+    variants: {
+      'earth-92131':
+        "In the animated series she is Reed's wife. Namor kidnaps her to make her his queen, Doctor Doom holds her hostage in his castle, and Psycho-Man turns her into Malice; her father, Franklin, dies saving her and Johnny. On the Beyonder's planet she fights in Spider-Man's Secret Wars and, with Storm, restores the power of the heroes' base.",
+      'earth-121698':
+        "In the Fox films she is Victor von Doom's director of genetic research and Reed's ex. In 2005 the cosmic storm on Victor's space station makes her invisible and able to raise force fields; she stands up to Victor when he becomes Doom, and says yes when Reed proposes.",
+    },
   },
   'sunspot-roberto-da-costa': {
     name: 'Roberto da Costa',
@@ -4260,7 +4316,13 @@ export const characters = {
     role: 'villain',
     status: 'alive',
     factions: ['latverian-monarchy'],
-    bio: "Masked master of Castle Doom, in Latveria, and Reed Richards's college classmate. He captures the Fantastic Four, holds Sue hostage while the others fetch him a coffin from ancient Greece, and steals the Silver Surfer's Power Cosmic. In 1995 his bomb takes away the Fantastic Four's powers and he wrecks the Baxter Building, he learns who the Hulk is, and he steals the Surfer's power again, until Galactus's barrier takes it back. In 1996 he seals Washington under a dome to make the Hulk his weapon and, deposed from Latveria, threatens the world with asteroids. On the Beyonder's planet he takes Doctor Octopus's domain, makes New Latveria a place of peace and absorbs the Beyonder's power, until Spider-Man's heroes defeat him; later he is one of the members of Bastion's Operation: Zero Tolerance.",
+    bio: "Reed Richards's college classmate, from Latveria, who calls himself Doom behind a metal mask.",
+    variants: {
+      'earth-92131':
+        "In the animated series he is the masked master of Castle Doom, in Latveria. He captures the Fantastic Four, holds Sue hostage while the others fetch him a coffin from ancient Greece, and steals the Silver Surfer's Power Cosmic. In 1995 his bomb takes away the Fantastic Four's powers and he wrecks the Baxter Building, he learns who the Hulk is, and he steals the Surfer's power again, until Galactus's barrier takes it back. In 1996 he seals Washington under a dome to make the Hulk his weapon and, deposed from Latveria, threatens the world with asteroids. On the Beyonder's planet he takes Doctor Octopus's domain, makes New Latveria a place of peace and absorbs the Beyonder's power, until Spider-Man's heroes defeat him; later he is one of the members of Bastion's Operation: Zero Tolerance.",
+      'earth-121698':
+        "In the Fox films he is the CEO of Von Doom Industries. In 2005 the cosmic storm on his space station starts turning his body to metal and gives him power over electricity. Ruined, he kills Ned Cecil, powers Reed's machine to make Ben human, puts on a mask from Latveria and calls himself Doom, until the four leave him a statue that is shipped to Latveria.",
+    },
   },
   vision: {
     name: 'Vision',

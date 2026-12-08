@@ -205,6 +205,13 @@ export const locations = {
     kind: 'dimension',
     node: 'battleworld',
   },
+  'baxter-building-57th-street': {
+    name: 'Baxter Building',
+    place: 'West 57th Street, Midtown, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7659, -73.9808],
+  },
   'baxter-building-and-upper-manhattan': {
     name: 'Baxter Building',
     place: 'Midtown Manhattan, New York',
@@ -672,6 +679,13 @@ export const locations = {
     country: 'Deep space',
     kind: 'space',
     node: 'd-bari',
+  },
+  'debbie-mcilvane-apartment': {
+    name: "Debbie's Apartment",
+    place: 'Broadway, Williamsburg, Brooklyn',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7016, -73.9429],
   },
   'department-h-subterranean-defense-complex': {
     name: 'Department H Base',
@@ -3282,6 +3296,26 @@ export const locations = {
     coords: [-37.2633, -56.9731],
   },
   vormir: { name: 'Vormir', kind: 'space', node: 'vormir' },
+  'von-doom-industries': {
+    name: 'Von Doom Industries',
+    place: 'Madison Avenue, Murray Hill, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7494, -73.9817],
+  },
+  'von-doom-medical-facility': {
+    name: "Victor's Medical Facility",
+    place: 'Aspen Mountain, Colorado',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.1519, -106.8202],
+  },
+  'von-doom-space-station': {
+    name: 'Von Doom Space Station',
+    country: 'Low Earth orbit',
+    kind: 'orbit',
+    node: 'shuttle-orbit',
+  },
   'wakandan-battlefield': {
     name: 'Wakandan battlefield',
     place: 'Birnin Zana',

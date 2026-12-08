@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (46 producciones auditadas, 46 verificadas, 49 legacy de la v1).
+Estado actual: `npm run content -- status` (47 producciones auditadas, 47 verificadas, 49 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como _Stark Expo 1974_: se auditan en ese mismo orden.
 
@@ -59,6 +59,7 @@ Estado actual: `npm run content -- status` (46 producciones auditadas, 46 verifi
 - [x] _Spider-Man 2_ (2004, Sony), contenido nuevo en Earth-96283
 - [x] _Blade: Trinity_ (2004, New Line), contenido nuevo en Earth-26320
 - [x] _Spider-Man 3_ (2007, Sony), contenido nuevo en Earth-96283
+- [x] _Fantastic Four_ (2005, Fox), universo nuevo: Earth-121698, Fox Fantastic Four
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 

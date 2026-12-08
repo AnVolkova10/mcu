@@ -36,6 +36,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'alicia-masters': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/ad/Alicia_Masters.jpg/revision/latest/scale-to-width-down/300?cb=20150324031855',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/6/67/Alicia_Masters_1.jpg/revision/latest?cb=20111127215019',
   },
   'alisa-silvermane': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/0e/Alisha_Holds_Baby_Silvermane.jpg/revision/latest/scale-to-width-down/300?cb=20130130232731',
@@ -115,6 +116,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'ben-grimm': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d1/Thing_Season_One.jpg/revision/latest/scale-to-width-down/300?cb=20161231032859',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/c/c2/Thing.jpg/revision/latest/scale-to-width-down/230?cb=20131228053242',
   },
   'ben-parker': {
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/f/fe/Uncle_Ben.jpg/revision/latest/scale-to-width-down/300?cb=20090610190347',
@@ -304,6 +306,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'deathbird': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/5/55/Cal28Earth-921312797_Concept_Art_001.webp/revision/latest/scale-to-width-down/197?cb=20241217044015',
+  },
+  'debbie-mcilvane': {
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b2/Debbie_McIlvane.jpg/revision/latest?cb=20130730054018',
   },
   'dennis-carradine': {
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b1/Carradine.png/revision/latest/scale-to-width-down/194?cb=20261001222031',
@@ -651,6 +656,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'johnny-storm': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/89/Human_Torch_Season_One.jpg/revision/latest/scale-to-width-down/300?cb=20160514204737',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/2/29/Human_Torch_D%26W.png/revision/latest/scale-to-width-down/264?cb=20250311221726',
   },
   'jorani': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/77/Jorani_Infobox.png/revision/latest/scale-to-width-down/239?cb=20250810015951',
@@ -732,6 +738,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'lenny-busker': {
     'earth-19264': 'https://static.wikia.nocookie.net/legiontv/images/1/1c/Lenny_Season_3_pic_2.jpg/revision/latest/scale-to-width-down/300?cb=20190624200918',
+  },
+  'leonard-kirk': {
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/3/3c/Leonard.jpg/revision/latest/scale-to-width-down/300?cb=20110825051519',
   },
   'lighthammer': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/2/26/Lighthammer.jpg/revision/latest?cb=20090529184829',
@@ -903,6 +912,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'nebula': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/37/Nebula_Vol._3.jpg/revision/latest/scale-to-width-down/210?cb=20240802144159',
   },
+  'ned-cecil': {
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/7/74/Ned_Cecil_FF05.png/revision/latest/scale-to-width-down/242?cb=20220814191909',
+  },
   'nightcrawler-kurt-wagner': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/e/e6/Nightcrawler_06.jpg/revision/latest/scale-to-width-down/192?cb=20170904213608',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/93/Nightcrawler.jpg/revision/latest/scale-to-width-down/300?cb=20100815220023',
@@ -1014,6 +1026,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'reed-richards': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/f9/Mister_Fantastic_Blue_Uniform.jpg/revision/latest/scale-to-width-down/300?cb=20170810023226',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/7/74/Mr_Fantastic.jpg/revision/latest/scale-to-width-down/225?cb=20080407050935',
   },
   'rhino': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/73/Charge.jpg/revision/latest/scale-to-width-down/300?cb=20080729151836',
@@ -1144,6 +1157,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/d/d8/Stan_Lee_X3.jpg/revision/latest/scale-to-width-down/227?cb=20120512074750',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/6/6b/Stan_Lee_S3.png/revision/latest/scale-to-width-down/220?cb=20250918025038',
     'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b5/StanLee-DD.jpg/revision/latest/window-crop/width/300/x-offset/446/y-offset/0/window-width/158/window-height/158?cb=20140328203239',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/6/61/Willie_Lumpkin.jpg/revision/latest/scale-to-width-down/300?cb=20131228062438',
   },
   'star-lord': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6c/Star-Lord_Infobox.jpg/revision/latest/scale-to-width-down/230?cb=20241126002144',
@@ -1158,6 +1172,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'sue-storm': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/cb/Invisible.jpg/revision/latest/scale-to-width-down/300?cb=20080901192636',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/a/af/Invisible_Woman.jpg/revision/latest/scale-to-width-down/222?cb=20080407050347',
   },
   'sunspot-roberto-da-costa': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/b/b4/XMDOFP_Sunspot_Character_Poster.jpg/revision/latest/window-crop/width/300/x-offset/298/y-offset/346/window-width/397/window-height/397?cb=20140624194222',
@@ -1280,6 +1295,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'victor-von-doom': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/85/Doom.jpg/revision/latest/scale-to-width-down/300?cb=20080706170336',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/c/cb/Doom_2005.jpg/revision/latest/scale-to-width-down/200?cb=20080619050558',
   },
   'vision': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6e/Vision_Infobox.jpg/revision/latest/scale-to-width-down/218?cb=20231024023951',

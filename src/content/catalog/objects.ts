@@ -112,6 +112,11 @@ export const objects = {
     kind: 'technology',
     description: 'The rod of Annihilus, one of the two warlords who come out of the Negative Zone through a portal Reed Richards opens by accident and fight their war over the Earth.',
   },
+  'cosmic-storm-machine': {
+    name: 'Storm Machine',
+    kind: 'technology',
+    description: 'The machine Reed Richards builds at the Baxter Building in the Fox films to re-create the cosmic storm and cure the four. In 2005 Victor von Doom powers it with his own electricity to make Ben Grimm human, and Ben goes back into it to become the Thing again.',
+  },
   'crimson-gem-of-cyttorak': {
     name: 'Crimson Gem of Cyttorak',
     kind: 'relic',
@@ -170,7 +175,7 @@ export const objects = {
   'doctor-doom-armor': {
     name: "Doctor Doom's Armor",
     kind: 'weapon',
-    description: "The armor and mask of Victor von Doom, ruler of Latveria. He wears it as he traps the Fantastic Four in his castle, seals Washington under a dome and fights on the Beyonder's Battleworld.",
+    description: "The armor and mask of Victor von Doom, ruler of Latveria. He wears it as he traps the Fantastic Four in his castle, seals Washington under a dome and fights on the Beyonder's Battleworld. In the Fox films it is only a metal mask, a gift from the people of Latveria, which Victor puts on in 2005, when his body has turned to metal.",
   },
   'doctor-octopus-arms': {
     name: "Doctor Octopus' Arms",
@@ -221,6 +226,11 @@ export const objects = {
     name: "Ezekiel's Suit",
     kind: 'weapon',
     description: 'The spider suit Ezekiel Sims wears in 2003 to hunt Julia Cornwall, Mattie Franklin and Anya Corazón, at Grand Central, at the 4 Star Diner and at the Pepsi-Cola bottling plant where he dies.',
+  },
+  'fantastic-four-uniforms': {
+    name: 'Fantastic Four Uniforms',
+    kind: 'weapon',
+    description: "Blue suits of unstable molecules that Victor von Doom designs for the crew of his space station in the Fox films. Exposed to the cosmic storm like the four, in 2005 they turn invisible with Sue, stretch with Reed and withstand Johnny's flames.",
   },
   fantasticar: {
     name: 'Fantasticar',

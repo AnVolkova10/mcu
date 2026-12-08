@@ -74,6 +74,14 @@ export const universes = {
     description:
       "The reality of Sony's Spider-Man films, where in 2003 Cassandra Webb, a New York paramedic, comes back from drowning able to see the future.",
   },
+  'earth-121698': {
+    name: 'Earth-121698',
+    label: 'Fox Fantastic Four',
+    short: '121698',
+    color: '#0d9488',
+    description:
+      "The reality of Tim Story's Fantastic Four films, where a cosmic storm on Victor von Doom's space station gives Reed Richards, Sue and Johnny Storm and Ben Grimm their powers and turns Victor's body to metal.",
+  },
 } as const satisfies Record<string, UniverseInput>
 
 export type UniverseId = keyof typeof universes

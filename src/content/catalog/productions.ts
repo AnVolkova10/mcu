@@ -1171,6 +1171,18 @@ export const productions = {
     tmdbId: 559,
     poster: '/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg',
   },
+  'fantastic-four-2005': {
+    kind: 'movie',
+    title: 'Fantastic Four',
+    released: '2005',
+    network: '20th Century Fox',
+    universe: 'earth-121698',
+    status: 'audited',
+    verified: true,
+    description: "In 2005 a cosmic storm on Victor von Doom's space station gives Reed Richards, Sue and Johnny Storm and Ben Grimm their powers; in New York they become the Fantastic Four and stop Victor, whose body is turning to metal.",
+    tmdbId: 9738,
+    poster: '/4YMcYEFS8sFuW3soP1HVmgR3cSm.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;
