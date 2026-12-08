@@ -219,6 +219,13 @@ export const locations = {
     kind: 'earth',
     coords: [22.064, -81.031],
   },
+  'biomedica-enterprises': {
+    name: 'Biomedica Enterprises',
+    place: 'Unnamed city (Vancouver)',
+    country: 'United States',
+    kind: 'earth',
+    coords: [49.2079, -123.0975],
+  },
   'birnin-zana-citadel': {
     name: 'Birnin Zana Citadel',
     place: 'Birnin Zana',
@@ -239,6 +246,20 @@ export const locations = {
     country: 'Czech Republic',
     kind: 'earth',
     coords: [50.0925, 14.4525],
+  },
+  'blade-trinity-hideout': {
+    name: "Blade's Hideout",
+    place: 'Unnamed city (Vancouver)',
+    country: 'United States',
+    kind: 'earth',
+    coords: [49.2697, -123.0861],
+  },
+  'blade-trinity-police-headquarters': {
+    name: 'Police Headquarters',
+    place: 'Unnamed city (Vancouver)',
+    country: 'United States',
+    kind: 'earth',
+    coords: [49.282, -123.0992],
   },
   'blockbuster-video-crash-site-and-metro-transit': {
     name: 'Blockbuster Video',
@@ -699,6 +720,13 @@ export const locations = {
     kind: 'earth',
     coords: [41.005, -73.885],
   },
+  'dracula-tomb': {
+    name: "Dracula's Tomb",
+    place: 'Syrian Desert',
+    country: 'Iraq',
+    kind: 'earth',
+    coords: [33.4, 41.0],
+  },
   'drake-house': {
     name: 'Drake House',
     place: 'Boston, Massachusetts',
@@ -1114,6 +1142,13 @@ export const locations = {
     country: 'Scotland',
     kind: 'earth',
     coords: [55.9527, -3.172],
+  },
+  'honeycomb-hideout': {
+    name: 'Honeycomb Hideout',
+    place: 'Unnamed city (Vancouver)',
+    country: 'United States',
+    kind: 'earth',
+    coords: [49.2965, -123.004],
   },
   'hong-kong': {
     name: 'Hong Kong',
@@ -2859,6 +2894,13 @@ export const locations = {
     kind: 'earth',
     coords: [46.1914, -122.1956],
   },
+  'talos-building': {
+    name: 'Talos Building',
+    place: 'Unnamed city (Vancouver)',
+    country: 'United States',
+    kind: 'earth',
+    coords: [49.2857, -123.1232],
+  },
   'tchalla-village': {
     name: "T'Challa's Village",
     place: 'Wakanda',
@@ -3147,6 +3189,13 @@ export const locations = {
     kind: 'earth',
     coords: [67.5, -35],
     approximate: true,
+  },
+  'vance-office': {
+    name: "Vance's Office",
+    place: 'Unnamed city (Vancouver)',
+    country: 'United States',
+    kind: 'earth',
+    coords: [49.2875, -123.1171],
   },
   'vibranium-meteorite-crash-site': {
     name: 'Vibranium Meteorite Crash Site',

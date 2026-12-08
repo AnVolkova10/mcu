@@ -3,6 +3,14 @@ import type { CharacterInput } from '@/domain/schema'
 
 /** One entry per character (persona). Versions from other universes go in `variants`. Sorted by id. */
 export const characters = {
+  'abigail-whistler': {
+    name: 'Abigail Whistler',
+    color: '#7dd3fc',
+    role: 'hero',
+    status: 'alive',
+    factions: ['nightstalkers'],
+    bio: "Abraham Whistler's daughter, born out of wedlock, who tracked her father down and became a Nightstalker. An archer, in 2004 she rescues Blade, kills Asher Talos and fires the Daystar arrow.",
+  },
   'abraham-erskine': {
     name: 'Dr. Abraham Erskine',
     color: '#fde68a',
@@ -16,9 +24,9 @@ export const characters = {
     name: 'Abraham Whistler',
     color: '#a8a29e',
     role: 'hero',
-    status: 'alive',
-    factions: ['vampire-hunters'],
-    bio: "Weaponsmith and mentor of Blade, whom he found at 13 living on the streets, and who hunts vampires since one killed his wife and two daughters. Frost's crew bites him in 1997 and he asks Blade for his gun so as not to turn; he shoots himself but turns anyway, and vampires keep him for two years, until Blade finds him in Prague in 1999 and cures him in one night.",
+    status: 'deceased',
+    factions: ['vampire-hunters', 'nightstalkers'],
+    bio: "Weaponsmith and mentor of Blade, whom he found at 13 living on the streets, and who hunts vampires since one killed his wife and two daughters. Frost's crew bites him in 1997 and he asks Blade for his gun so as not to turn; he shoots himself but turns anyway, and vampires keep him for two years, until Blade finds him in Prague in 1999 and cures him in one night. In 2004 he secretly helps the Nightstalkers, and when the FBI storms the hideout he blows it up and dies.",
     variants: {
       'earth-92131':
         'In the animated series he works with Blade against Morbius, tells Terri Lee how Blade came to be, and keeps the serum that holds back his thirst.',
@@ -282,6 +290,14 @@ export const characters = {
     factions: ['bloodpack'],
     bio: "Vampire of the Bloodpack and trusted servant of Eli Damaskinos, who brings Blade the Vampire Nation's offer of a truce in Prague in 1999. The Reapers kill him in their nest in the sewers.",
   },
+  'asher-talos': {
+    name: 'Asher Talos',
+    color: '#9f1239',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: "Danica Talos's brother, who helps her wake Dracula in 2004 and is killed by Abigail Whistler.",
+  },
   'ashley-kafka': {
     name: 'Ashley Kafka',
     color: '#a78bfa',
@@ -490,7 +506,7 @@ export const characters = {
     bio: 'Vampire hunter, trained by Whistler, who is slowly turning into a vampire himself. He comes to New York to kill Morbius, teams up with Spider-Man and falls for Detective Terri Lee; later he learns that the vampire Miriam is his mother, follows her to Europe to cure her and fights her in Transylvania.',
     variants: {
       'earth-26320':
-        'In the Blade films he is Eric Brooks, born in 1967 to Vanessa Brooks after Deacon Frost bit her, and raised by Whistler from the age of 13. Half vampire, he lives on a serum against the thirst; in 1997 he stops Frost from awakening La Magra in Los Angeles, then goes on hunting in Moscow. In 1999 he rescues Whistler in Prague, leads the Bloodpack against the Reapers and kills their carrier, Nomak, then finds Rush in London.',
+        'In the Blade films he is Eric Brooks, born in 1967 to Vanessa Brooks after Deacon Frost bit her, and raised by Whistler from the age of 13. Half vampire, he lives on a serum against the thirst; in 1997 he stops Frost from awakening La Magra in Los Angeles, then goes on hunting in Moscow. In 1999 he rescues Whistler in Prague, leads the Bloodpack against the Reapers and kills their carrier, Nomak, then finds Rush in London. In 2004 the vampires frame him for murder, Whistler dies in the FBI raid, and with Hannibal King, Abigail Whistler and the Nightstalkers he kills Dracula with the Daystar virus.',
     },
   },
   blastaar: {
@@ -887,6 +903,14 @@ export const characters = {
     factions: [],
     bio: "The Danger Room of the X-Men's school, which has Cerebro technology. In 1998, after Xavier relives Magneto's death in it, it raises its own difficulty, turns on the students and taunts Polaris, and her blast gives it a body; it follows Xavier to the ruins of Genosha, where Polaris overloads it.",
   },
+  'danica-talos': {
+    name: 'Danica Talos',
+    color: '#be123c',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: 'Vampire leader who, in 2004, wakes Dracula and frames Blade for murder. Hannibal King was her vampire for five years; she dies of the Daystar virus.',
+  },
   'daniel-sousa': {
     name: 'Daniel Sousa',
     color: '#10b981',
@@ -1040,6 +1064,15 @@ export const characters = {
     factions: ['weapon-x'],
     bio: "Scientist of the Weapon X program whose recordings show that he used a captured Brood, an alien hive mind, to wipe his subjects' memories. In 1998 Logan's old Team X comes to his new lab in the Arctic to kill him and finds that he has turned into one of the Brood; he dies when the lab explodes.",
   },
+  dracula: {
+    name: 'Dracula',
+    alias: 'Drake',
+    color: '#7f1d1d',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: "The first vampire, worshipped by the Babylonians as Dagon, who walks in the sun and can take other people's shapes. In 2004 the Talos vampires wake him in his tomb in Iraq; as Drake he kills Edgar Vance and Sommerfield, and dies of the Daystar virus Blade drives into him.",
+  },
   drax: {
     name: 'Drax the Destroyer',
     alias: 'Drax',
@@ -1090,6 +1123,14 @@ export const characters = {
     status: 'alive',
     factions: ['daily-bugle', 'symbiotes'],
     bio: "Daily Bugle reporter and Peter Parker's rival, whom Jameson fires for lying about Spider-Man. The alien symbiote that Spider-Man sheds makes him Venom, who knows that Peter is Spider-Man; held at Ravencroft, he bonds with it again, then helps Spider-Man against Carnage and is banished with him into Dormammu's realm.",
+  },
+  'edgar-vance': {
+    name: 'Dr. Edgar Vance',
+    color: '#64748b',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['familiars'],
+    bio: 'Forensic psychiatrist and, for five years, a familiar of the vampires, who calls Blade a sociopath on television. In 2004 he drugs Blade at police headquarters to hand him over, and Drake kills him and takes his shape.',
   },
   'edward-addison': {
     name: 'Edward Addison',
@@ -1624,6 +1665,14 @@ export const characters = {
         'In the original timeline of the Fox films, around 2004, he argues about mutant registration in a television debate.',
     },
   },
+  'hannibal-king': {
+    name: 'Hannibal King',
+    color: '#f59e0b',
+    role: 'hero',
+    status: 'alive',
+    factions: ['nightstalkers'],
+    bio: "Vampire hunter of the Nightstalkers who spent five years as Danica Talos's vampire, until Sommerfield cured him. In 2004 he and Abigail Whistler rescue Blade from the police; he survives Drake's knife and Danica's torture, and kills Jarko Grimwood.",
+  },
   'harry-osborn': {
     name: 'Harry Osborn',
     color: '#2dd4bf',
@@ -1929,6 +1978,14 @@ export const characters = {
     status: 'deceased',
     factions: [],
     bio: "Son of Eli Damaskinos, whose experiments make him the first carrier of the Reaper strain: he feeds on vampires as well as humans, and the vampires he bites become Reapers. In 1999 he takes his revenge on his father in Prague and dies on Blade's sword.",
+  },
+  'jarko-grimwood': {
+    name: 'Jarko Grimwood',
+    color: '#78716c',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: "The Talos siblings' bodyguard, who keeps a vampire Pomeranian. In 2004 Hannibal King kills him.",
   },
   'jason-stryker': {
     name: 'Jason Stryker',
@@ -2533,6 +2590,14 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "Scientist whom Kraven comes to New York to take home with him. She makes the antidote that cures him, a serum for Peter Parker's mutation and the antidote that brings him back from the Man-Spider; later, infected by a virus in Africa and turned feral by Kraven's serum, she is only partly restored and leaves with Kraven.",
+  },
+  'martin-vreede': {
+    name: 'Martin Vreede',
+    color: '#1e3a8a',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['familiars'],
+    bio: "Chief of police and a familiar who rounds up homeless people for the vampires' blood farms. In 2004 he hands Blade to the vampires, and Blade shoots him at Biomedica Enterprises.",
   },
   'mary-jane-clone': {
     name: 'Mary Jane Clone',
@@ -3615,6 +3680,14 @@ export const characters = {
     factions: ['mutants'],
     bio: "Mutant of the Children of the Shadow who takes over Skull Mesa for its gold mine and works the town's people in it, until a revolt drives him out.",
   },
+  sommerfield: {
+    name: 'Sommerfield',
+    color: '#a78bfa',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['nightstalkers'],
+    bio: "Blind scientist of the Nightstalkers and Zoe's mother, who cures Hannibal King, builds Blade an inhaler for his serum and creates the Daystar virus. In 2004 Drake kills her, and a video she leaves tells Blade how to use Daystar.",
+  },
   'spencer-smythe': {
     name: 'Spencer Smythe',
     color: '#78716c',
@@ -4389,6 +4462,14 @@ export const characters = {
     status: 'alive',
     factions: ['mutants'],
     bio: 'Wealthy benefactor of an orphanage in Omaha who uses his power over minds to turn its mutant children into soldiers and overthrow the governor of Nebraska, until a news crew films him burning the orphanage and he is arrested.',
+  },
+  'zoe-sommerfield': {
+    name: 'Zoe',
+    color: '#fde68a',
+    role: 'civilian',
+    status: 'alive',
+    factions: ['nightstalkers'],
+    bio: "Sommerfield's young daughter, who lives with the Nightstalkers. In 2004 Drake takes her to the Talos building, and Blade and Abigail Whistler get her back.",
   },
   zzzax: {
     name: 'Mitch McCutcheon',

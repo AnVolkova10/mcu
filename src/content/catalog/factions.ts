@@ -86,6 +86,7 @@ export const factions = {
   myrmidons: { name: 'Myrmidons' },
   'negative-zone-conquerors': { name: 'Negative Zone Conquerors' },
   'nelson-and-murdock': { name: 'Nelson & Murdock' },
+  nightstalkers: { name: 'Nightstalkers' },
   'nine-realms-protectors': { name: 'Nine Realms Protectors' },
   'omega-mutants': { name: 'Omega Mutants' },
   'operation-zero-tolerance': { name: 'Operation: Zero Tolerance' },

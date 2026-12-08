@@ -50,6 +50,7 @@ const PAGES: Record<string, Record<string, string>> = {
   daredevil: { 'earth-701306': 'Matthew Murdock (Earth-701306)' },
   'david-haller': { 'earth-19264': 'David Haller' },
   'doctor-octopus': { 'earth-96283': 'Otto Octavius (Earth-96283)' },
+  dracula: { 'earth-26320': 'Dagon' },
   ebo: { 'earth-616': 'Ebo' },
   elektra: { 'earth-701306': 'Elektra Natchios (Earth-701306)' },
   'erik-killmonger': { 'earth-616': 'Erik Killmonger' },
@@ -97,6 +98,7 @@ const PAGES: Record<string, Record<string, string>> = {
   'syd-barrett': { 'earth-19264': 'Sydney Barrett' },
   'the-punisher': { 'earth-616': 'Punisher' },
   'ulysses-klaw': { 'earth-92131': 'Klaw' },
+  'zoe-sommerfield': { 'earth-26320': 'Zoe' },
 };
 
 /** A file, plus the square to keep when its figure is small: left, top and side as fractions of its width and height. */

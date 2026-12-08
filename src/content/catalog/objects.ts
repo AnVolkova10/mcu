@@ -22,6 +22,11 @@ export type ObjectKindId = keyof typeof objectKinds;
 
 /** Named objects that move the plot, special weapons and suits you know on sight, iconic looks (cosmetics) and the vehicles you know whose they are. Sorted by id. */
 export const objects = {
+  'abigail-whistler-bow': {
+    name: "Abigail's Bow",
+    kind: 'weapon',
+    description: "The bow of Abigail Whistler, the Nightstalkers' archer. In 2004 she uses it to rescue Blade from the police, to kill Asher Talos and to fire the Daystar arrow.",
+  },
   adamantium: {
     name: 'Adamantium',
     kind: 'material',
@@ -55,7 +60,7 @@ export const objects = {
   'blade-serum': {
     name: "Blade's Serum",
     kind: 'material',
-    description: "Whistler's serum, which holds back Blade's thirst for blood. His body is starting to reject it, and after defeating Deacon Frost he asks Karen Jenson for a better one.",
+    description: "Whistler's serum, which holds back Blade's thirst for blood. His body is starting to reject it, and after defeating Deacon Frost he asks Karen Jenson for a better one. In 2004 Sommerfield, of the Nightstalkers, makes him an effervescent inhaler for it.",
   },
   'blade-silver-stakes': {
     name: "Blade's Silver Stakes",
@@ -136,6 +141,11 @@ export const objects = {
     name: 'Daredevil Suit',
     kind: 'weapon',
     description: 'Red leather suit with a horned mask that Matt Murdock wears as Daredevil in the Fox films. In 2002 he fights Bullseye and Wilson Fisk in it, and Elektra stabs him through it with her sai.',
+  },
+  daystar: {
+    name: 'Daystar',
+    kind: 'material',
+    description: "A synthetic virus against vampires made by Sommerfield, of the Nightstalkers, which needs Dracula's blood to work. In 2004 Blade drives the only arrow of it into Drake, and it kills him, Danica Talos and the vampires around them, though not the whole race.",
   },
   'deadpool-katanas': {
     name: "Deadpool's Katanas",

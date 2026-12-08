@@ -1147,6 +1147,18 @@ export const productions = {
     tmdbId: 558,
     poster: '/aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg',
   },
+  'blade-trinity': {
+    kind: 'movie',
+    title: 'Blade: Trinity',
+    released: '2004',
+    network: 'New Line Cinema',
+    universe: 'earth-26320',
+    status: 'audited',
+    verified: true,
+    description: 'In 2004 the vampires wake Dracula in Iraq and frame Blade for murder in an American city the film never names. Whistler dies, and Blade joins the Nightstalkers of Hannibal King and Abigail Whistler to kill Dracula with the Daystar virus.',
+    tmdbId: 36648,
+    poster: '/6f7iXvPOnf83MaLB1JmPzUor1rr.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

@@ -2,6 +2,9 @@
 import type { CharacterId, CharacterPortraits } from '@/domain/schema';
 
 export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
+  'abigail-whistler': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/8/88/Abigail_Whistler_01.jpg/revision/latest/scale-to-width-down/164?cb=20100523200641',
+  },
   'abraham-erskine': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/37/Abraham_Erskine.png/revision/latest/scale-to-width-down/250?cb=20210504031452',
   },
@@ -88,6 +91,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'asad': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/e/ea/Asad.jpg/revision/latest/scale-to-width-down/299?cb=20090529184703',
+  },
+  'asher-talos': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/c/ca/Asher_Talos.jpg/revision/latest/scale-to-width-down/300?cb=20090531215205',
   },
   'ashley-kafka': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/b/b4/Kafka.jpg/revision/latest?cb=20131015184856',
@@ -273,6 +279,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'dagger': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a8/Dagger_Infobox.png/revision/latest/scale-to-width-down/203?cb=20260509053709',
   },
+  'danica-talos': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/1/16/Danica_Talos.jpg/revision/latest/scale-to-width-down/244?cb=20090531215249',
+  },
   'daniel-sousa': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3c/Daniel_Sousa.jpg/revision/latest/window-crop/width/300/x-offset/563/y-offset/120/window-width/1125/window-height/1125?cb=20160106184613',
   },
@@ -319,6 +328,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'dottie-underwood': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/74/Dottie_Underwood.jpg/revision/latest/scale-to-width-down/225?cb=20160217154905',
   },
+  'dracula': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b9/Purcell-drake.jpg/revision/latest/scale-to-width-down/300?cb=20090320051419',
+  },
   'drax': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/cd/Drax_Vol._3.jpg/revision/latest/scale-to-width-down/183?cb=20231113213618',
   },
@@ -334,6 +346,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'eddie-brock-venom': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/fa/Venom.jpg/revision/latest/scale-to-width-down/300?cb=20080513040650',
+  },
+  'edgar-vance': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/9/94/Edgar_Vance.jpg/revision/latest?cb=20090531215339',
   },
   'edwin-jarvis': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4b/JARVIS_Human_Avatar_Infobox.png/revision/latest/scale-to-width-down/207?cb=20261019090446',
@@ -486,6 +501,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/1/19/Beast-profile03-682x1024.jpg/revision/latest/scale-to-width-down/200?cb=20120409162048',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/6b/Beast.jpg/revision/latest/scale-to-width-down/300?cb=20160425013134',
   },
+  'hannibal-king': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b0/Blade_trinity_05.jpg/revision/latest/scale-to-width-down/225?cb=20100508164741',
+  },
   'harry-osborn': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/79/GGharry.jpg/revision/latest/scale-to-width-down/300?cb=20080729011743',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/d/d5/Harry_Osborn.jpg/revision/latest/scale-to-width-down/231?cb=20080414075452',
@@ -582,6 +600,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'jared-nomak': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/c/c4/Jared_nomak.gif/revision/latest/scale-to-width-down/263?cb=20090320051027',
+  },
+  'jarko-grimwood': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/9/9d/Jarko_Grimwood.jpg/revision/latest/scale-to-width-down/300?cb=20090531215439',
   },
   'jason-stryker': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/0/0f/X2-Jason-Stryker.png/revision/latest/window-crop/width/300/x-offset/222/y-offset/29/window-width/267/window-height/267?cb=20241028202851',
@@ -757,6 +778,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'mariah-crawford': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/91/Calypso.jpg/revision/latest/scale-to-width-down/300?cb=20131015195017',
+  },
+  'martin-vreede': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/b/bc/Martin_Vreede.jpg/revision/latest?cb=20090531215455',
   },
   'mary-jane-clone': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/b/bf/Hydro-MJ.jpg/revision/latest/scale-to-width-down/300?cb=20131015195519',
@@ -1092,6 +1116,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'snowman': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/1/1e/Snowman.jpg/revision/latest/scale-to-width-down/250?cb=20090529184735',
   },
+  'sommerfield': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/6/65/Sommerfield.jpg/revision/latest/scale-to-width-down/300?cb=20090531215533',
+  },
   'spencer-smythe': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/ad/Spencer_Smythe.jpg/revision/latest/scale-to-width-down/299?cb=20170207030734',
   },
@@ -1313,6 +1340,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'zebediah-killgrave': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/5/52/Purple_Man_%28XMTAS%29.PNG/revision/latest/scale-to-width-down/300?cb=20170223060106',
+  },
+  'zoe-sommerfield': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/1/10/Zoe.jpg/revision/latest/scale-to-width-down/300?cb=20090531215630',
   },
   'zzzax': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/9b/Zzzax.jpg/revision/latest/scale-to-width-down/300?cb=20170328194742',

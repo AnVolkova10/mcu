@@ -2,11 +2,14 @@
 import type { CharacterCredit, CharacterId } from '@/domain/schema';
 
 export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
+  'abigail-whistler': [
+    { actor: 'Jessica Biel', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/pinWUmBolfwxEjOT48SZy4QPEyp.jpg' },
+  ],
   'abraham-erskine': [
     { actor: 'Stanley Tucci', universe: 'earth-616', productions: ['captain-america-the-first-avenger'], photo: '/q4TanMDI5Rgsvw4SfyNbPBh4URr.jpg' },
   ],
   'abraham-whistler': [
-    { actor: 'Kris Kristofferson', universe: 'earth-26320', productions: ['blade-1998', 'blade-ii'], photo: '/efD2Uu8QYBN7ZWSFa79mm3Pkk4L.jpg' },
+    { actor: 'Kris Kristofferson', universe: 'earth-26320', productions: ['blade-1998', 'blade-ii', 'blade-trinity'], photo: '/efD2Uu8QYBN7ZWSFa79mm3Pkk4L.jpg' },
     { actor: 'Oliver Muirhead', universe: 'earth-92131', productions: ['spider-man-tas-s4'], voice: true, photo: '/mdvW3EWZZYLi3zIkB7a9fm0wl8O.jpg' },
     { actor: 'Malcolm McDowell', universe: 'earth-92131', productions: ['spider-man-tas-s2'], voice: true, photo: '/hL8ep4Hqj6izX7IlzE7Bbcfq62w.jpg' },
   ],
@@ -95,6 +98,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'asad': [
     { actor: 'Danny John-Jules', universe: 'earth-26320', productions: ['blade-ii'], photo: '/bQx3j5tMTohmjoUgnFTn1p9RDHl.jpg' },
   ],
+  'asher-talos': [
+    { actor: 'Callum Keith Rennie', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/zOeA4IR4xYde2VlDsHZy2SoPZkc.jpg' },
+  ],
   'ashley-kafka': [
     { actor: 'Barbara Goodson', universe: 'earth-92131', productions: ['spider-man-tas-s3', 'spider-man-tas-s5'], voice: true, photo: '/tiLlOlaP5boOpL9RKKzQGb1RQAN.jpg' },
   ],
@@ -154,7 +160,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Lake Bell', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/sITVdq39jtR1l3VohWYDyxorx1v.jpg' },
   ],
   'blade-eric-brooks': [
-    { actor: 'Wesley Snipes', universe: 'earth-26320', productions: ['blade-1998', 'blade-ii'], photo: '/oOjRfYKQOBS6XsRyXaZktmSQBph.jpg' },
+    { actor: 'Wesley Snipes', universe: 'earth-26320', productions: ['blade-1998', 'blade-ii', 'blade-trinity'], photo: '/oOjRfYKQOBS6XsRyXaZktmSQBph.jpg' },
     { actor: 'J.D. Hall', universe: 'earth-92131', productions: ['spider-man-tas-s2', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/jLGstYeedFAdQpVJGcbcDv5vUe5.jpg' },
   ],
   'blastaar': [
@@ -269,6 +275,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'danger': [
     { actor: 'Rachel Kimsey', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/epDyu5dJYkJDisKZpCERzW3EWmw.jpg' },
   ],
+  'danica-talos': [
+    { actor: 'Parker Posey', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/eWZbjpBmdW4nb2Fo3ekqABGqpzm.jpg' },
+  ],
   'daniel-sousa': [
     { actor: 'Enver Gjokaj', universe: 'earth-616', productions: ['agent-carter-s1', 'agent-carter-s2'], photo: '/gL6ddPdRVTwaNGIGGz1EC6UeHqj.jpg' },
   ],
@@ -316,6 +325,10 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'dr-cornelius': [
     { actor: 'Todd Haberkorn', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/tT8YzZMfNXXJhhS7KyYRdxgoZcN.jpg' },
   ],
+  'dracula': [
+    { actor: 'Dominic Purcell', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/5GtHSYdnH7o2x5UIm09XqqLoJKO.jpg' },
+    { actor: 'Brian Steele', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/sG2DRjsLOtwlUeSIOuvOxY3tBWp.jpg' },
+  ],
   'drax': [
     { actor: 'Dave Bautista', universe: 'earth-616', productions: ['guardians-of-the-galaxy', 'guardians-of-the-galaxy-vol-2', 'avengers-infinity-war'], photo: '/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg' },
   ],
@@ -331,6 +344,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'eddie-brock-venom': [
     { actor: 'Hank Azaria', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s3'], voice: true, photo: '/yFDw4b0jucuFWNnGcBPfpYUtn16.jpg' },
+  ],
+  'edgar-vance': [
+    { actor: 'John Michael Higgins', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/1McAEXIhRW2Q3LJsX3os90UXcJz.jpg' },
   ],
   'edwin-jarvis': [
     { actor: "James D'Arcy", universe: 'earth-616', productions: ['agent-carter-s1', 'agent-carter-s2'], photo: '/6CInTvBeLwXLx2id9TgaULaVEO4.jpg' },
@@ -496,6 +512,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Kelsey Grammer', universe: 'earth-10005', productions: ['x-men-days-of-future-past'], photo: '/qn38jJHEqRBsj50Gqo2uM38fgJx.jpg' },
     { actor: 'George Buza', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1', 'x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/dQ3auD3785T0o5kJK67HmocMQR2.jpg' },
   ],
+  'hannibal-king': [
+    { actor: 'Ryan Reynolds', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/trzgptffGvAlAT6MEu01fz47cLW.jpg' },
+  ],
   'harry-osborn': [
     { actor: 'James Franco', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2'], photo: '/bjmAntHGiibLZixH8nTNVBzaFQn.jpg' },
     { actor: 'Gary Imhoff', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/hm3JDtO1CTbC5aHdV94QRmcMI4C.jpg' },
@@ -581,6 +600,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'jared-nomak': [
     { actor: 'Luke Goss', universe: 'earth-26320', productions: ['blade-ii'], photo: '/bHdc67gZFzZ7RJmgYbMtfaCOT4R.jpg' },
+  ],
+  'jarko-grimwood': [
+    { actor: 'Paul Levesque', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/gOeQvjY8B9E81f3hDjOTmxx9ig4.jpg' },
   ],
   'jason-stryker': [
     { actor: 'Michael Reid MacKay', universe: 'earth-10005', productions: ['x2'], photo: '/saOH793fvLOPlvx8YVGdFT2orA4.jpg' },
@@ -758,6 +780,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'mariah-crawford': [
     { actor: 'Susan Beaubian', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s4'], voice: true, photo: '/q815QuPzyjV5ERLUgQqJOKnonXg.jpg' },
+  ],
+  'martin-vreede': [
+    { actor: 'Mark Berry', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/5wIweghMr2TFX1M73vGC56sIBrj.jpg' },
   ],
   'mary-jane-clone': [
     { actor: 'Sara Ballantine', universe: 'earth-92131', productions: ['spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/1U5cbBlLEWGvtFY0fCgevwVNWQ4.jpg' },
@@ -1100,6 +1125,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'snowman': [
     { actor: 'Donnie Yen', universe: 'earth-26320', productions: ['blade-ii'], photo: '/hTlhrrZMj8hZVvD17j4KyAFWBHc.jpg' },
   ],
+  'sommerfield': [
+    { actor: 'Natasha Lyonne', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/2QJoTBEIeYyjGSDot9qxv2ayPH3.jpg' },
+  ],
   'spencer-smythe': [
     { actor: 'Edward Mulhare', universe: 'earth-92131', productions: ['spider-man-tas-s1'], voice: true, photo: '/eu18hWkcfG0R2Hkhqu9cQ89MmNg.jpg' },
   ],
@@ -1343,5 +1371,8 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'young-nathan-summers': [
     { actor: 'Michael Johnston', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/fbpcCkBzu43kMdlXxEAMuLhseL8.jpg' },
+  ],
+  'zoe-sommerfield': [
+    { actor: 'Ginger Page', universe: 'earth-26320', productions: ['blade-trinity'] },
   ],
 };
