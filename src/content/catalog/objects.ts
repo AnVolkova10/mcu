@@ -165,7 +165,7 @@ export const objects = {
   'doctor-octopus-arms': {
     name: "Doctor Octopus' Arms",
     kind: 'weapon',
-    description: "The four mechanical arms of Doctor Octopus, Spider-Man's enemy from the kidnapping of Felicia Hardy to the Beyonder's Battleworld.",
+    description: "The four mechanical arms of Doctor Octopus, Spider-Man's enemy from the kidnapping of Felicia Hardy to the Beyonder's Battleworld. In the Raimi films they are Otto Octavius's smart arms, worked through a neural link; in 2004 his demonstration fuses them to his spine and, with the inhibitor chip gone, they bend his mind, until he drowns with them in the Hudson.",
   },
   'doom-flying-fortress': {
     name: "Doctor Doom's Flying Fortress",
@@ -250,12 +250,12 @@ export const objects = {
   'goblin-glider': {
     name: 'Goblin Glider',
     kind: 'aircraft',
-    description: "The glider of the Goblins. The Hobgoblin flies one when Norman Osborn hires him to kill the Kingpin, and the Green Goblin, Osborn's second self, tows a tied-up Peter Parker behind his to the George Washington Bridge. In the Raimi films it is a military prototype built by Oscorp; in 2002 Norman Osborn takes it as the Green Goblin, and on Roosevelt Island it impales him when Spider-Man dodges it.",
+    description: "The glider of the Goblins. The Hobgoblin flies one when Norman Osborn hires him to kill the Kingpin, and the Green Goblin, Osborn's second self, tows a tied-up Peter Parker behind his to the George Washington Bridge. In the Raimi films it is a military prototype built by Oscorp; in 2002 Norman Osborn takes it as the Green Goblin, and on Roosevelt Island it impales him when Spider-Man dodges it. In 2004 Harry Osborn finds one in a secret room of the Osborn penthouse.",
   },
   'green-goblin-armor': {
     name: 'Green Goblin Armor',
     kind: 'weapon',
-    description: 'Flight armor that Oscorp builds for the military, with a monstrous green helmet that Norman Osborn puts in place of the original. In 2002 it disappears from Oscorp the night the performance enhancers give him his second self, and he wears it as the Green Goblin until he dies on Roosevelt Island.',
+    description: 'Flight armor that Oscorp builds for the military, with a monstrous green helmet that Norman Osborn puts in place of the original. In 2002 it disappears from Oscorp the night the performance enhancers give him his second self, and he wears it as the Green Goblin until he dies on Roosevelt Island. In 2004 Harry Osborn finds it in a secret room of the Osborn penthouse.',
   },
   'hank-mccoy-serum': {
     name: "Hank McCoy's Serum",
@@ -377,6 +377,11 @@ export const objects = {
     kind: 'material',
     description: 'An explosive among the inventions stolen from Howard Stark; one destroys a Roxxon refinery.',
   },
+  'octavius-fusion-reactor': {
+    name: "Octavius's Fusion Reactor",
+    kind: 'technology',
+    description: 'The fusion reactor Otto Octavius designs to run on tritium, in the Raimi films. In 2004 the first one runs out of control at his demonstration and kills his wife; as Doctor Octopus he builds a bigger one on an abandoned Hudson pier and, back in his right mind, drowns it in the river.',
+  },
   'panther-habit': {
     name: 'Panther Habit',
     kind: 'weapon',
@@ -385,12 +390,12 @@ export const objects = {
   'performance-enhancers': {
     name: 'Performance Enhancers',
     kind: 'material',
-    description: "Oscorp's human performance enhancers, a vapor that gives rats an 800 percent increase in strength and, in one trial, drives a rat to violence and insanity. In 2002 Norman Osborn breathes it to save Oscorp's military contract, and it makes him stronger and gives him a second self, the Green Goblin.",
+    description: "Oscorp's human performance enhancers, a vapor that gives rats an 800 percent increase in strength and, in one trial, drives a rat to violence and insanity. In 2002 Norman Osborn breathes it to save Oscorp's military contract, and it makes him stronger and gives him a second self, the Green Goblin. In 2004 Harry Osborn finds them in his father's secret room.",
   },
   'pumpkin-bombs': {
     name: 'Pumpkin Bombs',
     kind: 'weapon',
-    description: "The Green Goblin's jack-o'-lantern bombs in the Raimi films: some explode, some reduce people to bones and some open into blades. In 2002 he kills Oscorp's board with them in Times Square, slices Spider-Man's arm with the blades at a burning building, and blows off half of his mask on Roosevelt Island.",
+    description: "The Green Goblin's jack-o'-lantern bombs in the Raimi films: some explode, some reduce people to bones and some open into blades. In 2002 he kills Oscorp's board with them in Times Square, slices Spider-Man's arm with the blades at a burning building, and blows off half of his mask on Roosevelt Island. In 2004 Harry Osborn finds them in a secret room of the Osborn penthouse.",
   },
   'punisher-battle-van': {
     name: "Punisher's Battle Van",
@@ -445,7 +450,7 @@ export const objects = {
   'spider-man-suit': {
     name: 'Spider-Man Suit',
     kind: 'weapon',
-    description: "Red and blue suit with a raised silver web that Peter Parker designs and wears as Spider-Man in the Raimi films. Its first version, in 2002, is a homemade wrestling costume with a red mask, which he still wears when he chases Ben Parker's carjacker; that autumn a Green Goblin bomb blows off half of the mask on Roosevelt Island.",
+    description: "Red and blue suit with a raised silver web that Peter Parker designs and wears as Spider-Man in the Raimi films. Its first version, in 2002, is a homemade wrestling costume with a red mask, which he still wears when he chases Ben Parker's carjacker; that autumn a Green Goblin bomb blows off half of the mask on Roosevelt Island. In 2004 Peter throws it in a trash can, a garbage man sells it to Jameson, and Peter takes it back from the Bugle to fight Doctor Octopus, losing the mask on an elevated train.",
   },
   'spider-slayers': {
     name: 'Spider-Slayers',
@@ -506,6 +511,11 @@ export const objects = {
     name: 'Time Machines',
     kind: 'technology',
     description: "Machines for crossing time. In the X-Men's animated series there are five: Forge's Time Portal, which sends Bishop and his sister Shard from 2055 into the past; the travelers' bracelets, the Temporal Transceivers that keep them in existence while history changes and send them home if broken, and the time bands Bishop brings to ancient Egypt to take the X-Men home; Cable's time computer, which Apocalypse takes in 3999 to reach the Axis of Time; the time ship Cable steals to follow him; and the ship in which Rama-Tut leaves ancient Egypt for another age.",
+  },
+  tritium: {
+    name: 'Tritium',
+    kind: 'material',
+    description: "The fuel of Otto Octavius's fusion reactor in the Raimi films, of which there are only 25 pounds on the planet, from Oscorp. In 2004 Harry Osborn trades more of it to Doctor Octopus for Spider-Man.",
   },
   'universal-weapon': {
     name: 'Universal Weapon',

@@ -11,106 +11,107 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (43 producciones auditadas, 43 verificadas, 49 legacy de la v1).
+Estado actual: `npm run content -- status` (44 producciones auditadas, 44 verificadas, 49 legacy de la v1).
 
-**Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como *Stark Expo 1974*: se auditan en ese mismo orden.
+**Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como _Stark Expo 1974_: se auditan en ese mismo orden.
 
-- [x] *Eyes of Wakanda* T1
-- [x] *Spider-Noir* T1
-- [x] *Captain America: The First Avenger*
-- [x] *Marvel One-Shot: Agent Carter*
-- [x] *Agent Carter* T1
-- [x] *Agent Carter* T2
-- [x] *Peggy Carter's 1953 Smithsonian Interview*
-- [x] *X-Men: First Class*
-- [x] *Stark Expo 1974* y *Howard Stark S.H.I.E.L.D. Classified Files* (legacy de la v1)
-- [x] *X-Men Origins: Wolverine*
-- [x] *X-Men: Days of Future Past*
-- [x] *X-Men: Apocalypse*
-- [x] *Come To Wakanda – Before* (legacy de la v1)
-- [x] *Dark Phoenix*
-- [x] *X-Men: The Animated Series* T1
-- [x] *X-Men: The Animated Series* T2
-- [x] *X-Men: The Animated Series* T3
-- [x] *Iron Man: The Animated Series* T1
-- [x] *Fantastic Four: The Animated Series* T1
-- [x] *Spider-Man: The Animated Series* T1
-- [x] *Spider-Man: The Animated Series* T2
-- [x] *X-Men: The Animated Series* T4
-- [x] *Iron Man: The Animated Series* T2
-- [x] *Captain Marvel*
-- [x] *Spider-Man: The Animated Series* T3
-- [x] *X-Men: The Animated Series* T5
-- [x] *Fantastic Four: The Animated Series* T2
-- [x] *The Incredible Hulk* T1
-- [x] *Spider-Man: The Animated Series* T4
-- [x] *X-Men '97* T1
-- [x] *Spider-Man: The Animated Series* T5
-- [x] *The Incredible Hulk* T2
-- [x] *X-Men '97* T2
-- [x] *Legion* T1–T3 (FX), universo nuevo: Earth-19264
-- [x] *Blade* (1998, New Line), universo nuevo: Earth-26320
-- [x] *X-Men* (2000, Fox), contenido nuevo en la línea original de Earth-10005
-- [x] *Blade II* (2002, New Line), contenido nuevo en Earth-26320
-- [x] *Spider-Man* (2002, Sony), universo nuevo: Earth-96283
-- [x] *Daredevil* (2003, Fox), universo nuevo: Earth-701306
-- [x] *X2* (2003, Fox), contenido nuevo en la línea original de Earth-10005
-- [x] *Madame Web* (2024, Sony), universo nuevo: Earth-688, Sony's Spider-Man Universe
+- [x] _Eyes of Wakanda_ T1
+- [x] _Spider-Noir_ T1
+- [x] _Captain America: The First Avenger_
+- [x] _Marvel One-Shot: Agent Carter_
+- [x] _Agent Carter_ T1
+- [x] _Agent Carter_ T2
+- [x] _Peggy Carter's 1953 Smithsonian Interview_
+- [x] _X-Men: First Class_
+- [x] _Stark Expo 1974_ y _Howard Stark S.H.I.E.L.D. Classified Files_ (legacy de la v1)
+- [x] _X-Men Origins: Wolverine_
+- [x] _X-Men: Days of Future Past_
+- [x] _X-Men: Apocalypse_
+- [x] _Come To Wakanda – Before_ (legacy de la v1)
+- [x] _Dark Phoenix_
+- [x] _X-Men: The Animated Series_ T1
+- [x] _X-Men: The Animated Series_ T2
+- [x] _X-Men: The Animated Series_ T3
+- [x] _Iron Man: The Animated Series_ T1
+- [x] _Fantastic Four: The Animated Series_ T1
+- [x] _Spider-Man: The Animated Series_ T1
+- [x] _Spider-Man: The Animated Series_ T2
+- [x] _X-Men: The Animated Series_ T4
+- [x] _Iron Man: The Animated Series_ T2
+- [x] _Captain Marvel_
+- [x] _Spider-Man: The Animated Series_ T3
+- [x] _X-Men: The Animated Series_ T5
+- [x] _Fantastic Four: The Animated Series_ T2
+- [x] _The Incredible Hulk_ T1
+- [x] _Spider-Man: The Animated Series_ T4
+- [x] _X-Men '97_ T1
+- [x] _Spider-Man: The Animated Series_ T5
+- [x] _The Incredible Hulk_ T2
+- [x] _X-Men '97_ T2
+- [x] _Legion_ T1–T3 (FX), universo nuevo: Earth-19264
+- [x] _Blade_ (1998, New Line), universo nuevo: Earth-26320
+- [x] _X-Men_ (2000, Fox), contenido nuevo en la línea original de Earth-10005
+- [x] _Blade II_ (2002, New Line), contenido nuevo en Earth-26320
+- [x] _Spider-Man_ (2002, Sony), universo nuevo: Earth-96283
+- [x] _Daredevil_ (2003, Fox), universo nuevo: Earth-701306
+- [x] _X2_ (2003, Fox), contenido nuevo en la línea original de Earth-10005
+- [x] _Madame Web_ (2024, Sony), universo nuevo: Earth-688, Sony's Spider-Man
+- [x] _Spider-Man 2_ (2004, Sony), contenido nuevo en Earth-96283
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 
-**Dónde se ve a cada personaje.** El recorrido de un personaje pasaba por todos los lugares de cada evento donde aparece, aunque no hubiera estado en todos: Lenny Busker llegaba a The Time Between Time. Ahora un evento puede decir dónde se ve a cada uno (`whereabouts`). Falta llenarlo en las 36 auditadas, que tienen 136 eventos con varios lugares y 1574 apariciones por revisar. Se hizo show por show y solo sobre el paradero: primero *Legion*, después X-Men y lo que más pesa para Doomsday, y al final lo chico. Está completa en las 36 auditadas, con 1408 entradas en 131 eventos. Es una primera versión: las fuentes de algunas series fueron flojas, y la auditoría de lo ya hecho la va a pulir. Las producciones nuevas lo llevan desde el principio.
+**Dónde se ve a cada personaje.** El recorrido de un personaje pasaba por todos los lugares de cada evento donde aparece, aunque no hubiera estado en todos: Lenny Busker llegaba a The Time Between Time. Ahora un evento puede decir dónde se ve a cada uno (`whereabouts`). Falta llenarlo en las 36 auditadas, que tienen 136 eventos con varios lugares y 1574 apariciones por revisar. Se hizo show por show y solo sobre el paradero: primero _Legion_, después X-Men y lo que más pesa para Doomsday, y al final lo chico. Está completa en las 36 auditadas, con 1408 entradas en 131 eventos. Es una primera versión: las fuentes de algunas series fueron flojas, y la auditoría de lo ya hecho la va a pulir. Las producciones nuevas lo llevan desde el principio.
 
 **Backlog del paradero.** Lo que encontró la pasada y quedó para la auditoría de lo ya hecho.
 
 - **Lugares que faltan:** hay escenas que importan en sitios que el evento no tiene, y esos personajes quedan sin parada.
-  - *X-Men '97* T1: el escondite de los Friends of Humanity donde liberan a Roberto (E1); la Casa Blanca, el palacio de Wakanda, la calle de Nueva York y el Manhattan Memorial (E10); la batalla Shi'ar contra los Kree (E6), que deja a Ronan sin lugar.
-  - *X-Men '97* T2: el Helicarrier sobre Washington (E2 y E9).
-  - *Spider-Man* animado T2 y T4: la guarida de Whistler, donde se lo ve (T2 E9, T4 E6–E7). Por ahora va con `[]`.
-  - *X-Men: TAS*:
+  - _X-Men '97_ T1: el escondite de los Friends of Humanity donde liberan a Roberto (E1); la Casa Blanca, el palacio de Wakanda, la calle de Nueva York y el Manhattan Memorial (E10); la batalla Shi'ar contra los Kree (E6), que deja a Ronan sin lugar.
+  - _X-Men '97_ T2: el Helicarrier sobre Washington (E2 y E9).
+  - _Spider-Man_ animado T2 y T4: la guarida de Whistler, donde se lo ve (T2 E9, T4 E6–E7). Por ahora va con `[]`.
+  - _X-Men: TAS_:
     - T1: el segundo banco donde pelean con el Juggernaut (E8) y la pelea en las calles de París (E10).
     - T2: el edificio de cuarentena mutante (E7–E8).
     - T3: la nave camuflada de Apocalypse (E9) y Central Park (E16).
     - T4: el aeropuerto JFK, la primera pelea de Proteus en tierra firme y el templo de Cyttorak.
     - T5: la oficina de la agencia en Hidden Agendas.
-  - *Fantastic Four*: el departamento de Alicia (T1 E5–E6), el depósito de los Frightful Four (T2 E2), el escondite de los Inhumanos (T2 E3) y dónde arma Galactus su máquina.
-  - *Agent Carter*: el Griffith (T1 E5–E6), la casa de Stark en Los Ángeles (T2), la planta de residuos (T2 E9–E10) y la oficina de la SSR en Nueva York (T2 E1).
-  - *Captain Marvel*: la Helion.
-  - *Spider-Man*:
+  - _Fantastic Four_: el departamento de Alicia (T1 E5–E6), el depósito de los Frightful Four (T2 E2), el escondite de los Inhumanos (T2 E3) y dónde arma Galactus su máquina.
+  - _Agent Carter_: el Griffith (T1 E5–E6), la casa de Stark en Los Ángeles (T2), la planta de residuos (T2 E9–E10) y la oficina de la SSR en Nueva York (T2 E1).
+  - _Captain Marvel_: la Helion.
+  - _Spider-Man_:
     - la guarida de Mordo, la mansión de Jason Philips, la clínica falsa y la terraza del hotel de los Insidious Six, y la planta de reciclaje;
     - la mansión de Kingpin y el hospital (T2 E7);
     - el laboratorio de Silvermane en el depósito de pañales (T4 E5), el laboratorio de Landon bajo la morgue, el club Dungeon, el Hall of Freedom y Times Square.
-  - *Iron Man* y *Hulk*: el hospital de Detroit (Hulk T1 E9), Manhattan bajo la niebla (Iron Man T2 E12) y el salón de la boda (Iron Man T1 E13).
-  - *Spider-Noir*: la parada del convoy, la obra en construcción y la tortura de Donegal; la oficina de campaña de Morris y el departamento de Robbie.
+  - _Iron Man_ y _Hulk_: el hospital de Detroit (Hulk T1 E9), Manhattan bajo la niebla (Iron Man T2 E12) y el salón de la boda (Iron Man T1 E13).
+  - _Spider-Noir_: la parada del convoy, la obra en construcción y la tortura de Donegal; la oficina de campaña de Morris y el departamento de Robbie.
 - **Lugares donde no se ve a nadie:**
-  - *X-Men: TAS*: la ciudadela de Magneto y St. John's en Phalanx (T5), y el plano astral en la boda (T4).
-  - *Captain America*: la base de Hydra en 1942, Times Square en 1946 y el lugar del choque en 2011.
-  - *Captain Marvel*: Hala en 1989.
-  - *Spider-Man*: Oscorp en el evento del Vulture y el Empire State en el de Black Cat.
-  - *Hulk*: el Capitolio y la cueva de los marginados.
+  - _X-Men: TAS_: la ciudadela de Magneto y St. John's en Phalanx (T5), y el plano astral en la boda (T4).
+  - _Captain America_: la base de Hydra en 1942, Times Square en 1946 y el lugar del choque en 2011.
+  - _Captain Marvel_: Hala en 1989.
+  - _Spider-Man_: Oscorp en el evento del Vulture y el Empire State en el de Black Cat.
+  - _Hulk_: el Capitolio y la cueva de los marginados.
 - **Choques entre el texto y las fuentes:**
-  - *X-Men '97*, 3000 a. C.: el texto dice que Ship borra la ciudad de Rama-Tut, y Marvel Database dice que Magneto y Xavier la salvan.
-  - *X-Men '97* T1: las fichas ponen a Ross y a Cap custodiando a Gyrich en la Gamma Base, pero el evento lo pone en México.
-  - *X-Men '97* T1: según la ficha, el Rito de M'Dashaa lo pide Deathbird; según el evento, Lilandra.
-  - *X-Men: TAS* T4: el texto dice que Rogue frena los misiles de Omega Red, y la wiki de los 90 dice que fueron Storm y Wolverine.
-  - *Fantastic Four* T1 E4: la wiki sube a los cuatro a la nave Skrull, y el archivo, solo a Reed.
-  - *Eyes of Wakanda*: Uatu mira la huida de Adwa, no el consejo.
-  - *Iron Man* T2 E7: `the-sun` puede ser el sol de Elysian.
-  - *Spider-Man*, "The Awakening": el laboratorio es la Herbert Foundation y no ESU.
-  - *Captain Marvel*: según la wiki de Torfa, Ronan dirige el bombardeo, pero ninguna fuente lo muestra en pantalla.
+  - _X-Men '97_, 3000 a. C.: el texto dice que Ship borra la ciudad de Rama-Tut, y Marvel Database dice que Magneto y Xavier la salvan.
+  - _X-Men '97_ T1: las fichas ponen a Ross y a Cap custodiando a Gyrich en la Gamma Base, pero el evento lo pone en México.
+  - _X-Men '97_ T1: según la ficha, el Rito de M'Dashaa lo pide Deathbird; según el evento, Lilandra.
+  - _X-Men: TAS_ T4: el texto dice que Rogue frena los misiles de Omega Red, y la wiki de los 90 dice que fueron Storm y Wolverine.
+  - _Fantastic Four_ T1 E4: la wiki sube a los cuatro a la nave Skrull, y el archivo, solo a Reed.
+  - _Eyes of Wakanda_: Uatu mira la huida de Adwa, no el consejo.
+  - _Iron Man_ T2 E7: `the-sun` puede ser el sol de Elysian.
+  - _Spider-Man_, "The Awakening": el laboratorio es la Herbert Foundation y no ESU.
+  - _Captain Marvel_: según la wiki de Torfa, Ronan dirige el bombardeo, pero ninguna fuente lo muestra en pantalla.
 - **Otros:** el id `the-white-house-lawn-and-rfk-stadium` es la Casa Blanca. Confunde, pero no se cambia.
 
-**Fechas pendientes de auditoría.** `2,000 years ago` (la Mano, *The Defenders*) sigue en texto libre hasta que se audite esa producción. Las dos `Ancient times` del catálogo de gemas (Morag y Agamotto) son recorridos sin fecha en el canon.
+**Fechas pendientes de auditoría.** `2,000 years ago` (la Mano, _The Defenders_) sigue en texto libre hasta que se audite esa producción. Las dos `Ancient times` del catálogo de gemas (Morag y Agamotto) son recorridos sin fecha en el canon.
 
-**Números de realidad.** Desde *Legion*, cada rama lleva el número que le da Marvel Database (`designation`) y una rama puede salir de otra (`parent`). Ya lo tienen todas las ramas. Los tres mundos de las Spider Wars dejaron el Cosmos: son ramas de Earth-92131 que salen en 1997 (Earth-98311, Earth-31198 y Earth-38119), y sus lugares están en el globo. `bishop-future` muestra Earth-31393, aunque su 2055 sin la plaga es Earth-121893. Desde la pasada también son ramas el ataque a Moscú de *Days of Future Past* (Earth-TRN1942, borrada, cuelga de la original), el futuro de Cable con el 3999 de TAS y el 3960 de *X-Men '97* (Earth-13393) y el universo que destruye Spider-Carnage (Earth-33489, borrada). Quedan afuera a propósito dos sueños con número (Earth-95325 y Earth-TRN1611), y Earth-534834, que Marvel Database da a Iron Man y Fantastic Four de los 90: en el archivo siguen en Earth-92131.
+**Números de realidad.** Desde _Legion_, cada rama lleva el número que le da Marvel Database (`designation`) y una rama puede salir de otra (`parent`). Ya lo tienen todas las ramas. Los tres mundos de las Spider Wars dejaron el Cosmos: son ramas de Earth-92131 que salen en 1997 (Earth-98311, Earth-31198 y Earth-38119), y sus lugares están en el globo. `bishop-future` muestra Earth-31393, aunque su 2055 sin la plaga es Earth-121893. Desde la pasada también son ramas el ataque a Moscú de _Days of Future Past_ (Earth-TRN1942, borrada, cuelga de la original), el futuro de Cable con el 3999 de TAS y el 3960 de _X-Men '97_ (Earth-13393) y el universo que destruye Spider-Carnage (Earth-33489, borrada). Quedan afuera a propósito dos sueños con número (Earth-95325 y Earth-TRN1611), y Earth-534834, que Marvel Database da a Iron Man y Fantastic Four de los 90: en el archivo siguen en Earth-92131.
 
 **Por auditar (legacy).** Todo el MCU de la v1: Iron Man → Infinity War, los one-shots, las series de ABC, Netflix y Freeform.
 
 **Por agregar.** Producciones que todavía no están en el archivo:
 
-- *Runaways* T1–T3 y la trama principal de *Ant-Man and the Wasp* (2018). Estaban en el HTML de 2021 y se perdieron en la migración de la v2; el texto original sigue en el historial de git (`git show 57d9a2f:index.html`).
-- *Avengers: Endgame* y todo lo posterior a Infinity War (Fase 4 en adelante).
-- *Spider-Man Unlimited* (Counter-Earth).
+- _Runaways_ T1–T3 y la trama principal de _Ant-Man and the Wasp_ (2018). Estaban en el HTML de 2021 y se perdieron en la migración de la v2; el texto original sigue en el historial de git (`git show 57d9a2f:index.html`).
+- _Avengers: Endgame_ y todo lo posterior a Infinity War (Fase 4 en adelante).
+- _Spider-Man Unlimited_ (Counter-Earth).
 
 ## Ideas
 

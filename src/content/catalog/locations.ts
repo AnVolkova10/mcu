@@ -114,6 +114,13 @@ export const locations = {
     coords: [34.062, -118.308],
     approximate: true,
   },
+  'aris-village-delicatessen': {
+    name: "Ari's Village Delicatessen",
+    place: 'Lafayette Street, NoHo, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7296, -73.9916],
+  },
   'armivolkoff-military-retreat': {
     name: "General Armivolkoff's Retreat",
     place: 'Outskirts of Moscow',
@@ -733,6 +740,13 @@ export const locations = {
     kind: 'space',
     node: 'ego',
   },
+  'elevated-train-line': {
+    name: 'Elevated Train',
+    place: 'Wall Street and South Street, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7043, -74.006],
+  },
   'ellis-island': {
     name: 'Ellis Island',
     place: 'New York Harbor',
@@ -1297,6 +1311,13 @@ export const locations = {
     kind: 'earth',
     coords: [38.551, -121.364],
   },
+  'joes-pizza': {
+    name: "Joe's Pizza",
+    place: 'Bleecker Street, Greenwich Village, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7305, -74.0025],
+  },
   'josies-bar': {
     name: "Josie's Bar",
     place: "Hell's Kitchen, Manhattan",
@@ -1345,6 +1366,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.752, -74.013],
+  },
+  'kips-bay-hospital': {
+    name: 'Hospital',
+    place: 'Kips Bay, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7403, -73.9746],
   },
   'kirby-glen': {
     name: 'Kirby Glen',
@@ -1512,6 +1540,13 @@ export const locations = {
     name: 'Earth Orbit',
     kind: 'orbit',
     node: 'shuttle-orbit',
+  },
+  'lyric-theater': {
+    name: 'Lyric Theater',
+    place: 'Christopher Street, West Village, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7333, -74.0058],
   },
   'macarthur-grand-hotel': {
     name: 'MacArthur Grand Hotel',
@@ -1875,6 +1910,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7359, -73.9906],
   },
+  'national-savings-and-loan': {
+    name: 'National Savings and Loan',
+    place: 'Nassau Street, Financial District, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7096, -74.0081],
+  },
   'nazi-gestapo-fortress-and-subterranean-lab': {
     name: 'Nazi Facility',
     place: 'La Roche-Guyon',
@@ -1988,6 +2030,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7123, -74.0017],
     approximate: true,
+  },
+  'octavius-laboratory': {
+    name: "Octavius's Laboratory",
+    place: 'Second Avenue, East Village, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7248, -73.9903],
   },
   'odins-vault': { name: "Odin's vault", country: 'Asgard', kind: 'space', node: 'asgard' },
   'okus-temple': {
@@ -2144,6 +2193,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7287, -73.9937],
   },
+  'peter-parker-apartment': {
+    name: "Peter Parker's Apartment",
+    place: 'Chrystie Street, Lower East Side, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7218, -73.9923],
+  },
   'peter-parker-science-foundation': {
     name: 'Peter Parker Science Foundation',
     place: 'Park Avenue, Manhattan',
@@ -2165,6 +2221,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.6965, -74.0005],
     approximate: true,
+  },
+  'pier-56': {
+    name: 'Pier 56',
+    place: 'Hudson River, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7426, -74.0104],
   },
   'plastic-prison': {
     name: 'Plastic Prison',
@@ -2363,6 +2426,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [41.9951, -73.8752],
+  },
+  'riverside-church': {
+    name: 'Riverside Church',
+    place: 'Morningside Heights, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.8121, -73.963],
   },
   'robert-f-kennedy-bridge': {
     name: 'Robert F. Kennedy Bridge',
@@ -3174,6 +3244,13 @@ export const locations = {
     country: 'France',
     kind: 'earth',
     coords: [49.258, 4.031],
+  },
+  'westside-tower': {
+    name: 'Westside Tower',
+    place: 'Sixth Avenue, Flatiron District, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7438, -73.9926],
   },
   'whip-and-fiddle': {
     name: 'Whip & Fiddle',

@@ -1135,6 +1135,18 @@ export const productions = {
     tmdbId: 634492,
     poster: '/rULWuutDcN5NvtiZi4FRPzRYWSh.jpg',
   },
+  'spider-man-2': {
+    kind: 'movie',
+    title: 'Spider-Man 2',
+    released: '2004',
+    network: 'Columbia Pictures',
+    universe: 'earth-96283',
+    status: 'audited',
+    verified: true,
+    description: 'In 2004, two years after his first fight as Spider-Man, Peter Parker struggles to keep his life together and starts losing his powers, while an experiment of the scientist Otto Octavius goes wrong and turns him into Doctor Octopus.',
+    tmdbId: 558,
+    poster: '/aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

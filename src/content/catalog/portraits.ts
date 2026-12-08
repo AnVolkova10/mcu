@@ -307,6 +307,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'doctor-octopus': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/3/37/Doctor_Octopus.jpg/revision/latest/scale-to-width-down/300?cb=20170926005257',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/1/1f/Spiderman2.jpg/revision/latest/scale-to-width-down/210?cb=20180724062654',
   },
   'doctor-strange': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b2/Doctor_Strange_MoM_Profile.jpeg/revision/latest/scale-to-width-down/235?cb=20231021153337',
@@ -615,6 +616,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'john-jameson': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/96/John_Jameson.jpg/revision/latest/scale-to-width-down/300?cb=20160907064710',
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/a/aa/JohnJameson.jpg/revision/latest/scale-to-width-down/279?cb=20190927031910',
   },
   'john-wraith': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/5/58/Kestrel.jpg/revision/latest/scale-to-width-down/240?cb=20120101153638',
@@ -1014,6 +1016,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'ronan': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/0f/Ronan_the_Accuser_Infobox.jpg/revision/latest/scale-to-width-down/265?cb=20241127020215',
+  },
+  'rosalie-octavius': {
+    'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/3/3b/Rosalie_Octavius.PNG/revision/latest/scale-to-width-down/298?cb=20151021084500',
   },
   'rush': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/f/fb/Rush.jpg/revision/latest/scale-to-width-down/300?cb=20090529184840',

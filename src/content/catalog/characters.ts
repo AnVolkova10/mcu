@@ -1,5 +1,5 @@
 // Content of the MCU Archive. See docs/CONTENT_GUIDE.md before editing.
-import type { CharacterInput } from '@/domain/schema';
+import type { CharacterInput } from '@/domain/schema'
 
 /** One entry per character (persona). Versions from other universes go in `variants`. Sorted by id. */
 export const characters = {
@@ -20,7 +20,8 @@ export const characters = {
     factions: ['vampire-hunters'],
     bio: "Weaponsmith and mentor of Blade, whom he found at 13 living on the streets, and who hunts vampires since one killed his wife and two daughters. Frost's crew bites him in 1997 and he asks Blade for his gun so as not to turn; he shoots himself but turns anyway, and vampires keep him for two years, until Blade finds him in Prague in 1999 and cures him in one night.",
     variants: {
-      'earth-92131': 'In the animated series he works with Blade against Morbius, tells Terri Lee how Blade came to be, and keeps the serum that holds back his thirst.',
+      'earth-92131':
+        'In the animated series he works with Blade against Morbius, tells Terri Lee how Blade came to be, and keeps the serum that holds back his thirst.',
     },
   },
   achilles: {
@@ -58,7 +59,8 @@ export const characters = {
     origin: 'United States',
     bio: "Team X marksman, the fastest gun on William Stryker's team and the one who stays loyal to him. Logan kills him in 1979, after Zero murders the couple who took him in.",
     variants: {
-      'earth-92131': "In the animated series he is Maverick, one of the four subjects of Weapon X whose memories the program rewrote; believed dead, he meets Logan again at the ruined facility. In 1998 he joins Logan's old Team X to kill Dr. Cornelius at a Weapon X lab in the Arctic, where Logan, infected by the Brood, kills him.",
+      'earth-92131':
+        "In the animated series he is Maverick, one of the four subjects of Weapon X whose memories the program rewrote; believed dead, he meets Logan again at the ruined facility. In 1998 he joins Logan's old Team X to kill Dr. Cornelius at a Weapon X lab in the Arctic, where Logan, infected by the Brood, kills him.",
     },
   },
   akeya: {
@@ -96,7 +98,8 @@ export const characters = {
     factions: ['x-men', 'division-x', 'mutants'],
     bio: 'Mutant who fires destructive energy rings from his chest and cannot control them, so he prefers solitary confinement until Hank McCoy builds him a unit to aim them.',
     variants: {
-      'earth-92131': "Havok, a member of X-Factor, the government's team of mutants, and Lorna Dane's partner. In 1998 X-Factor, under Val Cooper, hunts runaway young mutants and the fugitives of X-Force.",
+      'earth-92131':
+        "Havok, a member of X-Factor, the government's team of mutants, and Lorna Dane's partner. In 1998 X-Factor, under Val Cooper, hunts runaway young mutants and the fugitives of X-Force.",
     },
   },
   'alfred-morris-noir': {
@@ -187,7 +190,12 @@ export const characters = {
     color: '#d946ef',
     role: 'villain',
     status: 'deceased',
-    factions: ['division-x', 'hellfire-club', 'brotherhood-of-mutants', 'mutants'],
+    factions: [
+      'division-x',
+      'hellfire-club',
+      'brotherhood-of-mutants',
+      'mutants',
+    ],
     bio: 'Dancer with insect wings. Charles Xavier and Erik Lehnsherr recruit her for Division X, but she joins Sebastian Shaw when he attacks the base, and follows Erik after Shaw dies.',
   },
   'angie-martinelli': {
@@ -235,7 +243,8 @@ export const characters = {
     factions: ['mutants', 'x-force'],
     bio: 'Mutant aerial combatant originally gifted with feathered wings, bio-mechanically enhanced by Apocalypse with impenetrable metallic razor wings that fire lethal razor-sharp steel flechettes.',
     variants: {
-      'earth-92131': "Turned into Death by Apocalypse, he spends his fortune hunting him, wrecks the X-Men's trap in his rage and refuses to rejoin them. In 1998 he fights in Cable's X-Force and kills War, one of Apocalypse's Horsemen.",
+      'earth-92131':
+        "Turned into Death by Apocalypse, he spends his fortune hunting him, wrecks the X-Men's trap in his rage and refuses to rejoin them. In 1998 he fights in Cable's X-Force and kills War, one of Apocalypse's Horsemen.",
     },
   },
   arkon: {
@@ -351,8 +360,10 @@ export const characters = {
     factions: [],
     bio: "Peter Parker's uncle.",
     variants: {
-      'earth-688': "In 2003 he is a New York paramedic and Cassie Webb's partner, who brings her back after she drowns. While his brother, Richard, is away he stays with Richard's wife, Mary, hides Julia, Mattie and Anya there for Cassie, and is beside Mary when her son, Peter, is born.",
-      'earth-96283': "In the Raimi films he is May's husband, an electrician laid off at 68 after 35 years at his plant. In 2002 he tells Peter that with great power comes great responsibility, and that night he is shot in a carjacking outside the New York Public Library.",
+      'earth-688':
+        "In 2003 he is a New York paramedic and Cassie Webb's partner, who brings her back after she drowns. While his brother, Richard, is away he stays with Richard's wife, Mary, hides Julia, Mattie and Anya there for Cassie, and is beside Mary when her son, Peter, is born.",
+      'earth-96283':
+        "In the Raimi films he is May's husband, an electrician laid off at 68 after 35 years at his plant. In 2002 he tells Peter that with great power comes great responsibility, and that night he is shot in a carjacking outside the New York Public Library. In 2004 Peter tells him, in a dream, that he is Spider-Man no more.",
     },
   },
   'ben-reilly-noir': {
@@ -410,7 +421,8 @@ export const characters = {
     origin: 'Attilan',
     bio: 'Silent king of the Inhumans, whose voice alone can level mountains. Rules the hidden city of Attilan.',
     variants: {
-      'earth-92131': "In the animated series he never speaks, since his merest whisper could destroy half a city. Following Medusa to New York, he loses his throne to his brother Maximus and wins it back with the Fantastic Four; when Maximus's barrier leaves Attilan without air, he speaks and frees his people at the cost of the city.",
+      'earth-92131':
+        "In the animated series he never speaks, since his merest whisper could destroy half a city. Following Medusa to New York, he loses his throne to his brother Maximus and wins it back with the Fantastic Four; when Maximus's barrier leaves Attilan without air, he speaks and frees his people at the cost of the city.",
     },
   },
   'black-marvel-omar-mosely': {
@@ -432,7 +444,8 @@ export const characters = {
     origin: 'Birnin Zana, Wakanda',
     bio: "King of Wakanda and Black Panther who opened his nation's secrets to the world.",
     variants: {
-      'earth-92131': "In the animated series he is the hereditary chieftain of Wakanda. As a boy he sees Ulysses Klaw kill his father, T'Chaka, and wounds him with his own weapon; selling small amounts of vibranium pays for his schooling. In 1995 he hunts the Fantastic Four to test himself, then fights Klaw beside them when he returns.",
+      'earth-92131':
+        "In the animated series he is the hereditary chieftain of Wakanda. As a boy he sees Ulysses Klaw kill his father, T'Chaka, and wounds him with his own weapon; selling small amounts of vibranium pays for his schooling. In 1995 he hunts the Fantastic Four to test himself, then fights Klaw beside them when he returns.",
     },
   },
   'black-tom-cassidy': {
@@ -455,7 +468,8 @@ export const characters = {
     origin: 'Stalingrad, Russia',
     bio: 'Master spy and founding Avenger who sacrificed herself on Vormir for the Soul Stone.',
     variants: {
-      'earth-92131': "In the animated series she is seen fighting Magneto's rebels in the erased world where Charles Xavier died in 1959. In 1998 she hands Logan a Weapon X file when he meets Captain America again.",
+      'earth-92131':
+        "In the animated series she is seen fighting Magneto's rebels in the erased world where Charles Xavier died in 1959. In 1998 she hands Logan a Weapon X file when he meets Captain America again.",
     },
   },
   blacklash: {
@@ -475,7 +489,8 @@ export const characters = {
     factions: ['vampire-hunters'],
     bio: 'Vampire hunter, trained by Whistler, who is slowly turning into a vampire himself. He comes to New York to kill Morbius, teams up with Spider-Man and falls for Detective Terri Lee; later he learns that the vampire Miriam is his mother, follows her to Europe to cure her and fights her in Transylvania.',
     variants: {
-      'earth-26320': 'In the Blade films he is Eric Brooks, born in 1967 to Vanessa Brooks after Deacon Frost bit her, and raised by Whistler from the age of 13. Half vampire, he lives on a serum against the thirst; in 1997 he stops Frost from awakening La Magra in Los Angeles, then goes on hunting in Moscow. In 1999 he rescues Whistler in Prague, leads the Bloodpack against the Reapers and kills their carrier, Nomak, then finds Rush in London.',
+      'earth-26320':
+        'In the Blade films he is Eric Brooks, born in 1967 to Vanessa Brooks after Deacon Frost bit her, and raised by Whistler from the age of 13. Half vampire, he lives on a serum against the thirst; in 1997 he stops Frost from awakening La Magra in Los Angeles, then goes on hunting in Moscow. In 1999 he rescues Whistler in Prague, leads the Bloodpack against the Reapers and kills their carrier, Nomak, then finds Rush in London.',
     },
   },
   blastaar: {
@@ -495,7 +510,8 @@ export const characters = {
     factions: ['mutants'],
     bio: 'Skilled tactical resistance fighter who creates shimmering spatial teleportation portals by throwing purple crystalline energy daggers across the battlefield.',
     variants: {
-      'earth-92131': "In the animated series she is seen among Magneto's rebels in the erased world where Charles Xavier died in 1959.",
+      'earth-92131':
+        "In the animated series she is seen among Magneto's rebels in the erased world where Charles Xavier died in 1959.",
     },
   },
   blizzard: {
@@ -515,7 +531,8 @@ export const characters = {
     origin: 'United States',
     bio: "Visionary military scientist and founder of Trask Industries who designed the robotic Sentinel program, harvesting mutant genetic tissue to construct humanity's ultimate anti-mutant defense systems.",
     variants: {
-      'earth-92131': 'In the animated series he builds Master Mold, which turns against him. Later Master Mold captures him, and he blows up its base with himself inside. In 1997 the X-Men find him with a backup Master Mold in the Sahara; Bastion makes him the first Prime Sentinel, and he survives his fall in Madripoor.',
+      'earth-92131':
+        'In the animated series he builds Master Mold, which turns against him. Later Master Mold captures him, and he blows up its base with himself inside. In 1997 the X-Men find him with a backup Master Mold in the Sahara; Bastion makes him the first Prime Sentinel, and he survives his fall in Madripoor.',
     },
   },
   bova: {
@@ -554,7 +571,8 @@ export const characters = {
     origin: 'Far Future',
     bio: 'Time-traveling cybernetic mutant soldier from the 40th century armed with futuristic plasma weaponry and telekinetic shielding, waging a temporal war against Apocalypse.',
     variants: {
-      'earth-92131': "In the animated series he is Nathan, the son of Scott Summers and Madelyne Pryor, who grew up in the future and fights Apocalypse in 3999. In 1997 he tries again and again to stop the attack on Genosha, joins the X-Men against Bastion and breaks free of Mister Sinister's control. In 1998 he founds X-Force against Apocalypse's Horsemen, shoots Gambit to kill Apocalypse inside him, and keeps the crystal where Rogue seals Apocalypse's mind.",
+      'earth-92131':
+        "In the animated series he is Nathan, the son of Scott Summers and Madelyne Pryor, who grew up in the future and fights Apocalypse in 3999. In 1997 he tries again and again to stop the attack on Genosha, joins the X-Men against Bastion and breaks free of Mister Sinister's control. In 1998 he founds X-Force against Apocalypse's Horsemen, shoots Gambit to kill Apocalypse inside him, and keeps the crystal where Rogue seals Apocalypse's mind.",
     },
   },
   caliban: {
@@ -574,7 +592,8 @@ export const characters = {
     origin: 'Morlock Tunnels, Manhattan',
     bio: 'Leader of the Morlocks, the mutants who hide in the tunnels under the city.',
     variants: {
-      'earth-92131': 'In the animated series she leads the Morlocks in the tunnels under New York. In 1997 Magneto frees them from the Friends of Humanity and sends them to Genosha.',
+      'earth-92131':
+        'In the animated series she leads the Morlocks in the tunnels under New York. In 1997 Magneto frees them from the Friends of Humanity and sends them to Genosha.',
     },
   },
   'calvin-chadwick': {
@@ -613,7 +632,8 @@ export const characters = {
     factions: ['avengers', 'starforce', 'us-military'],
     bio: 'Air Force test pilot who absorbs the energy of an experimental light-speed engine in 1989 and, without her memory, becomes the Kree warrior Vers. In 1995 she learns who she is, unlocks her full power and leaves Earth with the Skrull refugees, leaving Nick Fury a pager for emergencies.',
     variants: {
-      'earth-92131': "Ms. Marvel, whose powers and mind Rogue absorbed for good while fighting for Mystique. She lies in a coma in a Manhattan hospital, and her personality lives on inside Rogue, locked away.",
+      'earth-92131':
+        'Ms. Marvel, whose powers and mind Rogue absorbed for good while fighting for Mystique. She lies in a coma in a Manhattan hospital, and her personality lives on inside Rogue, locked away.',
     },
   },
   'cary-loudermilk': {
@@ -661,8 +681,10 @@ export const characters = {
     origin: 'Westchester, New York',
     bio: "World's most powerful telepath and genetics scholar who dreams of peaceful coexistence between mutants and humanity, founder of Xavier's School and the X-Men.",
     variants: {
-      'earth-10005': "In the original timeline of the Fox films, around 2004, Lady Deathstrike captures him at Magneto's prison, and William Stryker uses his son, Jason, to make him turn a copy of Cerebro against every mutant. Days later Xavier brings Stryker's files to President McKenna.",
-      'earth-19264': 'In the reality of Legion, a telepath back from the war who meets Gabrielle in a mental hospital and marries her. Around 1955 he finds Amahl Farouk with a machine and defeats him, but Farouk hides in their baby son, David. In the new timeline the adult David warns him, Charles makes peace with Farouk, and he says he always wanted to be a teacher.',
+      'earth-10005':
+        "In the original timeline of the Fox films, around 2004, Lady Deathstrike captures him at Magneto's prison, and William Stryker uses his son, Jason, to make him turn a copy of Cerebro against every mutant. Days later Xavier brings Stryker's files to President McKenna.",
+      'earth-19264':
+        'In the reality of Legion, a telepath back from the war who meets Gabrielle in a mental hospital and marries her. Around 1955 he finds Amahl Farouk with a machine and defeats him, but Farouk hides in their baby son, David. In the new timeline the adult David warns him, Charles makes peace with Farouk, and he says he always wanted to be a teacher.',
     },
   },
   'chester-phillips': {
@@ -729,8 +751,10 @@ export const characters = {
     origin: 'Russia',
     bio: 'Heroic Russian mutant who can willingly convert his entire epidermis and muscular tissue into impervious organic steel, granting him godlike brute strength and near-impenetrable durability.',
     variants: {
-      'earth-10005': "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, who leads the other students to safety when William Stryker's soldiers raid it. In 2023 he dies fighting the Sentinels.",
-      'earth-92131': "In the animated series he helps the X-Men stop the Juggernaut and Omega Red, and twice turns down a place on the team to stay with his family. His sister Illyana dies when Genosha falls in 1997; in 1998 he presides over the Acolytes' trial of Graydon Creed in the Savage Land and then moves to the X-Men's school.",
+      'earth-10005':
+        "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, who leads the other students to safety when William Stryker's soldiers raid it. In 2023 he dies fighting the Sentinels.",
+      'earth-92131':
+        "In the animated series he helps the X-Men stop the Juggernaut and Omega Red, and twice turns down a place on the team to stay with his family. His sister Illyana dies when Genosha falls in 1997; in 1998 he presides over the Acolytes' trial of Graydon Creed in the Savage Land and then moves to the X-Men's school.",
     },
   },
   'constance-webb': {
@@ -795,7 +819,8 @@ export const characters = {
     origin: 'Attilan',
     bio: "Medusa's younger sister, able to command fire, water, earth and air.",
     variants: {
-      'earth-92131': "In the animated series Johnny Storm falls for her in New York, and Maximus's barrier keeps her in Attilan. When Black Bolt frees the Inhumans she moves into the Four Freedoms Plaza, and her elemental power frees the Thing when Doctor Doom freezes him.",
+      'earth-92131':
+        "In the animated series Johnny Storm falls for her in New York, and Maximus's barrier keeps her in Attilan. When Black Bolt frees the Inhumans she moves into the Four Freedoms Plaza, and her elemental power frees the Thing when Doctor Doom freezes him.",
     },
   },
   'curt-connors-lizard': {
@@ -807,8 +832,10 @@ export const characters = {
     factions: ['esu-science-faculty'],
     bio: "Scientist who lost an arm, and Peter Parker's teacher.",
     variants: {
-      'earth-92131': "In the animated series he is an ESU professor and Peter Parker's teacher. He uses his Neogenic Recombinator to regrow his missing arm and turns into the Lizard, until Spider-Man turns him back; later he turns again and leads a band of lizards from the sewers, until a genetic bomb cures him. He gives the bride away at Peter's wedding, and on the Beyonder's planet, the Lizard once more, he joins the heroes when Mister Fantastic wakes his mind.",
-      'earth-96283': 'In the Raimi films, in 2002, he fires Peter Parker from his job for coming in late.',
+      'earth-92131':
+        "In the animated series he is an ESU professor and Peter Parker's teacher. He uses his Neogenic Recombinator to regrow his missing arm and turns into the Lizard, until Spider-Man turns him back; later he turns again and leads a band of lizards from the sewers, until a genetic bomb cures him. He gives the bride away at Peter's wedding, and on the Beyonder's planet, the Lizard once more, he joins the heroes when Mister Fantastic wakes his mind.",
+      'earth-96283':
+        "In the Raimi films, in 2002, he fires Peter Parker from his job for coming in late. In 2004 he is Peter's physics professor at Columbia and a friend of Otto Octavius, and warns Peter that he will fail him.",
     },
   },
   'curtis-webb': {
@@ -829,7 +856,8 @@ export const characters = {
     origin: 'United States',
     bio: 'Mutant leader gifted with powerful, uncontrollable beams of ruby-red concussive optic energy emitted constantly from his eyes, harnessed through specialized quartz-ruby visors.',
     variants: {
-      'earth-10005': "In the original timeline of the Fox films, around 2004, Lady Deathstrike captures him at Magneto's prison, and William Stryker controls him with a serum. At Alkali Lake Jean Grey frees him in a fight that damages the dam, and he loses her when she dies holding back the flood.",
+      'earth-10005':
+        "In the original timeline of the Fox films, around 2004, Lady Deathstrike captures him at Magneto's prison, and William Stryker controls him with a serum. At Alkali Lake Jean Grey frees him in a fight that damages the dam, and he loses her when she dies holding back the flood.",
     },
   },
   'd-ken-neramani': {
@@ -878,8 +906,10 @@ export const characters = {
     origin: "Hell's Kitchen, New York",
     bio: 'Blind lawyer turned vigilante Man Without Fear.',
     variants: {
-      'earth-92131': 'In the animated series Matt Murdock, blinded as a boy by a truck of radioactive waste, is a friend of Alicia Masters. In 1995 Daredevil helps the powerless Fantastic Four against Doctor Doom, and in 1996 Murdock defends Peter Parker when Richard Fisk frames him, tells Spider-Man that Wilson Fisk is the Kingpin, and leaves for Washington on a mission for the Justice Department.',
-      'earth-701306': "In the Fox films, around 1982, radioactive waste blinds him as a boy and the mob kills his father, the boxer Jack Murdock. In 2002 he is a lawyer in Hell's Kitchen and Daredevil by night; Bullseye kills Elektra, whom he loves, and he sends Wilson Fisk to prison.",
+      'earth-92131':
+        'In the animated series Matt Murdock, blinded as a boy by a truck of radioactive waste, is a friend of Alicia Masters. In 1995 Daredevil helps the powerless Fantastic Four against Doctor Doom, and in 1996 Murdock defends Peter Parker when Richard Fisk frames him, tells Spider-Man that Wilson Fisk is the Kingpin, and leaves for Washington on a mission for the Justice Department.',
+      'earth-701306':
+        "In the Fox films, around 1982, radioactive waste blinds him as a boy and the mob kills his father, the boxer Jack Murdock. In 2002 he is a lawyer in Hell's Kitchen and Daredevil by night; Bullseye kills Elektra, whom he loves, and he sends Wilson Fisk to prison.",
     },
   },
   'dark-aegis': {
@@ -963,9 +993,13 @@ export const characters = {
     alias: 'Doc Ock',
     color: '#10b981',
     role: 'villain',
-    status: 'alive',
+    status: 'variable',
     factions: ['insidious-six'],
-    bio: "Scientist whose mechanical arms an explosion welded to his spine. Angry that the Hardy Foundation cut off his grant, he kidnaps Felicia Hardy and J. Jonah Jameson for ransom, and ends up in prison. Later he hunts the Red Skull's Doomsday Device with the Insidious Six, and on the Beyonder's planet, after Doctor Doom takes his domain, he joins the Red Skull.",
+    bio: "Scientist whose mechanical arms end up fused to his body, and one of Spider-Man's great enemies.",
+    variants: {
+      'earth-92131': "In the animated series he is a scientist whose mechanical arms an explosion welded to his spine. Angry that the Hardy Foundation cut off his grant, he kidnaps Felicia Hardy and J. Jonah Jameson for ransom, and ends up in prison. Later he hunts the Red Skull's Doomsday Device with the Insidious Six, and on the Beyonder's planet, after Doctor Doom takes his domain, he joins the Red Skull.",
+      'earth-96283': 'In the Raimi films he is a fusion scientist funded by Oscorp, married to Rosie and a friend of Curt Connors. In 2004 his demonstration runs out of control, Rosie dies, and his mechanical arms fuse to his spine and bend his mind; as Doc Ock he robs a bank, trades Spider-Man to Harry Osborn for tritium and builds his reactor again on a Hudson pier, until Peter brings him back to himself and he drowns with it.',
+    },
   },
   'doctor-strange': {
     name: 'Dr. Stephen Strange',
@@ -977,7 +1011,8 @@ export const characters = {
     origin: 'New York / Kamar-Taj',
     bio: "Master of the Mystic Arts and guardian of Earth's magical realms.",
     variants: {
-      'earth-92131': 'In the animated series he feels the Phoenix leave Earth from his Sanctum Sanctorum, appears again during the rampage of the Dark Phoenix, and once more when Wolverine, Rogue and Gambit meet Nightcrawler. In 1996 he and Spider-Man keep Baron Mordo from freeing Dormammu, and he and She-Hulk enter the mind of Bruce Banner to drive out an alien that has taken his body.',
+      'earth-92131':
+        'In the animated series he feels the Phoenix leave Earth from his Sanctum Sanctorum, appears again during the rampage of the Dark Phoenix, and once more when Wolverine, Rogue and Gambit meet Nightcrawler. In 1996 he and Spider-Man keep Baron Mordo from freeing Dormammu, and he and She-Hulk enter the mind of Bruce Banner to drive out an alien that has taken his body.',
     },
   },
   dormammu: {
@@ -1034,7 +1069,8 @@ export const characters = {
     origin: 'Boston, Massachusetts',
     bio: 'Bowler-hatted soldier of the 107th, freed by Steve Rogers at Krausberg, who joins the Howling Commandos.',
     variants: {
-      'earth-92131': "In the animated series he is one of the Howling Commandos who blow up the Red Skull's facility in France in 1944. In 1995 he is a S.H.I.E.L.D. agent who tries to take over Stark's factory after the fire caused by the Star Well.",
+      'earth-92131':
+        "In the animated series he is one of the Howling Commandos who blow up the Red Skull's facility in France in 1944. In 1995 he is a S.H.I.E.L.D. agent who tries to take over Stark's factory after the fire caused by the Star Well.",
     },
   },
   ebo: {
@@ -1085,7 +1121,8 @@ export const characters = {
     origin: 'Black Galaxy',
     bio: 'A sentient planet whose endless hunger drives it to consume entire worlds.',
     variants: {
-      'earth-92131': 'In the animated series the living planet, exiled by Galactus with thrusters, comes at Earth to draw him out. Ben Grimm carries a bomb to his brain, and Galactus, powered by Mjolnir, destroys him.',
+      'earth-92131':
+        'In the animated series the living planet, exiled by Galactus with thrusters, comes at Earth to draw him out. Ben Grimm carries a bomb to his brain, and Galactus, powered by Mjolnir, destroys him.',
     },
   },
   'electro-rheinholt-kragov': {
@@ -1107,8 +1144,10 @@ export const characters = {
     origin: 'New York City',
     bio: 'Sai-wielding fighter whom Matt Murdock loves.',
     variants: {
-      'earth-616': 'In the Netflix series she is a lethal assassin, resurrected by The Hand as the ultimate living weapon known as the Black Sky.',
-      'earth-701306': "In the Fox films she is the daughter of Nikolaos Natchios, trained in martial arts since she was five. In 2002 she falls in love with Matt Murdock, blames Daredevil for her father's death and finds out who he is, and Bullseye kills her with her own sai.",
+      'earth-616':
+        'In the Netflix series she is a lethal assassin, resurrected by The Hand as the ultimate living weapon known as the Black Sky.',
+      'earth-701306':
+        "In the Fox films she is the daughter of Nikolaos Natchios, trained in martial arts since she was five. In 2002 she falls in love with Matt Murdock, blames Daredevil for her father's death and finds out who he is, and Bullseye kills her with her own sai.",
     },
   },
   'eli-damaskinos': {
@@ -1129,7 +1168,8 @@ export const characters = {
     origin: 'Zagreb, Croatia',
     bio: 'Former spy bombarded with higher doses of gamma radiation than Banner, transforming permanently into a reptilian humanoid monster even stronger than a calm Hulk.',
     variants: {
-      'earth-92131': 'In the animated series the Abomination serves the Leader through a mind-control implant, until it is removed and he starts speaking for himself.',
+      'earth-92131':
+        'In the animated series the Abomination serves the Leader through a mind-control implant, until it is removed and he starts speaking for himself.',
     },
   },
   'emma-frost': {
@@ -1140,7 +1180,8 @@ export const characters = {
     factions: ['hellfire-club', 'brotherhood-of-mutants', 'mutants'],
     bio: "Formidable telepath who can transform her body into organic, bulletproof diamond at will, Shaw's chief lieutenant.",
     variants: {
-      'earth-92131': "White Queen of the Inner Circle of the Circle Club in New York. She learns the Phoenix's secret from Xavier's computer and fights him for Jean Grey's mind. In 1997 she sits on Genosha's council and survives its destruction in diamond form. In 1998 she leads X-Force into an X-Factor trap in Switzerland.",
+      'earth-92131':
+        "White Queen of the Inner Circle of the Circle Club in New York. She learns the Phoenix's secret from Xavier's computer and fights him for Jean Grey's mind. In 1997 she sits on Genosha's council and survives its destruction in diamond form. In 1998 she leads X-Force into an X-Factor trap in Switzerland.",
     },
   },
   'en-sabah-nur-apocalypse': {
@@ -1153,7 +1194,8 @@ export const characters = {
     origin: 'Ancient Egypt',
     bio: 'The first mutant, worshipped as a god in ancient Egypt, who lives on by passing into new bodies and makes the mutants he chooses as his Four Horsemen stronger.',
     variants: {
-      'earth-92131': "In the animated series, around 3000 BC, the young En Sabah Nur leads the Sandstormers against the pharaoh Rama-Tut, meets X-Men lost in time and becomes Apocalypse by taking the power of the living starship Ship. He later gathers psychics at the Axis of Time to remake the universe, until they banish him to the astral plane, from which he comes back in the body of Fabian Cortez. After Genosha falls in 1997 he walks its ruins with one of Gambit's cards; in 1998 he raises Gambit as his Horseman, his own body dies in Athens, and Rogue seals his mind in a crystal that Cable keeps. In 3960 the X-Men take his citadel, and he flees to the 1990s.",
+      'earth-92131':
+        "In the animated series, around 3000 BC, the young En Sabah Nur leads the Sandstormers against the pharaoh Rama-Tut, meets X-Men lost in time and becomes Apocalypse by taking the power of the living starship Ship. He later gathers psychics at the Axis of Time to remake the universe, until they banish him to the astral plane, from which he comes back in the body of Fabian Cortez. After Genosha falls in 1997 he walks its ruins with one of Gambit's cards; in 1998 he raises Gambit as his Horseman, his own body dies in Athens, and Rogue seals his mind in a crystal that Cable keeps. In 3960 the X-Men take his citadel, and he flees to the 1990s.",
     },
   },
   'erik-killmonger': {
@@ -1176,8 +1218,10 @@ export const characters = {
     origin: 'Poland / Germany',
     bio: 'Holocaust survivor and Master of Magnetism who believes mutantkind must defend itself by any means necessary against human prejudice.',
     variants: {
-      'earth-10005': "In the original timeline of the Fox films, around 2004, William Stryker drugs him in his plastic prison to learn about Cerebro. He escapes with iron that Mystique slips into a guard's blood, saves the X-Men's jet, and at Alkali Lake turns Stryker's Cerebro against humans before leaving with Mystique and Pyro.",
-      'earth-92131': 'In the animated series he offers mutants a home on Asteroid M, learns that Quicksilver and the Scarlet Witch are his children and nearly goes to war from Genosha when Xavier is shot. In 1997 Xavier leaves him the X-Men, and after Genosha falls he blacks out the Earth. Lost in ancient Egypt, he tries to make the young En Sabah Nur the first X-Man, and around 3000 BC Apocalypse kills him.',
+      'earth-10005':
+        "In the original timeline of the Fox films, around 2004, William Stryker drugs him in his plastic prison to learn about Cerebro. He escapes with iron that Mystique slips into a guard's blood, saves the X-Men's jet, and at Alkali Lake turns Stryker's Cerebro against humans before leaving with Mystique and Pyro.",
+      'earth-92131':
+        'In the animated series he offers mutants a home on Asteroid M, learns that Quicksilver and the Scarlet Witch are his children and nearly goes to war from Genosha when Xavier is shot. In 1997 Xavier leaves him the X-Men, and after Genosha falls he blacks out the Earth. Lost in ancient Egypt, he tries to make the young En Sabah Nur the first X-Man, and around 3000 BC Apocalypse kills him.',
     },
   },
   'erik-the-red': {
@@ -1297,8 +1341,10 @@ export const characters = {
     factions: [],
     bio: "Peter Parker's classmate and rival.",
     variants: {
-      'earth-92131': "In the animated series he is Peter Parker's college classmate and dates Felicia Hardy. Dressed as Spider-Man for a frat party, he is carried off by the Spider-Slayer and unmasked on live television.",
-      'earth-96283': "In the Raimi films he is Peter Parker's classmate at Midtown High and Mary Jane's boyfriend. In 2002 Peter, newly bitten, beats him in a fight in the cafeteria, and Mary Jane leaves him at graduation.",
+      'earth-92131':
+        "In the animated series he is Peter Parker's college classmate and dates Felicia Hardy. Dressed as Spider-Man for a frat party, he is carried off by the Spider-Slayer and unmasked on live television.",
+      'earth-96283':
+        "In the Raimi films he is Peter Parker's classmate at Midtown High and Mary Jane's boyfriend. In 2002 Peter, newly bitten, beats him in a fight in the cafeteria, and Mary Jane leaves him at graduation.",
     },
   },
   forge: {
@@ -1363,7 +1409,8 @@ export const characters = {
     origin: 'Earth / S.A.B.E.R. Station',
     bio: 'Former Director of S.H.I.E.L.D. and founder of the Avengers.',
     variants: {
-      'earth-92131': "In the animated series he is one of the Howling Commandos who blow up the Red Skull's facility in France in 1944, and in the 1993 that Cable erases he watches the Senate hearing on the plague at S.H.I.E.L.D. In 1994 the government fakes his death, and from the S.H.I.E.L.D. Helicarrier he and Spider-Man stop the Chameleon. In 1995 he works with Tony Stark against A.I.M. and asks him to stop Iron Man in the Armor Wars. In 1996 S.H.I.E.L.D. holds John Hardesky, who carries the super-soldier formula in his memory, and in 1997 it joins Spider-Man and the Six Forgotten Warriors against Electro, who takes over its Helicarrier.",
+      'earth-92131':
+        "In the animated series he is one of the Howling Commandos who blow up the Red Skull's facility in France in 1944, and in the 1993 that Cable erases he watches the Senate hearing on the plague at S.H.I.E.L.D. In 1994 the government fakes his death, and from the S.H.I.E.L.D. Helicarrier he and Spider-Man stop the Chameleon. In 1995 he works with Tony Stark against A.I.M. and asks him to stop Iron Man in the Armor Wars. In 1996 S.H.I.E.L.D. holds John Hardesky, who carries the super-soldier formula in his memory, and in 1997 it joins Spider-Man and the Six Forgotten Warriors against Electro, who takes over its Helicarrier.",
     },
   },
   'gabe-jones': {
@@ -1376,7 +1423,8 @@ export const characters = {
     origin: 'Macon, Georgia',
     bio: 'Soldier who speaks German and French, freed by Steve Rogers at Krausberg. As a Howling Commando he captures Arnim Zola in 1945.',
     variants: {
-      'earth-92131': 'In the animated series Gabriel Jones is a S.H.I.E.L.D. agent whom Nick Fury sends to advise the Hulkbusters in 1996, who takes the Hulk away for disposal, and who later runs Sea Base off California.',
+      'earth-92131':
+        'In the animated series Gabriel Jones is a S.H.I.E.L.D. agent whom Nick Fury sends to advise the Hulkbusters in 1996, who takes the Hulk away for disposal, and who later runs Sea Base off California.',
     },
   },
   'gabrielle-xavier': {
@@ -1406,7 +1454,8 @@ export const characters = {
     origin: 'New Orleans, Louisiana',
     bio: 'Cajun mutant thief who charges objects, often playing cards, with explosive kinetic energy.',
     variants: {
-      'earth-92131': 'In the animated series he comes from the Thieves Guild of New Orleans and loves Rogue, whose touch he cannot share. In 1997 he dies on Genosha destroying the giant Master Mold, and is buried in New Orleans. In 1998 Apocalypse brings him back as a Horseman and lives on in his body, until Rogue sets him free.',
+      'earth-92131':
+        'In the animated series he comes from the Thieves Guild of New Orleans and loves Rogue, whose touch he cannot share. In 1997 he dies on Genosha destroying the giant Master Mold, and is buried in New Orleans. In 1998 Apocalypse brings him back as a Horseman and lives on in his body, until Rogue sets him free.',
     },
   },
   gamora: {
@@ -1522,7 +1571,8 @@ export const characters = {
     origin: 'Attilan',
     bio: 'Hoofed Inhuman warrior and captain of the royal guard, whose stomps unleash earth-shaking shockwaves.',
     variants: {
-      'earth-92131': 'In the animated series his stomp shakes the ground. He tracks Medusa to New York, fights the Thing and takes her home to Attilan.',
+      'earth-92131':
+        'In the animated series his stomp shakes the ground. He tracks Medusa to New York, fights the Thing and takes her home to Attilan.',
     },
   },
   'graydon-creed': {
@@ -1570,7 +1620,8 @@ export const characters = {
     origin: 'United States',
     bio: 'Brilliant geneticist and aerospace engineer whose attempt to cure his prehensile feet resulted in a permanent transformation into a blue-furred powerhouse.',
     variants: {
-      'earth-10005': 'In the original timeline of the Fox films, around 2004, he argues about mutant registration in a television debate.',
+      'earth-10005':
+        'In the original timeline of the Fox films, around 2004, he argues about mutant registration in a television debate.',
     },
   },
   'harry-osborn': {
@@ -1581,8 +1632,10 @@ export const characters = {
     factions: [],
     bio: "Norman Osborn's son and Peter Parker's best friend.",
     variants: {
-      'earth-92131': "In the animated series he is Peter Parker's flatmate, is kidnapped by the Hobgoblin and is for a while engaged to Mary Jane. Called by his father from limbo, he becomes the second Green Goblin to avenge him and ends up at Ravencroft; he escapes to attack Peter's wedding, until Liz Allan talks him into giving himself up.",
-      'earth-96283': 'In the Raimi films he shares an apartment in Manhattan with Peter from 2002 and dates Mary Jane. When Spider-Man brings home the body of his father, Norman, Harry blames him and swears revenge.',
+      'earth-92131':
+        "In the animated series he is Peter Parker's flatmate, is kidnapped by the Hobgoblin and is for a while engaged to Mary Jane. Called by his father from limbo, he becomes the second Green Goblin to avenge him and ends up at Ravencroft; he escapes to attack Peter's wedding, until Liz Allan talks him into giving himself up.",
+      'earth-96283':
+        "In the Raimi films he shares an apartment in Manhattan with Peter from 2002 and dates Mary Jane. When Spider-Man brings home the body of his father, Norman, Harry blames him and swears revenge. In 2004, as head of special projects at Oscorp, he funds Otto Octavius and trades him tritium for Spider-Man. He unmasks Peter, sees his father's image in a mirror and finds the Green Goblin's gear.",
     },
   },
   hawkeye: {
@@ -1595,7 +1648,8 @@ export const characters = {
     origin: 'Waverly, Iowa',
     bio: 'Master marksman, master archer, and founding Avenger.',
     variants: {
-      'earth-92131': 'In the animated series he is a member of Force Works. Suspected once of spying for the Mandarin, he had been caring for his sick grandfather. In 1995 he quits when Tony Stark fakes his death, fights Iron Man at the Vault, and comes back to the team against the Mandarin.',
+      'earth-92131':
+        'In the animated series he is a member of Force Works. Suspected once of spying for the Mandarin, he had been caring for his sick grandfather. In 1995 he quits when Tony Stark fakes his death, fights Iron Man at the Vault, and comes back to the team against the Mandarin.',
     },
   },
   'heinz-kruger': {
@@ -1632,7 +1686,8 @@ export const characters = {
     origin: 'United States',
     bio: "Government official who runs the Mutant Control Agency and secretly backs Bolivar Trask's Sentinels; when the President shuts the program down, he moves it to Genosha. He later shoots Charles Xavier and is killed by Bastion.",
     variants: {
-      'earth-10005': "In the original timeline of the Fox films he is Senator Kelly's aide, spelled Guyrich in the credits. Around 2004 he has been dead for some time when Mystique takes his place to bring Kelly to Magneto, and his body turns up later, said to be mauled by a bear.",
+      'earth-10005':
+        "In the original timeline of the Fox films he is Senator Kelly's aide, spelled Guyrich in the credits. Around 2004 he has been dead for some time when Mystique takes his place to bring Kelly to Magneto, and his body turns up later, said to be mauled by a bear.",
     },
   },
   'herbert-landon': {
@@ -1709,7 +1764,8 @@ export const characters = {
     origin: 'Dayton, Ohio',
     bio: 'Gamma radiation scientist who shares his body with the Incredible Hulk.',
     variants: {
-      'earth-92131': 'In the animated series Bruce Banner was caught in the blast of a gamma test in New Mexico, years before 1996, while pushing Rick Jones to safety, and turns into the Hulk when provoked. In 1995 he fights the Thing in New York, where Doctor Doom learns who he is, the Leader throws him and Iron Man back to the time of the dinosaurs, and at the gamma bomb test he shields his younger self. In 1996 the Hulkbusters chase him across the country, and after a Nutrient Bath splits him from the Hulk and merges them again, he turns into a grey Hulk.',
+      'earth-92131':
+        'In the animated series Bruce Banner was caught in the blast of a gamma test in New Mexico, years before 1996, while pushing Rick Jones to safety, and turns into the Hulk when provoked. In 1995 he fights the Thing in New York, where Doctor Doom learns who he is, the Leader throws him and Iron Man back to the time of the dinosaurs, and at the gamma bomb test he shields his younger self. In 1996 the Hulkbusters chase him across the country, and after a Nutrient Bath splits him from the Hulk and merges them again, he turns into a grey Hulk.',
     },
   },
   'hybrid-diana': {
@@ -1748,8 +1804,10 @@ export const characters = {
     origin: 'United States',
     bio: 'Mutant capable of lowering his thermal body temperature to absolute zero, transforming his physical form into solid organic ice and generating massive cryokinetic ice slides and frost blasts.',
     variants: {
-      'earth-10005': "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, where Rogue meets him and Mystique takes his face to talk her into running away. Weeks later, after William Stryker raids the school, he takes Logan, Rogue and Pyro to his family in Boston and tells them he is a mutant; his brother, Ronny, calls the police. In 2023 he dies fighting the Sentinels.",
-      'earth-92131': 'One of the first X-Men, who left the team. He breaks into a government complex looking for Lorna Dane, and when she stays with X-Factor he goes back to his civilian life as Bobby Drake.',
+      'earth-10005':
+        "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, where Rogue meets him and Mystique takes his face to talk her into running away. Weeks later, after William Stryker raids the school, he takes Logan, Rogue and Pyro to his family in Boston and tells them he is a mutant; his brother, Ronny, calls the police. In 2023 he dies fighting the Sentinels.",
+      'earth-92131':
+        'One of the first X-Men, who left the team. He breaks into a government complex looking for Lorna Dane, and when she stays with X-Factor he goes back to his civilian life as Bobby Drake.',
     },
   },
   'impossible-man': {
@@ -1778,8 +1836,10 @@ export const characters = {
     factions: ['daily-bugle'],
     bio: "Publisher of the Daily Bugle, who hates Spider-Man yet buys Peter Parker's photos of him.",
     variants: {
-      'earth-92131': 'In the animated series he pays for the experiment that turns Mac Gargan into the Scorpion, his son John is an astronaut, and his old detective skills help clear Robbie Robertson.',
-      'earth-96283': "In the Raimi films he runs the Bugle from the Flatiron Building. In 2002 he calls Spider-Man a menace, buys Peter Parker's photos as a freelancer, names the Green Goblin and survives the Goblin's attack on the Bugle.",
+      'earth-92131':
+        'In the animated series he pays for the experiment that turns Mac Gargan into the Scorpion, his son John is an astronaut, and his old detective skills help clear Robbie Robertson.',
+      'earth-96283':
+        "In the Raimi films he runs the Bugle from the Flatiron Building. In 2002 he calls Spider-Man a menace, buys Peter Parker's photos as a freelancer, names the Green Goblin and survives the Goblin's attack on the Bugle. In 2004 he names Doctor Octopus, buys Spider-Man's discarded suit from a garbage man, and sees his son, John, left at the altar.",
     },
   },
   'jack-murdock': {
@@ -1897,7 +1957,8 @@ export const characters = {
     origin: 'United States',
     bio: 'Mutant telepath and telekinetic endowed with limitless psionic potential, capable of rearranging matter at the subatomic level and channeling the primordial Phoenix Force.',
     variants: {
-      'earth-10005': "In the original timeline of the Fox films, her powers grow after Liberty Island, around 2004. At Alkali Lake she frees Cyclops from William Stryker's control, then leaves the X-Men's jet, holds back the flood from the burst dam and lifts the jet to safety, and dies; a shape like a phoenix rises from the lake.",
+      'earth-10005':
+        "In the original timeline of the Fox films, her powers grow after Liberty Island, around 2004. At Alkali Lake she frees Cyclops from William Stryker's control, then leaves the X-Men's jet, holds back the flood from the burst dam and lifts the jet to safety, and dies; a shape like a phoenix rises from the lake.",
     },
   },
   'jennifer-walters-she-hulk': {
@@ -1909,7 +1970,8 @@ export const characters = {
     factions: ['gamma-mutates', 'avengers'],
     bio: "Bruce Banner's lawyer cousin who received an emergency blood transfusion from him, gaining gamma-fueled strength and jade invulnerability while retaining full intellect and wit.",
     variants: {
-      'earth-92131': "In the animated series she is a lawyer in Washington, D.C., wounded by Doctor Doom's robots, who becomes She-Hulk with her cousin's blood. She defends Bruce in court, travels with him and fights at his side; her father Cliff is a policeman in her hometown.",
+      'earth-92131':
+        "In the animated series she is a lawyer in Washington, D.C., wounded by Doctor Doom's robots, who becomes She-Hulk with her cousin's blood. She defends Bruce in court, travels with him and fights at his side; her father Cliff is a policeman in her hometown.",
     },
   },
   'jessica-jones': {
@@ -1973,7 +2035,11 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: [],
-    bio: "Astronaut and J. Jonah Jameson's son. He brings a rock of Prometheum X back from an asteroid, an alien ooze comes with it, and his shuttle crashes on the George Washington Bridge.",
+    bio: "Astronaut and J. Jonah Jameson's son.",
+    variants: {
+      'earth-92131': 'In the animated series he brings a rock of Prometheum X back from an asteroid, an alien ooze comes with it, and his shuttle crashes on the George Washington Bridge.',
+      'earth-96283': 'In the Raimi films, in 2004, he is celebrated as the first man to play football on the moon and gets engaged to Mary Jane Watson, who leaves him at the altar.',
+    },
   },
   'john-wraith': {
     name: 'John Wraith',
@@ -2038,7 +2104,8 @@ export const characters = {
     factions: ['x-men', 'mutants'],
     bio: "Spirited young mutant capable of generating and detonating multi-colored pyrotechnic energy plasmoids ('fireworks') with explosive concussive force.",
     variants: {
-      'earth-10005': "In the Fox films she is one of Xavier's students: in 1983, when Apocalypse takes him, and around 2004 in the original timeline, when William Stryker's soldiers take her from the school to Alkali Lake.",
+      'earth-10005':
+        "In the Fox films she is one of Xavier's students: in 1983, when Apocalypse takes him, and around 2004 in the original timeline, when William Stryker's soldiers take her from the school to Alkali Lake.",
     },
   },
   'juggernaut-cain-marko': {
@@ -2051,7 +2118,8 @@ export const characters = {
     origin: 'United States',
     bio: 'Stepbrother of Charles Xavier endowed with mystical superhuman strength and unstoppable physical kinetic momentum by the ancient Crimson Gem of Cyttorak.',
     variants: {
-      'earth-92131': 'In the animated series he and Black Tom seize Lilandra on Muir Island. Knocked into the ocean by Gladiator, he walks back across the sea floor, loses his power when another man finds the Crimson Gem, gets it back at the mansion and throws the gem into space.',
+      'earth-92131':
+        'In the animated series he and Black Tom seize Lilandra on Muir Island. Knocked into the ocean by Gladiator, he walks back across the sea floor, loses his power when another man finds the Crimson Gem, gets it back at the mansion and throws the gem into space.',
     },
   },
   'julia-carpenter-spider-woman': {
@@ -2133,7 +2201,8 @@ export const characters = {
     origin: 'Attilan',
     bio: 'Inhuman martial artist and royal adviser who can perceive the weak point of any object or person.',
     variants: {
-      'earth-92131': "In the animated series he is Crystal's cousin, who finds the weakest point in any object, though not in Maximus's barrier.",
+      'earth-92131':
+        "In the animated series he is Crystal's cousin, who finds the weakest point in any object, though not in Maximus's barrier.",
     },
   },
   'karen-page': {
@@ -2144,7 +2213,8 @@ export const characters = {
     factions: ['nelson-and-murdock'],
     bio: 'Secretary at Nelson & Murdock, the law office of Matt Murdock and Foggy Nelson.',
     variants: {
-      'earth-701306': 'In the Fox films, in 2002, she brings Matt and Foggy an invitation to the Black & White Ball at The Grand Hotel.',
+      'earth-701306':
+        'In the Fox films, in 2002, she brings Matt and Foggy an invitation to the Black & White Ball at The Grand Hotel.',
     },
   },
   'kayla-silverfox': {
@@ -2155,7 +2225,8 @@ export const characters = {
     factions: ['mutants'],
     bio: 'Teacher who controls people by touching them. She lives with Logan in the Canadian Rockies while she watches him for William Stryker, who holds her sister, and dies on Three Mile Island after freeing the captive mutants.',
     variants: {
-      'earth-92131': 'In the animated series, Silver Fox is one of the four subjects of Weapon X whose memories the program rewrote. Believed dead, she sends Logan the photo that leads him back to the ruined facility, and tells him that their love belonged to a different lifetime.',
+      'earth-92131':
+        'In the animated series, Silver Fox is one of the four subjects of Weapon X whose memories the program rewrote. Believed dead, she sends Logan the photo that leads him back to the ruined facility, and tells him that their love belonged to a different lifetime.',
     },
   },
   'kerry-loudermilk': {
@@ -2176,7 +2247,8 @@ export const characters = {
     origin: 'United States',
     bio: "Mutant with the power of molecular phasing who developed a chronal phase-shift ability, allowing her to send a person's consciousness back through time to change historical events.",
     variants: {
-      'earth-10005': "In the Fox films, around 2004 in the original timeline, she is a student at Xavier's school, who falls through her bed and through William Stryker's soldiers when they raid it, and later takes his files by walking through walls. In 2023 she sends Logan's mind back to 1973.",
+      'earth-10005':
+        "In the Fox films, around 2004 in the original timeline, she is a student at Xavier's school, who falls through her bed and through William Stryker's soldiers when they raid it, and later takes his files by walking through walls. In 2023 she sends Logan's mind back to 1973.",
     },
   },
   korath: {
@@ -2249,8 +2321,10 @@ export const characters = {
     origin: 'Japan',
     bio: 'Assassin with long adamantium claws, and an enemy of Wolverine.',
     variants: {
-      'earth-10005': "In the original timeline of the Fox films she is Yuriko Oyama, William Stryker's assistant, controlled with a serum and armed with adamantium claws. Around 2004 she captures Xavier and Cyclops, and at Alkali Lake Logan kills her with liquid adamantium.",
-      'earth-92131': "In the animated series she is Wolverine's former lover, who leads the cybernetic Reavers and blames him for her father's death. In the Morlock tunnels she makes him open a Shi'ar prison ship, freeing the Spirit Drinker, and in the end calls their fight a draw.",
+      'earth-10005':
+        "In the original timeline of the Fox films she is Yuriko Oyama, William Stryker's assistant, controlled with a serum and armed with adamantium claws. Around 2004 she captures Xavier and Cyclops, and at Alkali Lake Logan kills her with liquid adamantium.",
+      'earth-92131':
+        "In the animated series she is Wolverine's former lover, who leads the cybernetic Reavers and blames him for her father's death. In the Morlock tunnels she makes him open a Shi'ar prison ship, freeing the Spirit Drinker, and in the end calls their fight a draw.",
     },
   },
   'lady-dorma': {
@@ -2314,7 +2388,8 @@ export const characters = {
     origin: 'Attilan',
     bio: "The Inhuman royal family's giant, loyal bulldog, able to teleport anyone he carries across vast distances.",
     variants: {
-      'earth-92131': "In the animated series he escapes Maximus's barrier and takes Johnny Storm to Attilan, and later comes to live at the Four Freedoms Plaza with Crystal.",
+      'earth-92131':
+        "In the animated series he escapes Maximus's barrier and takes Johnny Storm to Attilan, and later comes to live at the Four Freedoms Plaza with Crystal.",
     },
   },
   'logan-wolverine': {
@@ -2327,7 +2402,8 @@ export const characters = {
     origin: 'Northwest Territories, Canada',
     bio: 'Centuries-old mutant warrior endowed with enhanced animal senses, a regenerative healing factor, retractable bone claws fused with indestructible Adamantium, and an iconic bad attitude.',
     variants: {
-      'earth-10005': "In the original timeline of the Fox films, around 2004, he finds nothing at Alkali Lake, where William Stryker gave him his adamantium skeleton. When Stryker raids Xavier's school, Logan follows him back there with the X-Men, kills Lady Deathstrike and leaves Stryker chained as the dam bursts.",
+      'earth-10005':
+        "In the original timeline of the Fox films, around 2004, he finds nothing at Alkali Lake, where William Stryker gave him his adamantium skeleton. When Stryker raids Xavier's school, Logan follows him back there with the X-Men, kills Lady Deathstrike and leaves Stryker chained as the dam bursts.",
     },
   },
   loki: {
@@ -2383,8 +2459,10 @@ export const characters = {
     factions: ['cosmic-entities'],
     bio: 'Seer who sees the threads of the future and guides the people who will become heroes.',
     variants: {
-      'earth-688': "In Sony's Spider-Man Universe she is Cassandra Webb, Cassie, born in the Peruvian Amazon in 1973 as her mother dies. A New York paramedic, she drowns in 2003 and comes back seeing the future; she saves Julia Cornwall, Mattie Franklin and Anya Corazón from Ezekiel Sims, who dies in her last trap, and is left blind and unable to walk, with sharper visions than ever.",
-      'earth-92131': 'In the animated series she speaks to Spider-Man from beyond and trains him for an ultimate battle with riddles and visions. When Mary Jane falls into limbo she refuses to bring her back, and Spider-Man sends her away. After the clone of Mary Jane dies she comes back with the Beyonder, sends Spider-Man to the Secret Wars and against Spider-Carnage, and as a reward takes him to find the real Mary Jane.',
+      'earth-688':
+        "In Sony's Spider-Man films she is Cassandra Webb, Cassie, born in the Peruvian Amazon in 1973 as her mother dies. A New York paramedic, she drowns in 2003 and comes back seeing the future; she saves Julia Cornwall, Mattie Franklin and Anya Corazón from Ezekiel Sims, who dies in her last trap, and is left blind and unable to walk, with sharper visions than ever.",
+      'earth-92131':
+        'In the animated series she speaks to Spider-Man from beyond and trains him for an ultimate battle with riddles and visions. When Mary Jane falls into limbo she refuses to bring her back, and Spider-Man sends her away. After the clone of Mary Jane dies she comes back with the Beyonder, sends Spider-Man to the Secret Wars and against Spider-Carnage, and as a reward takes him to find the real Mary Jane.',
     },
   },
   'madelyne-pryor-goblin-queen': {
@@ -2406,7 +2484,8 @@ export const characters = {
     origin: 'Valley of Spirits, China',
     bio: 'Centuries-old warlord wielding the ten Makluan alien power rings who commands an army of supervillains and seeks total mastery over world technology and the destruction of Tony Stark.',
     variants: {
-      'earth-92131': "In the animated series he is Arnold Brock, who leads Hypnotia, Dreadknight, Blacklash, Blizzard, Grey Gargoyle and Whirlwind, with MODOK and Justin Hammer, against Force Works. He works out that Tony Stark is Iron Man, until a robot double of Tony fools him. In 1995 he loses his rings destroying the dragons' portal beside Iron Man, hunts them down one by one, covers Manhattan with the mist of the Heart of Darkness and unmasks Tony, until Iron Man destroys the Heart and leaves him to mountain bandits.",
+      'earth-92131':
+        "In the animated series he is Arnold Brock, who leads Hypnotia, Dreadknight, Blacklash, Blizzard, Grey Gargoyle and Whirlwind, with MODOK and Justin Hammer, against Force Works. He works out that Tony Stark is Iron Man, until a robot double of Tony fools him. In 1995 he loses his rings destroying the dragons' portal beside Iron Man, hunts them down one by one, covers Manhattan with the mist of the Heart of Darkness and unmasks Tony, until Iron Man destroys the Heart and leaves him to mountain bandits.",
     },
   },
   mantis: {
@@ -2472,8 +2551,10 @@ export const characters = {
     origin: 'New York City',
     bio: 'Aspiring actress whom Peter Parker loves.',
     variants: {
-      'earth-92131': "In the animated series she is Anna Watson's niece, whom Aunt May sets up on a blind date with Peter Parker. Baron Mordo's cult holds her for a while, and in the Green Goblin's attack on the George Washington Bridge she falls through a portal into limbo. A clone takes her place, and after the Spider Wars Madame Web takes Spider-Man to find her; by the end of 1997 they are together again in New York.",
-      'earth-96283': "In the Raimi films she grows up next door to Peter Parker in Forest Hills. In 2002 she moves to Manhattan to act, waits tables at the Moondance Diner and dates Harry Osborn; Spider-Man saves her three times, the last on the Queensboro Bridge, and at Norman Osborn's funeral Peter tells her they can only be friends.",
+      'earth-92131':
+        "In the animated series she is Anna Watson's niece, whom Aunt May sets up on a blind date with Peter Parker. Baron Mordo's cult holds her for a while, and in the Green Goblin's attack on the George Washington Bridge she falls through a portal into limbo. A clone takes her place, and after the Spider Wars Madame Web takes Spider-Man to find her; by the end of 1997 they are together again in New York.",
+      'earth-96283':
+        "In the Raimi films she grows up next door to Peter Parker in Forest Hills. In 2002 she moves to Manhattan to act, waits tables at the Moondance Diner and dates Harry Osborn; Spider-Man saves her three times, the last on the Queensboro Bridge, and at Norman Osborn's funeral Peter tells her they can only be friends. In 2004 she stars in The Importance of Being Earnest and gets engaged to John Jameson; after Doctor Octopus kidnaps her and she learns that Peter is Spider-Man, she leaves John at the altar.",
     },
   },
   'mary-parker': {
@@ -2484,7 +2565,8 @@ export const characters = {
     factions: [],
     bio: 'Mother of Peter Parker and wife of Richard Parker.',
     variants: {
-      'earth-688': "In 2003 she is pregnant, and her brother-in-law, Ben, stays with her while her husband, Richard, is away. Four weeks early she goes into labor and, after Cassie Webb draws Ezekiel Sims away, gives birth to her son, Peter, at St. Timothy's, with Ben beside her.",
+      'earth-688':
+        "In 2003 she is pregnant, and her brother-in-law, Ben, stays with her while her husband, Richard, is away. Four weeks early she goes into labor and, after Cassie Webb draws Ezekiel Sims away, gives birth to her son, Peter, at St. Timothy's, with Ben beside her.",
     },
   },
   'master-mold': {
@@ -2547,8 +2629,10 @@ export const characters = {
     factions: [],
     bio: "Peter Parker's aunt, who raises him in Forest Hills, Queens.",
     variants: {
-      'earth-92131': "In the animated series she lives with Peter and hides the bills she cannot pay. She sets him up on a blind date with Mary Jane Watson, and is hurt when the Hobgoblin kidnaps Harry Osborn. She gives Peter her and Uncle Ben's wedding rings, and tells him that his parents were accused of being Russian spies.",
-      'earth-96283': 'In the Raimi films her husband, Ben, is killed in 2002. That autumn the Green Goblin attacks her at home while she prays, and she ends up in the hospital.',
+      'earth-92131':
+        "In the animated series she lives with Peter and hides the bills she cannot pay. She sets him up on a blind date with Mary Jane Watson, and is hurt when the Hobgoblin kidnaps Harry Osborn. She gives Peter her and Uncle Ben's wedding rings, and tells him that his parents were accused of being Russian spies.",
+      'earth-96283':
+        "In the Raimi films her husband, Ben, is killed in 2002. That autumn the Green Goblin attacks her at home while she prays, and she ends up in the hospital. In 2004 the bank takes her house, Doctor Octopus takes her hostage during a robbery, and Spider-Man saves her; Peter confesses to her that he let Ben's killer go.",
     },
   },
   medusa: {
@@ -2561,7 +2645,8 @@ export const characters = {
     origin: 'Attilan',
     bio: 'Queen of the Inhumans, who wields her living hair as a weapon and speaks for Black Bolt.',
     variants: {
-      'earth-92131': "In the animated series Maximus erases her memory and sends her to the human world, where, as Madam Medusa, she joins the Wizard's Frightful Four against the Fantastic Four. Gorgon finds her in New York and her memory comes back; she loves Black Bolt, and stays with him in Attilan.",
+      'earth-92131':
+        "In the animated series Maximus erases her memory and sends her to the human world, where, as Madam Medusa, she joins the Wizard's Frightful Four against the Fantastic Four. Gorgon finds her in New York and her memory comes back; she loves Black Bolt, and stays with him in Attilan.",
     },
   },
   'megawatt-noir': {
@@ -2714,7 +2799,8 @@ export const characters = {
     origin: 'United States',
     bio: 'CIA agent who finds the Hellfire Club in Las Vegas and brings Charles Xavier to the agency. He erases her memory of the X-Men after the Cuban Missile Crisis.',
     variants: {
-      'earth-92131': "Scientist who runs the Mutant Research Center on Muir Island, where Xavier finds Lilandra and Jean spends months in therapy. In 1997 she sits on Genosha's council and dies when the island is destroyed.",
+      'earth-92131':
+        "Scientist who runs the Mutant Research Center on Muir Island, where Xavier finds Lilandra and Jean spends months in therapy. In 1997 she sits on Genosha's council and dies when the island is destroyed.",
     },
   },
   mojo: {
@@ -2818,8 +2904,10 @@ export const characters = {
     origin: 'Bavaria, Germany',
     bio: 'Gentle, deeply spiritual mutant possessing indigo fur, acrobatic agility, a prehensile tail, and the ability to instantly teleport across space in a cloud of sulfurous blue smoke (BAMF).',
     variants: {
-      'earth-10005': "In the original timeline of the Fox films he is Kurt Wagner, once 'The Incredible Nightcrawler' of a circus, whom William Stryker sends, controlled, to attack President McKenna around 2004. Storm and Jean Grey find him in a church in Boston; he joins the X-Men, saves Rogue when she falls from their jet, and at Alkali Lake teleports Storm into Stryker's Cerebro.",
-      'earth-92131': "In the animated series, Jean Grey first finds him through Cerebro while she searches for the missing Xavier. Wolverine, Rogue and Gambit meet him in a monastery in the Bavarian Alps, where he has given his life to God, and on Halloween he learns that Mystique is his mother. In 1997 he sits on Genosha's council for its communities of faith, survives its destruction and joins the X-Men, and is lost with them in ancient Egypt. In 1998 he defends his half-brother, Graydon Creed, at the Acolytes' trial in the Savage Land, and offers his own life to the presence in Ship's shrine so that Rogue may live; what becomes of him is not shown.",
+      'earth-10005':
+        "In the original timeline of the Fox films he is Kurt Wagner, once 'The Incredible Nightcrawler' of a circus, whom William Stryker sends, controlled, to attack President McKenna around 2004. Storm and Jean Grey find him in a church in Boston; he joins the X-Men, saves Rogue when she falls from their jet, and at Alkali Lake teleports Storm into Stryker's Cerebro.",
+      'earth-92131':
+        "In the animated series, Jean Grey first finds him through Cerebro while she searches for the missing Xavier. Wolverine, Rogue and Gambit meet him in a monastery in the Bavarian Alps, where he has given his life to God, and on Halloween he learns that Mystique is his mother. In 1997 he sits on Genosha's council for its communities of faith, survives its destruction and joins the X-Men, and is lost with them in ancient Egypt. In 1998 he defends his half-brother, Graydon Creed, at the Acolytes' trial in the Savage Land, and offers his own life to the presence in Ship's shrine so that Rogue may live; what becomes of him is not shown.",
     },
   },
   'nikolaos-natchios': {
@@ -2856,8 +2944,10 @@ export const characters = {
     factions: ['oscorp-board'],
     bio: 'Founder and head of Oscorp and father of Harry Osborn, who becomes the Green Goblin.',
     variants: {
-      'earth-92131': "In the animated series he heads Oscorp, in debt to the Kingpin. He pays for Spencer Smythe's Spider-Slayer and hires the Hobgoblin to kill Wilson Fisk. A gas explosion at Oscorp makes him the Green Goblin, a second self who learns that Peter Parker is Spider-Man and falls into limbo with Mary Jane; from there he calls his son Harry to become the Goblin, and watches Peter's wedding in rage.",
-      'earth-96283': "In the Raimi films, in 2002, he tests Oscorp's performance enhancers on himself to save a military contract, and they give him a second self, the Green Goblin, who kills Oscorp's rivals and its board. He learns that Peter Parker is Spider-Man and dies on Roosevelt Island, impaled by his own glider, asking Peter not to tell Harry.",
+      'earth-92131':
+        "In the animated series he heads Oscorp, in debt to the Kingpin. He pays for Spencer Smythe's Spider-Slayer and hires the Hobgoblin to kill Wilson Fisk. A gas explosion at Oscorp makes him the Green Goblin, a second self who learns that Peter Parker is Spider-Man and falls into limbo with Mary Jane; from there he calls his son Harry to become the Goblin, and watches Peter's wedding in rage.",
+      'earth-96283':
+        "In the Raimi films, in 2002, he tests Oscorp's performance enhancers on himself to save a military contract, and they give him a second self, the Green Goblin, who kills Oscorp's rivals and its board. He learns that Peter Parker is Spider-Man and dies on Roosevelt Island, impaled by his own glider, asking Peter not to tell Harry. In 2004 his image appears to Harry in a mirror and asks him to avenge him.",
     },
   },
   'nyssa-damaskinos': {
@@ -2938,7 +3028,8 @@ export const characters = {
     origin: 'Moscow, Russian SFSR',
     bio: 'Lethal Soviet cybernetic mutant equipped with retractable Carbonadium tentacles that siphon the life-force of his victims to sustain his synthetic Death Factor.',
     variants: {
-      'earth-92131': 'In the animated series, thawed again from the ice of the Caucasus, he hijacks a sunken Soviet submarine off Hawaii and sinks with it, still alive. In 1998 he is held at a Weapon X lab in the Arctic, where Logan beats him.',
+      'earth-92131':
+        'In the animated series, thawed again from the ice of the Caucasus, he hijacks a sunken Soviet submarine off Hawaii and sinks with it, still alive. In 1998 he is held at a Weapon X lab in the Arctic, where Logan beats him.',
     },
   },
   paris: {
@@ -2987,7 +3078,8 @@ export const characters = {
     origin: 'Sokovia',
     bio: 'Sokovian speedster enhanced by the Mind Stone who sacrificed his life to save Hawkeye and a child in the Battle of Sokovia.',
     variants: {
-      'earth-92131': 'In the animated series, Jean Grey first finds him through Cerebro while she searches for the missing Xavier. A member of X-Factor, he learns from the High Evolutionary that Magneto is his father.',
+      'earth-92131':
+        'In the animated series, Jean Grey first finds him through Cerebro while she searches for the missing Xavier. A member of X-Factor, he learns from the High Evolutionary that Magneto is his father.',
     },
   },
   'polaris-lorna-dane': {
@@ -3061,7 +3153,8 @@ export const characters = {
     factions: ['mutants', 'x-force'],
     bio: 'Deadly martial artist and mutant tracker capable of telepathic sensory tracking and manifesting lethal solid psionic energy blades, whips, and katanas from her hands.',
     variants: {
-      'earth-92131': "In the animated series, Jean Grey first finds her through Cerebro while she searches for the missing Xavier. Later Apocalypse's allies take her from Castle Worthington for his collection of psychics. In 1998 she fights Apocalypse's Horsemen in Cable's X-Force.",
+      'earth-92131':
+        "In the animated series, Jean Grey first finds her through Cerebro while she searches for the missing Xavier. Later Apocalypse's allies take her from Castle Worthington for his collection of psychics. In 1998 she fights Apocalypse's Horsemen in Cable's X-Force.",
     },
   },
   'ptonomy-wallace': {
@@ -3080,7 +3173,8 @@ export const characters = {
     factions: ['brotherhood-of-mutants', 'mutants'],
     bio: "Mutant of Mystique's Brotherhood who controls fire. With Avalanche he kidnaps Mystique, disguised as Dr. Adler, for ransom on Muir Island, and he attacks the Senate hearing where she tries to kill Senator Kelly.",
     variants: {
-      'earth-10005': "In the original timeline of the Fox films he is John, a student at Xavier's school who plays with fire in class around 2004. Weeks later he sets police cars on fire outside Bobby Drake's home in Boston, and at Alkali Lake he leaves with Magneto.",
+      'earth-10005':
+        "In the original timeline of the Fox films he is John, a student at Xavier's school who plays with fire in class around 2004. Weeks later he sets police cars on fire outside Bobby Drake's home in Boston, and at Alkali Lake he leaves with Magneto.",
     },
   },
   'quicksilver-peter-maximoff': {
@@ -3135,8 +3229,10 @@ export const characters = {
     factions: ['brotherhood-of-mutants', 'x-men', 'division-x', 'mutants'],
     bio: 'Shapeshifting mutant with natural blue scales and yellow eyes, foster sister to Charles Xavier who chose to embrace her true mutant identity with Magneto.',
     variants: {
-      'earth-10005': "In the original timeline of the Fox films, around 2004, posing as Senator Kelly she objects in vain when William Stryker gets the President's leave to raid Xavier's school, and in the shape of his assistant, Yuriko, she gets into his computer to find Magneto's prison. As a woman called Grace she slips iron into the blood of Magneto's guard so that Magneto can escape. At Alkali Lake she lets the X-Men into Stryker's base disguised as Logan, and leaves with Magneto.",
-      'earth-92131': 'In the animated series she adopted Rogue as a child. On a dam held by the Friends of Humanity she tells Nightcrawler that she is his mother, and later she serves Apocalypse at the Axis of Time before turning on him. In 1998 she shoots Val Cooper and takes her place.',
+      'earth-10005':
+        "In the original timeline of the Fox films, around 2004, posing as Senator Kelly she objects in vain when William Stryker gets the President's leave to raid Xavier's school, and in the shape of his assistant, Yuriko, she gets into his computer to find Magneto's prison. As a woman called Grace she slips iron into the blood of Magneto's guard so that Magneto can escape. At Alkali Lake she lets the X-Men into Stryker's base disguised as Logan, and leaves with Magneto.",
+      'earth-92131':
+        'In the animated series she adopted Rogue as a child. On a dam held by the Friends of Humanity she tells Nightcrawler that she is his mother, and later she serves Apocalypse at the Axis of Time before turning on him. In 1998 she shoots Val Cooper and takes her place.',
     },
   },
   'red-skull': {
@@ -3149,7 +3245,8 @@ export const characters = {
     origin: 'Germany',
     bio: 'Nazi officer and leader of Hydra, disfigured by an imperfect version of the super-soldier formula. He uses the Tesseract to break with Hitler, and in 1945 the cube pulls him through a portal.',
     variants: {
-      'earth-92131': 'In the animated series, in 1944 he holds the scientist Andre Cocteau in a Nazi facility in France, where Cocteau builds giant robots for him, and escapes with him in a jet as the Howling Commandos blow it up. Around 1945 Captain America pushes him into the vortex of his Doomsday Complex in the Bronx; fifty years later his son Rheinholt Kragov and his stepson the Chameleon free him, he turns Kragov into Electro, and he goes back into the vortex with Captain America. The Beyonder then makes him one of the five villains of the Secret Wars.',
+      'earth-92131':
+        'In the animated series, in 1944 he holds the scientist Andre Cocteau in a Nazi facility in France, where Cocteau builds giant robots for him, and escapes with him in a jet as the Howling Commandos blow it up. Around 1945 Captain America pushes him into the vortex of his Doomsday Complex in the Bronx; fifty years later his son Rheinholt Kragov and his stepson the Chameleon free him, he turns Kragov into Electro, and he goes back into the vortex with Captain America. The Beyonder then makes him one of the five villains of the Secret Wars.',
     },
   },
   'reed-richards': {
@@ -3194,8 +3291,10 @@ export const characters = {
     origin: 'New York City',
     bio: 'Daily Bugle reporter and the friend who knows Ben Reilly is The Spider. He cures Lonnie Lincoln with a dose in the eye, wears the suit to save Ben, and leaves the Bugle to run the Harlem Herald.',
     variants: {
-      'earth-92131': "In the animated series he works at the Daily Bugle and buys Peter Parker's photos of Spider-Man. Kraven takes him as bait to make Spider-Man hand over Mariah Crawford; later the Kingpin frames him as a crime mastermind, and Jameson clears him. He is best man at Peter's wedding and goes with him to Moscow to clear Peter's parents.",
-      'earth-96283': 'In the Raimi films he is an editor at the Daily Bugle who, in 2002, tells Jameson that Spider-Man is a hero, not a menace.',
+      'earth-92131':
+        "In the animated series he works at the Daily Bugle and buys Peter Parker's photos of Spider-Man. Kraven takes him as bait to make Spider-Man hand over Mariah Crawford; later the Kingpin frames him as a crime mastermind, and Jameson clears him. He is best man at Peter's wedding and goes with him to Moscow to clear Peter's parents.",
+      'earth-96283':
+        'In the Raimi films he is an editor at the Daily Bugle who, in 2002, tells Jameson that Spider-Man is a hero, not a menace. He is still at the Bugle in 2004.',
     },
   },
   'robert-hendry': {
@@ -3244,7 +3343,8 @@ export const characters = {
     origin: 'Caldecott County, Mississippi',
     bio: 'Southern powerhouse mutant who absorbs memories, physical vitality, and superpowers through skin-to-skin touch, endowed with permanent flight and superhuman strength.',
     variants: {
-      'earth-10005': "In the Fox films she is Marie, from Meridian, Mississippi. Around 2004, in the original timeline, her first kiss puts a boy in a coma, and she runs away to Alberta, where she meets Logan; Magneto takes her to power his machine on the Statue of Liberty, and Logan saves her. Weeks later, when William Stryker raids Xavier's school, she flees with Logan, Bobby and Pyro to Bobby's family in Boston, where she takes Pyro's power to put out his fire.",
+      'earth-10005':
+        "In the Fox films she is Marie, from Meridian, Mississippi. Around 2004, in the original timeline, her first kiss puts a boy in a coma, and she runs away to Alberta, where she meets Logan; Magneto takes her to power his machine on the Statue of Liberty, and Logan saves her. Weeks later, when William Stryker raids Xavier's school, she flees with Logan, Bobby and Pyro to Bobby's family in Boston, where she takes Pyro's power to put out his fire.",
     },
   },
   ronan: {
@@ -3257,8 +3357,17 @@ export const characters = {
     origin: 'Hala (Kree Empire)',
     bio: 'Radical Kree military warlord and judicial Accuser who commanded ballistic orbital bombardments against Skrulls in 1995 before rebelling against the Nova Empire peace accord in 2014.',
     variants: {
-      'earth-92131': "In the animated series his Kree lose a battle to Deathbird and the Shi'ar Imperial Guard in 1997.",
+      'earth-92131':
+        "In the animated series his Kree lose a battle to Deathbird and the Shi'ar Imperial Guard in 1997.",
     },
+  },
+  'rosalie-octavius': {
+    name: 'Rosalie Octavius',
+    color: '#f9a8d4',
+    role: 'civilian',
+    status: 'deceased',
+    factions: [],
+    bio: 'Wife of Otto Octavius, who met him on the college steps when she was studying English literature. In 2004, in the Raimi films, she dies when his fusion demonstration runs out of control.',
   },
   'ruby-williams-noir': {
     name: 'Ruby Williams',
@@ -3335,7 +3444,8 @@ export const characters = {
     origin: 'Sokovia',
     bio: 'Mythological wielder of Chaos Magic and the prophesied Scarlet Witch.',
     variants: {
-      'earth-92131': 'In the animated series, Jean Grey first finds her through Cerebro while she searches for the missing Xavier. On Mount Wundagore she learns that Magneto is her father. She is also a member of Force Works with Iron Man.',
+      'earth-92131':
+        'In the animated series, Jean Grey first finds her through Cerebro while she searches for the missing Xavier. On Mount Wundagore she learns that Magneto is her father. She is also a member of Force Works with Iron Man.',
     },
   },
   'scorpion-mac-gargan': {
@@ -3366,7 +3476,8 @@ export const characters = {
     origin: 'Ireland',
     bio: 'Young mutant gifted with powerful vocal cords capable of producing high-frequency acoustic shockwaves, sonic flight, and sonar echolocation.',
     variants: {
-      'earth-92131': "Banshee, who lives on Muir Island with Moira MacTaggert. He catches Xavier when the Juggernaut throws him out of a window and leads the X-Men to Cassidy Keep, his family's castle. In 1997 he sits on Genosha's council.",
+      'earth-92131':
+        "Banshee, who lives on Muir Island with Moira MacTaggert. He catches Xavier when the Juggernaut throws him out of a window and leads the X-Men to Cassidy Keep, his family's castle. In 1997 he sits on Genosha's council.",
     },
   },
   'sebastian-shaw': {
@@ -3378,7 +3489,8 @@ export const characters = {
     origin: 'Germany / United States',
     bio: 'Mutant who absorbs energy and stays young. As Dr. Klaus Schmidt he serves the Nazis at Auschwitz; as leader of the Hellfire Club he tries to start a nuclear war, until Erik Lehnsherr kills him with a Nazi coin.',
     variants: {
-      'earth-92131': "Black King of the Inner Circle of the Circle Club, who wants the power of the Phoenix for the club. In 1997 he sits on Genosha's council.",
+      'earth-92131':
+        "Black King of the Inner Circle of the Circle Club, who wants the power of the Phoenix for the club. In 1997 he sits on Genosha's council.",
     },
   },
   'senator-robert-kelly': {
@@ -3391,7 +3503,8 @@ export const characters = {
     origin: 'Washington D.C.',
     bio: 'Anti-mutant presidential candidate whose life was saved by the X-Men from Master Mold, leading him to advocate for peaceful human-mutant coexistence. As President in 1997 he fires missiles at Asteroid M under the Magneto Protocols. In 1998 he outlaws the X-Men and concedes the presidential election to Graydon Creed.',
     variants: {
-      'earth-10005': 'In the original timeline of the Fox films, around 2004, he calls for a Mutant Registration Act in the Senate. Magneto turns him into a mutant with his machine; his body rejects the mutation, and he dies at the Xavier mansion, turned to water, while Mystique takes his place.',
+      'earth-10005':
+        'In the original timeline of the Fox films, around 2004, he calls for a Mutant Registration Act in the Senate. Magneto turns him into a mutant with his machine; his body rejects the mutation, and he dies at the Xavier mansion, turned to water, while Mystique takes his place.',
     },
   },
   'shadow-king-amahl-farouk': {
@@ -3404,7 +3517,8 @@ export const characters = {
     origin: 'The Astral Plane / Cairo, Egypt',
     bio: "Malevolent pure-telepathic entity inhabiting the Astral Plane who feeds on human hatred, possessing Storm's godson Mjnari in Mount Kilimanjaro to ensnare Ororo Munroe.",
     variants: {
-      'earth-19264': "In the reality of Legion, a telepath from Morocco, centuries old by his own account, who hides in the baby David Haller when Charles Xavier defeats him around 1955 and lives in his mind for three decades. Driven out, he takes Oliver Bird's body, recovers his own from the Mi-Go monks and, in the new timeline, makes peace with Charles.",
+      'earth-19264':
+        "In the reality of Legion, a telepath from Morocco, centuries old by his own account, who hides in the baby David Haller when Charles Xavier defeats him around 1955 and lives in his mind for three decades. Driven out, he takes Oliver Bird's body, recovers his own from the Mi-Go monks and, in the new timeline, makes peace with Charles.",
     },
   },
   'shard-bishop': {
@@ -3470,7 +3584,8 @@ export const characters = {
     origin: 'New York City',
     bio: 'Crime boss who has run New York for 30 years, with the police on his payroll and the mayors of his choosing. Cat Hardy, the singer he controlled, shoots him in 1933.',
     variants: {
-      'earth-92131': 'In the animated series Silvermane is an elderly crime lord, whose real name the show does not give, at war with the Kingpin for New York. The Tablet of Time makes him young again and keeps going until he is a baby, and the Vulture later swaps ages with him and makes him old again.',
+      'earth-92131':
+        'In the animated series Silvermane is an elderly crime lord, whose real name the show does not give, at war with the Kingpin for New York. The Tablet of Time makes him young again and keeps going until he is a baby, and the Vulture later swaps ages with him and makes him old again.',
     },
   },
   skye: {
@@ -3526,9 +3641,12 @@ export const characters = {
     origin: 'Queens, New York',
     bio: 'Friendly neighborhood web-slinger empowered by a spider bite.',
     variants: {
-      'earth-688': "In Sony's Spider-Man Universe he is born in 2003, four weeks early, at St. Timothy's hospital in Queens, the son of Richard and Mary Parker, with his uncle Ben beside his mother. The film never says his name.",
-      'earth-92131': 'In the animated series he is a college student who sells photos of Spider-Man to the Daily Bugle. In 1994 an alien suit bonds with him for a few days and makes him stronger and angrier, until the bell of an old church tears it off. In 1995 his mutation turns him into the Man-Spider until Mariah Crawford brings him back, and the Vulture steals his youth for a while. In 1996 he loses Mary Jane in limbo and proposes to the Mary Jane who comes back. In 1997 he marries her, learns that she is a clone, leads the heroes of the Secret Wars and the Spider-Men against Spider-Carnage, and sets off with Madame Web to find the real Mary Jane; by the end of the year they are together again in New York.',
-      'earth-96283': "In the Raimi films, a genetically engineered spider bites him on a school trip to Columbia University in 2002, and the death of his uncle Ben teaches him that with great power comes great responsibility. That autumn, as Spider-Man, he defeats the Green Goblin, his best friend's father, and tells Mary Jane they can only be friends to keep her safe.",
+      'earth-688':
+        "In Sony's Spider-Man films he is born in 2003, four weeks early, at St. Timothy's hospital in Queens, the son of Richard and Mary Parker, with his uncle Ben beside his mother. The film never says his name.",
+      'earth-92131':
+        'In the animated series he is a college student who sells photos of Spider-Man to the Daily Bugle. In 1994 an alien suit bonds with him for a few days and makes him stronger and angrier, until the bell of an old church tears it off. In 1995 his mutation turns him into the Man-Spider until Mariah Crawford brings him back, and the Vulture steals his youth for a while. In 1996 he loses Mary Jane in limbo and proposes to the Mary Jane who comes back. In 1997 he marries her, learns that she is a clone, leads the heroes of the Secret Wars and the Spider-Men against Spider-Carnage, and sets off with Madame Web to find the real Mary Jane; by the end of the year they are together again in New York.',
+      'earth-96283':
+        "In the Raimi films, a genetically engineered spider bites him on a school trip to Columbia University in 2002, and the death of his uncle Ben teaches him that with great power comes great responsibility. That autumn, as Spider-Man, he defeats the Green Goblin, his best friend's father, and tells Mary Jane they can only be friends to keep her safe. In 2004 he starts losing his powers, gives up being Spider-Man for a while, and gets them back to stop Doctor Octopus on an elevated train and at his pier; Harry and Mary Jane learn who he is.",
     },
   },
   'stan-lee-creator': {
@@ -3539,11 +3657,16 @@ export const characters = {
     factions: [],
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
-      'earth-616': 'In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard.',
-      'earth-10005': 'Around 2004, in the original timeline of the Fox films, he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.',
-      'earth-92131': "In a reality where Spider-Man is a comic-book character, he is his creator. After Spider-Carnage's defeat Spider-Man visits him there and takes him web-swinging to thank him.",
-      'earth-96283': 'In the Raimi films, in 2002, he pulls a girl out of the way of falling debris when the Green Goblin attacks the World Unity Festival in Times Square.',
-      'earth-701306': 'In the Fox Daredevil films, around 1982, young Matt Murdock stops him from stepping into traffic.',
+      'earth-616':
+        'In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard.',
+      'earth-10005':
+        'Around 2004, in the original timeline of the Fox films, he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.',
+      'earth-92131':
+        "In a reality where Spider-Man is a comic-book character, he is his creator. After Spider-Carnage's defeat Spider-Man visits him there and takes him web-swinging to thank him.",
+      'earth-96283':
+        "In the Raimi films, in 2002, he pulls a girl out of the way of falling debris when the Green Goblin attacks the World Unity Festival in Times Square. In 2004 he pulls a woman away from falling debris during Spider-Man's fight with Doctor Octopus at a bank.",
+      'earth-701306':
+        'In the Fox Daredevil films, around 1982, young Matt Murdock stops him from stepping into traffic.',
     },
   },
   'star-lord': {
@@ -3566,7 +3689,8 @@ export const characters = {
     origin: 'Brooklyn, New York',
     bio: 'Super-soldier leader of the Avengers and WWII war hero.',
     variants: {
-      'earth-92131': "In the animated series he fights beside Logan against the Red Skull in France in 1944, and is seen fighting Magneto's rebels in the erased world where Charles Xavier died in 1959. Around 1945 he leads the Six Forgotten Warriors and pushes the Red Skull into the vortex of his Doomsday Complex, where both are trapped for fifty years. Freed in 1997, he fights beside Spider-Man, goes back into the vortex with the Skull, and fights in the Beyonder's Secret Wars; later that year he and General Ross guard Gyrich and Trask at a facility built to hold the Hulk, and try to stop Rogue by the book. In 1998 he meets Logan again after about fifty years.",
+      'earth-92131':
+        "In the animated series he fights beside Logan against the Red Skull in France in 1944, and is seen fighting Magneto's rebels in the erased world where Charles Xavier died in 1959. Around 1945 he leads the Six Forgotten Warriors and pushes the Red Skull into the vortex of his Doomsday Complex, where both are trapped for fifty years. Freed in 1997, he fights beside Spider-Man, goes back into the vortex with the Skull, and fights in the Beyonder's Secret Wars; later that year he and General Ross guard Gyrich and Trask at a facility built to hold the Hulk, and try to stop Rogue by the book. In 1998 he meets Logan again after about fifty years.",
     },
   },
   'storm-ororo-munroe': {
@@ -3578,7 +3702,8 @@ export const characters = {
     factions: ['x-men', 'mutants'],
     bio: 'Veteran X-Men leader with atmospheric godlike control over weather patterns, summoning torrential blizzards, lightning strikes, hurricane gale-force winds, and tornado shields.',
     variants: {
-      'earth-10005': "In the original timeline of the Fox films, around 2004, she and Jean Grey find Nightcrawler in a church in Boston. At Alkali Lake she rescues the students William Stryker captured, with Nightcrawler, and breaks Jason Stryker's hold on Xavier with a snowstorm.",
+      'earth-10005':
+        "In the original timeline of the Fox films, around 2004, she and Jean Grey find Nightcrawler in a church in Boston. At Alkali Lake she rescues the students William Stryker captured, with Nightcrawler, and breaks Jason Stryker's hold on Xavier with a snowstorm.",
     },
   },
   'su-yin': {
@@ -3608,7 +3733,8 @@ export const characters = {
     origin: 'Brazil',
     bio: 'Brazilian mutant who absorbs and channels solar radiation to combust into a fiery solar plasma form capable of supersonic flight and devastating thermal energy blasts.',
     variants: {
-      'earth-92131': "In the animated series Roberto da Costa, heir to the da Costa fortune of Rio de Janeiro, is rescued from the Friends of Humanity by the X-Men in 1997 and stays at the mansion. When his mother hands him to Bastion's Prime Sentinels he flies for the first time, and he follows Magneto to Asteroid M as Sunspot. In 1998 he joins Cable's X-Force with Jubilee, and the two go back to the X-Men.",
+      'earth-92131':
+        "In the animated series Roberto da Costa, heir to the da Costa fortune of Rio de Janeiro, is rescued from the Friends of Humanity by the X-Men in 1997 and stays at the mansion. When his mother hands him to Bastion's Prime Sentinels he flies for the first time, and he follows Magneto to Asteroid M as Sunspot. In 1998 he joins Cable's X-Force with Jubilee, and the two go back to the X-Men.",
     },
   },
   sunturion: {
@@ -3777,7 +3903,8 @@ export const characters = {
     origin: 'New York',
     bio: 'War veteran waging a one-man war on organized crime.',
     variants: {
-      'earth-92131': "In the animated series he hunts Spider-Man, whom the news blames for Morbius's attacks, with his partner Microchip, and joins Kraven to bring down the Man-Spider. Later Anna Watson asks him to find Mary Jane, and he suspects Peter Parker.",
+      'earth-92131':
+        "In the animated series he hunts Spider-Man, whom the news blames for Morbius's attacks, with his partner Microchip, and joins Kraven to bring down the Man-Spider. Later Anna Watson asks him to find Mary Jane, and he suspects Peter Parker.",
     },
   },
   'the-seeker': {
@@ -3815,7 +3942,8 @@ export const characters = {
     origin: 'Asgard (Nine Realms)',
     bio: 'Asgardian God of Thunder, wielder of Mjolnir and Stormbreaker.',
     variants: {
-      'earth-92131': 'In the animated series he appears for a moment during the rampage of the Dark Phoenix. In 1995 his hammer summons the Fantastic Four against Ego, and he later keeps Galactus alive until Frankie Raye becomes his herald. In 1996 Dr. Donald Blake strikes his staff and becomes Thor to fight a gamma plague in Detroit beside the Hulk.',
+      'earth-92131':
+        'In the animated series he appears for a moment during the rampage of the Dark Phoenix. In 1995 his hammer summons the Fantastic Four against Ego, and he later keeps Galactus alive until Frankie Raye becomes his herald. In 1996 Dr. Donald Blake strikes his staff and becomes Thor to fight a gamma plague in Detroit beside the Hulk.',
     },
   },
   'thunderer-jerry-carstairs': {
@@ -3845,7 +3973,8 @@ export const characters = {
     factions: ['mutants'],
     bio: 'Mutant of the Children of the Shadow who helps Solarr hold Skull Mesa, until the town drives them out.',
     variants: {
-      'earth-10005': "In the original timeline of the Fox films he is one of Magneto's Brotherhood. Around 2004, posing as Senator Kelly's pilot, he helps bring him to Magneto, steals Cyclops' visor at the train station, and on Liberty Island Storm's lightning throws him into the water, apparently dead.",
+      'earth-10005':
+        "In the original timeline of the Fox films he is one of Magneto's Brotherhood. Around 2004, posing as Senator Kelly's pilot, he helps bring him to Magneto, steals Cyclops' visor at the train station, and on Liberty Island Storm's lightning throws him into the water, apparently dead.",
     },
   },
   'tombstone-noir': {
@@ -3858,7 +3987,8 @@ export const characters = {
     origin: 'New York City',
     bio: 'Former POW with unbreakable skin, left with nothing by the Great Depression, who joins Silvermane because he has little time left. Robbie Robertson cures him with a dose in the eye, and he leaves New York with his mother.',
     variants: {
-      'earth-92131': "In the animated series he is Robbie Robertson's boyhood friend Lonnie and Silvermane's man, who kidnaps Vanessa Fisk and Curt Connors in the fight over the Tablet of Time. In 1996 he works for Alisa Silvermane, tries to drag Robbie's son Randy into crime and is arrested.",
+      'earth-92131':
+        "In the animated series he is Robbie Robertson's boyhood friend Lonnie and Silvermane's man, who kidnaps Vanessa Fisk and Curt Connors in the fight over the Tablet of Time. In 1996 he works for Alisa Silvermane, tries to drag Robbie's son Randy into crime and is arrested.",
     },
   },
   'tony-stark': {
@@ -3871,7 +4001,8 @@ export const characters = {
     origin: 'New York / Malibu',
     bio: 'Genius, billionaire, playboy, philanthropist who forged the Iron Man armor and saved the universe.',
     variants: {
-      'earth-92131': "In the animated series he leads Force Works against the Mandarin from Stark Enterprises in Los Angeles, and keeps his secret when a robot double of him marries Julia Carpenter. In 1995 he helps the Avengers with the rescues in New York as Ego comes at Earth, his company builds the flying wing that beats Doctor Doom, half of Force Works walks out after he fakes his death, he wages the Armor Wars against his own stolen designs, and the Mandarin finally learns who he is. In 1996 Venom and Carnage attack a Stark Enterprises demonstration in New York, and Iron Man helps Spider-Man stop them. In 1997 Spider-Man summons him to the Beyonder's planet for the Secret Wars.",
+      'earth-92131':
+        "In the animated series he leads Force Works against the Mandarin from Stark Enterprises in Los Angeles, and keeps his secret when a robot double of him marries Julia Carpenter. In 1995 he helps the Avengers with the rescues in New York as Ego comes at Earth, his company builds the flying wing that beats Doctor Doom, half of Force Works walks out after he fakes his death, he wages the Armor Wars against his own stolen designs, and the Mandarin finally learns who he is. In 1996 Venom and Carnage attack a Stark Enterprises demonstration in New York, and Iron Man helps Spider-Man stop them. In 1997 Spider-Man summons him to the Beyonder's planet for the Secret Wars.",
     },
   },
   'trapster-peter-petruski': {
@@ -3918,7 +4049,8 @@ export const characters = {
     origin: 'Blue Area of the Moon',
     bio: "Cosmic observer stationed in the Moon's Blue Area sworn to a solemn vow of non-interference, which he repeatedly breaks to safeguard Earth's champions.",
     variants: {
-      'earth-92131': 'In the animated series he appears for a moment during the rampage of the Dark Phoenix. He also tries to hide the Earth from the Silver Surfer, warns the Fantastic Four about Galactus and boosts the Human Torch so he can fetch a weapon from the ship of Galactus.',
+      'earth-92131':
+        'In the animated series he appears for a moment during the rampage of the Dark Phoenix. He also tries to hide the Earth from the Silver Surfer, warns the Fantastic Four about Galactus and boosts the Human Torch so he can fetch a weapon from the ship of Galactus.',
     },
   },
   ultimo: {
@@ -3944,7 +4076,11 @@ export const characters = {
     color: '#64748b',
     role: 'secondary',
     status: 'deceased',
-    factions: ['commission-on-superhuman-activities', 'united-nations', 'x-factor'],
+    factions: [
+      'commission-on-superhuman-activities',
+      'united-nations',
+      'x-factor',
+    ],
     origin: 'Washington D.C., United States',
     bio: "United Nations liaison on mutant affairs, who arrests Magneto for trial and then works with the X-Men. Missing after Genosha, she is held by Bastion, and in the end she frees Magneto, saying that he was right. In 1998 she runs X-Factor, the government's mutant task force, and brands X-Force fugitives, until Mystique shoots her and takes her place.",
   },
@@ -4010,7 +4146,8 @@ export const characters = {
     origin: 'Northwest Territories, Canada',
     bio: 'Feral mutant predator possessing rapid cellular regeneration, feline fangs, razor-sharp claws, and an insatiable bloodlust; half-brother and eternal rival to Wolverine.',
     variants: {
-      'earth-10005': "In the Fox films he is Logan's half-brother, at his side in every war until Team X, and in 1979 he hunts down its members for William Stryker. In the original timeline he later serves Magneto: around 2004 he ambushes Logan and Rogue in Alberta and helps take Rogue, and Cyclops blasts him off the Statue of Liberty.",
+      'earth-10005':
+        "In the Fox films he is Logan's half-brother, at his side in every war until Team X, and in 1979 he hunts down its members for William Stryker. In the original timeline he later serves Magneto: around 2004 he ambushes Logan and Rogue in Alberta and helps take Rogue, and Cyclops blasts him off the Statue of Liberty.",
     },
   },
   'victor-von-doom': {
@@ -4078,7 +4215,8 @@ export const characters = {
     origin: 'Philadelphia',
     bio: 'Colonel James Rhodes, heavily armored Avenger.',
     variants: {
-      'earth-92131': "In the animated series he is James Rhodes of Force Works, whose mind MODOK's E.L.F. once takes over. In the 1993 that Cable erases, he watches the Senate hearing on the plague at S.H.I.E.L.D. In 1995 he gives up the armor after nearly failing Iron Man in a flood, puts it back on to follow him to the planet Elysian, and fights him in the Armor Wars. In 1996 he fights Venom beside Spider-Man in New York.",
+      'earth-92131':
+        "In the animated series he is James Rhodes of Force Works, whose mind MODOK's E.L.F. once takes over. In the 1993 that Cable erases, he watches the Senate hearing on the plague at S.H.I.E.L.D. In 1995 he gives up the armor after nearly failing Iron Man in a flood, puts it back on to follow him to the planet Elysian, and fights him in the Armor Wars. In 1996 he fights Venom beside Spider-Man in New York.",
     },
   },
   'warlock-technarch': {
@@ -4163,7 +4301,8 @@ export const characters = {
     origin: 'United States',
     bio: 'Ruthless military intelligence colonel obsessed with harvesting mutant biology, commander of Team X and the architect of the Weapon X Adamantium procedure and Weapon XI.',
     variants: {
-      'earth-10005': "In the original timeline of the Fox films, around 2004, he controls Nightcrawler with his son Jason's serum to attack the President, raids Xavier's school and builds a copy of Cerebro at Alkali Lake to kill every mutant. Magneto turns it against humans, and the bursting dam kills Stryker, chained by Logan to a helicopter's wheel.",
+      'earth-10005':
+        "In the original timeline of the Fox films, around 2004, he controls Nightcrawler with his son Jason's serum to attack the President, raids Xavier's school and builds a copy of Cerebro at Alkali Lake to kill every mutant. Magneto turns it against humans, and the bursting dam kills Stryker, chained by Logan to a helicopter's wheel.",
     },
   },
   'william-stryker-sr': {
@@ -4183,8 +4322,10 @@ export const characters = {
     factions: ['fisk-enterprises', 'insidious-six'],
     bio: 'Crime lord known as the Kingpin, who poses as a legitimate businessman.',
     variants: {
-      'earth-92131': "In the animated series he is in public one of New York's leading philanthropists, in secret the Kingpin. He hires Alistair Smythe to build Spider-Slayers, forms the Insidious Six to destroy Spider-Man and wars with the crime lord Silvermane; his son Richard frames Peter Parker, and Daredevil reveals to Spider-Man who he is. He pays for Peter's wedding, then sends the Six after the Red Skull's Doomsday Device and loses it when the Chameleon betrays him.",
-      'earth-701306': 'In the Fox films he is the hitman of the mob boss Fallon, and around 1982 he kills Jack Murdock. In 2002, as the Kingpin, he has Bullseye kill Nikolaos Natchios and Elektra; Daredevil beats him in his office, and he is arrested.',
+      'earth-92131':
+        "In the animated series he is in public one of New York's leading philanthropists, in secret the Kingpin. He hires Alistair Smythe to build Spider-Slayers, forms the Insidious Six to destroy Spider-Man and wars with the crime lord Silvermane; his son Richard frames Peter Parker, and Daredevil reveals to Spider-Man who he is. He pays for Peter's wedding, then sends the Six after the Red Skull's Doomsday Device and loses it when the Chameleon betrays him.",
+      'earth-701306':
+        'In the Fox films he is the hitman of the mob boss Fallon, and around 1982 he kills Jack Murdock. In 2002, as the Kingpin, he has Bullseye kill Nikolaos Natchios and Elektra; Daredevil beats him in his office, and he is arrested.',
     },
   },
   'winston-noir': {
@@ -4258,6 +4399,6 @@ export const characters = {
     factions: [],
     bio: 'Worker at a Nevada nuclear plant whose experiment with Bruce Banner turns him into Zzzax, a creature of electricity. The Hulk drags him into the water below Hoover Dam, and he turns human again.',
   },
-} as const satisfies Record<string, CharacterInput>;
+} as const satisfies Record<string, CharacterInput>
 
-export type CharacterId = keyof typeof characters;
+export type CharacterId = keyof typeof characters

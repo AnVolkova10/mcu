@@ -68,7 +68,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'ruby-williams-noir': ['Ruby'],
   'silvermane-noir': ['Finn Byrne'],
   'spider-carnage': ['Peter Parker'],
-  'stan-lee-creator': ['The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing'],
+  'stan-lee-creator': ['The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris'],
   'sunspot-roberto-da-costa': ['Roberto'],
   'syd-barrett': ['Sydney Barrett'],
   taina: ['Maria Taina Elizando'],
@@ -90,6 +90,7 @@ const NOT_THEM: Record<string, readonly string[]> = {
   'miss-america-madeline-joyce': ['David Hayter'],
   'monica-rambeau': ['Azari Akbar'],
   'peggy-carter': ['Carole Ruggier'],
+  'stan-lee-creator': ['Grant Curtis'],
   'steve-rogers': ['Kathy Garver'],
   wasp: ['Hayley Lovitt'],
 };
