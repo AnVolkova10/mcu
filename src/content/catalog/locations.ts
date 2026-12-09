@@ -653,6 +653,13 @@ export const locations = {
     kind: 'space',
     node: 'svartalfheim',
   },
+  'cray-cray-soundstage': {
+    name: 'Music Video Soundstage',
+    place: 'West Chelsea, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7497, -74.0022],
+  },
   'cuban-missile-crisis-naval-quarantine-line': {
     name: 'Embargo Line',
     place: 'Off the coast of Cuba',

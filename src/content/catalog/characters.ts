@@ -4326,6 +4326,15 @@ export const characters = {
     factions: [],
     bio: "Reporter who interviews Beast at the mansion and learns that Scott Summers gave up his son. She is one of Bastion's sleeper Prime Sentinels, and wakes as one in the mansion's basement.",
   },
+  'trish-walker': {
+    name: 'Trish Walker',
+    color: '#db2777',
+    role: 'anti-hero',
+    status: 'alive',
+    factions: [],
+    origin: 'New York City',
+    bio: "Former child star of It's Patsy and Jessica Jones's adoptive sister. In 2005 she tries a pop career with \"I Want Your Cray Cray\" and checks into rehab soon after.",
+  },
   triton: {
     name: 'Triton',
     color: '#0d9488',

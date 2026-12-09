@@ -1210,6 +1210,16 @@ export const productions = {
     description: 'In 2006, in Detroit, Blade makes Krista Starr, a soldier turned by Marcus Van Sciver of the House of Chthon, his spy, and learns that Aurora, the vaccine Marcus makes for the Pure Bloods, is a virus that kills only them; he releases it on them at their Conclave in Toronto.',
     poster: '/bdpbXGczc9zvRyYVUvNci1KWnfx.jpg',
   },
+  'i-want-your-cray-cray': {
+    kind: 'special',
+    title: 'I Want Your Cray Cray (Full Video)',
+    released: '2018',
+    network: 'Netflix',
+    universe: 'earth-616',
+    status: 'audited',
+    verified: true,
+    description: "Trish Walker's 2005 music video, seen for a few seconds in Jessica Jones season 2. Marvel and Netflix released it in full in 2018, with in-universe captions in the style of VH1's Pop-Up Video.",
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

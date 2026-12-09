@@ -1297,6 +1297,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'trevor-fitzroy': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/95/Fitzroy.jpg/revision/latest/scale-to-width-down/271?cb=20131021180530',
   },
+  'trish-walker': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/80/Trish_Walker.jpg/revision/latest/scale-to-width-down/215?cb=20221120194040',
+  },
   'triton': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/b/bd/Triton.jpg/revision/latest/scale-to-width-down/300?cb=20131021232604',
   },

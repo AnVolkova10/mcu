@@ -121,6 +121,7 @@ const PAGES: Record<string, Record<string, string>> = {
   'syd-barrett': { 'earth-19264': 'Sydney Barrett' },
   tattoo: { 'earth-701306': 'Tudo Sokuto' },
   'the-punisher': { 'earth-616': 'Punisher' },
+  'trish-walker': { 'earth-616': 'Hellcat' },
   'typhoid-mary': { 'earth-701306': 'Mary Walker (Earth-701306)' },
   'ulysses-klaw': { 'earth-92131': 'Klaw' },
   'victor-von-doom': { 'earth-121698': 'Victor von Doom (Earth-121698)' },
