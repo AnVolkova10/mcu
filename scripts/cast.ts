@@ -29,6 +29,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'ben-urich': ['Urich'],
   'charles-xavier': ['Xavier'],
   'constance-webb': ['Constance'],
+  coulson: ['Agent Coulson'],
   'dennis-carradine': ['Carjacker'],
   'dieter-reinhardt': ['Reinhardt'],
   dracula: ['Drake', 'Drake Creature'],
@@ -38,8 +39,10 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'gabrielle-xavier': ['Gabrielle'],
   'gitano-dragonetti': ['Dragonetti'],
   'glenn-talbot': ['Major Talbot'],
+  'happy-hogan': ['Hogan'],
   'henry-gyrich': ['Henry Gyrich', 'Henry Guyrich'],
   'herbert-landon': ['Landon'],
+  'ho-yinsen': ['Yinsen'],
   'howard-walters-noir': ['Walters'],
   'jared-nomak': ['Nomak'],
   'jason-stryker': ['Jason 143'],
@@ -96,6 +99,7 @@ const NOT_THEM: Record<string, readonly string[]> = {
   'charles-xavier': ['Laurence Belcher', 'Beth Goddard'],
   'david-haller': ['Luke Roessler'],
   'en-sabah-nur-apocalypse': ['Brendan Pedder'],
+  'howard-stark': ['Gerard Sanders'], // only a photo of Howard in Iron Man
   'jean-grey': ['Haley Ramm'], // young Jean in X-Men: The Last Stand
   'miss-america-madeline-joyce': ['David Hayter'],
   'monica-rambeau': ['Azari Akbar'],

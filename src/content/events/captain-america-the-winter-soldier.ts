@@ -13,7 +13,7 @@ export default defineEvents('captain-america-the-winter-soldier', [
       'howard-stark',
       { name: 'María Stark', presumed: false },
     ],
-    alsoIn: ['iron-man', 'captain-america-civil-war'],
+    alsoIn: ['captain-america-civil-war'],
   },
   {
     id: 'shield-falls-hydra-exposed',

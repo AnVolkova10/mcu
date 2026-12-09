@@ -234,6 +234,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'chester-phillips': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/02/Chester_Phillips.png/revision/latest/scale-to-width-down/186?cb=20171028203842',
   },
+  'christine-everhart': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/ef/Christine_Everhart_Infobox.PNG/revision/latest/scale-to-width-down/209?cb=20160424212715',
+  },
   'chupa': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/e/ea/Chupa.jpg/revision/latest/scale-to-width-down/281?cb=20090529184636',
   },
@@ -528,6 +531,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'hannibal-king': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b0/Blade_trinity_05.jpg/revision/latest/scale-to-width-down/225?cb=20100508164741',
   },
+  'happy-hogan': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/89/Happy_Hogan_Infobox.png/revision/latest/scale-to-width-down/192?cb=20240807203350',
+  },
   'harry-osborn': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/79/GGharry.jpg/revision/latest/scale-to-width-down/300?cb=20080729011743',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/d/d5/Harry_Osborn.jpg/revision/latest/scale-to-width-down/231?cb=20080414075452',
@@ -627,6 +633,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'jarko-grimwood': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/9/9d/Jarko_Grimwood.jpg/revision/latest/scale-to-width-down/300?cb=20090531215439',
+  },
+  'jarvis-ai': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/bf/JARVIS.png/revision/latest/scale-to-width-down/289?cb=20230923172229',
   },
   'jason-stryker': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/0/0f/X2-Jason-Stryker.png/revision/latest/window-crop/width/300/x-offset/222/y-offset/29/window-width/267/window-height/267?cb=20241028202851',
@@ -976,6 +985,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'o-neil': {
     'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/6/6a/O%27Neil_MW.png/revision/latest/scale-to-width-down/246?cb=20251217215107',
   },
+  'obadiah-stane': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ad/Obadiah_Stane.png/revision/latest/scale-to-width-down/225?cb=20141129030124',
+  },
   'odin': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/02/Odin_Infobox.png/revision/latest/scale-to-width-down/237?cb=20250203212940',
   },
@@ -1005,6 +1017,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'peggy-carter': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6b/Peggy_Carter_Infobox.png/revision/latest/scale-to-width-down/262?cb=20250209154948',
+  },
+  'pepper-potts': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d4/Rescue_Infobox.png/revision/latest/scale-to-width-down/172?cb=20231025192612',
   },
   'pietro': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1e/Quicksilver_Infobox.jpg/revision/latest/scale-to-width-down/242?cb=20241211144208',
@@ -1060,6 +1075,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'raven-darkholme': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/7/7e/Raven_promo.jpg/revision/latest/scale-to-width-down/207?cb=20120405100857',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/3/3e/Mystique.jpg/revision/latest/scale-to-width-down/300?cb=20120908164903',
+  },
+  'raza': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4e/Raza_Hamidmi_al-Wazar_Infobox.jpg/revision/latest/scale-to-width-down/206?cb=20261105033959',
   },
   'red-skull': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6d/Red_Skull_Infobox.png/revision/latest/scale-to-width-down/207?cb=20190808103105',

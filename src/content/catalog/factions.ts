@@ -128,6 +128,7 @@ export const factions = {
   sword: { name: 'S.W.O.R.D.' },
   symbiotes: { name: 'Symbiotes' },
   'team-x': { name: 'Team X' },
+  'ten-rings': { name: 'Ten Rings' },
   'the-hand': { name: 'The Hand' },
   'the-marvels': { name: 'The Marvels' },
   'thieves-guild': { name: 'Thieves Guild' },

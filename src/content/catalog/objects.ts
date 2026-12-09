@@ -47,6 +47,11 @@ export const objects = {
     kind: 'cosmetic',
     description: "The floating chair of Alistair Smythe, who cannot walk. Norman Osborn offers to build it if Alistair's father, Spencer, destroys Spider-Man, and Alistair moves in it as he builds Spider-Slayers for the Kingpin.",
   },
+  'arc-reactor': {
+    name: 'Arc Reactor',
+    kind: 'technology',
+    description: "Stark Industries' power source. A big one, built as a publicity stunt, powers the company's factory in Long Beach. In 2008, in a Ten Rings cave, Tony Stark builds a miniature one to keep the shrapnel out of his heart and power his first armor; back home he builds a stronger one, and Pepper Potts keeps the first in a glass case. Obadiah Stane steals the new one for his own armor, Tony survives with the first, and Pepper overloads the big one to stop Stane.",
+  },
   aurora: {
     name: 'Aurora',
     kind: 'material',
@@ -325,7 +330,17 @@ export const objects = {
   'iron-man-armor': {
     name: 'Iron Man Armor',
     kind: 'weapon',
-    description: 'The armor of Tony Stark, Iron Man, rebuilt again and again. Its stolen designs end up in the armors of his enemies, and the Mandarin learns who he is when it fails at the Heart of Darkness.',
+    description: 'The armor of Tony Stark, Iron Man, rebuilt again and again. In 2008 he builds the first one with Ho Yinsen in a Ten Rings cave in Afghanistan and flies out in it; back home he builds a second one and a third in gold-titanium alloy painted hot rod red, and frees Gulmira in it, while Obadiah Stane has his own built from the wreck of the first. In the animated series its stolen designs end up in the armors of his enemies, and the Mandarin learns who he is when it fails at the Heart of Darkness.',
+  },
+  'iron-monger-armor': {
+    name: 'Iron Monger Armor',
+    kind: 'weapon',
+    description: "The giant armor Obadiah Stane has built in Sector 16, under the big arc reactor of Stark Industries, from the wreck of Tony Stark's first one. In 2008, powered by the reactor he tears out of Tony's chest, it fights Iron Man until Pepper Potts overloads the big reactor and Stane dies.",
+  },
+  'jericho-missile': {
+    name: 'Jericho Missile',
+    kind: 'weapon',
+    description: "Stark Industries' new missile, the first to use its repulsor technology. In 2008 Tony Stark demonstrates it in Kunar Province, and the Ten Rings, who already have his guns, want him to build them one.",
   },
   'karen-jenson-cure': {
     name: "Karen Jenson's Cure",

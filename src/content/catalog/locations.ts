@@ -192,6 +192,13 @@ export const locations = {
     coords: [45.88, 12.72],
     approximate: true,
   },
+  'bagram-air-base': {
+    name: 'Bagram Air Base',
+    place: 'Bagram, Parwan',
+    country: 'Afghanistan',
+    kind: 'earth',
+    coords: [34.9391, 69.2765],
+  },
   'banner-desert-lab': {
     name: "Banner's Desert Lab",
     place: 'New Mexico desert',
@@ -389,6 +396,13 @@ export const locations = {
     kind: 'earth',
     coords: [35.5, -97.5],
     approximate: true,
+  },
+  'caesars-palace': {
+    name: 'Caesars Palace',
+    place: 'Las Vegas, Nevada',
+    country: 'United States',
+    kind: 'earth',
+    coords: [36.1166, -115.1768],
   },
   'cafe-de-la-paix': {
     name: 'Café on Rue de la Paix',
@@ -839,6 +853,13 @@ export const locations = {
     kind: 'earth',
     coords: [34.053, -118.262],
   },
+  'edwards-air-force-base': {
+    name: 'Edwards Air Force Base',
+    place: 'Kern County, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.9215, -117.9095],
+  },
   'ego-the-living-planet-orbit': {
     name: 'Ego, the Living Planet',
     country: 'Space',
@@ -1118,6 +1139,13 @@ export const locations = {
     country: 'Switzerland',
     kind: 'earth',
     coords: [46.4751, 7.2862],
+  },
+  gulmira: {
+    name: 'Gulmira',
+    place: 'Kunar',
+    country: 'Afghanistan',
+    kind: 'earth',
+    coords: [34.815, 70.98],
   },
   'guthrie-farm': {
     name: 'Guthrie Farm',
@@ -1599,6 +1627,13 @@ export const locations = {
     place: 'Another dimension',
     kind: 'dimension',
     node: 'kun-lun',
+  },
+  'kunar-province': {
+    name: 'Kunar Province',
+    place: 'Kuz Narang, Kunar',
+    country: 'Afghanistan',
+    kind: 'earth',
+    coords: [34.7707, 71.0738],
   },
   'lagos-warlord-compound-and-adamantium-extraction-site': {
     name: 'Diamond Trafficking Office',
@@ -3068,6 +3103,13 @@ export const locations = {
     kind: 'earth',
     coords: [33.8206, -118.153],
   },
+  'stark-malibu-mansion': {
+    name: "Tony Stark's Mansion",
+    place: 'Point Dume, Malibu, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.0016, -118.8067],
+  },
   'stark-pictures-motion-picture-studio': {
     name: 'Stark Pictures',
     place: 'Hollywood, California',
@@ -3230,6 +3272,13 @@ export const locations = {
     country: 'Switzerland',
     kind: 'earth',
     coords: [46.2029, 6.1437],
+  },
+  'ten-rings-base': {
+    name: 'Ten Rings Base',
+    place: 'Kunar',
+    country: 'Afghanistan',
+    kind: 'earth',
+    coords: [34.795, 71.015],
   },
   'tequila-mockingbird-bar': {
     name: 'Tequila Mockingbird Bar',
@@ -3552,6 +3601,13 @@ export const locations = {
     place: 'Wakanda',
     kind: 'earth',
     coords: [5.75, 35.2],
+  },
+  'walt-disney-concert-hall': {
+    name: 'Walt Disney Concert Hall',
+    place: 'Downtown Los Angeles, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.0554, -118.2499],
   },
   'war-dogs-headquarters': {
     name: 'War Dogs Headquarters',

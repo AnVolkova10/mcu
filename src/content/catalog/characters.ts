@@ -763,6 +763,14 @@ export const characters = {
     origin: 'United States',
     bio: 'No-nonsense US Army colonel and military head of the Strategic Scientific Reserve during World War II.',
   },
+  'christine-everhart': {
+    name: 'Christine Everhart',
+    color: '#c084fc',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: 'Vanity Fair reporter who calls Tony Stark the Merchant of Death and spends the night at his house. In 2008 she shows him that Stark weapons are in the hands of the Ten Rings in Gulmira, and is at the press conference where he says he is Iron Man.',
+  },
   chupa: {
     name: 'Chupa',
     color: '#d97706',
@@ -1775,6 +1783,14 @@ export const characters = {
     factions: ['nightstalkers'],
     bio: "Vampire hunter of the Nightstalkers who spent five years as Danica Talos's vampire, until Sommerfield cured him. In 2004 he and Abigail Whistler rescue Blade from the police; he survives Drake's knife and Danica's torture, and kills Jarko Grimwood.",
   },
+  'happy-hogan': {
+    name: 'Happy Hogan',
+    color: '#4ade80',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['stark-industries'],
+    bio: "Tony Stark's driver and bodyguard. In 2008 he drives Tony and Pepper Potts from the plane that brings Tony back from Afghanistan to a cheeseburger and to his press conference.",
+  },
   'harry-osborn': {
     name: 'Harry Osborn',
     color: '#2dd4bf',
@@ -1859,14 +1875,13 @@ export const characters = {
     bio: 'Master of Mount Wundagore and its knights, men he has made from animals. He captures Magneto, the twins and Wolverine, reveals that Magneto is the father of Quicksilver and the Scarlet Witch, and turns Wolverine into a wolf, then escapes when the X-Men arrive.',
   },
   'ho-yinsen': {
-    name: 'Professor Ho Yinsen',
-    alias: 'Ho Yinsen',
+    name: 'Ho Yinsen',
     color: '#fbbf24',
     role: 'hero',
     status: 'deceased',
     factions: [],
-    origin: 'Timbetpal, Asia',
-    bio: 'Physicist held captive with Tony Stark in Afghanistan. He helps Tony build the first Iron Man armor and dies so that Tony can escape.',
+    origin: 'Gulmira, Afghanistan',
+    bio: "A doctor from Gulmira held captive by the Ten Rings in Afghanistan with Tony Stark, whom he had once met at a conference in Bern. In 2008 he keeps the shrapnel out of Tony's heart with an electromagnet, helps him build the first Iron Man armor and dies buying him time to escape.",
   },
   hobgoblin: {
     name: 'Jason Phillips',
@@ -2088,6 +2103,14 @@ export const characters = {
     status: 'deceased',
     factions: [],
     bio: "The Talos siblings' bodyguard, who keeps a vampire Pomeranian. In 2004 Hannibal King kills him.",
+  },
+  'jarvis-ai': {
+    name: 'Jarvis',
+    color: '#2dd4bf',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['stark-industries', 'artificial-intelligences'],
+    bio: "Tony Stark's artificial intelligence, who runs his house in Malibu. In 2008 he helps Tony build and fly his new armors.",
   },
   'jason-stryker': {
     name: 'Jason Stryker',
@@ -3239,6 +3262,14 @@ export const characters = {
     factions: [],
     bio: 'Paramedic who works with Cassie Webb and Ben Parker in New York. In 2003 he dies in a crash on the way back from a call at the old Pepsi-Cola bottling plant by the docks, a death Cassie foresaw but could not stop.',
   },
+  'obadiah-stane': {
+    name: 'Obadiah Stane',
+    color: '#6b7280',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['stark-industries'],
+    bio: "Howard Stark's partner, who ran Stark Industries until Tony took over at 21. In 2008 he pays the Ten Rings to kill Tony, sells them Stark weapons, builds his own armor from Tony's first one and dies when Pepper Potts overloads the big arc reactor.",
+  },
   odin: {
     name: 'Odin Borson',
     color: '#fbbf24',
@@ -3340,6 +3371,14 @@ export const characters = {
     factions: ['ssr', 'shield', 'howling-commandos'],
     origin: 'London, England',
     bio: 'Founding director of S.H.I.E.L.D. and legendary SSR field agent.',
+  },
+  'pepper-potts': {
+    name: 'Pepper Potts',
+    color: '#f472b6',
+    role: 'hero',
+    status: 'alive',
+    factions: ['stark-industries'],
+    bio: "Tony Stark's personal assistant. In 2008 she helps him swap the reactor in his chest and keeps the first one in a glass case, finds Obadiah Stane's betrayal in his files and overloads the big arc reactor to stop him.",
   },
   pietro: {
     name: 'Pietro Maximoff',
@@ -3517,6 +3556,14 @@ export const characters = {
     status: 'deceased',
     factions: [],
     bio: "FBI agent whose wife and daughter were killed by a serial killer. In 2006 he follows a vampire's trail of killings to Detroit and learns that vampires are real; he joins Blade, and in northern Michigan, after Charlotte bites him, Blade kills him at his own request.",
+  },
+  raza: {
+    name: 'Raza',
+    color: '#65a30d',
+    role: 'villain',
+    status: 'presumably-dead',
+    factions: ['ten-rings'],
+    bio: 'Leader of the Ten Rings cell that holds Tony Stark captive in Afghanistan in 2008, paid by Obadiah Stane to kill him. Tony burns his face when he escapes, and when Raza offers Stane the wreck of the first armor, Stane paralyzes him and has his men killed.',
   },
   'red-skull': {
     name: 'Johann Schmidt',
@@ -3989,7 +4036,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616':
-        'In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard.',
+        'In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as "Hef" at his benefit at the Disney Concert Hall.',
       'earth-10005':
         "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':
