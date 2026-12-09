@@ -73,7 +73,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'shen-lu-wei': ['Shen'],
   'silvermane-noir': ['Finn Byrne'],
   'spider-carnage': ['Peter Parker'],
-  'stan-lee-creator': ['The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris', 'Man in Times Square', 'Willie Lumpkin'],
+  'stan-lee-creator': ['The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris', 'Man in Times Square', 'Willie Lumpkin', 'Waterhose Man'],
   'sue-storm': ['Sue Storm'],
   'sunspot-roberto-da-costa': ['Roberto'],
   'syd-barrett': ['Sydney Barrett'],
@@ -90,10 +90,12 @@ const CREDITED_AS: Record<string, readonly string[]> = {
 
 /** Credits that name the character but are not them: child versions, doubles, other people under the same title. */
 const NOT_THEM: Record<string, readonly string[]> = {
+  'archangel-warren-worthington': ['Cayden Boyd'], // young Warren in X-Men: The Last Stand
   'captain-stacy': ['Becky Ann Baker'], // Mrs. Stacy: without titles, both read "stacy"
   'charles-xavier': ['Laurence Belcher', 'Beth Goddard'],
   'david-haller': ['Luke Roessler'],
   'en-sabah-nur-apocalypse': ['Brendan Pedder'],
+  'jean-grey': ['Haley Ramm'], // young Jean in X-Men: The Last Stand
   'miss-america-madeline-joyce': ['David Hayter'],
   'monica-rambeau': ['Azari Akbar'],
   'peggy-carter': ['Carole Ruggier'],

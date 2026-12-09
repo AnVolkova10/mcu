@@ -87,6 +87,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'archangel-warren-worthington': [
     { actor: 'Ben Hardy', universe: 'earth-10005', productions: ['x-men-apocalypse'], photo: '/qCV3G1OHTJgPHX9kbWEBbS9RwVJ.jpg' },
+    { actor: 'Ben Foster', universe: 'earth-10005', productions: ['x-men-the-last-stand'], photo: '/p5FlM9OOStD9I0Nm3GGlhaiAC5r.jpg' },
     { actor: 'Stephen Ouimette', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s3'], voice: true, photo: '/kk7rbjYnNNgLN1f853vRepd3GcA.jpg' },
     { actor: 'Christopher Barger', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true },
   ],
@@ -194,6 +195,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Chris Potter', universe: 'earth-92131', productions: ['x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/buOqRGFZH26b3E9UnxFBphRg9ON.jpg' },
   ],
   'callisto': [
+    { actor: 'Dania Ramirez', universe: 'earth-10005', productions: ['x-men-the-last-stand'], photo: '/jfRcoVQLnLb90fnUr3waktfRUYE.jpg' },
     { actor: 'Susan Roman', universe: 'earth-92131', productions: ['x-men-tas-s1', 'x-men-tas-s4'], voice: true, photo: '/vyWyOdnKcoNf40ytZSy6qlIIr9p.jpg' },
     { actor: 'Courtenay Taylor', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/f58KNRoimAh5Irddrek2mtPEBam.jpg' },
   ],
@@ -220,8 +222,8 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Jim Cummings', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg' },
   ],
   'charles-xavier': [
+    { actor: 'Patrick Stewart', universe: 'earth-10005', productions: ['x-men-days-of-future-past', 'x-men-origins-wolverine', 'x-men-the-last-stand', 'x-men-2000', 'x2'], photo: '/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg' },
     { actor: 'James McAvoy', universe: 'earth-10005', productions: ['x-men-first-class', 'x-men-days-of-future-past', 'x-men-dark-phoenix', 'x-men-apocalypse'], photo: '/u4REKbm3zhFI2J5tVyqRovGRYUJ.jpg' },
-    { actor: 'Patrick Stewart', universe: 'earth-10005', productions: ['x-men-days-of-future-past', 'x-men-origins-wolverine', 'x-men-2000', 'x2'], photo: '/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg' },
     { actor: 'Harry Lloyd', universe: 'earth-19264', productions: ['legion-s3'], photo: '/qZSf6OzRpDaZdOCX6pynSRp6jVV.jpg' },
     { actor: 'Cedric Smith', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/wW6TtXWBChAD4ANSxVV8r6g8aw5.jpg' },
     { actor: 'Ross Marquand', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1'], voice: true, photo: '/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg' },
@@ -248,7 +250,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Jessica Henwick', universe: 'earth-616', productions: ['iron-fist-s1', 'the-defenders-s1', 'luke-cage-s2', 'iron-fist-s2'], photo: '/ayMJbMeg68uJyirPKmcAtHYML8r.jpg' },
   ],
   'colossus-piotr-rasputin': [
-    { actor: 'Daniel Cudmore', universe: 'earth-10005', productions: ['x2', 'x-men-days-of-future-past'], photo: '/zX4bU9mIUNQqNqppF3GbvSzkNCo.jpg' },
+    { actor: 'Daniel Cudmore', universe: 'earth-10005', productions: ['x2', 'x-men-the-last-stand', 'x-men-days-of-future-past'], photo: '/zX4bU9mIUNQqNqppF3GbvSzkNCo.jpg' },
     { actor: 'Robert Cait', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/jOAF5DUhynQyaYeywSINwjuPPM9.jpg' },
   ],
   'constance-webb': [
@@ -275,7 +277,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Tim Guinee', universe: 'earth-26320', productions: ['blade-1998'], photo: '/4ceLJK0hD8DhRBARGxfodluK8Bh.jpg' },
   ],
   'cyclops-scott-summers': [
-    { actor: 'James Marsden', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/lf7OnfKZnMgNh9b98764tqSocGK.jpg' },
+    { actor: 'James Marsden', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-the-last-stand', 'x-men-days-of-future-past'], photo: '/lf7OnfKZnMgNh9b98764tqSocGK.jpg' },
     { actor: 'Tye Sheridan', universe: 'earth-10005', productions: ['x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/d5ZS2fjqC98cIGkhEGX0fRYhku4.jpg' },
     { actor: 'Tim Pocock', universe: 'earth-10005', productions: ['x-men-origins-wolverine'], photo: '/eF9yUeopDZ7UWcOGf4w44FZSXRT.jpg' },
     { actor: 'Norm Spencer', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/2UgkhRFpZtGhEdbCkkeBfuwujTk.jpg' },
@@ -397,7 +399,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'erik-lehnsherr': [
     { actor: 'Michael Fassbender', universe: 'earth-10005', productions: ['x-men-first-class', 'x-men-days-of-future-past', 'x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg' },
-    { actor: 'Ian McKellen', universe: 'earth-10005', productions: ['x-men-2000', 'x-men-days-of-future-past', 'x2'], photo: '/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg' },
+    { actor: 'Ian McKellen', universe: 'earth-10005', productions: ['x-men-2000', 'x-men-days-of-future-past', 'x-men-the-last-stand', 'x2'], photo: '/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg' },
     { actor: 'David Hemblen', universe: 'earth-92131', productions: ['x-men-tas-s1', 'x-men-tas-s4', 'x-men-tas-s5'], voice: true, photo: '/J4P6glhqi6wAVODKkuhiZm2dzM.jpg' },
     { actor: 'Matthew Waterson', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1'], voice: true, photo: '/eqL4KlMVQrL5yZrF1YDXKz5gHIj.jpg' },
   ],
@@ -527,8 +529,8 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'hank-mccoy': [
     { actor: 'Nicholas Hoult', universe: 'earth-10005', productions: ['x-men-first-class', 'x-men-days-of-future-past', 'x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/pXm8GWTm9eIA8pUGOjvmYjlxamu.jpg' },
+    { actor: 'Kelsey Grammer', universe: 'earth-10005', productions: ['x-men-days-of-future-past', 'x-men-the-last-stand'], photo: '/qn38jJHEqRBsj50Gqo2uM38fgJx.jpg' },
     { actor: 'Steve Bacic', universe: 'earth-10005', productions: ['x2'], photo: '/aGEGpzzXuggaLCU0wTaVHbBdYYu.jpg' },
-    { actor: 'Kelsey Grammer', universe: 'earth-10005', productions: ['x-men-days-of-future-past'], photo: '/qn38jJHEqRBsj50Gqo2uM38fgJx.jpg' },
     { actor: 'George Buza', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1', 'x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/dQ3auD3785T0o5kJK67HmocMQR2.jpg' },
   ],
   'hannibal-king': [
@@ -587,7 +589,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Linda Holdahl', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true, photo: '/4rrKFFphe1N0xGVeLeGaIvMZgxW.jpg' },
   ],
   'iceman-bobby-drake': [
-    { actor: 'Shawn Ashmore', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/tXA1gFtsp9HWnzlQsaZSoZC8L4r.jpg' },
+    { actor: 'Shawn Ashmore', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-the-last-stand', 'x-men-days-of-future-past'], photo: '/tXA1gFtsp9HWnzlQsaZSoZC8L4r.jpg' },
   ],
   'impossible-man': [
     { actor: 'Jess Harnell', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/zQ2zg7PL3ut4JhfXMKSRV4FMnxR.jpg' },
@@ -630,7 +632,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Reggie Austin', universe: 'earth-616', productions: ['agent-carter-s2'], photo: '/xTPTJVFA0z3NCR5PDzE9yPhBFGL.jpg' },
   ],
   'jean-grey': [
-    { actor: 'Famke Janssen', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/uvZGwNsLqe9NyA57Qlt46IkO8Bd.jpg' },
+    { actor: 'Famke Janssen', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/uvZGwNsLqe9NyA57Qlt46IkO8Bd.jpg' },
     { actor: 'Sophie Turner', universe: 'earth-10005', productions: ['x-men-dark-phoenix', 'x-men-apocalypse'], photo: '/8ur4aHFakVCinWk0cvrGO8qAUhv.jpg' },
     { actor: 'Catherine Disher', universe: 'earth-92131', productions: ['x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'x-men-tas-s4', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/4KQR1ke8UdW4y0HMUCARIAG4Dwk.jpg' },
     { actor: 'Jennifer Hale', universe: 'earth-92131', productions: ['x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg' },
@@ -678,13 +680,14 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Ken Marino', universe: 'earth-616', productions: ['agent-carter-s2'], photo: '/wLYkhmy0Cp1MeLmc4l3FZRuWly4.jpg' },
   ],
   'jubilee-jubilation-lee': [
+    { actor: 'Kea Wong', universe: 'earth-10005', productions: ['x2', 'x-men-the-last-stand'], photo: '/vwGel70uqNMngPBAL16xhOtxoEO.jpg' },
     { actor: 'Lana Condor', universe: 'earth-10005', productions: ['x-men-apocalypse'], photo: '/vWn27Fk2GLwH7o9fBG9hBWZI6OR.jpg' },
-    { actor: 'Kea Wong', universe: 'earth-10005', productions: ['x2'], photo: '/vwGel70uqNMngPBAL16xhOtxoEO.jpg' },
     { actor: 'Katrina Florece', universe: 'earth-10005', productions: ['x-men-2000'] },
     { actor: 'Alyson Court', universe: 'earth-92131', productions: ['x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'x-men-tas-s4', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/kPeTYEV6vyyAJEsUlomVpiLcd6v.jpg' },
     { actor: 'Holly Chou', universe: 'earth-92131', productions: ['x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/8sPU4zmJIwHk2qJ63wxOTnEcrS4.jpg' },
   ],
   'juggernaut-cain-marko': [
+    { actor: 'Vinnie Jones', universe: 'earth-10005', productions: ['x-men-the-last-stand'], photo: '/tkYWG9gY2QpoBfOh4OWNz8yQfsw.jpg' },
     { actor: 'Rick Bennett', universe: 'earth-92131', productions: ['x-men-tas-s3'], voice: true },
   ],
   'julia-carpenter-spider-woman': [
@@ -713,6 +716,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'karnak': [
     { actor: 'Clyde Kusatsu', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/5dTSe1F9cnReZGHYzbCbVy7vbcf.jpg' },
   ],
+  'kavita-rao': [
+    { actor: 'Shohreh Aghdashloo', universe: 'earth-10005', productions: ['x-men-the-last-stand'], photo: '/xBHzDDIShmxl1D4GI0QqT2k4gmG.jpg' },
+  ],
   'kayla-silverfox': [
     { actor: 'Lynn Collins', universe: 'earth-10005', productions: ['x-men-origins-wolverine'], photo: '/ajPwDxFs3D0gbsaphHyB0ufWc3V.jpg' },
   ],
@@ -726,7 +732,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Will Yun Lee', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/zR29E2BHrp6PF7bxD6bVq0nDZXm.jpg' },
   ],
   'kitty-pryde': [
-    { actor: 'Elliot Page', universe: 'earth-10005', productions: ['x-men-days-of-future-past'], photo: '/nXO8DE4biVXY4UDYP0NdIY1zvXS.jpg' },
+    { actor: 'Elliot Page', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-days-of-future-past'], photo: '/nXO8DE4biVXY4UDYP0NdIY1zvXS.jpg' },
     { actor: 'Katie Stuart', universe: 'earth-10005', productions: ['x2'], photo: '/1IBs3sOOFyAz0SHybSI9D5pKi3K.jpg' },
     { actor: 'Sumela Kay', universe: 'earth-10005', productions: ['x-men-2000'], photo: '/6KWQvzyYkEbwIQD8BgHV4blkpsO.jpg' },
   ],
@@ -761,6 +767,10 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'last-black-panther': [
     { actor: 'Anika Noni Rose', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/d7aLtuNXBqVtqNnZl8wXsFV4ML5.jpg' },
   ],
+  'leech': [
+    { actor: 'Cameron Bright', universe: 'earth-10005', productions: ['x-men-the-last-stand'], photo: '/27thyaSbqHJc66d4pqNYXvnNS7i.jpg' },
+    { actor: 'David Errigo Jr.', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/oTQuPPun1oDqd0PIRpl6QUZysuU.jpg' },
+  ],
   'lenny-busker': [
     { actor: 'Aubrey Plaza', universe: 'earth-19264', productions: ['legion-s1', 'legion-s2', 'legion-s3'], photo: '/ejtGfjOAvUHBdVc3xTIV1HtJBi9.jpg' },
   ],
@@ -775,7 +785,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Morla Gorrondona', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/kgg24tREkmIcXN5IaLDpp5gaPfq.jpg' },
   ],
   'logan-wolverine': [
-    { actor: 'Hugh Jackman', universe: 'earth-10005', productions: ['x-men-origins-wolverine', 'x-men-first-class', 'x-men-days-of-future-past', 'x-men-apocalypse', 'x-men-2000', 'x2'], photo: '/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg' },
+    { actor: 'Hugh Jackman', universe: 'earth-10005', productions: ['x-men-origins-wolverine', 'x-men-first-class', 'x-men-days-of-future-past', 'x-men-apocalypse', 'x-men-2000', 'x2', 'x-men-the-last-stand'], photo: '/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg' },
     { actor: 'Cal Dodd', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s5', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/lnBlxGfIGnXxKkULmQ2bJYYbFNf.jpg' },
   ],
   'loki': [
@@ -905,6 +915,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'moira-mactaggert': [
     { actor: 'Rose Byrne', universe: 'earth-10005', productions: ['x-men-first-class', 'x-men-apocalypse'], photo: '/wR8YZlrewVW2FixRBrJcxaXU3R1.jpg' },
+    { actor: 'Olivia Williams', universe: 'earth-10005', productions: ['x-men-the-last-stand'], photo: '/gnL7XGfLiAbhqIjV4jAGIZgySJh.jpg' },
     { actor: 'Lally Cadeau', universe: 'earth-92131', productions: ['x-men-tas-s3', 'x-men-tas-s5'], voice: true, photo: '/2cgpn9rpbWMjbvScFzlRguRTYiS.jpg' },
     { actor: 'Martha Marion', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true },
   ],
@@ -926,6 +937,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'mother-askani-rachel-summers': [
     { actor: 'Gates McFadden', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1'], voice: true, photo: '/wlI6dlvncTFZMJWmz8hRIYyci3J.jpg' },
+  ],
+  'multiple-man-james-madrox': [
+    { actor: 'Eric Dane', universe: 'earth-10005', productions: ['x-men-the-last-stand'], photo: '/cfDkMvxAdSjOdBZbd00sks4gg8z.jpg' },
   ],
   'mysterio-quentin-beck': [
     { actor: 'Gregg Berger', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s4'], voice: true, photo: '/bMlJUmhblX50gQrnA8XWG7UuaLk.jpg' },
@@ -1024,13 +1038,14 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'psylocke-betsy-braddock': [
     { actor: 'Olivia Munn', universe: 'earth-10005', productions: ['x-men-apocalypse'], photo: '/ha4W3WfxBopQK2FZmVochNrN1GT.jpg' },
+    { actor: 'Meiling Melançon', universe: 'earth-10005', productions: ['x-men-the-last-stand'], photo: '/wajlMthHDX85HstRRvc2STExty6.jpg' },
     { actor: 'Naoko Mori', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/hUrrFXt0ncgnfX1cjxvjCZa6DHj.jpg' },
   ],
   'ptonomy-wallace': [
     { actor: 'Jeremie Harris', universe: 'earth-19264', productions: ['legion-s1', 'legion-s2', 'legion-s3'], photo: '/ch08czz0JbGFm346bDpoladXwsG.jpg' },
   ],
   'pyro': [
-    { actor: 'Aaron Stanford', universe: 'earth-10005', productions: ['x2'], photo: '/xt2c0vdTb6UmSFq6fl09iCcIFve.jpg' },
+    { actor: 'Aaron Stanford', universe: 'earth-10005', productions: ['x2', 'x-men-the-last-stand'], photo: '/xt2c0vdTb6UmSFq6fl09iCcIFve.jpg' },
     { actor: 'Alex Burton', universe: 'earth-10005', productions: ['x-men-2000'] },
     { actor: 'Graham Haley', universe: 'earth-92131', productions: ['x-men-tas-s1'], voice: true },
   ],
@@ -1048,7 +1063,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'raven-darkholme': [
     { actor: 'Jennifer Lawrence', universe: 'earth-10005', productions: ['x-men-first-class', 'x-men-days-of-future-past', 'x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg' },
-    { actor: 'Rebecca Romijn', universe: 'earth-10005', productions: ['x-men-2000', 'x2'], photo: '/doqFBHNbNhoLF9RX9SYPqwu1mvd.jpg' },
+    { actor: 'Rebecca Romijn', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-the-last-stand'], photo: '/doqFBHNbNhoLF9RX9SYPqwu1mvd.jpg' },
     { actor: 'Jennifer Dale', universe: 'earth-92131', productions: ['x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s4'], voice: true, photo: '/adl9ZaLienQe8c9jMuYgPuNpOR3.jpg' },
     { actor: 'Randall Carpenter', universe: 'earth-92131', productions: ['x-men-tas-s1', 'x-men-97-s2'], voice: true, photo: '/gt2AbOrJkVsjxztrOfY0eFotypX.jpg' },
   ],
@@ -1089,7 +1104,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Shea Whigham', universe: 'earth-616', productions: ['agent-carter-s1'], photo: '/d3caK3l4UfbnzOxv95wLoFLZzMO.jpg' },
   ],
   'rogue-anna-marie': [
-    { actor: 'Anna Paquin', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/5FjBCsn3kujldP8LizoCrc3hsHp.jpg' },
+    { actor: 'Anna Paquin', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-the-last-stand', 'x-men-days-of-future-past'], photo: '/5FjBCsn3kujldP8LizoCrc3hsHp.jpg' },
     { actor: 'Lenore Zann', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'x-men-tas-s4', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/qOuxxt2zybggVDl1NiQloVIVFNU.jpg' },
   ],
   'ronan': [
@@ -1193,8 +1208,8 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'stan-lee-creator': [
     { actor: 'Stan Lee', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2', 'spider-man-3'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
+    { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
-    { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-121698', productions: ['fantastic-four-2005'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
@@ -1215,7 +1230,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Bob Sapp', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/8lmzp41I6Wlh8KvF39msaGQMly3.jpg' },
   ],
   'storm-ororo-munroe': [
-    { actor: 'Halle Berry', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/84HRDZodRCuBSpYGSc3ow8WucI4.jpg' },
+    { actor: 'Halle Berry', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-the-last-stand', 'x-men-days-of-future-past'], photo: '/84HRDZodRCuBSpYGSc3ow8WucI4.jpg' },
     { actor: 'Alexandra Shipp', universe: 'earth-10005', productions: ['x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/98AfO5NSqWnlhIxjSg08gGYdxUG.jpg' },
     { actor: 'Alison Sealy-Smith', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-tas-s5', 'x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/w4TSJBggA4c1YnXenKIOHYwuLla.jpg' },
     { actor: 'Iona Morris', universe: 'earth-92131', productions: ['x-men-tas-s1', 'spider-man-tas-s5'], voice: true, photo: '/4Ij1bKHykl7w61Vqnygz17djyPp.jpg' },
@@ -1396,6 +1411,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'warpath-james-proudstar': [
     { actor: 'Booboo Stewart', universe: 'earth-10005', productions: ['x-men-days-of-future-past'], photo: '/8V4UXWSMZHJ5juaY7pp1KuVQp20.jpg' },
+  ],
+  'warren-worthington-ii': [
+    { actor: 'Michael Murphy', universe: 'earth-10005', productions: ['x-men-the-last-stand'], photo: '/3quWjoqh8vKoSXE9Ll3AC7pgsRh.jpg' },
   ],
   'wasp': [
     { actor: 'Evangeline Lilly', universe: 'earth-616', productions: ['ant-man'], photo: '/pJHX2jd7ytre3NQbF9nlyWUqxH3.jpg' },

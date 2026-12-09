@@ -57,12 +57,12 @@ export default defineEvents('x2', [
   {
     id: 'jean-grey-dies-alkali-lake',
     date: { year: 2004, approx: true, order: 70 },
-    title: 'Jean Grey dies stopping the flood at Alkali Lake',
+    title: 'Jean Grey is lost holding back the flood at Alkali Lake',
     branch: 'fox-original',
     text: [
       "[Mystique](raven-darkholme), disguised as [Logan](logan-wolverine), lets the X-Men into [William Stryker](william-stryker)'s base under the dam at Alkali Lake, where a brainwashed [Xavier](charles-xavier) sits in a copy of [Cerebro](object:cerebro), steered by the illusions of Stryker's son, [Jason](jason-stryker), to kill every mutant. Logan finds the lab where he was given his [adamantium](object:adamantium) skeleton and kills [Lady Deathstrike](lady-deathstrike-yuriko-oyama) with liquid adamantium, and [Jean Grey](jean-grey) frees [Cyclops](cyclops-scott-summers) from Stryker's control in a fight that damages the dam.",
       "[Magneto](erik-lehnsherr), in his [helmet](object:magneto-helmet), and Mystique, impersonating Stryker to command Jason, turn the machine against humans and escape in Stryker's helicopter with [Pyro](pyro). [Nightcrawler](nightcrawler-kurt-wagner) and [Storm](storm-ororo-munroe) free the captured students, [Jubilee](jubilee-jubilation-lee) among them, and Nightcrawler teleports Storm into Cerebro, where her snowstorm breaks Jason's hold on Xavier. Logan chains Stryker to a helicopter's wheel and gets rid of his [dog tag](object:wolverine-dog-tag); the bursting dam kills Stryker, and Jason dies in the flood too.",
-      "The X-Men's [Blackbird](object:blackbird) loses power as the water comes: Jean sneaks off, holds back the flood and lifts the jet, with [Rogue](rogue-anna-marie) and [Bobby](iceman-bobby-drake) aboard, says goodbye through Xavier, and dies as the water crashes down on her.",
+      "The X-Men's [Blackbird](object:blackbird) loses power as the water comes: Jean sneaks off, holds back the flood and lifts the jet, with [Rogue](rogue-anna-marie) and [Bobby](iceman-bobby-drake) aboard, says goodbye through Xavier, and is lost as the water crashes down on her.",
     ],
     locations: [
       'alkali-lake-weapon-x-facility',
@@ -77,7 +77,6 @@ export default defineEvents('x2', [
       'lady-deathstrike-yuriko-oyama',
       'william-stryker',
       'jason-stryker',
-      'jean-grey',
     ],
   },
   {

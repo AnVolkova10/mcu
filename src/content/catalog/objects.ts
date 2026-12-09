@@ -55,7 +55,7 @@ export const objects = {
   blackbird: {
     name: 'Blackbird',
     kind: 'aircraft',
-    description: "The X-Men's jet. In the animated series Charles Xavier flies it, packed with explosives, into Master Mold. In the Fox films it is the X-Jet that Hank McCoy designs: it crashes on a Cuban beach in 1962, in 1992 it takes the X-Men into space to rescue the shuttle Endeavour, and around 2004, in the original timeline, it flies them to the Statue of Liberty. Weeks later fighter jets shoot it down on its way back to the school and Magneto brings it down safely, and at Alkali Lake Jean Grey lifts it out of the flood before she dies.",
+    description: "The X-Men's jet. In the animated series Charles Xavier flies it, packed with explosives, into Master Mold. In the Fox films it is the X-Jet that Hank McCoy designs: it crashes on a Cuban beach in 1962, in 1992 it takes the X-Men into space to rescue the shuttle Endeavour, and around 2004, in the original timeline, it flies them to the Statue of Liberty. Weeks later fighter jets shoot it down on its way back to the school and Magneto brings it down safely, and at Alkali Lake Jean Grey lifts it out of the flood before she dies. Around 2006, in the original timeline, the X-Men fly it to Alcatraz to stop Magneto.",
   },
   'blade-dodge-charger': {
     name: "Blade's Dodge Charger",
@@ -135,7 +135,7 @@ export const objects = {
   'cyclops-motorcycle': {
     name: "Cyclops' Motorcycle",
     kind: 'land-vehicle',
-    description: 'The motorcycle of Scott Summers, Cyclops, kept at the Xavier mansion. Around 2004, in the original timeline, Logan takes it without asking to reach Rogue at the train station, and again when he leaves for Alkali Lake; he brings it back out of gas.',
+    description: 'The motorcycle of Scott Summers, Cyclops, kept at the Xavier mansion. Around 2004, in the original timeline, Logan takes it without asking to reach Rogue at the train station, and again when he leaves for Alkali Lake; he brings it back out of gas. Around 2006, in the same timeline, Scott rides it back to Alkali Lake, where he dies.',
   },
   'cyclops-visor': {
     name: "Cyclops' Visor",
@@ -355,7 +355,7 @@ export const objects = {
   'magneto-helmet': {
     name: "Magneto's Helmet",
     kind: 'technology',
-    description: 'Helmet made by the Soviets for Sebastian Shaw that blocks telepathy. Erik Lehnsherr takes it from him in Cuba and keeps it. Around 2004, in the original timeline, Mystique brings it to him after his escape from his plastic prison, and he wears it at Alkali Lake.',
+    description: 'Helmet made by the Soviets for Sebastian Shaw that blocks telepathy. Erik Lehnsherr takes it from him in Cuba and keeps it. Around 2004, in the original timeline, Mystique brings it to him after his escape from his plastic prison, and he wears it at Alkali Lake. Around 2006, in the same timeline, he wears it to free Mystique from a prison convoy and to attack Alcatraz.',
   },
   'magneto-machine': {
     name: "Magneto's Machine",
@@ -391,6 +391,11 @@ export const objects = {
     name: "M'Kraan Crystal",
     kind: 'relic',
     description: "Shi'ar crystal with a whole galaxy inside. Lilandra steals it to keep it from her brother D'Ken, the Starjammers take it from her ship, D'Ken breaches it, and the Phoenix carries it into the heart of the Sun, where no one can reach it again.",
+  },
+  'mutant-cure': {
+    name: 'Mutant Cure',
+    kind: 'material',
+    description: 'A mutant antibody that suppresses the X gene, which Worthington Labs makes from the DNA of a mutant boy, Jimmy, in the original timeline of the Fox films. Around 2006 it is offered to mutants as a cure and loaded into darts by the government; it takes away the powers of Mystique, Magneto and Rogue.',
   },
   'mutant-registration-act': {
     name: 'Mutant Registration Act',

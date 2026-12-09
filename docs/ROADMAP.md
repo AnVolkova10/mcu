@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (50 producciones auditadas, 50 verificadas, 49 legacy de la v1).
+Estado actual: `npm run content -- status` (51 producciones auditadas, 51 verificadas, 49 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como _Stark Expo 1974_: se auditan en ese mismo orden.
 
@@ -63,6 +63,7 @@ Estado actual: `npm run content -- status` (50 producciones auditadas, 50 verifi
 - [x] _Elektra_ (2005, Fox), contenido nuevo en Earth-701306
 - [x] _Blade: The Series_ T1 (2006, Spike), contenido nuevo en Earth-26320
 - [x] _I Want Your Cray Cray_ (2018, Netflix), el video de Trish Walker, contenido nuevo en Earth-616
+- [x] _X-Men: The Last Stand_ (2006, Fox), contenido nuevo en la línea original de Fox
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 

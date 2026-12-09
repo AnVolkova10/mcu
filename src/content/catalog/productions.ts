@@ -1121,7 +1121,7 @@ export const productions = {
     universe: 'earth-10005',
     status: 'audited',
     verified: true,
-    description: "Around 2004, in the original timeline, Colonel William Stryker raids Xavier's school to build his own Cerebro and kill every mutant, and the X-Men join Magneto to stop him at Alkali Lake, where Jean Grey gives her life to save them.",
+    description: "Around 2004, in the original timeline, Colonel William Stryker raids Xavier's school to build his own Cerebro and kill every mutant, and the X-Men join Magneto to stop him at Alkali Lake, where Jean Grey is lost saving them.",
     tmdbId: 36658,
     poster: '/bst4alFUXCxISwdRUKSMhhkrX1M.jpg',
   },
@@ -1219,6 +1219,18 @@ export const productions = {
     status: 'audited',
     verified: true,
     description: "Trish Walker's 2005 music video, seen for a few seconds in Jessica Jones season 2. Marvel and Netflix released it in full in 2018, with in-universe captions in the style of VH1's Pop-Up Video.",
+  },
+  'x-men-the-last-stand': {
+    kind: 'movie',
+    title: 'X-Men: The Last Stand',
+    released: '2006',
+    network: '20th Century Fox',
+    universe: 'earth-10005',
+    status: 'audited',
+    verified: true,
+    description: 'Around 2006, in the original timeline, a cure for the mutant gene splits mutants: Magneto raises an army against it, Jean Grey comes back as the Phoenix and kills Scott and Xavier, and the X-Men stop Magneto on Alcatraz, where Logan kills Jean.',
+    tmdbId: 36668,
+    poster: '/a2xicU8DpKtRizOHjQLC1JyCSRS.jpg',
   },
 } as const satisfies Record<string, ProductionInput>;
 

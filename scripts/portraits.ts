@@ -80,10 +80,12 @@ const PAGES: Record<string, Record<string, string>> = {
   jorani: { 'earth-616': 'Jorani' },
   'karel-kounen': { 'earth-26320': 'Karl Kounen' },
   'karen-page': { 'earth-701306': 'Karen Page (Earth-701306)' },
+  'kavita-rao': { 'earth-10005': 'Kavita Rao' },
   'kayla-silverfox': { 'earth-92131': 'Silver Fox' },
   kinkou: { 'earth-701306': 'Kinkou' },
   kirigi: { 'earth-701306': 'Kirigi' },
   'krista-starr': { 'earth-26320': 'Krista Starr' },
+  leech: { 'earth-10005': 'Leech' },
   'leonard-kirk': { 'earth-121698': 'Leonard Kirk' },
   'marcus-van-sciver': { 'earth-26320': 'Marcus Van Sciver' },
   'mark-miller': { 'earth-701306': 'Mark Miller' },
@@ -99,6 +101,7 @@ const PAGES: Record<string, Record<string, string>> = {
   'may-parker': { 'earth-96283': 'Maybelle Reilly (Earth-96283)' },
   mccabe: { 'earth-701306': 'McCabe' },
   'miss-allure': { 'earth-92131': 'Miss Allure' },
+  'multiple-man-james-madrox': { 'earth-10005': 'Multiple Man' },
   'ned-cecil': { 'earth-121698': 'Ned Cecil' },
   'nikolaos-natchios': { 'earth-701306': 'Nikolas Natchios' },
   'norman-osborn': { 'earth-96283': 'Norman Osborn (Earth-96283)' },
@@ -125,6 +128,7 @@ const PAGES: Record<string, Record<string, string>> = {
   'typhoid-mary': { 'earth-701306': 'Mary Walker (Earth-701306)' },
   'ulysses-klaw': { 'earth-92131': 'Klaw' },
   'victor-von-doom': { 'earth-121698': 'Victor von Doom (Earth-121698)' },
+  'warren-worthington-ii': { 'earth-10005': 'Warren Worthington II' },
   'zoe-sommerfield': { 'earth-26320': 'Zoe' },
 };
 

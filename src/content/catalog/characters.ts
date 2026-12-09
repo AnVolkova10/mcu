@@ -265,6 +265,8 @@ export const characters = {
     factions: ['mutants', 'x-force'],
     bio: 'Mutant aerial combatant originally gifted with feathered wings, bio-mechanically enhanced by Apocalypse with impenetrable metallic razor wings that fire lethal razor-sharp steel flechettes.',
     variants: {
+      'earth-10005':
+        "In the original timeline of the Fox films, he is the son of Warren Worthington II. Around 1996, as a boy, he tries to cut off his wings; around 2006 he flies out of a Worthington Labs window rather than take the cure, finds shelter at Xavier's school and saves his father on Alcatraz.",
       'earth-92131':
         "Turned into Death by Apocalypse, he spends his fortune hunting him, wrecks the X-Men's trap in his rage and refuses to rejoin them. In 1998 he fights in Cable's X-Force and kills War, one of Apocalypse's Horsemen.",
     },
@@ -623,11 +625,13 @@ export const characters = {
     name: 'Callisto',
     color: '#a1a1aa',
     role: 'secondary',
-    status: 'presumably-dead',
-    factions: ['morlocks', 'mutants'],
+    status: 'deceased',
+    factions: ['brotherhood-of-mutants', 'morlocks', 'mutants'],
     origin: 'Morlock Tunnels, Manhattan',
     bio: 'Leader of the Morlocks, the mutants who hide in the tunnels under the city.',
     variants: {
+      'earth-10005':
+        "In the original timeline of the Fox films, around 2006, she joins Magneto against the mutant cure and senses Jean Grey's power, and Storm kills her on Alcatraz.",
       'earth-92131':
         'In the animated series she leads the Morlocks in the tunnels under New York. In 1997 Magneto frees them from the Friends of Humanity and sends them to Genosha.',
     },
@@ -729,7 +733,7 @@ export const characters = {
     bio: "World's most powerful telepath and genetics scholar who dreams of peaceful coexistence between mutants and humanity, founder of Xavier's School and the X-Men.",
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, around 2004, Lady Deathstrike captures him at Magneto's prison, and William Stryker uses his son, Jason, to make him turn a copy of Cerebro against every mutant. Days later Xavier brings Stryker's files to President McKenna.",
+        "In the original timeline of the Fox films, around 2004, Lady Deathstrike captures him at Magneto's prison, and William Stryker uses his son, Jason, to make him turn a copy of Cerebro against every mutant. Days later Xavier brings Stryker's files to President McKenna. Around 1986 he and Erik Lehnsherr, still friends, visit young Jean Grey at her parents' home to recruit her. Around 2006, when Jean comes back as the Phoenix, he tries to reach her at that same house and she disintegrates him; his mind later wakes in the body of a man born without consciousness, a patient of Moira MacTaggert.",
       'earth-19264':
         'In the reality of Legion, a telepath back from the war who meets Gabrielle in a mental hospital and marries her. Around 1955 he finds Amahl Farouk with a machine and defeats him, but Farouk hides in their baby son, David. In the new timeline the adult David warns him, Charles makes peace with Farouk, and he says he always wanted to be a teacher.',
     },
@@ -815,7 +819,7 @@ export const characters = {
     bio: 'Heroic Russian mutant who can willingly convert his entire epidermis and muscular tissue into impervious organic steel, granting him godlike brute strength and near-impenetrable durability.',
     variants: {
       'earth-10005':
-        "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, who leads the other students to safety when William Stryker's soldiers raid it. In 2023 he dies fighting the Sentinels.",
+        "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, who leads the other students to safety when William Stryker's soldiers raid it. Around 2006 he fights on Alcatraz, where he hurls Logan at Magneto. In 2023 he dies fighting the Sentinels.",
       'earth-92131':
         "In the animated series he helps the X-Men stop the Juggernaut and Omega Red, and twice turns down a place on the team to stay with his family. His sister Illyana dies when Genosha falls in 1997; in 1998 he presides over the Acolytes' trial of Graydon Creed in the Savage Land and then moves to the X-Men's school.",
     },
@@ -914,13 +918,13 @@ export const characters = {
     alias: 'Cyclops',
     color: '#3b82f6',
     role: 'hero',
-    status: 'alive',
+    status: 'variable',
     factions: ['x-men', 'mutants'],
     origin: 'United States',
     bio: 'Mutant leader gifted with powerful, uncontrollable beams of ruby-red concussive optic energy emitted constantly from his eyes, harnessed through specialized quartz-ruby visors.',
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, around 2004, Lady Deathstrike captures him at Magneto's prison, and William Stryker controls him with a serum. At Alkali Lake Jean Grey frees him in a fight that damages the dam, and he loses her when she dies holding back the flood.",
+        "In the original timeline of the Fox films, around 2004, Lady Deathstrike captures him at Magneto's prison, and William Stryker controls him with a serum. At Alkali Lake Jean Grey frees him in a fight that damages the dam, and he loses her when she is swept away holding back the flood. Around 2006, grieving, he rides back to Alkali Lake, where Jean, risen as the Phoenix, kills him.",
     },
   },
   'd-ken-neramani': {
@@ -1327,7 +1331,7 @@ export const characters = {
     bio: 'Holocaust survivor and Master of Magnetism who believes mutantkind must defend itself by any means necessary against human prejudice.',
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, around 2004, William Stryker drugs him in his plastic prison to learn about Cerebro. He escapes with iron that Mystique slips into a guard's blood, saves the X-Men's jet, and at Alkali Lake turns Stryker's Cerebro against humans before leaving with Mystique and Pyro.",
+        "In the original timeline of the Fox films, around 2004, William Stryker drugs him in his plastic prison to learn about Cerebro. He escapes with iron that Mystique slips into a guard's blood, saves the X-Men's jet, and at Alkali Lake turns Stryker's Cerebro against humans before leaving with Mystique and Pyro. Around 1986 he and Charles Xavier visit young Jean Grey at her parents' home. Around 2006 he raises an army against the mutant cure, takes Jean with him and moves the Golden Gate Bridge to attack Alcatraz, where Hank McCoy injects him with the cure; later, in a San Francisco park, a chess piece trembles at his touch.",
       'earth-92131':
         'In the animated series he offers mutants a home on Asteroid M, learns that Quicksilver and the Scarlet Witch are his children and nearly goes to war from Genosha when Xavier is shot. In 1997 Xavier leaves him the X-Men, and after Genosha falls he blacks out the Earth. Lost in ancient Egypt, he tries to make the young En Sabah Nur the first X-Man, and around 3000 BC Apocalypse kills him.',
     },
@@ -1740,7 +1744,7 @@ export const characters = {
     bio: 'Brilliant geneticist and aerospace engineer whose attempt to cure his prehensile feet resulted in a permanent transformation into a blue-furred powerhouse.',
     variants: {
       'earth-10005':
-        'In the original timeline of the Fox films, around 2004, he argues about mutant registration in a television debate.',
+        'In the original timeline of the Fox films, around 2004, he argues about mutant registration in a television debate. Around 2006 he is Secretary of Mutant Affairs; he resigns when the government turns the mutant cure into a weapon, injects Magneto with it on Alcatraz and is named ambassador to the United Nations.',
     },
   },
   'hannibal-king': {
@@ -1932,7 +1936,7 @@ export const characters = {
     bio: 'Mutant capable of lowering his thermal body temperature to absolute zero, transforming his physical form into solid organic ice and generating massive cryokinetic ice slides and frost blasts.',
     variants: {
       'earth-10005':
-        "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, where Rogue meets him and Mystique takes his face to talk her into running away. Weeks later, after William Stryker raids the school, he takes Logan, Rogue and Pyro to his family in Boston and tells them he is a mutant; his brother, Ronny, calls the police. In 2023 he dies fighting the Sentinels.",
+        "In the Fox films, around 2004 in the original timeline, he is a student at Xavier's school, where Rogue meets him and Mystique takes his face to talk her into running away. Weeks later, after William Stryker raids the school, he takes Logan, Rogue and Pyro to his family in Boston and tells them he is a mutant; his brother, Ronny, calls the police. Around 2006 he faces Pyro outside the clinic that gives out the mutant cure and beats him on Alcatraz. In 2023 he dies fighting the Sentinels.",
       'earth-92131':
         'One of the first X-Men, who left the team. He breaks into a government complex looking for Lorna Dane, and when she stays with X-Factor he goes back to his civilian life as Bobby Drake.',
     },
@@ -2093,7 +2097,7 @@ export const characters = {
     bio: 'Mutant telepath and telekinetic endowed with limitless psionic potential, capable of rearranging matter at the subatomic level and channeling the primordial Phoenix Force.',
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, her powers grow after Liberty Island, around 2004. At Alkali Lake she frees Cyclops from William Stryker's control, then leaves the X-Men's jet, holds back the flood from the burst dam and lifts the jet to safety, and dies; a shape like a phoenix rises from the lake.",
+        "In the original timeline of the Fox films, her powers grow after Liberty Island, around 2004. At Alkali Lake she frees Cyclops from William Stryker's control, then leaves the X-Men's jet, holds back the flood from the burst dam and lifts the jet to safety, and is believed dead; a shape like a phoenix rises from the lake. Around 1986, as a girl, she shows her power to Xavier and Erik Lehnsherr at her parents' home. Around 2006 her telekinesis, which had kept her alive in a cocoon, brings her back from Alkali Lake as the Phoenix: she kills Scott and Xavier, sides with Magneto, and on Alcatraz asks Logan to save her, and he kills her.",
     },
   },
   'jennifer-walters-she-hulk': {
@@ -2246,7 +2250,7 @@ export const characters = {
     bio: "Spirited young mutant capable of generating and detonating multi-colored pyrotechnic energy plasmoids ('fireworks') with explosive concussive force.",
     variants: {
       'earth-10005':
-        "In the Fox films she is one of Xavier's students: in 1983, when Apocalypse takes him, and around 2004 in the original timeline, when William Stryker's soldiers take her from the school to Alkali Lake.",
+        "In the Fox films she is one of Xavier's students: in 1983, when Apocalypse takes him, and around 2004 in the original timeline, when William Stryker's soldiers take her from the school to Alkali Lake. Around 2006 she is still a student there.",
     },
   },
   'juggernaut-cain-marko': {
@@ -2255,10 +2259,12 @@ export const characters = {
     color: '#b91c1c',
     role: 'villain',
     status: 'alive',
-    factions: [],
+    factions: ['brotherhood-of-mutants'],
     origin: 'United States',
     bio: 'Stepbrother of Charles Xavier endowed with mystical superhuman strength and unstoppable physical kinetic momentum by the ancient Crimson Gem of Cyttorak.',
     variants: {
+      'earth-10005':
+        'In the original timeline of the Fox films, he is Cain Marko, a mutant prisoner whom Magneto frees from a prison convoy around 2006. On Alcatraz he chases Jimmy, the source of the mutant cure, and knocks himself out against a wall.',
       'earth-92131':
         'In the animated series he and Black Tom seize Lilandra on Muir Island. Knocked into the ocean by Gladiator, he walks back across the sea floor, loses his power when another man finds the Crimson Gem, gets it back at the mansion and throws the gem into space.',
     },
@@ -2358,6 +2364,14 @@ export const characters = {
         'In the Fox films, in 2002, she brings Matt and Foggy an invitation to the Black & White Ball at The Grand Hotel.',
     },
   },
+  'kavita-rao': {
+    name: 'Kavita Rao',
+    color: '#0891b2',
+    role: 'secondary',
+    status: 'deceased',
+    factions: [],
+    bio: "Scientist at Worthington Labs who develops the mutant cure from the DNA of a mutant boy, Jimmy. Around 2006, in the original timeline of the Fox films, Kid Omega kills her during Magneto's attack on Alcatraz.",
+  },
   'kayla-silverfox': {
     name: 'Kayla Silverfox',
     color: '#a855f7',
@@ -2405,7 +2419,7 @@ export const characters = {
     bio: "Mutant with the power of molecular phasing who developed a chronal phase-shift ability, allowing her to send a person's consciousness back through time to change historical events.",
     variants: {
       'earth-10005':
-        "In the Fox films, around 2004 in the original timeline, she is a student at Xavier's school, who falls through her bed and through William Stryker's soldiers when they raid it, and later takes his files by walking through walls. In 2023 she sends Logan's mind back to 1973.",
+        "In the Fox films, around 2004 in the original timeline, she is a student at Xavier's school, who falls through her bed and through William Stryker's soldiers when they raid it, and later takes his files by walking through walls. Around 2006 she protects Jimmy, the boy behind the mutant cure, from Juggernaut on Alcatraz. In 2023 she sends Logan's mind back to 1973.",
     },
   },
   korath: {
@@ -2510,6 +2524,21 @@ export const characters = {
     origin: 'Wakanda, about 2396',
     bio: 'Queen of Wakanda and Black Panther 500 years in the future, when the Horde has conquered the rest of Earth. She reaches 1896 through the Quantum Scanner to make sure the Vibranium ax stays where it is, then holds the way back as Wakanda falls.',
   },
+  leech: {
+    name: 'Jimmy',
+    alias: 'Leech',
+    color: '#84cc16',
+    role: 'civilian',
+    status: 'variable',
+    factions: [],
+    bio: 'Mutant boy whose power cancels the powers of the mutants near him.',
+    variants: {
+      'earth-10005':
+        "In the original timeline of the Fox films, he is Jimmy, kept by Worthington Labs on Alcatraz, which makes the mutant cure from his DNA. Around 2006 Kitty Pryde protects him from Juggernaut during Magneto's attack.",
+      'earth-92131':
+        "In X-Men '97 he is a Morlock boy, and in 1997 he dies when Master Mold and its Sentinels destroy Genosha.",
+    },
+  },
   'lenny-busker': {
     name: 'Lenny Busker',
     color: '#facc15',
@@ -2576,7 +2605,7 @@ export const characters = {
     bio: 'Centuries-old mutant warrior endowed with enhanced animal senses, a regenerative healing factor, retractable bone claws fused with indestructible Adamantium, and an iconic bad attitude.',
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, around 2004, he finds nothing at Alkali Lake, where William Stryker gave him his adamantium skeleton. When Stryker raids Xavier's school, Logan follows him back there with the X-Men, kills Lady Deathstrike and leaves Stryker chained as the dam bursts.",
+        "In the original timeline of the Fox films, around 2004, he finds nothing at Alkali Lake, where William Stryker gave him his adamantium skeleton. When Stryker raids Xavier's school, Logan follows him back there with the X-Men, kills Lady Deathstrike and leaves Stryker chained as the dam bursts. Around 2006 he finds Jean alive at Alkali Lake, follows her to Magneto's camp and leads the X-Men to Alcatraz, where he kills her as the Phoenix tears the island apart.",
     },
   },
   loki: {
@@ -3004,6 +3033,8 @@ export const characters = {
     origin: 'United States',
     bio: 'CIA agent who finds the Hellfire Club in Las Vegas and brings Charles Xavier to the agency. He erases her memory of the X-Men after the Cuban Missile Crisis.',
     variants: {
+      'earth-10005':
+        'In the original timeline of the Fox films, around 2006, she sends Xavier the case of a man born without consciousness, and after Xavier dies that patient greets her with his voice.',
       'earth-92131':
         "Scientist who runs the Mutant Research Center on Muir Island, where Xavier finds Lilandra and Jean spends months in therapy. In 1997 she sits on Genosha's council and dies when the island is destroyed.",
     },
@@ -3061,6 +3092,15 @@ export const characters = {
     factions: ['clan-askani'],
     origin: 'Earth-811 / Earth-92131 40th Century',
     bio: 'Leader of Clan Askani in 3960, who comes from another, darker timeline. Seeing that the X-Men were fated to die in 1997, she pulls them through time: one team to the future to train the boy Nathan, destined to kill Apocalypse, and another to the past to stop En Sabah Nur from ever becoming him.',
+  },
+  'multiple-man-james-madrox': {
+    name: 'James Madrox',
+    alias: 'Multiple Man',
+    color: '#4f46e5',
+    role: 'villain',
+    status: 'alive',
+    factions: ['brotherhood-of-mutants', 'mutants'],
+    bio: "Mutant who can split into copies of himself, jailed for robbing seven banks at the same time. Around 2006, in the original timeline of the Fox films, Magneto frees him from a prison convoy, and his copies fill Magneto's camp as a decoy when soldiers storm it.",
   },
   'mysterio-quentin-beck': {
     name: 'Quentin Beck',
@@ -3362,10 +3402,12 @@ export const characters = {
     alias: 'Psylocke',
     color: '#e879f9',
     role: 'villain',
-    status: 'alive',
+    status: 'variable',
     factions: ['mutants', 'x-force'],
     bio: 'Deadly martial artist and mutant tracker capable of telepathic sensory tracking and manifesting lethal solid psionic energy blades, whips, and katanas from her hands.',
     variants: {
+      'earth-10005':
+        "In the original timeline of the Fox films, around 2006, she is among the mutants at Magneto's rally, and the Phoenix kills her on Alcatraz.",
       'earth-92131':
         "In the animated series, Jean Grey first finds her through Cerebro while she searches for the missing Xavier. Later Apocalypse's allies take her from Castle Worthington for his collection of psychics. In 1998 she fights Apocalypse's Horsemen in Cable's X-Force.",
     },
@@ -3387,7 +3429,7 @@ export const characters = {
     bio: "Mutant of Mystique's Brotherhood who controls fire. With Avalanche he kidnaps Mystique, disguised as Dr. Adler, for ransom on Muir Island, and he attacks the Senate hearing where she tries to kill Senator Kelly.",
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films he is John, a student at Xavier's school who plays with fire in class around 2004. Weeks later he sets police cars on fire outside Bobby Drake's home in Boston, and at Alkali Lake he leaves with Magneto.",
+        "In the original timeline of the Fox films he is John, a student at Xavier's school who plays with fire in class around 2004. Weeks later he sets police cars on fire outside Bobby Drake's home in Boston, and at Alkali Lake he leaves with Magneto. Around 2006 he joins Magneto against the mutant cure and throws a firebomb at the clinic that gives it out; on Alcatraz Bobby Drake beats him.",
     },
   },
   'quicksilver-peter-maximoff': {
@@ -3438,12 +3480,12 @@ export const characters = {
     alias: 'Mystique',
     color: '#2563eb',
     role: 'anti-hero',
-    status: 'alive',
+    status: 'variable',
     factions: ['brotherhood-of-mutants', 'x-men', 'division-x', 'mutants'],
     bio: 'Shapeshifting mutant with natural blue scales and yellow eyes, foster sister to Charles Xavier who chose to embrace her true mutant identity with Magneto.',
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, around 2004, posing as Senator Kelly she objects in vain when William Stryker gets the President's leave to raid Xavier's school, and in the shape of his assistant, Yuriko, she gets into his computer to find Magneto's prison. As a woman called Grace she slips iron into the blood of Magneto's guard so that Magneto can escape. At Alkali Lake she lets the X-Men into Stryker's base disguised as Logan, and leaves with Magneto.",
+        "In the original timeline of the Fox films, around 2004, posing as Senator Kelly she objects in vain when William Stryker gets the President's leave to raid Xavier's school, and in the shape of his assistant, Yuriko, she gets into his computer to find Magneto's prison. As a woman called Grace she slips iron into the blood of Magneto's guard so that Magneto can escape. At Alkali Lake she lets the X-Men into Stryker's base disguised as Logan, and leaves with Magneto. Around 2006 she is caught breaking into the FDA; Magneto frees her from a prison convoy, but a cure dart meant for him takes her powers, he leaves her, and she gives his camp away.",
       'earth-92131':
         'In the animated series she adopted Rogue as a child. On a dam held by the Friends of Humanity she tells Nightcrawler that she is his mother, and later she serves Apocalypse at the Axis of Time before turning on him. In 1998 she shoots Val Cooper and takes her place.',
     },
@@ -3579,7 +3621,7 @@ export const characters = {
     bio: 'Southern powerhouse mutant who absorbs memories, physical vitality, and superpowers through skin-to-skin touch, endowed with permanent flight and superhuman strength.',
     variants: {
       'earth-10005':
-        "In the Fox films she is Marie, from Meridian, Mississippi. Around 2004, in the original timeline, her first kiss puts a boy in a coma, and she runs away to Alberta, where she meets Logan; Magneto takes her to power his machine on the Statue of Liberty, and Logan saves her. Weeks later, when William Stryker raids Xavier's school, she flees with Logan, Bobby and Pyro to Bobby's family in Boston, where she takes Pyro's power to put out his fire.",
+        "In the Fox films she is Marie, from Meridian, Mississippi. Around 2004, in the original timeline, her first kiss puts a boy in a coma, and she runs away to Alberta, where she meets Logan; Magneto takes her to power his machine on the Statue of Liberty, and Logan saves her. Weeks later, when William Stryker raids Xavier's school, she flees with Logan, Bobby and Pyro to Bobby's family in Boston, where she takes Pyro's power to put out his fire. Around 2006 she leaves the school to take the mutant cure and comes back without her power.",
     },
   },
   ronan: {
@@ -3923,7 +3965,7 @@ export const characters = {
       'earth-616':
         'In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard.',
       'earth-10005':
-        'Around 2004, in the original timeline of the Fox films, he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.',
+        "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':
         "In a reality where Spider-Man is a comic-book character, he is his creator. After Spider-Carnage's defeat Spider-Man visits him there and takes him web-swinging to thank him.",
       'earth-96283':
@@ -3984,7 +4026,7 @@ export const characters = {
     bio: 'Veteran X-Men leader with atmospheric godlike control over weather patterns, summoning torrential blizzards, lightning strikes, hurricane gale-force winds, and tornado shields.',
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, around 2004, she and Jean Grey find Nightcrawler in a church in Boston. At Alkali Lake she rescues the students William Stryker captured, with Nightcrawler, and breaks Jason Stryker's hold on Xavier with a snowstorm.",
+        "In the original timeline of the Fox films, around 2004, she and Jean Grey find Nightcrawler in a church in Boston. At Alkali Lake she rescues the students William Stryker captured, with Nightcrawler, and breaks Jason Stryker's hold on Xavier with a snowstorm. Around 2006, after Xavier dies, she keeps the school open, kills Callisto on Alcatraz and then runs the school.",
     },
   },
   'su-yin': {
@@ -4554,6 +4596,14 @@ export const characters = {
     factions: ['mutants'],
     origin: 'United States',
     bio: 'Mutant with hyper-heightened superhuman senses, superhuman agility, physical invulnerability, and deadly two bowie combat knives.',
+  },
+  'warren-worthington-ii': {
+    name: 'Warren Worthington II',
+    color: '#a1a1aa',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: "Head of Worthington Labs and father of Warren Worthington III, in the original timeline of the Fox films. Around 1996 he finds his young son trying to cut off his wings; around 2006 he announces the mutant cure on Alcatraz, and his son flees rather than take it, then saves him during Magneto's attack.",
   },
   wasp: {
     name: 'Hope van Dyne',

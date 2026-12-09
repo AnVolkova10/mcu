@@ -193,6 +193,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'callisto': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/f1/Callisto_%28Earth-92131%29_from_X-Men_%2797_Concept_Art_001.webp/revision/latest/scale-to-width-down/194?cb=20241217033032',
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/e/ee/Callisto_x3.jpg/revision/latest/scale-to-width-down/224?cb=20200521082223',
   },
   'calvin-chadwick': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c9/Calvin_Chadwick.jpg/revision/latest/window-crop/width/300/x-offset/450/y-offset/90/window-width/945/window-height/945?cb=20160213235337',
@@ -679,6 +680,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'juggernaut-cain-marko': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/8a/Juggernaut.jpg/revision/latest/scale-to-width-down/300?cb=20100815215019',
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/2/23/JuggyXMN3.jpg/revision/latest/scale-to-width-down/225?cb=20200427194833',
   },
   'julia-carpenter-spider-woman': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/63/Spider-Woman.jpg/revision/latest/scale-to-width-down/300?cb=20140812021649',
@@ -703,6 +705,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'karnak': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/8e/Karnak.jpg/revision/latest/scale-to-width-down/170?cb=20131015181710',
+  },
+  'kavita-rao': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/3/3f/X-men-the-last-stand-lg.jpg/revision/latest/scale-to-width-down/214?cb=20200321213135',
   },
   'kayla-silverfox': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/3/3f/Silverfox.jpg/revision/latest/scale-to-width-down/209?cb=20110611063526',
@@ -750,6 +755,10 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'last-black-panther': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a5/Black_Panther_%28Future%29_Infobox.png/revision/latest/scale-to-width-down/244?cb=20250802003220',
+  },
+  'leech': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/3/32/Leech.png/revision/latest/scale-to-width-down/240?cb=20200321134532',
+    'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/e/ee/Leech.jpg/revision/latest/scale-to-width-down/300?cb=20170610221112',
   },
   'lenny-busker': {
     'earth-19264': 'https://static.wikia.nocookie.net/legiontv/images/1/1c/Lenny_Season_3_pic_2.jpg/revision/latest/scale-to-width-down/300?cb=20190624200918',
@@ -923,6 +932,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'mother-askani-rachel-summers': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/4e/Captive_Psychics_Attack.jpg/revision/latest/window-crop/width/300/x-offset/333/y-offset/32/window-width/84/window-height/84?cb=20120221120542',
+  },
+  'multiple-man-james-madrox': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/1/18/Madrox03.jpg/revision/latest/scale-to-width-down/300?cb=20200907114942',
   },
   'mysterio-quentin-beck': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/2/2a/Mysterio.jpg/revision/latest/scale-to-width-down/300?cb=20080729002649',
@@ -1366,6 +1378,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'warpath-james-proudstar': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/b/b8/XMDOFP_Warpath_Character_Poster.jpg/revision/latest/window-crop/width/300/x-offset/977/y-offset/714/window-width/1303/window-height/1303?cb=20240805054530',
+  },
+  'warren-worthington-ii': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/7/76/Warren_Worthington_II.png/revision/latest/scale-to-width-down/217?cb=20170821071012',
   },
   'wasp': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/22/Wasp_Quantumania.jpg/revision/latest/scale-to-width-down/208?cb=20231124223547',

@@ -24,6 +24,13 @@ export const locations = {
     kind: 'earth',
     coords: [14.164, 38.896],
   },
+  'alcatraz-island': {
+    name: 'Alcatraz Island',
+    place: 'San Francisco Bay, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [37.8267, -122.4228],
+  },
   'alkali-lake-weapon-x-facility': {
     name: 'Alkali Lake Facility',
     place: 'Alberta',
@@ -1069,6 +1076,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.8017, -80.127],
   },
+  'golden-gate-bridge': {
+    name: 'Golden Gate Bridge',
+    place: 'San Francisco, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [37.8183, -122.4784],
+  },
   'grand-central-terminal': {
     name: 'Grand Central Terminal',
     place: 'Midtown, Manhattan',
@@ -1695,6 +1709,13 @@ export const locations = {
     kind: 'earth',
     coords: [34.059, -118.278],
     approximate: true,
+  },
+  'magnetos-camp': {
+    name: "Magneto's Camp",
+    place: 'Marin County, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.0246, -122.7312],
   },
   'magnetos-citadel': {
     name: "Magneto's Citadel",
@@ -2460,6 +2481,13 @@ export const locations = {
     kind: 'earth',
     coords: [50.079, 14.4235],
   },
+  'prison-convoy': {
+    name: 'Prison Convoy',
+    place: 'Santa Cruz Mountains, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [37.2066, -121.9904],
+  },
   'project-pegasus': {
     name: 'Project Pegasus',
     place: 'Edwards Air Force Base, California',
@@ -2701,6 +2729,20 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [41.3256, -73.659],
+  },
+  'san-francisco-church': {
+    name: 'Church',
+    place: 'South of Market, San Francisco',
+    country: 'United States',
+    kind: 'earth',
+    coords: [37.7736, -122.4143],
+  },
+  'san-francisco-park': {
+    name: 'Park',
+    place: 'San Francisco, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [37.7694, -122.4822],
   },
   'sanctum-sanctorum': {
     name: 'Sanctum Sanctorum',
@@ -3573,6 +3615,20 @@ export const locations = {
     country: 'Germany',
     kind: 'earth',
     coords: [47.52, 11.2],
+  },
+  'worthington-home': {
+    name: 'Worthington Home',
+    place: 'Nob Hill, San Francisco',
+    country: 'United States',
+    kind: 'earth',
+    coords: [37.7933, -122.4152],
+  },
+  'worthington-labs-san-francisco': {
+    name: 'Worthington Labs',
+    place: 'Financial District, San Francisco',
+    country: 'United States',
+    kind: 'earth',
+    coords: [37.7936, -122.3989],
   },
   'wulin-mountain-sanctuary-and-monastery': {
     name: 'Chinese Monastery',
