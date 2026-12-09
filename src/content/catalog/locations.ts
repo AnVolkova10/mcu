@@ -1098,6 +1098,20 @@ export const locations = {
     kind: 'earth',
     coords: [34, -118.23],
   },
+  'hand-headquarters-tokyo': {
+    name: 'Hand Headquarters',
+    place: 'Nishi-Shinjuku, Tokyo',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [35.6925, 139.696],
+  },
+  'harbor-island': {
+    name: 'Harbor Island',
+    place: 'Puget Sound, Washington',
+    country: 'United States',
+    kind: 'earth',
+    coords: [47.4062, -122.5222],
+  },
   'hardy-estate': {
     name: 'Hardy Estate',
     place: 'Old Westbury, Long Island',
@@ -1795,6 +1809,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7082, -73.828],
   },
+  'mccabe-farm': {
+    name: "McCabe's Farm",
+    place: 'Whatcom County, Washington',
+    country: 'United States',
+    kind: 'earth',
+    coords: [48.999, -122.4661],
+  },
   'mcu-armored-prisoner-train-route': {
     name: 'Prisoner Train',
     place: 'New York',
@@ -2007,6 +2028,13 @@ export const locations = {
     country: 'Greece',
     kind: 'earth',
     coords: [38.4824, 22.501],
+  },
+  'natchios-mansion': {
+    name: 'Natchios Mansion',
+    place: 'The Highlands, Shoreline, Washington',
+    country: 'United States',
+    kind: 'earth',
+    coords: [47.7437, -122.3696],
   },
   'national-bank': {
     name: 'National Bank',
@@ -2632,6 +2660,13 @@ export const locations = {
     kind: 'earth',
     coords: [33.95, -119.4],
   },
+  'seattle-pool-hall': {
+    name: 'Pool Hall',
+    place: 'Pioneer Square, Seattle',
+    country: 'United States',
+    kind: 'earth',
+    coords: [47.5996, -122.3338],
+  },
   'sentinel-mutant-internment-camp-and-subway-bunker': {
     name: 'Rebel Hideout',
     place: 'Manhattan, New York City',
@@ -2928,6 +2963,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.6892, -74.0445],
+  },
+  'stick-camp': {
+    name: "Stick's Camp",
+    place: 'Olympic Mountains, Washington',
+    country: 'United States',
+    kind: 'earth',
+    coords: [47.782, -122.908],
   },
   stonehenge: {
     name: 'Stonehenge',

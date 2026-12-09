@@ -1183,6 +1183,18 @@ export const productions = {
     tmdbId: 9738,
     poster: '/4YMcYEFS8sFuW3soP1HVmgR3cSm.jpg',
   },
+  'elektra-2005': {
+    kind: 'movie',
+    title: 'Elektra',
+    released: '2005',
+    network: '20th Century Fox',
+    universe: 'earth-701306',
+    status: 'audited',
+    verified: true,
+    description: 'Brought back to life by the blind master Stick after Bullseye kills her in 2002, Elektra Natchios is a contract killer by Christmas 2004, when she refuses to kill Mark and Abby Miller and protects them from the Hand.',
+    tmdbId: 9947,
+    poster: '/Z4dAOxjAHTUZO6DJ2WVAsxzwe3.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

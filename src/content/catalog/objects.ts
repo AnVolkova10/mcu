@@ -22,6 +22,11 @@ export type ObjectKindId = keyof typeof objectKinds;
 
 /** Named objects that move the plot, special weapons and suits you know on sight, iconic looks (cosmetics) and the vehicles you know whose they are. Sorted by id. */
 export const objects = {
+  'abby-warrior-beads': {
+    name: "Abby's Warrior Beads",
+    kind: 'weapon',
+    description: "Warrior beads from Indonesia that Abby Miller wears and fights with. Long ago you had to be the best fighter in your village to earn them; she bought hers off eBay. In 2004 she fights off Tattoo's wolves with them.",
+  },
   'abigail-whistler-bow': {
     name: "Abigail's Bow",
     kind: 'weapon',
@@ -210,12 +215,17 @@ export const objects = {
   'elektra-necklace': {
     name: "Elektra's Necklace",
     kind: 'relic',
-    description: "A pendant that Elektra Natchios's mother gave her before she died, which Elektra shows Matt Murdock on his rooftop. After Elektra's death in 2002 he finds it there, with her name in braille.",
+    description: "A pendant that Elektra Natchios's mother gave her before she died, which Elektra shows Matt Murdock on his rooftop. After Elektra's death in 2002 he finds it there, with her name in braille. By Christmas 2004 Elektra has it again, and Abby Miller tries to steal it.",
+  },
+  'elektra-red-outfit': {
+    name: "Elektra's Red Outfit",
+    kind: 'weapon',
+    description: 'The red outfit Elektra Natchios wears as a contract killer, part of her legend along with her sai. In 2004 she wears it to kill DeMarco.',
   },
   'elektra-sai': {
     name: "Elektra's Sai",
     kind: 'weapon',
-    description: "Elektra Natchios's pair of sai. In 2002 she stabs Daredevil through the shoulder with one, and Bullseye kills her with one of them.",
+    description: "Elektra Natchios's pair of sai. In 2002 she stabs Daredevil through the shoulder with one, and Bullseye kills her with one of them. Brought back to life, in 2004 she kills DeMarco, Kirigi and Typhoid with them.",
   },
   'eye-of-agamotto': {
     name: 'Eye of Agamotto',

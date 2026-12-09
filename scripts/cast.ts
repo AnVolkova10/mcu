@@ -17,6 +17,7 @@ import { ROOT, tmdb, TV_SPECIALS } from './tmdb';
 
 /** Other names a character is credited under. */
 const CREDITED_AS: Record<string, readonly string[]> = {
+  'abby-miller': ['Abby'],
   'abraham-whistler': ['Whistler'],
   'adrian-toomes': ['Arthur Avis'],
   'agent-zero': ['Maverick'],
@@ -51,6 +52,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'last-black-panther': ['The Intruder'],
   'lilandra-neramani': ['Lilandra', 'Empress Lilandra'],
   'madame-web': ['Cassandra Webb'],
+  'mark-miller': ['Mark'],
   'martin-vreede': ['Chief Martin Vreede'],
   'mary-jane-clone': ['Mary Jane Watson'],
   'may-parker': ['Aunt May Parker'],

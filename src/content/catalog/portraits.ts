@@ -2,6 +2,9 @@
 import type { CharacterId, CharacterPortraits } from '@/domain/schema';
 
 export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
+  'abby-miller': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/0/0f/AbbyMiller.jpg/revision/latest/scale-to-width-down/225?cb=20111224035007',
+  },
   'abigail-whistler': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/8/88/Abigail_Whistler_01.jpg/revision/latest/scale-to-width-down/164?cb=20100523200641',
   },
@@ -705,6 +708,12 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'kerry-loudermilk': {
     'earth-19264': 'https://static.wikia.nocookie.net/legiontv/images/6/61/Kerry_Season_3_pic_1.jpg/revision/latest/scale-to-width-down/300?cb=20190624200947',
   },
+  'kinkou': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/c/c0/Kinkou_E.png/revision/latest/scale-to-width-down/235?cb=20220806211627',
+  },
+  'kirigi': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/7/7b/Kirigi.jpg/revision/latest/scale-to-width-down/210?cb=20090526234327',
+  },
   'kitty-pryde': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/5/5d/XMDOFP_Kitty_Pryde_Character_Poster.jpg/revision/latest/window-crop/width/300/x-offset/163/y-offset/119/window-width/217/window-height/217?cb=20140624193621',
   },
@@ -795,6 +804,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'mariah-crawford': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/91/Calypso.jpg/revision/latest/scale-to-width-down/300?cb=20131015195017',
   },
+  'mark-miller': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/0/0b/Mark_Miller.jpg/revision/latest/scale-to-width-down/298?cb=20090527210254',
+  },
   'martin-vreede': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/b/bc/Martin_Vreede.jpg/revision/latest?cb=20090531215455',
   },
@@ -829,6 +841,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'may-parker': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/ae/Auntmay.jpg/revision/latest/scale-to-width-down/300?cb=20080720215521',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/d/d0/Aunt_May.jpg/revision/latest/scale-to-width-down/300?cb=20090609215046',
+  },
+  'mccabe': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/a/a2/McCabe.jpg/revision/latest?cb=20111224035704',
   },
   'medusa': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/e/eb/Medusa.jpg/revision/latest/scale-to-width-down/300?cb=20150321045439',
@@ -1064,6 +1079,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'rosalie-octavius': {
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/3/3b/Rosalie_Octavius.PNG/revision/latest/scale-to-width-down/298?cb=20151021084500',
   },
+  'roshi': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/1/1c/Roshi_E.png/revision/latest/scale-to-width-down/234?cb=20220805205818',
+  },
   'rush': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/f/fb/Rush.jpg/revision/latest/scale-to-width-down/300?cb=20090529184840',
   },
@@ -1166,6 +1184,12 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/dd/Steve_Rogers_%28Infinity_War%29.png/revision/latest/window-crop/width/300/x-offset/280/y-offset/0/window-width/518/window-height/518?cb=20180820015452',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/87/Captain_America.jpg/revision/latest/scale-to-width-down/291?cb=20110724032205',
   },
+  'stick': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/0/09/Stick.jpg/revision/latest/scale-to-width-down/225?cb=20090526234504',
+  },
+  'stone': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/9/90/Stone.jpg/revision/latest/scale-to-width-down/202?cb=20090526234417',
+  },
   'storm-ororo-munroe': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/7/74/Storm_XMOW.png/revision/latest/window-crop/width/300/x-offset/122/y-offset/14/window-width/212/window-height/212?cb=20240905162554',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/2/24/Storm.jpg/revision/latest/scale-to-width-down/300?cb=20150914022504',
@@ -1192,6 +1216,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'talos': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a1/Talos_Infobox.png/revision/latest/scale-to-width-down/186?cb=20250204001702',
+  },
+  'tattoo': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/6/64/Tattoo.jpg/revision/latest/scale-to-width-down/300?cb=20090526234032',
   },
   'terrax': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/f4/Terrax.jpg/revision/latest/scale-to-width-down/300?cb=20110214170830',
@@ -1260,6 +1287,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'triton': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/b/bd/Triton.jpg/revision/latest/scale-to-width-down/300?cb=20131021232604',
+  },
+  'typhoid-mary': {
+    'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/f/fb/Typhoid.jpg/revision/latest/scale-to-width-down/217?cb=20090526234545',
   },
   'uatu-the-watcher': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/de/Watchers.jpg/revision/latest/scale-to-width-down/300?cb=20180114044614',

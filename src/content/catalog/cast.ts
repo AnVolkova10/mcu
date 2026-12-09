@@ -2,6 +2,9 @@
 import type { CharacterCredit, CharacterId } from '@/domain/schema';
 
 export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
+  'abby-miller': [
+    { actor: 'Kirsten Zien', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/eQZtLsjTxfQx8ikPCLXeWDzPUFd.jpg' },
+  ],
   'abigail-whistler': [
     { actor: 'Jessica Biel', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/pinWUmBolfwxEjOT48SZy4QPEyp.jpg' },
   ],
@@ -367,8 +370,8 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Phil Proctor', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/wAfx3qAEvcsLpEEIP0zwdhuDIcW.jpg' },
   ],
   'elektra': [
+    { actor: 'Jennifer Garner', universe: 'earth-701306', productions: ['daredevil-2003', 'elektra-2005'], photo: '/eiX083VOa0RCGSgwENZgVi5MgDi.jpg' },
     { actor: 'Élodie Yung', universe: 'earth-616', productions: ['daredevil-s2', 'the-defenders-s1'], photo: '/oRs65jexRkX8D4GRsHj5sb7E9Mx.jpg' },
-    { actor: 'Jennifer Garner', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/eiX083VOa0RCGSgwENZgVi5MgDi.jpg' },
   ],
   'eli-damaskinos': [
     { actor: 'Thomas Kretschmann', universe: 'earth-26320', productions: ['blade-ii'], photo: '/7M0P39a3CVA22dJyv5YQEkTThU7.jpg' },
@@ -712,6 +715,12 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'kerry-loudermilk': [
     { actor: 'Amber Midthunder', universe: 'earth-19264', productions: ['legion-s3', 'legion-s1', 'legion-s2'], photo: '/f8VWGyaIS38NkDIzQ2hapXKt0N5.jpg' },
   ],
+  'kinkou': [
+    { actor: 'Edson T. Ribeiro', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/cGYQet5Gw697zmZy9HPkbHlAE02.jpg' },
+  ],
+  'kirigi': [
+    { actor: 'Will Yun Lee', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/zR29E2BHrp6PF7bxD6bVq0nDZXm.jpg' },
+  ],
   'kitty-pryde': [
     { actor: 'Elliot Page', universe: 'earth-10005', productions: ['x-men-days-of-future-past'], photo: '/nXO8DE4biVXY4UDYP0NdIY1zvXS.jpg' },
     { actor: 'Katie Stuart', universe: 'earth-10005', productions: ['x2'], photo: '/1IBs3sOOFyAz0SHybSI9D5pKi3K.jpg' },
@@ -797,6 +806,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'mariah-crawford': [
     { actor: 'Susan Beaubian', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s4'], voice: true, photo: '/q815QuPzyjV5ERLUgQqJOKnonXg.jpg' },
   ],
+  'mark-miller': [
+    { actor: 'Goran Višnjić', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/2jFpq46QPjCbRmmGYdW9WSVC47W.jpg' },
+  ],
   'martin-vreede': [
     { actor: 'Mark Berry', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/5wIweghMr2TFX1M73vGC56sIBrj.jpg' },
   ],
@@ -829,6 +841,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Rosemary Harris', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-3', 'spider-man-2'], photo: '/3Mu02enwaF8dFuT195f7esILXns.jpg' },
     { actor: 'Linda Gary', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3'], voice: true, photo: '/6HVYuYlTJ5KsAV5ivXgjxcEocMp.jpg' },
     { actor: 'Julie Bennett', universe: 'earth-92131', productions: ['spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/eUq768AdZsXCa7UTyaUV7Yx4VLq.jpg' },
+  ],
+  'mccabe': [
+    { actor: 'Colin Cunningham', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/5ooKQ9tpLZDtDc5dHeREdvAWAOJ.jpg' },
   ],
   'medusa': [
     { actor: 'Iona Morris', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/4Ij1bKHykl7w61Vqnygz17djyPp.jpg' },
@@ -1074,6 +1089,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'rosalie-octavius': [
     { actor: 'Donna Murphy', universe: 'earth-96283', productions: ['spider-man-2'], photo: '/nbhjInhXh1puhwnfRU7Ov1XFmD0.jpg' },
   ],
+  'roshi': [
+    { actor: 'Cary-Hiroyuki Tagawa', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/5F8MQ4J4qIqUwGIfcWN4osrTUtP.jpg' },
+  ],
   'ruby-williams-noir': [
     { actor: 'Amanda Schull', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/uXcKWYCGoDJilx3fCYBkUBSuQ2k.jpg' },
   ],
@@ -1177,6 +1195,12 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Lawrence Bayne', universe: 'earth-92131', productions: ['x-men-tas-s5'], voice: true, photo: '/mfb2WumVLTAHFE0FVvKWvEjgmV5.jpg' },
     { actor: 'David Hayter', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/zj0knrkaYOHbBEf6WyfGU30hjgx.jpg' },
   ],
+  'stick': [
+    { actor: 'Terence Stamp', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/ept9urkuhPbGndVXkERw39R9oid.jpg' },
+  ],
+  'stone': [
+    { actor: 'Bob Sapp', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/8lmzp41I6Wlh8KvF39msaGQMly3.jpg' },
+  ],
   'storm-ororo-munroe': [
     { actor: 'Halle Berry', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/84HRDZodRCuBSpYGSc3ow8WucI4.jpg' },
     { actor: 'Alexandra Shipp', universe: 'earth-10005', productions: ['x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/98AfO5NSqWnlhIxjSg08gGYdxUG.jpg' },
@@ -1216,6 +1240,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'talos': [
     { actor: 'Ben Mendelsohn', universe: 'earth-616', productions: ['captain-marvel'], photo: '/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg' },
+  ],
+  'tattoo': [
+    { actor: 'Chris Ackerman', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/2OgS0BB5Gf8Kuk3eo0eJOxaIIUZ.jpg' },
   ],
   'tchaka': [
     { actor: 'Isaac Robinson-Smith', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/ceNxqevAX7c9uAzl8IthjG3slqy.jpg' },
@@ -1289,6 +1316,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'triton': [
     { actor: 'Mark Hamill', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg' },
     { actor: 'Rocky Carroll', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/pqjqmRChGqhDXXY7Etka3bmOatN.jpg' },
+  ],
+  'typhoid-mary': [
+    { actor: 'Natassia Malthe', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/qnc226IJfaE2cplj2pMSS6g9e3B.jpg' },
   ],
   'uatu-the-watcher': [
     { actor: 'Alan Oppenheimer', universe: 'earth-92131', productions: ['fantastic-four-tas-s1'], voice: true, photo: '/5UAa7wSnoh6JwiAKciCCKB9dnro.jpg' },

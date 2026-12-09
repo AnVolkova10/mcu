@@ -3,6 +3,14 @@ import type { CharacterInput } from '@/domain/schema'
 
 /** One entry per character (persona). Versions from other universes go in `variants`. Sorted by id. */
 export const characters = {
+  'abby-miller': {
+    name: 'Abby Miller',
+    color: '#facc15',
+    role: 'secondary',
+    status: 'alive',
+    factions: [],
+    bio: 'A teenage martial-arts prodigy whom the Hand calls the Treasure. In 2004 Elektra Natchios, hired to kill her, protects her instead; Typhoid kills her, and Elektra brings her back to life with kimagure.',
+  },
   'abigail-whistler': {
     name: 'Abigail Whistler',
     color: '#7dd3fc',
@@ -1215,7 +1223,7 @@ export const characters = {
     alias: 'Elektra',
     color: '#f43f5e',
     role: 'anti-hero',
-    status: 'deceased',
+    status: 'variable',
     factions: ['the-hand', 'chaste'],
     origin: 'New York City',
     bio: 'Sai-wielding fighter whom Matt Murdock loves.',
@@ -1223,7 +1231,7 @@ export const characters = {
       'earth-616':
         'In the Netflix series she is a lethal assassin, resurrected by The Hand as the ultimate living weapon known as the Black Sky.',
       'earth-701306':
-        "In the Fox films she is the daughter of Nikolaos Natchios, trained in martial arts since she was five. In 2002 she falls in love with Matt Murdock, blames Daredevil for her father's death and finds out who he is, and Bullseye kills her with her own sai.",
+        "In the Fox films she is the daughter of Nikolaos Natchios, trained in martial arts since she was five. In 2002 she falls in love with Matt Murdock, blames Daredevil for her father's death and finds out who he is, and Bullseye kills her with her own sai. Stick, a blind master, brings her back to life with kimagure; he trains her, then sends her away, still full of anger. By Christmas 2004 she is a legendary contract killer: she refuses to kill Mark and Abby Miller, protects them from the Hand, kills Kirigi, whom she recognizes as her mother's killer, and brings Abby back to life.",
     },
   },
   'eli-damaskinos': {
@@ -2346,6 +2354,22 @@ export const characters = {
     factions: ['summerland', 'division-3', 'mutants'],
     bio: "Cary's sister and Summerland's fighter, who lives inside her brother's body and steps out to fight. She ages only while she is outside him, so she stays young while he grows old.",
   },
+  kinkou: {
+    name: 'Kinkou',
+    color: '#ea580c',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['the-hand'],
+    bio: "Hand assassin. In 2004 Abby and Mark Miller kill him in the woods by McCabe's farm with one of his own daggers.",
+  },
+  kirigi: {
+    name: 'Kirigi',
+    color: '#312e81',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['the-hand'],
+    bio: "Son of Roshi, master of the Hand, and the horned demon who killed Elektra Natchios's mother when she was a child. In 2004 he takes over the hunt for Abby Miller with Typhoid, Tattoo, Stone and Kinkou and kills McCabe; Elektra kills him with her sai at the Natchios mansion, and he turns to dust.",
+  },
   'kitty-pryde': {
     name: 'Kitty Pryde',
     alias: 'Shadowcat',
@@ -2651,6 +2675,14 @@ export const characters = {
     factions: [],
     bio: "Scientist whom Kraven comes to New York to take home with him. She makes the antidote that cures him, a serum for Peter Parker's mutation and the antidote that brings him back from the Man-Spider; later, infected by a virus in Africa and turned feral by Kraven's serum, she is only partly restored and leaves with Kraven.",
   },
+  'mark-miller': {
+    name: 'Mark Miller',
+    color: '#475569',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: "Abby's father, on the run from the Hand, which killed his wife. In 2004 Elektra Natchios is hired to kill him and his daughter on the island where they hide, and protects them instead.",
+  },
   'martin-vreede': {
     name: 'Martin Vreede',
     color: '#1e3a8a',
@@ -2759,6 +2791,14 @@ export const characters = {
       'earth-96283':
         "In the Raimi films her husband, Ben, is killed in 2002. That autumn the Green Goblin attacks her at home while she prays, and she ends up in the hospital. In 2004 the bank takes her house, Doctor Octopus takes her hostage during a robbery, and Spider-Man saves her; Peter confesses to her that he let Ben's killer go. In 2005 she gives Peter her engagement ring for Mary Jane and tells him that revenge is like a poison.",
     },
+  },
+  mccabe: {
+    name: 'McCabe',
+    color: '#ca8a04',
+    role: 'secondary',
+    status: 'deceased',
+    factions: [],
+    bio: "Elektra Natchios's agent, who finds her contracts and keeps ten percent. In 2004 he hides her and the Millers at his farm and stays behind to buy them time, and Kirigi kills him.",
   },
   medusa: {
     name: 'Medusalith Amaquelin',
@@ -3049,7 +3089,7 @@ export const characters = {
     role: 'secondary',
     status: 'deceased',
     factions: [],
-    bio: "Greek billionaire, owner of The Grand Hotel, father of Elektra and an old associate of Wilson Fisk. In 2002 he asks Fisk to buy him out, and Fisk has Bullseye kill him with Daredevil's billy club.",
+    bio: "Greek billionaire, owner of The Grand Hotel, father of Elektra and an old associate of Wilson Fisk. In 2002 he asks Fisk to buy him out, and Fisk has Bullseye kill him with Daredevil's billy club. In Elektra's memories of her childhood, he pushes her hard in her training.",
   },
   'nina-da-costa': {
     name: 'Nina da Costa',
@@ -3508,6 +3548,14 @@ export const characters = {
     factions: [],
     bio: 'Wife of Otto Octavius, who met him on the college steps when she was studying English literature. In 2004, in the Raimi films, she dies when his fusion demonstration runs out of control.',
   },
+  roshi: {
+    name: 'Roshi',
+    color: '#78350f',
+    role: 'villain',
+    status: 'alive',
+    factions: ['the-hand'],
+    bio: 'Master of the Hand and father of Kirigi. In 2004, after the Hand fails to take Abby Miller, he gives the task to Kirigi and promises to step aside if he succeeds.',
+  },
   'ruby-williams-noir': {
     name: 'Ruby Williams',
     color: '#f43f5e',
@@ -3846,6 +3894,22 @@ export const characters = {
         "In the animated series he fights beside Logan against the Red Skull in France in 1944, and is seen fighting Magneto's rebels in the erased world where Charles Xavier died in 1959. Around 1945 he leads the Six Forgotten Warriors and pushes the Red Skull into the vortex of his Doomsday Complex, where both are trapped for fifty years. Freed in 1997, he fights beside Spider-Man, goes back into the vortex with the Skull, and fights in the Beyonder's Secret Wars; later that year he and General Ross guard Gyrich and Trask at a facility built to hold the Hulk, and try to stop Rogue by the book. In 1998 he meets Logan again after about fifty years.",
     },
   },
+  stick: {
+    name: 'Stick',
+    color: '#e7e5e4',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['chaste'],
+    bio: 'Blind master of kimagure, the way that lets its masters see the future and bring back the dead, who leads a band of warriors against the Hand. In 2002 he brings Elektra Natchios back to life at his mountain camp; he trains her, then sends her away, still full of anger. In 2004, as an anonymous client, he hires her to kill Mark and Abby Miller, a test that makes her protect them, and his warriors save them from the Hand.',
+  },
+  stone: {
+    name: 'Stone',
+    color: '#78716c',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['the-hand'],
+    bio: "Hand assassin with skin as hard as rock. In 2004, in the woods by McCabe's farm, Elektra Natchios tricks him into felling a tree that crushes him.",
+  },
   'storm-ororo-munroe': {
     name: 'Ororo Munroe',
     alias: 'Storm',
@@ -3957,6 +4021,14 @@ export const characters = {
     factions: ['skrulls', 'shield'],
     origin: 'Skrullos (Cosmic)',
     bio: 'Skrull general and shapeshifter who allied with Carol Danvers and Nick Fury to protect Skrull refugees.',
+  },
+  tattoo: {
+    name: 'Tattoo',
+    color: '#15803d',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['the-hand'],
+    bio: 'Hand assassin whose tattooed animals come to life. In 2004 his bird finds Elektra Natchios and the Millers, and Elektra breaks his neck at the Natchios mansion while his snakes hold Abby.',
   },
   'taylor-prescott': {
     name: 'Taylor Prescott',
@@ -4197,6 +4269,14 @@ export const characters = {
     status: 'alive',
     factions: ['inhumans'],
     bio: 'Inhuman who can only breathe under water and wants to explore the waterways of the human world. The Seeker takes him back to Attilan, where Maximus fits him with circulators so he can breathe air.',
+  },
+  'typhoid-mary': {
+    name: 'Typhoid',
+    color: '#a21caf',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['the-hand'],
+    bio: "Hand assassin whose kiss is poison, the Hand's Treasure before Abby Miller. In 2004 her kiss nearly kills Elektra Natchios; at the Natchios mansion she kills Abby, and Elektra kills her with a thrown sai.",
   },
   'uatu-the-watcher': {
     name: 'Uatu the Watcher',
