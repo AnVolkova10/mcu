@@ -48,7 +48,7 @@ export const universes = {
     short: '26320',
     color: '#dc2626',
     description:
-      'The reality of the New Line Blade films, where vampires rule the night from the shadows and the half-vampire Blade hunts them.',
+      'The reality of the New Line Blade films and of Blade: The Series, where vampires rule the night from the shadows and the half-vampire Blade hunts them.',
   },
   'earth-96283': {
     name: 'Earth-96283',

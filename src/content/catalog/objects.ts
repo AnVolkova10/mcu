@@ -47,6 +47,11 @@ export const objects = {
     kind: 'cosmetic',
     description: "The floating chair of Alistair Smythe, who cannot walk. Norman Osborn offers to build it if Alistair's father, Spencer, destroys Spider-Man, and Alistair moves in it as he builds Spider-Slayers for the Kingpin.",
   },
+  aurora: {
+    name: 'Aurora',
+    kind: 'material',
+    description: "Marcus Van Sciver's project in Detroit, which the Pure Bloods of the House of Chthon fund as a vaccine against garlic, silver and sunlight. In 2006 Shen finds that it is a virus that kills only Pure Bloods: Marcus tests it on the Pure Blood Alex, and Blade releases it on the Pure Bloods of Chthon at their Conclave in Toronto.",
+  },
   blackbird: {
     name: 'Blackbird',
     kind: 'aircraft',
@@ -65,7 +70,7 @@ export const objects = {
   'blade-serum': {
     name: "Blade's Serum",
     kind: 'material',
-    description: "Whistler's serum, which holds back Blade's thirst for blood. His body is starting to reject it, and after defeating Deacon Frost he asks Karen Jenson for a better one. In 2004 Sommerfield, of the Nightstalkers, makes him an effervescent inhaler for it.",
+    description: "Whistler's serum, which holds back Blade's thirst for blood. His body is starting to reject it, and after defeating Deacon Frost he asks Karen Jenson for a better one. In 2004 Sommerfield, of the Nightstalkers, makes him an effervescent inhaler for it. In 2006 his weaponsmith, Shen, makes it in Detroit, and Blade gives it to Krista Starr, a vampire who spies for him.",
   },
   'blade-silver-stakes': {
     name: "Blade's Silver Stakes",
@@ -75,12 +80,12 @@ export const objects = {
   'blade-sunglasses': {
     name: "Blade's Sunglasses",
     kind: 'cosmetic',
-    description: 'The dark glasses Blade wears day and night. In the Temple of Eternal Night, Deacon Frost takes them for himself: "Thanks for the shades."',
+    description: "The dark glasses Blade wears day and night. In the Temple of Eternal Night, Deacon Frost takes them for himself: \"Thanks for the shades.\" In 2006 Steppin' Razor, the leader of the gang Blade ran with as a boy, tells him he still dresses like one of them: \"With the coat, the glasses.\"",
   },
   'blade-sword': {
     name: "Blade's Sword",
     kind: 'weapon',
-    description: "The sword Blade carries as he hunts vampires. In the animated series he goes after Morbius in New York, and after his own mother, Miriam, back to her castle in Europe. In the Blade films it is titanium and acid-etched, with a trap in its hilt that costs Crease a hand, and in the Temple of Eternal Night Deacon Frost takes it for himself. In 1999, in Prague, Nomak drives it into his own heart, and in London Blade kills Rush with it.",
+    description: "The sword Blade carries as he hunts vampires. In the animated series he goes after Morbius in New York, and after his own mother, Miriam, back to her castle in Europe. In the Blade films it is titanium and acid-etched, with a trap in its hilt that costs Crease a hand, and in the Temple of Eternal Night Deacon Frost takes it for himself. In 1999, in Prague, Nomak drives it into his own heart, and in London Blade kills Rush with it. In 2006 a hilt of it, with Marcus Van Sciver's bomb inside, brings down Charlotte's jet, and at the Conclave in Toronto Blade fights Marcus with it.",
   },
   'blade-uv-bomb': {
     name: 'UV Bomb',

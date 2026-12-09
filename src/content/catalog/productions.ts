@@ -15,6 +15,7 @@ export const studios = {
   'one-shot': { label: 'One-Shot', color: '#2ccfb8' },
   'prime-video': { label: 'Prime Video', color: '#33b5f0' },
   sony: { label: 'Sony', color: '#3f7df5' },
+  spike: { label: 'Spike', color: '#d244e4' },
 } as const satisfies Record<string, StudioInput>;
 
 export type StudioId = keyof typeof studios;
@@ -36,6 +37,7 @@ export const studioOfNetwork: Record<Network, StudioId> = {
   'Fox Kids': 'fox',
   Syndication: 'fox',
   UPN: 'fox',
+  Spike: 'spike',
 };
 
 /** Every movie, season, special and short of the archive, in v1 catalog order. `status` drives how strict the validator is. */
@@ -1194,6 +1196,19 @@ export const productions = {
     description: 'Brought back to life by the blind master Stick after Bullseye kills her in 2002, Elektra Natchios is a contract killer by Christmas 2004, when she refuses to kill Mark and Abby Miller and protects them from the Hand.',
     tmdbId: 9947,
     poster: '/Z4dAOxjAHTUZO6DJ2WVAsxzwe3.jpg',
+  },
+  'blade-the-series-s1': {
+    kind: 'season',
+    title: 'Blade: The Series (Season 1)',
+    series: 'blade-the-series',
+    season: 1,
+    released: '2006',
+    network: 'Spike',
+    universe: 'earth-26320',
+    status: 'audited',
+    verified: true,
+    description: 'In 2006, in Detroit, Blade makes Krista Starr, a soldier turned by Marcus Van Sciver of the House of Chthon, his spy, and learns that Aurora, the vaccine Marcus makes for the Pure Bloods, is a virus that kills only them; he releases it on them at their Conclave in Toronto.',
+    poster: '/bdpbXGczc9zvRyYVUvNci1KWnfx.jpg',
   },
 } as const satisfies Record<string, ProductionInput>;
 

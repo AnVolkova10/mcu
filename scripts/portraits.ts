@@ -46,6 +46,7 @@ const PAGES: Record<string, Record<string, string>> = {
   'black-widow': { 'earth-616': 'Natasha Romanoff', 'earth-92131': 'Black Widow (Age of Apocalypse)' },
   'blade-eric-brooks': { 'earth-26320': 'Eric Brooks (Earth-26320)' },
   'captain-stacy': { 'earth-96283': 'George Stacy (Earth-96283)' },
+  chase: { 'earth-26320': 'Chase' },
   crease: { 'earth-26320': 'Crease (Norrington series)' },
   'crusher-creel': { 'earth-92131': 'Absorbing Man' },
   'curt-connors-lizard': { 'earth-96283': 'Curtis Connors (Earth-96283)' },
@@ -82,7 +83,9 @@ const PAGES: Record<string, Record<string, string>> = {
   'kayla-silverfox': { 'earth-92131': 'Silver Fox' },
   kinkou: { 'earth-701306': 'Kinkou' },
   kirigi: { 'earth-701306': 'Kirigi' },
+  'krista-starr': { 'earth-26320': 'Krista Starr' },
   'leonard-kirk': { 'earth-121698': 'Leonard Kirk' },
+  'marcus-van-sciver': { 'earth-26320': 'Marcus Van Sciver' },
   'mark-miller': { 'earth-701306': 'Mark Miller' },
   'mary-jane-clone': { 'earth-92131': 'Mary Jane Watson (Clone)' },
   'kraven-the-hunter': { 'earth-92131': 'Kraven the Hunter' },
@@ -108,6 +111,7 @@ const PAGES: Record<string, Record<string, string>> = {
   'rosalie-octavius': { 'earth-96283': 'Rosalie Octavius' },
   roshi: { 'earth-701306': 'Roshi' },
   'ruby-williams-noir': { 'earth-62533': 'Ruby J. Williams' },
+  'shen-lu-wei': { 'earth-26320': 'Shen' },
   'spider-man': { 'earth-96283': 'Peter Parker (Earth-96283)' },
   'stan-lee-creator': { 'earth-96283': 'Stan Lee (Earth-96283)', 'earth-121698': 'Willie Lumpkin', 'earth-701306': 'Stan Lee (Earth-701306)' },
   'steve-rogers': { 'earth-616': 'Steve Rogers' },
@@ -228,6 +232,7 @@ async function fileImage(wiki: string, pick: FilePick) {
 const bare = (name: string) => name.replace(/\s*\(.*?\)/g, '').replace(/\s['"‘“][^'"’”]+['"’”]/g, '').replace(/^(The|Dr\.|Doctor|Professor|Colonel|Senator)\s+/, '').trim();
 /** No image in these universes: the wiki's page under this name is someone else, and it has none of this one. The app shows the actor or a silhouette. */
 const NONE: Record<string, readonly string[]> = {
+  charlotte: ['earth-26320'], // the Marvel Movies wiki's "Charlotte" is the mutant girl of Logan, not Blade: The Series' Pure Blood
   kang: ['earth-92131'], // marvelanimated's "Kang" is the one of The Avengers: United They Stand, not X-Men '97's Rama-Tut
   'la-magra': ['earth-26320'],
   'spider-man': ['earth-688'], // a newborn in Madame Web: the wiki's images are of grown Spider-Men

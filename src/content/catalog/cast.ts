@@ -166,6 +166,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'blade-eric-brooks': [
     { actor: 'Wesley Snipes', universe: 'earth-26320', productions: ['blade-1998', 'blade-ii', 'blade-trinity'], photo: '/oOjRfYKQOBS6XsRyXaZktmSQBph.jpg' },
+    { actor: 'Sticky Fingaz', universe: 'earth-26320', productions: ['blade-the-series-s1'], photo: '/21IRexFdibIGWyKpb4T2nyi8Q78.jpg' },
     { actor: 'J.D. Hall', universe: 'earth-92131', productions: ['spider-man-tas-s2', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/jLGstYeedFAdQpVJGcbcDv5vUe5.jpg' },
   ],
   'blastaar': [
@@ -224,6 +225,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Harry Lloyd', universe: 'earth-19264', productions: ['legion-s3'], photo: '/qZSf6OzRpDaZdOCX6pynSRp6jVV.jpg' },
     { actor: 'Cedric Smith', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/wW6TtXWBChAD4ANSxVV8r6g8aw5.jpg' },
     { actor: 'Ross Marquand', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1'], voice: true, photo: '/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg' },
+  ],
+  'chase': [
+    { actor: 'Jessica Gower', universe: 'earth-26320', productions: ['blade-the-series-s1'], photo: '/dBWjeTDF1jnimYNrqXPLVYUnc10.jpg' },
   ],
   'chester-phillips': [
     { actor: 'Tommy Lee Jones', universe: 'earth-616', productions: ['captain-america-the-first-avenger'], photo: '/mCiZNRAzbnPojJEZwVZWLw9kzxR.jpg' },
@@ -741,6 +745,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'krieger': [
     { actor: 'Kevin Patrick Walls', universe: 'earth-26320', productions: ['blade-1998'], photo: '/9JtB85AKAaOGmNusftHtGsuYpee.jpg' },
   ],
+  'krista-starr': [
+    { actor: 'Jill Wagner', universe: 'earth-26320', productions: ['blade-the-series-s1'], photo: '/gFtPDkS14CoDqNGnHsxNmaXZcGj.jpg' },
+  ],
   'kuda': [
     { actor: 'Steve Toussaint', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/9rJafPDkQP8YuLy9iY5v19ZfMIW.jpg' },
   ],
@@ -796,6 +803,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'mar-vell-wendy-lawson': [
     { actor: 'Annette Bening', universe: 'earth-616', productions: ['captain-marvel'], photo: '/kGslMAWcpv8MKzODhDRDkFE0uX7.jpg' },
+  ],
+  'marcus-van-sciver': [
+    { actor: 'Neil Jackson', universe: 'earth-26320', productions: ['blade-the-series-s1'], photo: '/gzRKy6Q4lU2euuBh1bXXQMFDyRk.jpg' },
   ],
   'maria-hill': [
     { actor: 'Cobie Smulders', universe: 'earth-616', productions: ['the-avengers', 'agents-of-shield-s1', 'captain-america-the-winter-soldier', 'agents-of-shield-s2', 'avengers-age-of-ultron', 'avengers-infinity-war'], photo: '/1b0mYokcGsfFRge4bjXlS5ihtek.jpg' },
@@ -1138,6 +1148,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'shard-bishop': [
     { actor: 'Kay Tremblay', universe: 'earth-92131', productions: ['x-men-tas-s4'], voice: true },
+  ],
+  'shen-lu-wei': [
+    { actor: 'Nelson Lee', universe: 'earth-26320', productions: ['blade-the-series-s1'], photo: '/3zKvaCGrZnxQLnlUxnCITeMp86K.jpg' },
   ],
   'shocker': [
     { actor: 'Jim Cummings', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg' },

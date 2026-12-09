@@ -70,6 +70,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'robert-hendry': ['Colonel Hendry'],
   ronan: ['Ronan'],
   'ruby-williams-noir': ['Ruby'],
+  'shen-lu-wei': ['Shen'],
   'silvermane-noir': ['Finn Byrne'],
   'spider-carnage': ['Peter Parker'],
   'stan-lee-creator': ['The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris', 'Man in Times Square', 'Willie Lumpkin'],
@@ -98,6 +99,7 @@ const NOT_THEM: Record<string, readonly string[]> = {
   'peggy-carter': ['Carole Ruggier'],
   'stan-lee-creator': ['Grant Curtis'],
   'steve-rogers': ['Kathy Garver'],
+  'vanessa-brooks': ['Sonja Bennett'], // TMDB credits Vanessa Sims of Blade: The Series as "Vanessa Brooks"
   wasp: ['Hayley Lovitt'],
 };
 

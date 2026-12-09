@@ -56,6 +56,8 @@ export const factions = {
   'hellfire-club': { name: 'Hellfire Club' },
   'heralds-of-galactus': { name: 'Heralds of Galactus' },
   'heroes-for-hire': { name: 'Heroes for Hire' },
+  'house-of-armaya': { name: 'House of Armaya' },
+  'house-of-chthon': { name: 'House of Chthon' },
   'house-of-erebus': { name: 'House of Erebus' },
   'howling-commandos': { name: 'Howling Commandos' },
   hulkbusters: { name: 'Hulkbusters' },

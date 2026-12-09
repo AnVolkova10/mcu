@@ -254,6 +254,13 @@ export const locations = {
     kind: 'earth',
     coords: [34.043, -118.233],
   },
+  'blade-hideout-detroit': {
+    name: "Blade's Hideout",
+    place: 'Grand Circus Park, Detroit, Michigan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.3352, -83.0513],
+  },
   'blade-hideout-prague': {
     name: "Blade's Hideout",
     place: 'Karlín, Prague',
@@ -353,6 +360,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7175, -73.9695],
     approximate: true,
+  },
+  'brooks-house': {
+    name: 'Brooks House',
+    place: 'Conant Gardens, Detroit, Michigan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.4318, -83.057],
   },
   'broxton-oklahoma': {
     name: 'Broxton',
@@ -498,6 +512,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7678, -73.9718],
   },
+  'charlotte-jet-wreck': {
+    name: "Charlotte's Jet Wreck",
+    place: 'Crawford County, Michigan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [44.695, -84.63],
+  },
   'chateau-de-shae': {
     name: 'Le Château de Shae',
     place: 'Miami Beach, Florida',
@@ -604,6 +625,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.8082, -73.9618],
   },
+  'conclave-site-toronto': {
+    name: 'Chthon Conclave',
+    place: 'King and Yonge, Toronto, Ontario',
+    country: 'Canada',
+    kind: 'earth',
+    coords: [43.6489, -79.3779],
+  },
   'coney-island': {
     name: 'Coney Island',
     place: 'Brooklyn, New York',
@@ -624,13 +652,6 @@ export const locations = {
     country: 'Svartalfheim',
     kind: 'space',
     node: 'svartalfheim',
-  },
-  'county-hospital-los-angeles': {
-    name: 'County Hospital',
-    place: 'Los Angeles, California',
-    country: 'United States',
-    kind: 'earth',
-    coords: [34.0594, -118.2092],
   },
   'cuban-missile-crisis-naval-quarantine-line': {
     name: 'Embargo Line',
@@ -693,6 +714,13 @@ export const locations = {
     country: 'Canada',
     kind: 'earth',
     coords: [50.95, -115.15],
+  },
+  'detroit-hospital': {
+    name: 'Hospital',
+    place: 'Downtown, Detroit, Michigan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.3371, -83.0406],
   },
   'detroit-salt-mines': {
     name: 'Salt Mines under Detroit',
@@ -1241,6 +1269,13 @@ export const locations = {
     country: 'France',
     kind: 'earth',
     coords: [48.8708, 2.2933],
+  },
+  'house-of-chthon-detroit': {
+    name: 'House of Chthon',
+    place: 'Financial District, Detroit, Michigan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.33, -83.047],
   },
   'house-of-erebus-chambers': {
     name: 'House of Erebus',
@@ -1823,6 +1858,13 @@ export const locations = {
     kind: 'earth',
     coords: [41.5, -74],
   },
+  'mellinger-institute': {
+    name: 'Mellinger Institute',
+    place: 'Dahlem, Berlin',
+    country: 'Germany',
+    kind: 'earth',
+    coords: [52.452, 13.29],
+  },
   'meteorite-village': {
     name: 'Meteorite Village',
     country: 'Nigeria',
@@ -2262,6 +2304,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [34.8642, -118.1634],
+  },
+  'paris-clinic': {
+    name: 'Clinic',
+    place: '13th arrondissement, Paris',
+    country: 'France',
+    kind: 'earth',
+    coords: [48.83, 2.36],
   },
   'parizska-blood-bank': {
     name: 'Blood Bank',
@@ -2950,6 +2999,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7464, -73.8448],
   },
+  'starr-house': {
+    name: 'Starr House',
+    place: 'Grandmont, Detroit, Michigan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.3925, -83.214],
+  },
   'state-home-for-foundlings-and-killgrave-estate': {
     name: 'McNiel Orphanage',
     place: 'Omaha, Nebraska',
@@ -3315,6 +3371,20 @@ export const locations = {
     kind: 'earth',
     coords: [67.5, -35],
     approximate: true,
+  },
+  'van-sciver-house-gallery': {
+    name: 'Van Sciver House Gallery',
+    place: 'Brush Park, Detroit, Michigan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.3442, -83.051],
+  },
+  'van-sciver-store': {
+    name: "Van Sciver's Store",
+    place: 'Corktown, Detroit, Michigan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.3317, -83.064],
   },
   'vance-office': {
     name: "Vance's Office",

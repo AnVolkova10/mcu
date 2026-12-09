@@ -227,6 +227,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/2/27/Charles_Xavier_29_from_X-Men_%2797_001.webp/revision/latest/scale-to-width-down/300?cb=20241218175746',
     'earth-19264': 'https://static.wikia.nocookie.net/legiontv/images/c/cc/Chapter_22_Charles.jpeg/revision/latest/scale-to-width-down/300?cb=20190709221947',
   },
+  'chase': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/1/1b/Chase_%281%29.jpg/revision/latest/scale-to-width-down/199?cb=20130818013813',
+  },
   'chester-phillips': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/02/Chester_Phillips.png/revision/latest/scale-to-width-down/186?cb=20171028203842',
   },
@@ -732,6 +735,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'krieger': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/a/a9/Kevin_Patrick_Walls.gif/revision/latest/scale-to-width-down/300?cb=20091106174449',
   },
+  'krista-starr': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/a/a9/Wagner_jill_as_krista.jpg/revision/latest/scale-to-width-down/199?cb=20130817030727',
+  },
   'kuda': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e3/Kuda_Infobox.png/revision/latest/scale-to-width-down/240?cb=20250810015854',
   },
@@ -794,6 +800,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'mar-vell-wendy-lawson': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c7/Mar-Vell-Textless_Poster.jpg/revision/latest/scale-to-width-down/228?cb=20231025001840',
+  },
+  'marcus-van-sciver': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/7/70/422A15E8-6DCE-4A03-87AC-5BFEECD78591.jpeg/revision/latest/scale-to-width-down/225?cb=20181123060839',
   },
   'maria-hill': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/f4/Maria_Hill_Infobox.jpg/revision/latest/scale-to-width-down/222?cb=20250203210426',
@@ -1129,6 +1138,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'shard-bishop': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/61/Shard.jpg/revision/latest/scale-to-width-down/268?cb=20130112132134',
+  },
+  'shen-lu-wei': {
+    'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/0/08/Lee_nelson_as_shen.jpg/revision/latest/scale-to-width-down/199?cb=20130818012134',
   },
   'shocker': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/df/Shocker.jpg/revision/latest/scale-to-width-down/300?cb=20080719213614',

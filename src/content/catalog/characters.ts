@@ -34,7 +34,7 @@ export const characters = {
     role: 'hero',
     status: 'deceased',
     factions: ['vampire-hunters', 'nightstalkers'],
-    bio: "Weaponsmith and mentor of Blade, whom he found at 13 living on the streets, and who hunts vampires since one killed his wife and two daughters. Frost's crew bites him in 1997 and he asks Blade for his gun so as not to turn; he shoots himself but turns anyway, and vampires keep him for two years, until Blade finds him in Prague in 1999 and cures him in one night. In 2004 he secretly helps the Nightstalkers, and when the FBI storms the hideout he blows it up and dies.",
+    bio: "Weaponsmith and mentor of Blade, whom he found at 13 living on the streets, and who hunts vampires since one killed his wife and two daughters. In 1977 a Detroit police officer brings him to ten-year-old Eric, and he tells the boy's father, Robert, that his son is a daywalker. Frost's crew bites him in 1997 and he asks Blade for his gun so as not to turn; he shoots himself but turns anyway, and vampires keep him for two years, until Blade finds him in Prague in 1999 and cures him in one night. In 2004 he secretly helps the Nightstalkers, and when the FBI storms the hideout he blows it up and dies.",
     variants: {
       'earth-92131':
         'In the animated series he works with Blade against Morbius, tells Terri Lee how Blade came to be, and keeps the serum that holds back his thirst.',
@@ -526,7 +526,7 @@ export const characters = {
     bio: 'Vampire hunter, trained by Whistler, who is slowly turning into a vampire himself. He comes to New York to kill Morbius, teams up with Spider-Man and falls for Detective Terri Lee; later he learns that the vampire Miriam is his mother, follows her to Europe to cure her and fights her in Transylvania.',
     variants: {
       'earth-26320':
-        'In the Blade films he is Eric Brooks, born in 1967 to Vanessa Brooks after Deacon Frost bit her, and raised by Whistler from the age of 13. Half vampire, he lives on a serum against the thirst; in 1997 he stops Frost from awakening La Magra in Los Angeles, then goes on hunting in Moscow. In 1999 he rescues Whistler in Prague, leads the Bloodpack against the Reapers and kills their carrier, Nomak, then finds Rush in London. In 2004 the vampires frame him for murder, Whistler dies in the FBI raid, and with Hannibal King, Abigail Whistler and the Nightstalkers he kills Dracula with the Daystar virus.',
+        'In the Blade films and series he is Eric Brooks, born in Detroit in 1967 to Vanessa Brooks after Deacon Frost bit her. His father, Robert, hides him and feeds him blood until he runs away at ten, in 1977, and Whistler raises him from the age of 13. Half vampire, he lives on a serum against the thirst; in 1997 he stops Frost from awakening La Magra in Los Angeles, then goes on hunting in Moscow. In 1999 he rescues Whistler in Prague, leads the Bloodpack against the Reapers and kills their carrier, Nomak, then finds Rush in London. In 2004 the vampires frame him for murder, Whistler dies in the FBI raid, and with Hannibal King, Abigail Whistler and the Nightstalkers he kills Dracula with the Daystar virus. In 2006, back in Detroit with his weaponsmith, Shen, he makes Krista Starr his spy inside the House of Chthon, and he releases Aurora on its Pure Bloods at their Conclave in Toronto.',
     },
   },
   blastaar: {
@@ -734,6 +734,22 @@ export const characters = {
         'In the reality of Legion, a telepath back from the war who meets Gabrielle in a mental hospital and marries her. Around 1955 he finds Amahl Farouk with a machine and defeats him, but Farouk hides in their baby son, David. In the new timeline the adult David warns him, Charles makes peace with Farouk, and he says he always wanted to be a teacher.',
     },
   },
+  charlotte: {
+    name: 'Charlotte',
+    color: '#fbcfe8',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['house-of-chthon'],
+    bio: 'Pure Blood of the House of Chthon who looks like a child, and who funds Aurora. In 2006 she comes to Detroit doubting Marcus Van Sciver; his bomb brings her jet down over northern Michigan, where she survives, bites Collins and is killed by Blade.',
+  },
+  chase: {
+    name: 'Chase',
+    color: '#9d174d',
+    role: 'villain',
+    status: 'presumably-dead',
+    factions: ['house-of-chthon'],
+    bio: "Marcus Van Sciver's lieutenant and lover in the House of Chthon, turned long ago by her own husband. In 2006 Blade leaves her burned in Berlin, and she and Marcus kill the Pure Blood Alex with Aurora; she then sides with Charlotte, and at the Conclave in Toronto Krista Starr throws her down a dozen storeys.",
+  },
   'chester-phillips': {
     name: 'Colonel Chester Phillips',
     color: '#a1a1aa',
@@ -925,6 +941,14 @@ export const characters = {
     factions: ['cloak-and-dagger', 'marvel-knights'],
     origin: 'New Orleans, Louisiana',
     bio: 'Hero capable of generating concentrated hard-light daggers and purging darkness from human souls.',
+  },
+  damek: {
+    name: 'Damek',
+    color: '#a16207',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['house-of-armaya'],
+    bio: "Pure Blood of the House of Armaya. Around 1906, in Detroit, he kills Marcus Van Sciver's wife, Isabel, and turns Marcus, who refused to pay him for protection. In 2006 he blackmails the House of Chthon over the Armayan vampires used to make Aurora, and Marcus kills him.",
   },
   danger: {
     name: 'Danger',
@@ -2427,6 +2451,14 @@ export const characters = {
     factions: ['familiars'],
     bio: 'Police officer and familiar of Deacon Frost, who comes to kill Karen Jenson at her home. Frost kills him for his failure.',
   },
+  'krista-starr': {
+    name: 'Krista Starr',
+    color: '#f97316',
+    role: 'anti-hero',
+    status: 'alive',
+    factions: ['house-of-chthon'],
+    bio: "Army sergeant back from Iraq and twin sister of Zack Starr, whom Marcus Van Sciver kills in Detroit in 2006. When she tries to avenge him, Marcus turns her, and on Blade's serum she becomes his spy inside the House of Chthon. She turns her mother, who has leukemia, and has to kill her; at the Conclave in Toronto she saves Marcus from Blade, and back in Detroit Marcus asks her how long she has been working for Blade.",
+  },
   kuda: {
     name: 'Kuda',
     color: '#c084fc',
@@ -2647,6 +2679,14 @@ export const characters = {
     factions: ['kree-empire', 'project-pegasus'],
     origin: 'Hala (Kree Empire)',
     bio: 'Renegade Kree scientist who rejected imperial warmongering, infiltrated the U.S. Air Force as Dr. Wendy Lawson, and harnessed the Tesseract to build a light-speed engine to relocate Skrull refugees.',
+  },
+  'marcus-van-sciver': {
+    name: 'Marcus Van Sciver',
+    color: '#6d28d9',
+    role: 'villain',
+    status: 'alive',
+    factions: ['house-of-chthon'],
+    bio: "Vampire of the House of Chthon in Detroit, turned around 1906 by the Pure Blood Damek, who killed his wife, Isabel. In 2006 he kills Zack Starr, turns Zack's sister, Krista, and develops Aurora, which the Pure Bloods fund as a vaccine but which is made to kill them. He kills Damek and brings down Charlotte's jet, and at the Conclave in Toronto, where Blade releases Aurora on the Pure Bloods, Krista saves him from Blade.",
   },
   'maria-hill': {
     name: 'Maria Hill',
@@ -3408,6 +3448,14 @@ export const characters = {
         'In the animated series she adopted Rogue as a child. On a dam held by the Friends of Humanity she tells Nightcrawler that she is his mother, and later she serves Apocalypse at the Axis of Time before turning on him. In 1998 she shoots Val Cooper and takes her place.',
     },
   },
+  'ray-collins': {
+    name: 'Collins',
+    color: '#4b5563',
+    role: 'secondary',
+    status: 'deceased',
+    factions: [],
+    bio: "FBI agent whose wife and daughter were killed by a serial killer. In 2006 he follows a vampire's trail of killings to Detroit and learns that vampires are real; he joins Blade, and in northern Michigan, after Charlotte bites him, Blade kills him at his own request.",
+  },
   'red-skull': {
     name: 'Johann Schmidt',
     alias: 'Red Skull',
@@ -3475,6 +3523,14 @@ export const characters = {
       'earth-96283':
         'In the Raimi films he is an editor at the Daily Bugle who, in 2002, tells Jameson that Spider-Man is a hero, not a menace. He is still at the Bugle in 2004 and 2005.',
     },
+  },
+  'robert-brooks': {
+    name: 'Robert Brooks',
+    color: '#57534e',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: "Eric Brooks's father. In 1967, in Detroit, he finds his pregnant wife, Vanessa, bitten outside their apartment and rushes her to the hospital, where their son is born. He hides the boy and feeds him blood for ten years, until in 1977 Eric kills some robbers and runs away; in 2006 Blade, now grown, rejects him.",
   },
   'robert-hendry': {
     name: 'Colonel Robert Hendry',
@@ -3720,6 +3776,14 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "Bishop's sister, from the 2055 of Forge's rebels. She goes back with him to stop Trevor Fitzroy from killing the young Charles Xavier, and later travels to the 1990s to find Bishop when he is lost in time.",
+  },
+  'shen-lu-wei': {
+    name: 'Shen Lu-Wei',
+    color: '#22d3ee',
+    role: 'hero',
+    status: 'alive',
+    factions: ['vampire-hunters'],
+    bio: "Blade's weaponsmith in Detroit, who makes his serum. In 2006 he finds that Aurora is a virus that kills only Pure Bloods; captured by the House of Chthon, he escapes when Krista Starr slips him a scalpel, and in Toronto he shoots her in the back as she saves Marcus Van Sciver from Blade.",
   },
   shocker: {
     name: 'Shocker',
@@ -4339,7 +4403,7 @@ export const characters = {
     role: 'villain',
     status: 'deceased',
     factions: ['house-of-erebus'],
-    bio: "Blade's mother. Bitten by Deacon Frost while pregnant in 1967, she gives birth and seems to die, but comes back that same night as a vampire, and Frost takes her in. Thirty years later her son kills her in the Temple of Eternal Night.",
+    bio: "Blade's mother and Robert Brooks's wife. Bitten by Deacon Frost while pregnant, in Detroit in 1967, she gives birth and seems to die, but comes back that same night as a vampire, and Frost takes her in. Thirty years later her son kills her in the Temple of Eternal Night.",
   },
   'vanessa-fisk': {
     name: 'Vanessa Fisk',

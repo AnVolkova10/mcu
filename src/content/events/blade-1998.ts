@@ -7,12 +7,13 @@ export default defineEvents('blade-1998', [
     date: { year: 1967, order: 10 },
     title: 'Bitten while pregnant, Vanessa Brooks gives birth to Eric',
     text: [
-      'The police find the pregnant [Vanessa Brooks](vanessa-brooks) bitten in the street, as if by an animal. At the hospital the doctors deliver her son, [Eric](blade-eric-brooks), by C-section, and she flatlines; that same night she comes back as a vampire, and [Deacon Frost](deacon-frost), the vampire who bit her, takes her in.',
+      'In Detroit, the pregnant [Vanessa Brooks](vanessa-brooks) is found bitten in the street outside her apartment, as if by an animal, and her husband, [Robert](robert-brooks), rushes her to the hospital. There the doctors deliver her son, [Eric](blade-eric-brooks), by C-section, and she flatlines; that same night she comes back as a vampire, and [Deacon Frost](deacon-frost), the vampire who bit her, takes her in.',
     ],
-    locations: ['county-hospital-los-angeles'],
+    locations: ['detroit-hospital'],
     whereabouts: {
       'deacon-frost': [],
     },
+    alsoIn: ['blade-the-series-s1'],
   },
   {
     id: 'blade-destroys-deacon-frost',
