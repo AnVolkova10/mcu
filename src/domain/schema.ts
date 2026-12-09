@@ -202,6 +202,7 @@ export interface CosmosNodeInput {
 export type OrbiterLook =
   | 'skrull-battleship'
   | 'accuser-fleet'
+  | 'von-doom-station'
   | 'hulk-on-asteroid'
   | 'iron-man-satellite'
   | 'star-well'

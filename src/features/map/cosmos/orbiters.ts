@@ -152,6 +152,31 @@ const MODELS: Record<Orbiter['look'], () => THREE.Group> = {
   },
   /** Captain Marvel: Ronan's Accuser warships, three in formation. */
   'accuser-fleet': () => group(at(accuser(), 0.45, 0.2, 0, 0, 0, 0, 0.5), at(accuser(), -0.5, 0, 0.75, 0, 0, 0, 0.42), at(accuser(), -0.5, -0.1, -0.75, 0, 0, 0, 0.42)),
+  /** Fantastic Four (2005): Victor von Doom's space station, a white sphere with a band on a long arm of modules, swept by the cosmic storm. */
+  'von-doom-station': () => {
+    const white = lit('#e7e5e4');
+    const grey = lit('#a8a29e');
+    const dark = lit('#57534e');
+    const storm = [glow('#f97316', 1.25), glow('#fde047'), glow('#ef4444')];
+    return group(
+      at(cylinder(0.045, 0.045, 2, grey, 10), 0, 0, 0, 0, 0, Math.PI / 2),
+      at(ball(0.34, white), -0.5, 0, 0),
+      at(mesh(new THREE.TorusGeometry(0.345, 0.035, 8, 40), dark), -0.5, 0, 0, Math.PI / 2, 0, 0),
+      at(cylinder(0.15, 0.15, 0.42, white, 18), 0.38, 0, 0, 0, 0, Math.PI / 2),
+      [0.22, 0.32, 0.42, 0.52].map((x) => at(mesh(new THREE.TorusGeometry(0.155, 0.018, 6, 24), dark), x, 0, 0, 0, Math.PI / 2, 0)),
+      at(box(0.2, 0.14, 0.14, white), 0.92, 0, 0),
+      at(box(0.16, 0.12, 0.12, white), -0.98, 0, 0),
+      at(cylinder(0.03, 0.03, 0.7, grey, 8), 0, 0, 0, Math.PI / 2, 0, 0),
+      [-0.36, 0.36].map((z) => at(cylinder(0.07, 0.07, 0.22, white, 12), 0, 0, z, 0, 0, Math.PI / 2)),
+      // Streaks of the storm sweeping past it, from its nose toward its tail.
+      Array.from({ length: 18 }, (_, i) => {
+        const angle = i * 2.39996;
+        const length = 0.3 + (0.22 * ((i * 5) % 4)) / 3;
+        const x = 0.95 - (i % 6) * 0.36;
+        return at(cylinder(0, 0.05, length, storm[i % 3], 6), x - length / 2, Math.sin(angle) * 0.45, Math.cos(angle) * 0.52, 0, 0, Math.PI / 2);
+      }),
+    );
+  },
   /** The Incredible Hulk: the Hulk of the series, green with purple trousers, crouched on an asteroid. */
   'hulk-on-asteroid': () => {
     const green = lit('#4d9a3a');
