@@ -91,36 +91,47 @@ export default defineEvents('fantastic-four-rise-of-the-silver-surfer', [
   {
     id: 'surfer-turns-on-galactus',
     date: { year: 2007, order: 40 },
-    title: 'The Silver Surfer turns on Galactus, and Reed and Sue marry',
+    title: 'Johnny defeats Victor, and the Silver Surfer turns on Galactus',
     text: [
       "The four follow [Victor von Doom](victor-von-doom), in his [armor](object:doctor-doom-armor), over southeast China, past the Great Wall, which he blasts. In Shanghai [Sue Storm](sue-storm) puts herself between Victor and the [Silver Surfer](silver-surfer), and Victor's spear runs her through. [Reed Richards](reed-richards) sees that a [pulse emitter](object:tachyon-pulse-generator) on Victor's wrist links him to the [board](object:silver-surfer-board): [Johnny Storm](johnny-storm) takes the powers of all four and tears Victor off it, and [Ben Grimm](ben-grimm), human for a while, knocks Victor into the harbor with a crane, where he is last seen sinking.",
       'The Surfer brings Sue back to life and, with a boost from Johnny, flies into [Galactus](galactus) above the Earth; both disappear in a blast of energy. Johnny stops swapping powers, and Reed and Sue decide to stay with the team. After the credits, the Surfer floats in space, opens his eyes, and his board flies back to him.',
-      'Reed and Sue marry in Japan, beside a torii over a pond, before the same minister; when news comes that Venice is sinking into the Adriatic, they skip to the end and fly off in their [flying car](object:fantasticar). Johnny burns the bouquet before Captain [Frankie Raye](frankie-raye) can catch it.',
     ],
     locations: [
       'great-wall-of-china',
       'shanghai-waterfront',
       'low-earth-orbit-and-exosphere-space',
-      'japanese-wedding-garden',
     ],
     objects: [
       { id: 'silver-surfer-board', at: ['great-wall-of-china', 'shanghai-waterfront', 'low-earth-orbit-and-exosphere-space'] },
       { id: 'tachyon-pulse-generator', at: ['shanghai-waterfront'] },
       { id: 'doctor-doom-armor', at: ['great-wall-of-china', 'shanghai-waterfront'] },
-      { id: 'fantasticar', at: ['great-wall-of-china', 'shanghai-waterfront', 'japanese-wedding-garden'] },
+      { id: 'fantasticar', at: ['great-wall-of-china', 'shanghai-waterfront'] },
     ],
     deaths: [
       { character: 'galactus', presumed: true },
     ],
     whereabouts: {
       'victor-von-doom': ['great-wall-of-china', 'shanghai-waterfront'],
-      'sue-storm': ['great-wall-of-china', 'shanghai-waterfront', 'japanese-wedding-garden'],
+      'sue-storm': ['great-wall-of-china', 'shanghai-waterfront'],
       'silver-surfer': ['great-wall-of-china', 'shanghai-waterfront', 'low-earth-orbit-and-exosphere-space'],
-      'reed-richards': ['great-wall-of-china', 'shanghai-waterfront', 'japanese-wedding-garden'],
-      'johnny-storm': ['great-wall-of-china', 'shanghai-waterfront', 'japanese-wedding-garden'],
-      'ben-grimm': ['great-wall-of-china', 'shanghai-waterfront', 'japanese-wedding-garden'],
+      'reed-richards': ['great-wall-of-china', 'shanghai-waterfront'],
+      'johnny-storm': ['great-wall-of-china', 'shanghai-waterfront'],
+      'ben-grimm': ['great-wall-of-china', 'shanghai-waterfront'],
       galactus: ['low-earth-orbit-and-exosphere-space'],
-      'frankie-raye': ['japanese-wedding-garden'],
     },
+  },
+  {
+    id: 'reed-and-sue-marry-in-japan',
+    date: { year: 2007, order: 50 },
+    title: 'Reed and Sue marry in Japan',
+    text: [
+      '[Reed Richards](reed-richards) and [Sue Storm](sue-storm) marry in Japan, beside a torii over a pond, before the same minister; when news comes that Venice is sinking into the Adriatic, they skip to the end and fly off in their [flying car](object:fantasticar). [Johnny Storm](johnny-storm) burns the bouquet before Captain [Frankie Raye](frankie-raye) can catch it.',
+    ],
+    locations: [
+      'japanese-wedding-garden',
+    ],
+    objects: [
+      { id: 'fantasticar', at: ['japanese-wedding-garden'] },
+    ],
   },
 ]);
