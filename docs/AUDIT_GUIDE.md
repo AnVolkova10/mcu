@@ -125,7 +125,7 @@ Un dato que no aparece en dos fuentes es una duda y va a la ficha. Si la memoria
 ### Texto
 
 - De 2 a 4 oraciones sobrias en inglés, por episodio si el evento junta varios; en una serie de episodios sueltos, por historia, y una por episodio de relleno. Solo lo que pasa, sin adjetivos épicos ni interpretación.
-- **Los guiños se quedan.** Los comentarios personales de quien mantiene el proyecto, como *(Dottie I love you)*, se conservan al reescribir un texto, aunque no sean sobrios.
+- **Los guiños se quedan.** Los comentarios personales de quien mantiene el proyecto, como *(Dottie I love you)*, se conservan al reescribir un texto, aunque no sean sobrios. Al auditar una producción `legacy`, cuyos textos escribió a mano, también queda su voz: las caritas, las formas de decir algo, las puteadas y el humor. Se corrigen los datos y el formato, no el tono, aunque el texto quede medio mezclado.
 - Títulos en presente, hasta 70 caracteres, sin punto final.
 - En las bios, las fechas antes de Cristo van como `BC`, igual que en la app.
 
