@@ -12,6 +12,8 @@ export const orbiters: readonly OrbiterInput[] = [
   { look: 'accuser-fleet', events: ['captain-marvel.carol-danvers-full-power'] },
   // Victor von Doom's space station, struck by the cosmic storm that gives the four their powers.
   { look: 'von-doom-station', events: ['fantastic-four-2005.cosmic-storm-hits-von-doom-station'] },
+  // Galactus, a whirlpool of cosmic debris around a core of fire, and the Silver Surfer flying into him.
+  { look: 'galactus-cloud', events: ['fantastic-four-rise-of-the-silver-surfer.surfer-turns-on-galactus'] },
   // Doom fires the Hulk into space, and he leaps back to Earth from asteroid to asteroid ("Hollywood Rocks").
   { look: 'hulk-on-asteroid', events: ['incredible-hulk-tas-s2.she-hulk-reunion'] },
   // Tony hides in a Stark communications satellite to reach the Mandarin ("Data In, Chaos Out").

@@ -177,6 +177,21 @@ const MODELS: Record<Orbiter['look'], () => THREE.Group> = {
       }),
     );
   },
+  /** Fantastic Four: Rise of the Silver Surfer: Galactus, a whirlpool of dark rings around a core of fire, and the Silver Surfer's spark heading in. */
+  'galactus-cloud': () => {
+    const fire = glow('#f97316', 1.25);
+    const silver = glow('#e2e8f0', 1.5);
+    return group(
+      at(mesh(new THREE.TorusGeometry(0.85, 0.11, 6, 28), lit('#2e1538')), 0, 0, 0, Math.PI / 2 - 0.25, 0, 0),
+      at(mesh(new THREE.TorusGeometry(0.6, 0.09, 6, 24), lit('#3b1d52')), 0, 0.02, 0, Math.PI / 2 - 0.15, 0.2, 0),
+      at(mesh(new THREE.TorusGeometry(0.38, 0.07, 6, 20), lit('#4a2618')), 0, 0.04, 0, Math.PI / 2 - 0.05, -0.2, 0),
+      ball(0.2, glow('#fde047', 1.3)),
+      // Flames licking out of the core.
+      Array.from({ length: 8 }, (_, i) => at(cylinder(0, 0.05, 0.3, fire, 6), Math.cos(i * 0.785) * 0.24, 0, Math.sin(i * 0.785) * 0.24, 0, -i * 0.785, Math.PI / 2)),
+      at(ball(0.065, silver), 1, 0.05, 0),
+      at(cylinder(0, 0.032, 0.32, silver, 6), 1.2, 0.05, 0, 0, 0, Math.PI / 2),
+    );
+  },
   /** The Incredible Hulk: the Hulk of the series, green with purple trousers, crouched on an asteroid. */
   'hulk-on-asteroid': () => {
     const green = lit('#4d9a3a');

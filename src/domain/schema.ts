@@ -204,6 +204,7 @@ export type OrbiterLook =
   | 'skrull-battleship'
   | 'accuser-fleet'
   | 'von-doom-station'
+  | 'galactus-cloud'
   | 'hulk-on-asteroid'
   | 'iron-man-satellite'
   | 'star-well'
