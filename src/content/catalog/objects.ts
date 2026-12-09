@@ -185,7 +185,7 @@ export const objects = {
   'doctor-doom-armor': {
     name: "Doctor Doom's Armor",
     kind: 'weapon',
-    description: "The armor and mask of Victor von Doom, ruler of Latveria. He wears it as he traps the Fantastic Four in his castle, seals Washington under a dome and fights on the Beyonder's Battleworld. In the Fox films it is only a metal mask, a gift from the people of Latveria, which Victor puts on in 2005, when his body has turned to metal.",
+    description: "The armor and mask of Victor von Doom, ruler of Latveria. He wears it as he traps the Fantastic Four in his castle, seals Washington under a dome and fights on the Beyonder's Battleworld. In the Fox films it is only a metal mask, a gift from the people of Latveria, which Victor puts on in 2005, when his body has turned to metal. In 2007 he wakes inside it in Latveria, and later puts on a full new armor to steal the Silver Surfer's board.",
   },
   'doctor-octopus-arms': {
     name: "Doctor Octopus' Arms",
@@ -250,7 +250,7 @@ export const objects = {
   fantasticar: {
     name: 'Fantasticar',
     kind: 'aircraft',
-    description: 'The flying car of the Fantastic Four. In it the four escape from Castle Doom, in Latveria.',
+    description: 'The flying car of the Fantastic Four. In it the four escape from Castle Doom, in Latveria. In the Fox films Reed builds it in 2007: the four escape Siberia in it, and Reed and Sue fly off in it after their wedding in Japan.',
   },
   'farouks-body': {
     name: "Farouk's Body",
@@ -480,7 +480,7 @@ export const objects = {
   'silver-surfer-board': {
     name: "Silver Surfer's Board",
     kind: 'spacecraft',
-    description: 'The board on which the Silver Surfer, herald of Galactus, crosses space. He comes to Earth on it, and later Doctor Doom drains his Power Cosmic in Latveria.',
+    description: 'The board on which the Silver Surfer, herald of Galactus, crosses space. He comes to Earth on it, and later Doctor Doom drains his Power Cosmic in Latveria. In the Fox films, in 2007, it is the source of his power and the beacon that guides Galactus; Victor von Doom steals it in Siberia, and it flies back to the Surfer in space.',
   },
   'skrull-mothership': {
     name: 'Skrull Mothership',
@@ -526,6 +526,11 @@ export const objects = {
     name: 'Tablet of Time',
     kind: 'relic',
     description: 'An ancient tablet whose secret can give back youth. Silvermane and the Kingpin fight over it until it turns Silvermane into a baby, and with its technology Adrian Toomes becomes the Vulture.',
+  },
+  'tachyon-pulse-generator': {
+    name: 'Tachyon Pulse Generator',
+    kind: 'technology',
+    description: "Reed Richards's device to separate the Silver Surfer from his board, in the Fox films. In 2007 the army uses it to bring the Surfer down in the Black Forest, and Victor von Doom wears a pulse emitter on his wrist that links him to the stolen board.",
   },
   'techno-organic-virus': {
     name: 'Techno-Organic Virus',

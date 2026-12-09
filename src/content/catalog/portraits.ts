@@ -445,6 +445,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'frankie-raye': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/c3/Nova.jpg/revision/latest/scale-to-width-down/300?cb=20170411034919',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/c/c8/FrankieRaye.jpg/revision/latest/scale-to-width-down/300?cb=20090523230909',
   },
   'franklin-nelson': {
     'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/d/d7/Foggy_Nelson_D.png/revision/latest/scale-to-width-down/239?cb=20191125210937',
@@ -466,6 +467,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'galactus': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/e/e2/Galactus.jpg/revision/latest/scale-to-width-down/300?cb=20110506042241',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/e/e2/Galactus.jpg/revision/latest/scale-to-width-down/300?cb=20090320083426',
   },
   'gambit-remy-lebeau': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/0/0d/Remy_LeBeau_%28Earth-10005%29_from_X-Men_Origins_Wolverine_%28film%29_0005.jpg/revision/latest/scale-to-width-down/253?cb=20200610062102',
@@ -476,6 +478,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'gargoyle': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/1/1f/Gargoyle.jpg/revision/latest/scale-to-width-down/300?cb=20160619054257',
+  },
+  'general-hager': {
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/b/ba/Hager.png/revision/latest/scale-to-width-down/300?cb=20100601095221',
   },
   'general-slocum': {
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/e/e6/Slocum.jpg/revision/latest/scale-to-width-down/300?cb=20181110155858',
@@ -1168,6 +1173,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'silver-surfer': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/47/Surferff.jpg/revision/latest/window-crop/width/300/x-offset/77/y-offset/0/window-width/320/window-height/320?cb=20080722171122',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/4/4e/SilverSurferPromo-FF2.jpg/revision/latest/scale-to-width-down/300?cb=20131228060515',
   },
   'silvermane-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/7/7b/Silvermane_Infobox.png/revision/latest/scale-to-width-down/269?cb=20260428154309',
@@ -1199,7 +1205,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/d/d8/Stan_Lee_X3.jpg/revision/latest/scale-to-width-down/227?cb=20120512074750',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/6/6b/Stan_Lee_S3.png/revision/latest/scale-to-width-down/220?cb=20250918025038',
     'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b5/StanLee-DD.jpg/revision/latest/window-crop/width/300/x-offset/446/y-offset/0/window-width/158/window-height/158?cb=20140328203239',
-    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/6/61/Willie_Lumpkin.jpg/revision/latest/scale-to-width-down/300?cb=20131228062438',
+    'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/a/a0/Stan_Lee_FFRotSS.png/revision/latest?cb=20220822210351',
   },
   'star-lord': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6c/Star-Lord_Infobox.jpg/revision/latest/scale-to-width-down/230?cb=20241126002144',

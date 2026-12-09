@@ -254,6 +254,13 @@ export const locations = {
     kind: 'earth',
     coords: [5.2, 35.6],
   },
+  'black-forest': {
+    name: 'Black Forest',
+    place: 'Baden-Württemberg',
+    country: 'Germany',
+    kind: 'earth',
+    coords: [48.5928, 8.3014],
+  },
   'blade-hideout': {
     name: "Blade's Hideout",
     place: 'Los Angeles, California',
@@ -1090,6 +1097,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7527, -73.9773],
   },
+  'great-wall-of-china': {
+    name: 'Great Wall of China',
+    place: 'Mutianyu, Beijing',
+    country: 'China',
+    kind: 'earth',
+    coords: [40.4345, 116.5606],
+  },
   'griffith-hotel': {
     name: 'Griffith Hotel',
     place: 'Manhattan, New York',
@@ -1400,6 +1414,13 @@ export const locations = {
     kind: 'dimension',
     node: 'interdimensional-limbo',
   },
+  'inyeptuk-station': {
+    name: 'Inyeptuk Station',
+    place: 'Jakutsk, Siberia',
+    country: 'Russia',
+    kind: 'earth',
+    coords: [62.05, 129.55],
+  },
   'island-tr-5': {
     name: 'Island TR-5',
     place: 'North Atlantic Ocean',
@@ -1443,6 +1464,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7476, -73.9724],
+  },
+  'japanese-wedding-garden': {
+    name: 'Wedding Garden',
+    place: 'Lake Ashi, Hakone',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [35.2027, 139.0257],
   },
   'jazz-room': {
     name: 'The Jazz Room',
@@ -1661,6 +1689,13 @@ export const locations = {
     kind: 'earth',
     coords: [-20, 80],
     approximate: true,
+  },
+  'london-eye': {
+    name: 'London Eye',
+    place: 'South Bank, London',
+    country: 'England',
+    kind: 'earth',
+    coords: [51.5033, -0.1197],
   },
   'london-peep-show': {
     name: 'Peep Show',
@@ -2515,6 +2550,13 @@ export const locations = {
     kind: 'earth',
     coords: [57.3, -1.2],
   },
+  'pyramids-of-giza': {
+    name: 'Pyramids of Giza',
+    place: 'Giza',
+    country: 'Egypt',
+    kind: 'earth',
+    coords: [29.9792, 31.1342],
+  },
   'queens-general-hospital': {
     name: 'Queens General Hospital',
     place: 'Jamaica, Queens',
@@ -2709,6 +2751,13 @@ export const locations = {
     kind: 'earth',
     coords: [55.74, 37.66],
   },
+  'russell-glacier': {
+    name: 'Russell Glacier',
+    place: 'Qeqqata',
+    country: 'Greenland',
+    kind: 'earth',
+    coords: [67.0958, -50.2167],
+  },
   'sahara-sentinel-sub-facility': {
     name: 'Sahara Junkyard',
     place: 'Sahara Desert',
@@ -2778,6 +2827,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [39.2904, -76.6122],
+  },
+  'shanghai-waterfront': {
+    name: 'Huangpu Waterfront',
+    place: 'Shiliupu, Shanghai',
+    country: 'China',
+    kind: 'earth',
+    coords: [31.2276, 121.4963],
   },
   'shiar-imperial-crown-world-chandilar': {
     name: "Shi'ar Imperial Crown World Chandilar",
@@ -3124,6 +3180,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [46.1914, -122.1956],
+  },
+  'suruga-bay': {
+    name: 'Suruga Bay',
+    place: 'Shizuoka',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [34.8657, 138.5423],
   },
   'talos-building': {
     name: 'Talos Building',

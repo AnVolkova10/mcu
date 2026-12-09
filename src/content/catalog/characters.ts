@@ -138,7 +138,7 @@ export const characters = {
       'earth-92131':
         "In the animated series she is a sculptor. She takes in the Silver Surfer after the Thing knocks him off the Baxter Building, and persuades him to turn against Galactus. Her friend Matt Murdock sends Daredevil to help the powerless team, her words break the Wizard's hold on Ben, and she calms the Hulk.",
       'earth-121698':
-        "In the Fox films she is a blind artist. In 2005 she meets Ben, already the Thing, at his usual bar, and is with him at the team's party on a boat.",
+        "In the Fox films she is a blind artist. In 2005 she meets Ben, already the Thing, at his usual bar, and is with him at the team's party on a boat. In 2007 she stands by Sue at her wedding on the Baxter Building's roof.",
     },
   },
   'alisa-silvermane': {
@@ -387,7 +387,7 @@ export const characters = {
       'earth-92131':
         "In the animated series, in ancient Greece he agrees to stay with the grateful Greeks, until Doom's Time Platform pulls him back. Doom's bomb makes him human for a while, and the Wizard turns him against Reed. On the Beyonder's planet Doctor Doom captures him and gives him a device that turns him human at will.",
       'earth-121698':
-        "In the Fox films he is an astronaut from Brooklyn and Reed Richards's friend. In 2005 the cosmic storm catches him outside Victor von Doom's space station and turns him to rock; his fiancée, Debbie, leaves him, and he meets Alicia Masters. Victor uses Reed's machine to make him human, but Ben goes back into it to fight Doom, and chooses to stay as he is.",
+        "In the Fox films he is an astronaut from Brooklyn and Reed Richards's friend. In 2005 the cosmic storm catches him outside Victor von Doom's space station and turns him to rock; his fiancée, Debbie, leaves him, and he meets Alicia Masters. Victor uses Reed's machine to make him human, but Ben goes back into it to fight Doom, and chooses to stay as he is. In 2007, in Shanghai, human for a while, he knocks Victor into the harbor with a crane.",
     },
   },
   'ben-parker': {
@@ -1482,8 +1482,14 @@ export const characters = {
     color: '#f59e0b',
     role: 'hero',
     status: 'alive',
-    factions: ['heralds-of-galactus'],
-    bio: 'A fan of Johnny Storm who bursts into flame after kissing him: as a child she absorbed the chemicals her stepfather used for an android Human Torch. To save Earth she offers herself to Galactus and becomes his herald, Nova.',
+    factions: ['heralds-of-galactus', 'us-military'],
+    bio: "Johnny Storm's love interest, whose story crosses the Fantastic Four's fight with Galactus.",
+    variants: {
+      'earth-92131':
+        'In the animated series she is a fan of Johnny Storm who bursts into flame after kissing him: as a child she absorbed the chemicals her stepfather used for an android Human Torch. To save Earth she offers herself to Galactus and becomes his herald, Nova.',
+      'earth-121698':
+        "In the Fox films she is Captain Raye, of General Hager's staff, in 2007: she turns Johnny Storm down, lets the four escape with the Silver Surfer in Siberia, and is at Reed and Sue's wedding in Japan, where Johnny burns the bouquet before she can catch it.",
+    },
   },
   'franklin-nelson': {
     name: 'Franklin Nelson',
@@ -1552,9 +1558,15 @@ export const characters = {
     alias: 'Galactus',
     color: '#9333ea',
     role: 'cosmic',
-    status: 'alive',
+    status: 'variable',
     factions: ['cosmic-entities'],
-    bio: 'Cosmic being who drains whole worlds. He comes to consume the Earth when the Silver Surfer signals him from the Baxter Building, and later stops Doctor Doom from taking his powers. Freed of his vow to spare Earth so that he helps destroy Ego, he turns the traitor Terrax into a worm and renews the vow when Frankie Raye becomes his herald.',
+    bio: 'Cosmic being who drains whole worlds.',
+    variants: {
+      'earth-92131':
+        'In the animated series he comes to consume the Earth when the Silver Surfer signals him from the Baxter Building, and later stops Doctor Doom from taking his powers. Freed of his vow to spare Earth so that he helps destroy Ego, he turns the traitor Terrax into a worm and renews the vow when Frankie Raye becomes his herald.',
+      'earth-121698':
+        "In the Fox films he is a vast cloud of cosmic energy that must feed on worlds to survive, guided by the Silver Surfer's board. In 2007 the Surfer turns on him above Earth, and both disappear in a blast of energy.",
+    },
   },
   'gambit-remy-lebeau': {
     name: 'Remy LeBeau',
@@ -1595,6 +1607,14 @@ export const characters = {
     factions: ['immortals'],
     origin: 'The Savage Land, Antarctica',
     bio: "Sun god of the Savage Land, left a statue for centuries. Storm's tempest wakes him, he tries to bond with the land's volcano, and he falls back into stone when Sauron drains his power.",
+  },
+  'general-hager': {
+    name: 'General Hager',
+    color: '#4d7c0f',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['us-military'],
+    bio: "U.S. Army general in the Fox Fantastic Four films, who once clashed with Reed Richards over a missile-defense system. In 2007 he leads the hunt for the Silver Surfer and brings in Victor von Doom, who kills him in Siberia when he steals the Surfer's board.",
   },
   'general-logos': {
     name: 'General Logos',
@@ -2201,7 +2221,7 @@ export const characters = {
       'earth-92131':
         "In the animated series he seals the Super-Skrull inside a volcano and falls for the Inhuman Crystal, who later joins the team. Summoned by Spider-Man to the Beyonder's planet, he and the Thing attack him at first.",
       'earth-121698':
-        "In the Fox films he is a pilot who washed out of NASA under Ben Grimm's command. In 2005 he flies Victor von Doom's mission, catches fire skiing during the quarantine, names the team on television at the X Games and draws Doom's heat-seeking missile away from the Baxter Building.",
+        "In the Fox films he is a pilot who washed out of NASA under Ben Grimm's command. In 2005 he flies Victor von Doom's mission, catches fire skiing during the quarantine, names the team on television at the X Games and draws Doom's heat-seeking missile away from the Baxter Building. In 2007 the Silver Surfer's touch leaves him swapping powers with whoever he touches; with the powers of all four he tears Victor off the Surfer's board in Shanghai, and then stops changing.",
     },
   },
   jorani: {
@@ -3524,7 +3544,7 @@ export const characters = {
       'earth-92131':
         "In the animated series cosmic rays gave the four their powers. After Doom wrecks the Baxter Building the team moves to the Four Freedoms Plaza, and to stop Ego he frees Galactus from his vow to spare Earth. On the Beyonder's planet he fights in Spider-Man's Secret Wars and wakes Curt Connors's mind inside the Lizard.",
       'earth-121698':
-        'In the Fox films he is a broke physicist with a fourth mortgage on the Baxter Building. In 2005 he talks his M.I.T. classmate Victor von Doom into lending him his space station, where a cosmic storm gives the four their powers; he builds a machine to cure them, Victor freezes him, and after the four turn Victor into a statue he proposes to Sue.',
+        "In the Fox films he is a broke physicist with a fourth mortgage on the Baxter Building. In 2005 he talks his M.I.T. classmate Victor von Doom into lending him his space station, where a cosmic storm gives the four their powers; he builds a machine to cure them, Victor freezes him, and after the four turn Victor into a statue he proposes to Sue. In 2007 he builds a sensor for General Hager in secret, works out the Silver Surfer's path, designs the tachyon pulse that knocks the Surfer off his board and builds a flying car, and he finally marries Sue in Japan.",
     },
   },
   rhino: {
@@ -3869,7 +3889,13 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['heralds-of-galactus', 'cosmic-entities'],
-    bio: 'Herald of Galactus, who finds worlds for his master to drain. On Earth, Alicia Masters persuades him to turn against Galactus, who leaves a barrier to keep him on the planet. Doctor Doom twice steals his Power Cosmic; the second time Doom hits the barrier and the power comes back to him.',
+    bio: 'Herald of Galactus, who rides a board across space to find worlds for his master to drain, and who turns against him on Earth.',
+    variants: {
+      'earth-92131':
+        'In the animated series Alicia Masters persuades him to turn against Galactus, who leaves a barrier to keep him on Earth. Doctor Doom twice steals his Power Cosmic; the second time Doom hits the barrier and the power comes back to him.',
+      'earth-121698':
+        "In the Fox films, in 2007, he reaches Earth on his board, serving Galactus to spare his world and the woman he loves. With Victor von Doom's help the army captures him and Victor steals his board; the Surfer brings Sue Storm back to life and flies into Galactus, and he survives, adrift in space, as his board comes back to him.",
+    },
   },
   'silvermane-noir': {
     name: 'Finbar Byrne',
@@ -3971,7 +3997,7 @@ export const characters = {
       'earth-96283':
         "In the Raimi films, in 2002, he pulls a girl out of the way of falling debris when the Green Goblin attacks the World Unity Festival in Times Square. In 2004 he pulls a woman away from falling debris during Spider-Man's fight with Doctor Octopus at a bank. In 2005 he tells Peter in Times Square that one person can make a difference.",
       'earth-121698':
-        'In the Fox Fantastic Four films, in 2005, he is Willie Lumpkin, the mailman who welcomes Reed Richards back to the Baxter Building.',
+        "In the Fox Fantastic Four films, in 2005, he is Willie Lumpkin, the mailman who welcomes Reed Richards back to the Baxter Building. In 2007, as himself, he is turned away from Reed and Sue's wedding: \"Yeah, nice try, buddy.\"",
       'earth-701306':
         'In the Fox Daredevil films, around 1982, young Matt Murdock stops him from stepping into traffic.',
     },
@@ -4049,7 +4075,7 @@ export const characters = {
       'earth-92131':
         "In the animated series she is Reed's wife. Namor kidnaps her to make her his queen, Doctor Doom holds her hostage in his castle, and Psycho-Man turns her into Malice; her father, Franklin, dies saving her and Johnny. On the Beyonder's planet she fights in Spider-Man's Secret Wars and, with Storm, restores the power of the heroes' base.",
       'earth-121698':
-        "In the Fox films she is Victor von Doom's director of genetic research and Reed's ex. In 2005 the cosmic storm on Victor's space station makes her invisible and able to raise force fields; she stands up to Victor when he becomes Doom, and says yes when Reed proposes.",
+        "In the Fox films she is Victor von Doom's director of genetic research and Reed's ex. In 2005 the cosmic storm on Victor's space station makes her invisible and able to raise force fields; she stands up to Victor when he becomes Doom, and says yes when Reed proposes. In 2007 the Silver Surfer interrupts her wedding on the Baxter Building's roof; she learns from him about Galactus, Victor's spear kills her in Shanghai and the Surfer brings her back, and she marries Reed in Japan.",
     },
   },
   'sunspot-roberto-da-costa': {
@@ -4516,7 +4542,7 @@ export const characters = {
       'earth-92131':
         "In the animated series he is the masked master of Castle Doom, in Latveria. He captures the Fantastic Four, holds Sue hostage while the others fetch him a coffin from ancient Greece, and steals the Silver Surfer's Power Cosmic. In 1995 his bomb takes away the Fantastic Four's powers and he wrecks the Baxter Building, he learns who the Hulk is, and he steals the Surfer's power again, until Galactus's barrier takes it back. In 1996 he seals Washington under a dome to make the Hulk his weapon and, deposed from Latveria, threatens the world with asteroids. On the Beyonder's planet he takes Doctor Octopus's domain, makes New Latveria a place of peace and absorbs the Beyonder's power, until Spider-Man's heroes defeat him; later he is one of the members of Bastion's Operation: Zero Tolerance.",
       'earth-121698':
-        "In the Fox films he is the CEO of Von Doom Industries. In 2005 the cosmic storm on his space station starts turning his body to metal and gives him power over electricity. Ruined, he kills Ned Cecil, powers Reed's machine to make Ben human, puts on a mask from Latveria and calls himself Doom, until the four leave him a statue that is shipped to Latveria.",
+        "In the Fox films he is the CEO of Von Doom Industries. In 2005 the cosmic storm on his space station starts turning his body to metal and gives him power over electricity. Ruined, he kills Ned Cecil, powers Reed's machine to make Ben human, puts on a mask from Latveria and calls himself Doom, until the four leave him a statue that is shipped to Latveria. In 2007 the Silver Surfer's energy wakes him in Latveria and heals him in Greenland; General Hager brings him into the hunt, and he steals the Surfer's board, kills Hager and is last seen sinking in Shanghai's harbor.",
     },
   },
   vision: {

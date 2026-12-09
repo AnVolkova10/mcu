@@ -44,7 +44,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Michael Kostroff', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/w5kfGOzgGfVGTGB2CB0X8eIplES.jpg' },
   ],
   'alicia-masters': [
-    { actor: 'Kerry Washington', universe: 'earth-121698', productions: ['fantastic-four-2005'], photo: '/zgyjYlxmHG6Ntbg16JcTp8Vu8M3.jpg' },
+    { actor: 'Kerry Washington', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/zgyjYlxmHG6Ntbg16JcTp8Vu8M3.jpg' },
     { actor: 'Pauline Arthur Lomas', universe: 'earth-92131', productions: ['fantastic-four-tas-s1', 'fantastic-four-tas-s2'], voice: true, photo: '/9sXj9QpxTPYImLRyWXSrbZX9rx4.jpg' },
   ],
   'alisa-silvermane': [
@@ -128,7 +128,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Rachel Kimsey', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/epDyu5dJYkJDisKZpCERzW3EWmw.jpg' },
   ],
   'ben-grimm': [
-    { actor: 'Michael Chiklis', universe: 'earth-121698', productions: ['fantastic-four-2005'], photo: '/pAkKjbzxP6Z6Y5zAGpwmWQo1iji.jpg' },
+    { actor: 'Michael Chiklis', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/pAkKjbzxP6Z6Y5zAGpwmWQo1iji.jpg' },
     { actor: 'Chuck McCann', universe: 'earth-92131', productions: ['fantastic-four-tas-s1', 'fantastic-four-tas-s2'], voice: true, photo: '/s3qNTQbRHRfbLd2rdtEl0Lmh2va.jpg' },
     { actor: 'Patrick Pinney', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/RHR9Tp3pZR1R58TCJzmcKtihGC.jpg' },
   ],
@@ -452,6 +452,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Cary Christopher', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/3ATVXSp6iPM9SaKUvQhI9tfGA5M.jpg' },
   ],
   'frankie-raye': [
+    { actor: 'Beau Garrett', universe: 'earth-121698', productions: ['fantastic-four-rise-of-the-silver-surfer'], photo: '/Avwi2Brbb6GgxrU337u6zAbGvj.jpg' },
     { actor: 'Leeza Miller McGee', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true },
   ],
   'franklin-nelson': [
@@ -489,6 +490,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'gargoyle': [
     { actor: 'Mark Hamill', universe: 'earth-92131', productions: ['incredible-hulk-tas-s1'], voice: true, photo: '/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg' },
+  ],
+  'general-hager': [
+    { actor: 'Andre Braugher', universe: 'earth-121698', productions: ['fantastic-four-rise-of-the-silver-surfer'], photo: '/zdemT9c1U4Muxf7hi0iFq2zHNLd.jpg' },
   ],
   'general-logos': [
     { actor: 'Chris Britton', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/aglAvk5ctIPWVWsGHX5T41Cna2V.jpg' },
@@ -666,7 +670,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'will.i.am', universe: 'earth-10005', productions: ['x-men-origins-wolverine'], photo: '/uQgowLkEJyB5oBm34sqSKTPcZwv.jpg' },
   ],
   'johnny-storm': [
-    { actor: 'Chris Evans', universe: 'earth-121698', productions: ['fantastic-four-2005'], photo: '/3bOGNsHlrswhyW79uvIHH1V43JI.jpg' },
+    { actor: 'Chris Evans', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/3bOGNsHlrswhyW79uvIHH1V43JI.jpg' },
     { actor: 'Quinton Flynn', universe: 'earth-92131', productions: ['fantastic-four-tas-s2', 'spider-man-tas-s5'], voice: true, photo: '/utjvtCcIfqsxr3QdtVx3wF94mY4.jpg' },
     { actor: 'Brian Austin Green', universe: 'earth-92131', productions: ['fantastic-four-tas-s1'], voice: true, photo: '/8KGhmSEmxwn6oJBN5NCpeYDJ2hx.jpg' },
   ],
@@ -1072,7 +1076,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Earl Boen', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/nRAlyqkAA84gCTDwjFR77avdfHK.jpg' },
   ],
   'reed-richards': [
-    { actor: 'Ioan Gruffudd', universe: 'earth-121698', productions: ['fantastic-four-2005'], photo: '/h2pg2XwJPcOWotHgiohXjEZUBLa.jpg' },
+    { actor: 'Ioan Gruffudd', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/h2pg2XwJPcOWotHgiohXjEZUBLa.jpg' },
     { actor: 'Beau Weaver', universe: 'earth-92131', productions: ['fantastic-four-tas-s1', 'fantastic-four-tas-s2'], voice: true, photo: '/iglQVrUA0T7phEWd0c6Qq5oucMx.jpg' },
     { actor: 'Cam Clarke', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/hScRMNVHAFge06mOfFEauKcthtO.jpg' },
   ],
@@ -1180,6 +1184,8 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Denis Akiyama', universe: 'earth-92131', productions: ['x-men-tas-s4'], voice: true, photo: '/3tbch0bf53gf6YYVnBvPL61Vkaw.jpg' },
   ],
   'silver-surfer': [
+    { actor: 'Doug Jones', universe: 'earth-121698', productions: ['fantastic-four-rise-of-the-silver-surfer'], photo: '/rpvvWATYWHGjedJea0G97XufOwU.jpg' },
+    { actor: 'Laurence Fishburne', universe: 'earth-121698', productions: ['fantastic-four-rise-of-the-silver-surfer'], voice: true, photo: '/2GbXERENPpl5MmlqOLlPVaVtifD.jpg' },
     { actor: 'Edward Albert', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/a48LqHHjoqO4ObEeMhFBq7gsEL8.jpg' },
   ],
   'silvermane-noir': [
@@ -1209,9 +1215,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'stan-lee-creator': [
     { actor: 'Stan Lee', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2', 'spider-man-3'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
+    { actor: 'Stan Lee', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
-    { actor: 'Stan Lee', universe: 'earth-121698', productions: ['fantastic-four-2005'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
   ],
   'star-lord': [
@@ -1239,7 +1245,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Julia Kato', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/vaw5C90D6ZUBsaoWLSSpfThF9VE.jpg' },
   ],
   'sue-storm': [
-    { actor: 'Jessica Alba', universe: 'earth-121698', productions: ['fantastic-four-2005'], photo: '/hPoy6FRfiCIxguX3w2CoBbDoaEV.jpg' },
+    { actor: 'Jessica Alba', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/hPoy6FRfiCIxguX3w2CoBbDoaEV.jpg' },
     { actor: 'Lori Alan', universe: 'earth-92131', productions: ['fantastic-four-tas-s1', 'fantastic-four-tas-s2'], voice: true, photo: '/cavATg4fX0zAl2MHwlt1IZei7EI.jpg' },
     { actor: 'Gail Matthius', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/kGpZuDcUJ0gszaW1BKXK2IBay7P.jpg' },
   ],
@@ -1382,7 +1388,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Darin De Paul', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/vGzewVsLWtXyEU7X3iNdjWEd6y9.jpg' },
   ],
   'victor-von-doom': [
-    { actor: 'Julian McMahon', universe: 'earth-121698', productions: ['fantastic-four-2005'], photo: '/PirhJFimrT5iK0qru4SzlwLW4G.jpg' },
+    { actor: 'Julian McMahon', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/PirhJFimrT5iK0qru4SzlwLW4G.jpg' },
     { actor: 'John Vernon', universe: 'earth-92131', productions: ['fantastic-four-tas-s1'], voice: true, photo: '/xlHU7X2FhjnZVxu7fjoguCWlXeC.jpg' },
     { actor: 'Simon Templeman', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/g0c8inA8Kboiqr6uGRq4gcesrK5.jpg' },
     { actor: 'Neil Ross', universe: 'earth-92131', productions: ['fantastic-four-tas-s1'], voice: true, photo: '/pNgkQKw5k6z9kscDnOAwstcmNnt.jpg' },

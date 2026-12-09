@@ -1232,6 +1232,18 @@ export const productions = {
     tmdbId: 36668,
     poster: '/a2xicU8DpKtRizOHjQLC1JyCSRS.jpg',
   },
+  'fantastic-four-rise-of-the-silver-surfer': {
+    kind: 'movie',
+    title: 'Fantastic Four: Rise of the Silver Surfer',
+    released: '2007',
+    network: '20th Century Fox',
+    universe: 'earth-121698',
+    status: 'audited',
+    verified: true,
+    description: "In 2007 the Silver Surfer, herald of Galactus, comes to Earth; the army hunts him with Victor von Doom's help, Victor steals his board, and the Surfer turns on Galactus to save the planet, as Reed and Sue finally marry.",
+    tmdbId: 1979,
+    poster: '/9wRfzTcMyyzkQxVDqBHv8RwuZOv.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;
