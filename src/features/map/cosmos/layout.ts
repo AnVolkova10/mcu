@@ -113,7 +113,8 @@ export interface Zone {
 export const ZONES = [
   { id: 'overview', label: 'Everything', position: [0, 84, 153], target: [0, 13, 0] },
   { id: 'orbit', label: 'Earth orbit', position: [0, 6, 19], target: [0, 0, 0] },
-  { id: 'realms', label: 'The Nine Realms', position: [0, 4, 64], target: [0, 1, 0] },
+  // A little above Asgard, which stays level: from below it would show only its rock.
+  { id: 'realms', label: 'The Nine Realms', position: [0, 30, 60], target: [0, 3, 0] },
   { id: 'deep-space', label: 'Deep space', position: [0, 88, 100], target: [0, -12, 0] },
   { id: 'dimensions', label: 'Dimensions', position: [0, 36, 112], target: [0, 34, -40] },
 ] as const satisfies readonly Zone[];
