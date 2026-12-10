@@ -34,5 +34,6 @@ export default defineEvents('thor', [
       { character: 'loki', presumed: true },
     ],
     stones: ['space'],
+    alsoIn: ['iron-man-2'],
   },
 ]);

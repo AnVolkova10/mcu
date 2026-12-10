@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (53 producciones auditadas, 53 verificadas, 48 legacy de la v1).
+Estado actual: `npm run content -- status` (54 producciones auditadas, 54 verificadas, 47 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como _Stark Expo 1974_: se auditan en ese mismo orden.
 
@@ -66,6 +66,7 @@ Estado actual: `npm run content -- status` (53 producciones auditadas, 53 verifi
 - [x] _X-Men: The Last Stand_ (2006, Fox), contenido nuevo en la línea original de Fox
 - [x] _Fantastic Four: Rise of the Silver Surfer_ (2007, Fox), contenido nuevo en Earth-121698
 - [x] _Iron Man_ (2008, Marvel Studios), la primera legacy de la v1 auditada
+- [x] _Iron Man 2_ (2010, Marvel Studios)
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 

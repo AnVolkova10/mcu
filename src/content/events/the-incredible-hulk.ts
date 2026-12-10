@@ -22,5 +22,6 @@ export default defineEvents('the-incredible-hulk', [
     deaths: [
       { name: 'Sterns', presumed: false },
     ],
+    alsoIn: ['iron-man-2'],
   },
 ]);

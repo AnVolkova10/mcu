@@ -77,6 +77,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'ant-man': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/46/Ant-Man_Infobox.png/revision/latest/scale-to-width-down/199?cb=20231021014114',
   },
+  'anton-vanko': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/24/Anton_Vanko.png/revision/latest/scale-to-width-down/246?cb=20230830222718',
+  },
   'anya-corazon': {
     'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/6/69/Anya_Corazon_MW.png/revision/latest/scale-to-width-down/300?cb=20251221220954',
   },
@@ -600,6 +603,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'iron-fist': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5f/DRand-AskingForFruitRollUps.png/revision/latest/scale-to-width-down/300?cb=20181125034238',
   },
+  'ivan-vanko': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/cb/Whiplash_Profile.png/revision/latest/window-crop/width/300/x-offset/328/y-offset/0/window-width/438/window-height/438?cb=20240227160708',
+  },
   'j-jonah-jameson': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/60/J_Jonah_Jameson.jpg/revision/latest/scale-to-width-down/300?cb=20160613055419',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/6/60/J_Jonah_Jameson.jpg/revision/latest/scale-to-width-down/229?cb=20080414081535',
@@ -704,6 +710,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'justin-hammer': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/2/24/Justin_Hammer.jpg/revision/latest/scale-to-width-down/300?cb=20160520053003',
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b1/Iron_man_2_50.jpg/revision/latest/scale-to-width-down/216?cb=20141204045154',
   },
   'ka-zar-kevin-plunder': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/4e/Ka-Zar.jpg/revision/latest/scale-to-width-down/300?cb=20131021143636',
@@ -1166,6 +1173,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'senator-robert-kelly': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/9c/PresidentKelly.jpg/revision/latest/scale-to-width-down/300?cb=20081105055005',
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/5/5e/RobertKelly-XM.png/revision/latest/scale-to-width-down/300?cb=20140608084202',
+  },
+  'senator-stern': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/df/Stern_CATWS.png/revision/latest/scale-to-width-down/192?cb=20190613074018',
   },
   'shadow-king-amahl-farouk': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/cb/Shadow_King.jpg/revision/latest/scale-to-width-down/300?cb=20100115043247',

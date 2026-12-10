@@ -248,6 +248,15 @@ export const characters = {
     origin: 'San Francisco, California',
     bio: 'Master thief turned size-changing Avenger and explorer of the Quantum Realm.',
   },
+  'anton-vanko': {
+    name: 'Anton Vanko',
+    color: '#a16207',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['stark-industries'],
+    origin: 'Soviet Union',
+    bio: "Soviet physicist who defects to the United States in 1963 and works with Howard Stark on the arc reactor, until he is deported in 1967, accused of espionage. Back home the Soviets send him to Siberia when he can't deliver; he raises his son Ivan in poverty and dies in Moscow in 2008, while Tony Stark tells the world he is Iron Man.",
+  },
   'anya-corazon': {
     name: 'Anya Corazón',
     color: '#34d399',
@@ -769,7 +778,7 @@ export const characters = {
     role: 'civilian',
     status: 'alive',
     factions: [],
-    bio: 'Vanity Fair reporter who calls Tony Stark the Merchant of Death and spends the night at his house. In 2008 she shows him that Stark weapons are in the hands of the Ten Rings in Gulmira, and is at the press conference where he says he is Iron Man.',
+    bio: 'Vanity Fair reporter who calls Tony Stark the Merchant of Death and spends the night at his house. In 2008 she shows him that Stark weapons are in the hands of the Ten Rings in Gulmira, and is at the press conference where he says he is Iron Man. In 2010 she is interviewing Justin Hammer in Monaco when Ivan Vanko attacks.',
   },
   chupa: {
     name: 'Chupa',
@@ -1789,7 +1798,7 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: ['stark-industries'],
-    bio: "Tony Stark's driver and bodyguard. In 2008 he drives Tony and Pepper Potts from the plane that brings Tony back from Afghanistan to a cheeseburger and to his press conference.",
+    bio: "Tony Stark's driver and bodyguard. In 2008 he drives Tony and Pepper Potts from the plane that brings Tony back from Afghanistan to a cheeseburger and to his press conference. In 2010 he and Pepper ram Ivan Vanko with their car in Monaco, and he helps Natasha Romanoff break into Hammer Industries.",
   },
   'harry-osborn': {
     name: 'Harry Osborn',
@@ -1994,6 +2003,15 @@ export const characters = {
     origin: "K'un-Lun / New York",
     bio: "Immortal weapon of K'un-Lun who defeated Shou-Lao the Undying and channels dragon Chi into glowing golden fists.",
   },
+  'ivan-vanko': {
+    name: 'Ivan Vanko',
+    color: '#1d4ed8',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['hammer-industries'],
+    origin: 'Russia',
+    bio: "Russian physicist and son of Anton Vanko, who spent fifteen years in prison for selling Soviet plutonium to Pakistan. When his father dies in Moscow in 2008, he builds his own arc reactor from Anton's blueprints. In 2010 he attacks Tony Stark with electrified whips in Monaco, is broken out of prison by Justin Hammer, turns Hammer's suits into drones, and dies when his own armor blows up at the Stark Expo.",
+  },
   'j-jonah-jameson': {
     name: 'J. Jonah Jameson',
     color: '#71717a',
@@ -2110,7 +2128,7 @@ export const characters = {
     role: 'secondary',
     status: 'deceased',
     factions: ['stark-industries', 'artificial-intelligences'],
-    bio: "Tony Stark's artificial intelligence, who runs his house in Malibu. In 2008 he helps Tony build and fly his new armors.",
+    bio: "Tony Stark's artificial intelligence, who runs his house in Malibu. In 2008 he helps Tony build and fly his new armors. In 2010 he helps Tony find and synthesize a new element for his arc reactor.",
   },
   'jason-stryker': {
     name: 'Jason Stryker',
@@ -2337,7 +2355,11 @@ export const characters = {
     status: 'alive',
     factions: ['hammer-industries'],
     origin: 'United Kingdom / United States',
-    bio: 'Ruthless corporate rival of Tony Stark who secretly finances super-criminal incursions and high-tech sabotage to devalue and takeover Stark Enterprises.',
+    bio: "Head of Hammer Industries and Tony Stark's rival. In 2010 he fails to copy the Iron Man armor, breaks Ivan Vanko out of prison to build him drones, and is arrested when Vanko turns them on the Stark Expo.",
+    variants: {
+      'earth-92131':
+        'In the animated series he secretly finances super-criminals and sabotage to take over Stark Enterprises.',
+    },
   },
   'justine-cocteau': {
     name: 'Justine Cocteau',
@@ -3378,7 +3400,7 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['stark-industries'],
-    bio: "Tony Stark's personal assistant. In 2008 she helps him swap the reactor in his chest and keeps the first one in a glass case, finds Obadiah Stane's betrayal in his files and overloads the big arc reactor to stop him.",
+    bio: "Tony Stark's personal assistant. In 2008 she helps him swap the reactor in his chest and keeps the first one in a glass case, finds Obadiah Stane's betrayal in his files and overloads the big arc reactor to stop him. In 2010 Tony makes her CEO of Stark Industries, and at the Stark Expo she has Justin Hammer arrested.",
   },
   pietro: {
     name: 'Pietro Maximoff',
@@ -3863,6 +3885,14 @@ export const characters = {
         'In the original timeline of the Fox films, around 2004, he calls for a Mutant Registration Act in the Senate. Magneto turns him into a mutant with his machine; his body rejects the mutation, and he dies at the Xavier mansion, turned to water, while Mystique takes his place.',
     },
   },
+  'senator-stern': {
+    name: 'Senator Stern',
+    color: '#9f1239',
+    role: 'villain',
+    status: 'alive',
+    factions: [],
+    bio: 'U.S. senator who in 2010 chairs the Senate Armed Services Committee hearing that demands Tony Stark hand over the Iron Man armor, backs Justin Hammer, and is made to pin medals on Tony and James Rhodes.',
+  },
   'shadow-king-amahl-farouk': {
     name: 'Amahl Farouk',
     alias: 'Shadow King',
@@ -4019,6 +4049,8 @@ export const characters = {
     origin: 'Queens, New York',
     bio: 'Friendly neighborhood web-slinger empowered by a spider bite.',
     variants: {
+      'earth-616':
+        "In 2010, as a boy in an Iron Man mask, he stands up to one of Justin Hammer's drones at the Stark Expo, and Iron Man saves him.",
       'earth-688':
         "In Sony's Spider-Man films he is born in 2003, four weeks early, at St. Timothy's hospital in Queens, the son of Richard and Mary Parker, with his uncle Ben beside his mother. The film never says his name.",
       'earth-92131':
@@ -4036,7 +4068,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616':
-        'In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as "Hef" at his benefit at the Disney Concert Hall.',
+        'In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as "Hef" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as "Larry King" at the opening of the Stark Expo.',
       'earth-10005':
         "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':

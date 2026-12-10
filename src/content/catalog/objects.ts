@@ -50,7 +50,7 @@ export const objects = {
   'arc-reactor': {
     name: 'Arc Reactor',
     kind: 'technology',
-    description: "Stark Industries' power source. A big one, built as a publicity stunt, powers the company's factory in Long Beach. In 2008, in a Ten Rings cave, Tony Stark builds a miniature one to keep the shrapnel out of his heart and power his first armor; back home he builds a stronger one, and Pepper Potts keeps the first in a glass case. Obadiah Stane steals the new one for his own armor, Tony survives with the first, and Pepper overloads the big one to stop Stane.",
+    description: "Stark Industries' power source. A big one, built as a publicity stunt, powers the company's factory in Long Beach. In 2008, in a Ten Rings cave, Tony Stark builds a miniature one to keep the shrapnel out of his heart and power his first armor; back home he builds a stronger one, and Pepper Potts keeps the first in a glass case. Obadiah Stane steals the new one for his own armor, Tony survives with the first, and Pepper overloads the big one to stop Stane. In 2010 the palladium in Tony's reactor is poisoning him; Ivan Vanko, who has built one from his father's blueprints, powers his whips with it, and Tony replaces the palladium with a new element his father hid in the model of the 1974 Stark Expo.",
   },
   aurora: {
     name: 'Aurora',
@@ -110,7 +110,7 @@ export const objects = {
   'captain-america-shield': {
     name: "Captain America's Shield",
     kind: 'weapon',
-    description: "Round Vibranium shield that Howard Stark gives Steve Rogers in London in 1943. It goes down with him in the Valkyrie and is found in the ice in 2011. In the animated universe Captain America carries it in occupied France, against the Red Skull's Doomsday Device and on the Beyonder's Battleworld.",
+    description: "Round Vibranium shield that Howard Stark gives Steve Rogers in London in 1943. It goes down with him in the Valkyrie and is found in the ice in 2011. Howard keeps a prototype of it: in 2010 Coulson finds it among Howard's things in Tony Stark's house, and Tony uses it to level his particle accelerator. In the animated universe Captain America carries it in occupied France, against the Red Skull's Doomsday Device and on the Beyonder's Battleworld.",
   },
   cerebro: {
     name: 'Cerebro',
@@ -297,6 +297,11 @@ export const objects = {
     kind: 'weapon',
     description: 'Flight armor that Oscorp builds for the military, with a monstrous green helmet that Norman Osborn puts in place of the original. In 2002 it disappears from Oscorp the night the performance enhancers give him his second self, and he wears it as the Green Goblin until he dies on Roosevelt Island. In 2004 Harry Osborn finds it in a secret room of the Osborn penthouse.',
   },
+  'hammer-drones': {
+    name: 'Hammer Drones',
+    kind: 'technology',
+    description: 'The armored suits Justin Hammer builds to replace Iron Man, which Ivan Vanko turns into unmanned drones, one line for each branch of the U.S. military. In 2010 Vanko takes control of them at the Stark Expo; Iron Man and War Machine destroy them, and the rest blow up.',
+  },
   'hank-mccoy-serum': {
     name: "Hank McCoy's Serum",
     kind: 'material',
@@ -330,7 +335,7 @@ export const objects = {
   'iron-man-armor': {
     name: 'Iron Man Armor',
     kind: 'weapon',
-    description: 'The armor of Tony Stark, Iron Man, rebuilt again and again. In 2008 he builds the first one with Ho Yinsen in a Ten Rings cave in Afghanistan and flies out in it; back home he builds a second one and a third in gold-titanium alloy painted hot rod red, and frees Gulmira in it, while Obadiah Stane has his own built from the wreck of the first. In the animated series its stolen designs end up in the armors of his enemies, and the Mandarin learns who he is when it fails at the Heart of Darkness.',
+    description: "The armor of Tony Stark, Iron Man, rebuilt again and again. In 2008 he builds the first one with Ho Yinsen in a Ten Rings cave in Afghanistan and flies out in it; back home he builds a second one and a third in gold-titanium alloy painted hot rod red, and frees Gulmira in it, while Obadiah Stane has his own built from the wreck of the first. In 2010 he drops into the Stark Expo in one, fights Ivan Vanko in Monaco in a briefcase armor, wears one drunk at his birthday party, where James Rhodes takes the second one, and fights Vanko's drones at the Stark Expo in a new one. In the animated series its stolen designs end up in the armors of his enemies, and the Mandarin learns who he is when it fails at the Heart of Darkness.",
   },
   'iron-monger-armor': {
     name: 'Iron Monger Armor',
@@ -527,6 +532,11 @@ export const objects = {
     kind: 'spacecraft',
     description: "The ship of Corsair and his space pirates, the Starjammers. In it they take the M'Kraan Crystal from Lilandra's ship, and later they crash it by the X-Men's mansion.",
   },
+  'stark-expo-model': {
+    name: 'Stark Expo Model',
+    kind: 'record',
+    description: 'The model of the 1974 Stark Expo beside which Howard Stark films his message for Tony, with the structure of a new element hidden in its layout. In 2010 Tony takes it from Stark Industries, scans it with Jarvis and synthesizes the element.',
+  },
   'steve-rogers-blood': {
     name: "Vial of Steve Rogers' Blood",
     kind: 'relic',
@@ -587,6 +597,11 @@ export const objects = {
     kind: 'aircraft',
     description: "Johann Schmidt's bomber, loaded with weapons for New York and other American cities. Steve Rogers crashes it in the Arctic in 1945, and in 2011 a team finds it buried in the ice, with him inside.",
   },
+  'vanko-armor': {
+    name: "Vanko's Armor",
+    kind: 'weapon',
+    description: "The harness with two electrified whips that Ivan Vanko builds in Moscow around his own arc reactor. In 2010 he cuts Tony Stark's race car in half with it in Monaco, until Tony tears out the reactor; at Hammer Industries he builds a full armor with stronger whips, fights Iron Man and War Machine at the Stark Expo, and blows it up with himself.",
+  },
   vibranium: {
     name: 'Vibranium',
     kind: 'material',
@@ -596,6 +611,11 @@ export const objects = {
     name: 'Vibranium Ax',
     kind: 'weapon',
     description: 'Ancient Wakandan mining tool. Left in Adwa on purpose in 1896, it passes through Benin and British soldiers to the Museum of Great Britain, where Killmonger finds it in 2016.',
+  },
+  'war-machine-armor': {
+    name: 'War Machine Armor',
+    kind: 'weapon',
+    description: "Tony Stark's second armor, the Mark II, which James Rhodes takes from Tony's birthday party in 2010 and flies to Edwards Air Force Base. There Justin Hammer loads it with weapons, and Rhodes wears it at the Stark Expo, where Ivan Vanko takes control of it until Natasha Romanoff gives it back to him; he keeps it.",
   },
   'web-shooters': {
     name: 'Web-Shooters',

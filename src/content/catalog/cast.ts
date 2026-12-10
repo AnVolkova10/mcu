@@ -82,6 +82,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'ant-man': [
     { actor: 'Paul Rudd', universe: 'earth-616', productions: ['ant-man', 'captain-america-civil-war'], photo: '/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg' },
   ],
+  'anton-vanko': [
+    { actor: 'Evgeniy Lazarev', universe: 'earth-616', productions: ['iron-man-2'], photo: '/tg9h0K1HKpbfeCFIkWHjYvdn5WF.jpg' },
+  ],
   'anya-corazon': [
     { actor: 'Isabela Merced', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/7O5GWIH8IHwU4kGZIhC3JkGDiZr.jpg' },
   ],
@@ -544,7 +547,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Ryan Reynolds', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/trzgptffGvAlAT6MEu01fz47cLW.jpg' },
   ],
   'happy-hogan': [
-    { actor: 'Jon Favreau', universe: 'earth-616', productions: ['iron-man'], photo: '/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg' },
+    { actor: 'Jon Favreau', universe: 'earth-616', productions: ['iron-man', 'iron-man-2'], photo: '/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg' },
   ],
   'harry-osborn': [
     { actor: 'James Franco', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-3', 'spider-man-2'], photo: '/bjmAntHGiibLZixH8nTNVBzaFQn.jpg' },
@@ -609,6 +612,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'iron-fist': [
     { actor: 'Finn Jones', universe: 'earth-616', productions: ['the-defenders-s1', 'iron-fist-s1', 'luke-cage-s2', 'iron-fist-s2'], photo: '/rKzzQ7oc80xDYDmZykBjmXWt0VZ.jpg' },
   ],
+  'ivan-vanko': [
+    { actor: 'Mickey Rourke', universe: 'earth-616', productions: ['iron-man-2'], photo: '/i6vXukUwRsJa7S9yhZgoKt9xLDv.jpg' },
+  ],
   'j-jonah-jameson': [
     { actor: 'J.K. Simmons', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2', 'spider-man-3'], photo: '/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg' },
     { actor: 'Ed Asner', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/AeVizz1AfAB2TbsfyzgBvqeSR3G.jpg' },
@@ -638,7 +644,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Paul Levesque', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/gOeQvjY8B9E81f3hDjOTmxx9ig4.jpg' },
   ],
   'jarvis-ai': [
-    { actor: 'Paul Bettany', universe: 'earth-616', productions: ['iron-man'], voice: true, photo: '/awlH20l93cgHOIDPNP6FCnGuIJy.jpg' },
+    { actor: 'Paul Bettany', universe: 'earth-616', productions: ['iron-man', 'iron-man-2'], voice: true, photo: '/awlH20l93cgHOIDPNP6FCnGuIJy.jpg' },
   ],
   'jason-stryker': [
     { actor: 'Michael Reid MacKay', universe: 'earth-10005', productions: ['x2'], photo: '/saOH793fvLOPlvx8YVGdFT2orA4.jpg' },
@@ -713,6 +719,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Sydney Sweeney', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/qYiaSl0Eb7G3VaxOg8PxExCFwon.jpg' },
   ],
   'justin-hammer': [
+    { actor: 'Sam Rockwell', universe: 'earth-616', productions: ['iron-man-2'], photo: '/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg' },
     { actor: 'Tony Steedman', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true, photo: '/dG50B4tpFWVVWqjKLvpu2ydQu1V.jpg' },
     { actor: 'Efrem Zimbalist Jr.', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/d1xwCJUtKxddiO3r1WAZQehd0is.jpg' },
   ],
@@ -1181,6 +1188,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Bruce Davison', universe: 'earth-10005', productions: ['x-men-2000'], photo: '/41JtouCUhnnBwWmdsemPydtk3FB.jpg' },
     { actor: 'Len Carlson', universe: 'earth-92131', productions: ['x-men-tas-s1'], voice: true, photo: '/xmj4nwXFymJHFjrEErQ1aiFl16M.jpg' },
   ],
+  'senator-stern': [
+    { actor: 'Garry Shandling', universe: 'earth-616', productions: ['iron-man-2'], photo: '/zGjPMqSqtZtP3npd5fhm7MYqxIU.jpg' },
+  ],
   'shadow-king-amahl-farouk': [
     { actor: 'Navid Negahban', universe: 'earth-19264', productions: ['legion-s3', 'legion-s2'], photo: '/pWi5tINf4mDvTYbNKZDJPODYKra.jpg' },
     { actor: 'Maurice Dean Wint', universe: 'earth-92131', productions: ['x-men-tas-s2', 'x-men-tas-s4'], voice: true, photo: '/aTCGk2zc9z4xurgAtLrVSFk5HkU.jpg' },
@@ -1230,12 +1240,13 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'spider-man': [
     { actor: 'Tobey Maguire', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-3', 'spider-man-2'], photo: '/s6PwSvq6gC7PGEjIku69tPbvR8M.jpg' },
     { actor: 'Tom Holland', universe: 'earth-616', productions: ['captain-america-civil-war', 'spider-man-homecoming', 'avengers-infinity-war'], photo: '/jXNUz2higjqhQhf10TV9lMyJSce.jpg' },
+    { actor: 'Max Favreau', universe: 'earth-616', productions: ['iron-man-2'], photo: '/sgmhqF0kJ1ZrqG4Eabkn9iyTouq.jpg' },
     { actor: 'Christopher Daniel Barnes', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/dE99eEJ9F8RweONabFIzb2p57iK.jpg' },
   ],
   'stan-lee-creator': [
     { actor: 'Stan Lee', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2', 'spider-man-3'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
+    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
-    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },

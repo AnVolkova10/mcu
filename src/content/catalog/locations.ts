@@ -596,6 +596,13 @@ export const locations = {
     kind: 'earth',
     coords: [38.9517, -77.1467],
   },
+  'circuit-de-monaco': {
+    name: 'Circuit de Monaco',
+    place: 'Monte Carlo',
+    country: 'Monaco',
+    kind: 'earth',
+    coords: [43.7393, 7.4278],
+  },
   'city-hospital-los-angeles': {
     name: 'City Hospital',
     place: 'Los Angeles, California',
@@ -1188,6 +1195,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [34, -118.23],
+  },
+  'hammer-industries-queens': {
+    name: 'Hammer Industries Facility',
+    place: 'College Point, Queens, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.781, -73.842],
   },
   'hand-headquarters-tokyo': {
     name: 'Hand Headquarters',
@@ -2064,6 +2078,13 @@ export const locations = {
     kind: 'dimension',
     node: 'mojoverse',
   },
+  'monaco-prison': {
+    name: 'Monaco Prison',
+    place: 'Monaco-Ville',
+    country: 'Monaco',
+    kind: 'earth',
+    coords: [43.7318, 7.4272],
+  },
   'moondance-diner': {
     name: 'Moondance Diner',
     place: 'Sixth Avenue, SoHo, Manhattan',
@@ -2641,6 +2662,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [30.3135, -89.9431],
+  },
+  'randys-donuts': {
+    name: "Randy's Donuts",
+    place: 'Inglewood, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [33.9619, -118.3704],
   },
   ravencroft: {
     name: 'Ravencroft',
@@ -3553,6 +3581,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [49.2875, -123.1171],
+  },
+  'vanko-workshop': {
+    name: "Vanko's Workshop",
+    place: 'Kapotnya, Moscow',
+    country: 'Russia',
+    kind: 'earth',
+    coords: [55.639, 37.7975],
   },
   'vibranium-meteorite-crash-site': {
     name: 'Vibranium Meteorite Crash Site',
