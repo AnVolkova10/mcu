@@ -312,6 +312,11 @@ export const objects = {
     kind: 'weapon',
     description: 'The bow of Clint Barton, Hawkeye, who fights with Force Works.',
   },
+  'haztech-exoskeleton': {
+    name: 'HazTech Exoskeleton',
+    kind: 'technology',
+    description: 'Exoskeleton developed by AccuTech, a Stark Industries subsidiary, based on the technology of the Iron Man armor. In 2010 a video for the Stark Expo shows its prototype arm in the AccuTech lab and announces the full exoskeleton for the Expo.',
+  },
   'heart-of-darkness': {
     name: 'Heart of Darkness',
     kind: 'relic',

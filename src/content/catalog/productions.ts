@@ -344,6 +344,17 @@ export const productions = {
     verified: true,
     description: "Two short Iron Man 2 pieces from 2010: Howard Stark's promotional film for the 1974 Stark Expo, and the original tape of that filming, which Tony finds in his father's S.H.I.E.L.D. box.",
   },
+  'accutech-haztech': {
+    kind: 'special',
+    title: 'AccuTech Introducing The HazTech Exoskeleton',
+    released: '2010',
+    network: 'Marvel Studios',
+    phase: 'Phase 1',
+    universe: 'earth-616',
+    status: 'audited',
+    verified: true,
+    description: 'An in-universe Iron Man 2 viral from April 2010: AccuTech, a Stark Industries subsidiary, shows a prototype arm of its HazTech Exoskeleton and invites viewers to see it at the Stark Expo 2010.',
+  },
   'iron-man-2': {
     kind: 'movie',
     title: 'Iron Man 2',

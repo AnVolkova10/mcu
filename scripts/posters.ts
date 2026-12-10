@@ -17,7 +17,7 @@ import { ROOT, tmdb, TV_SPECIALS } from './tmdb';
 const FORCE = process.argv.includes('--force');
 
 // Productions that exist only inside other films (in-universe videos, promos): they keep the designed fallback.
-const NOT_ON_TMDB = new Set(['stark-expo-1974', 'peggy-carter-1953-interview', 'come-to-wakanda-before', 'i-want-your-cray-cray']);
+const NOT_ON_TMDB = new Set(['stark-expo-1974', 'peggy-carter-1953-interview', 'come-to-wakanda-before', 'i-want-your-cray-cray', 'accutech-haztech']);
 
 // Searches that need a different query than the catalog title.
 const QUERY: Record<string, { query: string; year?: number }> = {

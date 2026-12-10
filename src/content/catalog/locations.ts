@@ -10,6 +10,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.753, -73.493],
   },
+  'accutech-lab': {
+    name: 'AccuTech Research & Development',
+    place: 'Irvine Spectrum, Irvine, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [33.6702, -117.759],
+  },
   'acropolis-of-athens': {
     name: 'Acropolis',
     place: 'Athens',
