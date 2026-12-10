@@ -182,6 +182,7 @@ const FILES: Record<string, Record<string, FilePick>> = {
   'joseph-manfredi': { 'earth-616': ['Joseph Manfredi.jpg', 0.12, 0, 0.8] },
   'julia-cornwall': { 'earth-688': 'Julia Cornwall MW.png' },
   'kitty-pryde': { 'earth-10005': poster('Kitty Pryde') },
+  laufey: { 'earth-616': ['Laufey Infobox.jpg', 0.24, 0, 0.5] }, // the dark full figure: his head
   'logan-wolverine': { 'earth-10005': 'Logan at Alkali Lake (X2 - 2003).png' },
   'madame-web': { 'earth-688': 'Cassandra Webb MW.png' },
   'mattie-franklin': { 'earth-688': 'Mattie Franklin MW.jpg' },

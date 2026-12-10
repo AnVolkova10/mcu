@@ -1002,6 +1002,14 @@ export const characters = {
     origin: 'United States',
     bio: 'Honorable WWII veteran and brilliant SSR Los Angeles Chief who fought alongside Peggy Carter against the Council of Nine.',
   },
+  'darcy-lewis': {
+    name: 'Darcy Lewis',
+    color: '#b794f4',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: 'Political science student who interns for Jane Foster for six college credits. In 2010, in New Mexico, she tasers Thor the night he falls from the sky.',
+  },
   daredevil: {
     name: 'Matt Murdock',
     alias: 'Daredevil',
@@ -1367,6 +1375,14 @@ export const characters = {
         'In the animated series he offers mutants a home on Asteroid M, learns that Quicksilver and the Scarlet Witch are his children and nearly goes to war from Genosha when Xavier is shot. In 1997 Xavier leaves him the X-Men, and after Genosha falls he blacks out the Earth. Lost in ancient Egypt, he tries to make the young En Sabah Nur the first X-Man, and around 3000 BC Apocalypse kills him.',
     },
   },
+  'erik-selvig': {
+    name: 'Erik Selvig',
+    color: '#c9b79c',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "Astrophysicist and Jane Foster's mentor, who taught at a university with her father and grew up with the Norse myths. In 2010, in New Mexico, he gets Thor out of S.H.I.E.L.D. custody as \"Dr. Donald Blake\", and afterwards Nick Fury asks him to study the Tesseract, while Loki whispers in his ear.",
+  },
   'erik-the-red': {
     name: 'Erik the Red',
     color: '#e11d48',
@@ -1425,6 +1441,15 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "Mob boss of Hell's Kitchen, who uses the boxer Jack Murdock as a debt collector and buys his comeback wins. When Jack refuses to take a fall, around 1982, Fallon's hitman, Wilson Fisk, kills him.",
+  },
+  fandral: {
+    name: 'Fandral',
+    color: '#7fd1ae',
+    role: 'hero',
+    status: 'deceased',
+    factions: ['asgard', 'warriors-three'],
+    origin: 'Asgard (Nine Realms)',
+    bio: "One of the Warriors Three, Thor's friends. In 2010 he is badly wounded in Jotunheim, and he goes to Earth with Sif to bring Thor home.",
   },
   'farley-stillwell': {
     name: 'Farley Stillwell',
@@ -1548,6 +1573,15 @@ export const characters = {
     factions: ['team-x', 'mutants'],
     origin: 'United States',
     bio: "Super-strong, nearly unbreakable Team X member. After the team breaks up he gains a great deal of weight, and at a boxing gym in Las Vegas he tells Logan about Stryker's island.",
+  },
+  frigga: {
+    name: 'Frigga',
+    color: '#d8b4fe',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['asgard'],
+    origin: 'Asgard (Nine Realms)',
+    bio: "Queen of Asgard, Odin's wife and the mother of Thor and Loki. In 2010 she keeps watch at Odin's bedside during the Odinsleep while Loki rules, and is there when Loki kills Laufey.",
   },
   fury: {
     name: 'Nick Fury',
@@ -1842,6 +1876,15 @@ export const characters = {
         'In the animated series he is a member of Force Works. Suspected once of spying for the Mandarin, he had been caring for his sick grandfather. In 1995 he quits when Tony Stark fakes his death, fights Iron Man at the Vault, and comes back to the team against the Mandarin.',
     },
   },
+  heimdall: {
+    name: 'Heimdall',
+    color: '#c08a1e',
+    role: 'hero',
+    status: 'deceased',
+    factions: ['asgard'],
+    origin: 'Asgard (Nine Realms)',
+    bio: "Gatekeeper of Asgard, who sees and hears across the Nine Realms from the end of the Bifröst. In 2010 he lets Sif and the Warriors Three go to Earth against King Loki's orders; Loki freezes him with the Casket of Ancient Winters, but he breaks free in time to bring Thor home.",
+  },
   'heinz-kruger': {
     name: 'Heinz Kruger',
     color: '#9ca3af',
@@ -1914,6 +1957,15 @@ export const characters = {
     status: 'alive',
     factions: ['kingpin-syndicate'],
     bio: 'Mercenary on a glider whom Norman Osborn hires to kill Wilson Fisk; when he learns that Fisk is the Kingpin he changes sides and tries to take over his empire. Later, as Jason Phillips, he courts and gets engaged to Felicia Hardy, until she finds his costume and he is arrested.',
+  },
+  hogun: {
+    name: 'Hogun',
+    color: '#4a5d4f',
+    role: 'hero',
+    status: 'deceased',
+    factions: ['asgard', 'warriors-three'],
+    origin: 'Asgard (Nine Realms)',
+    bio: "One of the Warriors Three, Thor's friends. In 2010 he fights beside Thor in Jotunheim and goes to Earth with Sif to bring him home.",
   },
   'homer-ai': {
     name: 'H.O.M.E.R. (Heuristically Operative Matrix Emulation Rostrum)',
@@ -2104,6 +2156,14 @@ export const characters = {
     factions: [],
     bio: 'Doctor in Victorian London, once a friend of Nathaniel Essex, whom he chases for thirty years. In 1888 he finds that Essex, now Mister Sinister, is behind the Ripper killings, but Essex has already left for America.',
   },
+  'jane-foster': {
+    name: 'Jane Foster',
+    color: '#ff8fab',
+    role: 'hero',
+    status: 'deceased',
+    factions: [],
+    bio: 'Astrophysicist who studies the bridges between worlds. In 2010, chasing a storm outside Puente Antiguo, New Mexico, she runs over Thor, just banished from Asgard; S.H.I.E.L.D. seizes her research, she drives him to his hammer, and after he leaves she keeps looking for a way to reach him.',
+  },
   'janet-ruiz-noir': {
     name: 'Janet Ruiz',
     color: '#34d399',
@@ -2169,7 +2229,7 @@ export const characters = {
     role: 'secondary',
     status: 'deceased',
     factions: ['shield'],
-    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark.",
+    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark. In 2010 he is at S.H.I.E.L.D.'s crater site in New Mexico, and he and Coulson are the first to face the Destroyer.",
   },
   'jean-grey': {
     name: 'Jean Grey',
@@ -2620,6 +2680,15 @@ export const characters = {
     factions: ['wakanda'],
     origin: 'Wakanda, about 2396',
     bio: 'Queen of Wakanda and Black Panther 500 years in the future, when the Horde has conquered the rest of Earth. She reaches 1896 through the Quantum Scanner to make sure the Vibranium ax stays where it is, then holds the way back as Wakanda falls.',
+  },
+  laufey: {
+    name: 'Laufey',
+    color: '#4f8fc0',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['frost-giants-of-jotunheim'],
+    origin: 'Jotunheim',
+    bio: "King of the Frost Giants of Jotunheim. In 965 Odin defeats him and takes the Casket of Ancient Winters and his abandoned son, Loki. In 2010, after Thor's raid, he ends his truce with Asgard and accepts Loki's offer to kill the sleeping Odin, and Loki kills him in Odin's chambers.",
   },
   leech: {
     name: 'Jimmy',
@@ -3325,7 +3394,7 @@ export const characters = {
     bio: "Howard Stark's partner, who ran Stark Industries until Tony took over at 21. In 2008 he pays the Ten Rings to kill Tony, sells them Stark weapons, builds his own armor from Tony's first one and dies when Pepper Potts overloads the big arc reactor.",
   },
   odin: {
-    name: 'Odin Borson',
+    name: 'Odin',
     color: '#fbbf24',
     role: 'hero',
     status: 'deceased',
@@ -3973,6 +4042,15 @@ export const characters = {
     origin: 'Birnin Zana, Wakanda',
     bio: 'Princess of Wakanda, genius head of the Wakandan Design Group, and successor Black Panther.',
   },
+  sif: {
+    name: 'Sif',
+    color: '#8aa4c8',
+    role: 'hero',
+    status: 'alive',
+    factions: ['asgard'],
+    origin: 'Asgard (Nine Realms)',
+    bio: "Asgardian warrior and Thor's friend since childhood, one of the fiercest warriors of her realm. In 2010 she fights beside him in Jotunheim and goes to Earth with the Warriors Three to bring him home, where they take on the Destroyer.",
+  },
   'silver-sable': {
     name: 'Silver Sable',
     color: '#cbd5e1',
@@ -4100,7 +4178,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616':
-        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness.",
+        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck.",
       'earth-10005':
         "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':
@@ -4676,6 +4754,15 @@ export const characters = {
     factions: ['avengers', 'sword'],
     origin: 'Avengers Tower / Wakanda',
     bio: 'Synthezoid born of vibranium and the Mind Stone.',
+  },
+  volstagg: {
+    name: 'Volstagg',
+    color: '#c46b3a',
+    role: 'hero',
+    status: 'deceased',
+    factions: ['asgard', 'warriors-three'],
+    origin: 'Asgard (Nine Realms)',
+    bio: "One of the Warriors Three, Thor's friends, with an appetite to match his size. In 2010 he fights beside Thor in Jotunheim and goes to Earth with Sif to bring him home.",
   },
   'vuk-dbari': {
     name: 'Vuk',

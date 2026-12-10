@@ -117,6 +117,11 @@ export const objects = {
     kind: 'weapon',
     description: "Round Vibranium shield that Howard Stark gives Steve Rogers in London in 1943. It goes down with him in the Valkyrie and is found in the ice in 2011. Howard keeps a prototype of it: in 2010 Coulson finds it among Howard's things in Tony Stark's house, and Tony uses it to level his particle accelerator. In the animated universe Captain America carries it in occupied France, against the Red Skull's Doomsday Device and on the Beyonder's Battleworld.",
   },
+  'casket-of-ancient-winters': {
+    name: 'Casket of Ancient Winters',
+    kind: 'relic',
+    description: "The source of the Frost Giants' power, which can bury a world in ice. In 965 Laufey turns it on Earth, until Odin takes it from Jotunheim to his Weapons Vault in Asgard. In 2010 three Frost Giants try to steal it back; it shows Loki that he is a Frost Giant, and he uses it to freeze Heimdall and to hold the Bifröst open on Jotunheim, until Thor breaks the bridge.",
+  },
   cerebro: {
     name: 'Cerebro',
     kind: 'technology',
@@ -181,6 +186,11 @@ export const objects = {
     name: 'Death Seed',
     kind: 'relic',
     description: 'A gift of the Celestial Eson the Searcher. Aboard Ship, in ancient Egypt, it gives En Sabah Nur the power that makes him Apocalypse.',
+  },
+  destroyer: {
+    name: 'Destroyer',
+    kind: 'weapon',
+    description: "The enchanted metal giant that guards Odin's Weapons Vault in Asgard. In 2010 it kills three Frost Giants who break in, and King Loki sends it to Earth to kill Thor; it lays waste to Puente Antiguo, New Mexico, until Thor, with Mjolnir back in his hand, destroys it.",
   },
   'division-3-airship': {
     name: 'Division 3 Airship',
@@ -302,6 +312,11 @@ export const objects = {
     kind: 'weapon',
     description: 'Flight armor that Oscorp builds for the military, with a monstrous green helmet that Norman Osborn puts in place of the original. In 2002 it disappears from Oscorp the night the performance enhancers give him his second self, and he wears it as the Green Goblin until he dies on Roosevelt Island. In 2004 Harry Osborn finds it in a secret room of the Osborn penthouse.',
   },
+  gungnir: {
+    name: 'Gungnir',
+    kind: 'weapon',
+    description: 'The spear of the king of Asgard. Odin carries it against the Frost Giants in 965 and in 2010, when he rescues Thor in Jotunheim and banishes him; Loki takes it with the throne, kills Laufey with it and fights Thor with it on the Bifröst.',
+  },
   'hammer-drones': {
     name: 'Hammer Drones',
     kind: 'technology',
@@ -315,7 +330,7 @@ export const objects = {
   'hawkeye-bow': {
     name: "Hawkeye's Bow",
     kind: 'weapon',
-    description: 'The bow of Clint Barton, Hawkeye, who fights with Force Works.',
+    description: "The bow of Clint Barton, Hawkeye. In 2010 he covers Thor with it from above at S.H.I.E.L.D.'s crater site in New Mexico. In the animated series he fights with Force Works.",
   },
   'haztech-exoskeleton': {
     name: 'HazTech Exoskeleton',
@@ -351,6 +366,11 @@ export const objects = {
     name: 'Iron Monger Armor',
     kind: 'weapon',
     description: "The giant armor Obadiah Stane has built in Sector 16, under the big arc reactor of Stark Industries, from the wreck of Tony Stark's first one. In 2008, powered by the reactor he tears out of Tony's chest, it fights Iron Man until Pepper Potts overloads the big reactor and Stane dies.",
+  },
+  'jane-foster-van': {
+    name: "Jane Foster's Van",
+    kind: 'land-vehicle',
+    description: 'The van in which Jane Foster, Erik Selvig and Darcy Lewis chase atmospheric anomalies in New Mexico. In 2010 they run over Thor with it the night he falls from the sky, Jane hits him again the next morning, and that night she drives him to the crater where his hammer lies.',
   },
   'jericho-missile': {
     name: 'Jericho Missile',
@@ -415,7 +435,7 @@ export const objects = {
   mjolnir: {
     name: 'Mjolnir',
     kind: 'weapon',
-    description: 'The hammer of Thor. Its power fuels the blast of Galactus that destroys Ego, and Thor carries it when he and the Hulk stop a gamma plague under Detroit.',
+    description: 'The hammer of Thor, forged in the heart of a dying star. In 2010 Odin casts it after the banished Thor with a spell that lets only the worthy lift it; it lands in a crater in the New Mexico desert, where S.H.I.E.L.D. builds a compound around it and Thor fails to lift it, until his sacrifice before the Destroyer brings it back to his hand. In the animated series its power fuels the blast of Galactus that destroys Ego, and Thor carries it when he and the Hulk stop a gamma plague under Detroit.',
   },
   'mkraan-crystal': {
     name: "M'Kraan Crystal",

@@ -142,6 +142,7 @@ export const factions = {
   valkyrior: { name: 'Valkyrior' },
   'vampire-hunters': { name: 'Vampire Hunters' },
   wakanda: { name: 'Wakanda' },
+  'warriors-three': { name: 'Warriors Three' },
   watchers: { name: 'Watchers' },
   'weapon-x': { name: 'Weapon X' },
   'x-factor': { name: 'X-Factor' },

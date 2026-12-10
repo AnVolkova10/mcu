@@ -17,7 +17,6 @@ export const stones = {
         holder: 'Odin',
         vessel: 'Tesseract',
         note: 'After the war against the Frost Giants, Odin leaves the Tesseract hidden in Tønsberg.',
-        event: 'thor.odin-routs-frost-giants',
       },
       {
         date: { year: 1942 },
@@ -58,6 +57,14 @@ export const stones = {
         vessel: "Goose's stomach",
         note: "Goose swallows the cube in the laboratory and later coughs it up on Nick Fury's desk.",
         event: 'captain-marvel.fury-drafts-avengers-initiative',
+      },
+      {
+        date: { year: 2010 },
+        location: 'project-pegasus',
+        holder: 'S.H.I.E.L.D. (Nick Fury)',
+        vessel: 'Tesseract',
+        note: 'Nick Fury shows the cube to Erik Selvig and asks him to study it, while Loki whispers in his ear.',
+        event: 'thor.fury-shows-selvig-the-tesseract',
       },
       {
         date: { year: 2012 },

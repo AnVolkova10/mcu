@@ -304,6 +304,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'daniel-sousa': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3c/Daniel_Sousa.jpg/revision/latest/window-crop/width/300/x-offset/563/y-offset/120/window-width/1125/window-height/1125?cb=20160106184613',
   },
+  'darcy-lewis': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c0/Darcy_Lewis_-_WandaVision.jpg/revision/latest/scale-to-width-down/201?cb=20210209171614',
+  },
   'daredevil': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Daredevil_Infobox.jpg/revision/latest/scale-to-width-down/225?cb=20260319203044',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/7f/Daredevil.jpg/revision/latest/scale-to-width-down/300?cb=20091011201831',
@@ -409,6 +412,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/0/05/Magneto_XMFC_Textless.jpg/revision/latest/scale-to-width-down/231?cb=20240115013755',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d9/Magneto.jpg/revision/latest/scale-to-width-down/300?cb=20161016220921',
   },
+  'erik-selvig': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ab/Erik_Selvig_Infobox.jpg/revision/latest/scale-to-width-down/224?cb=20210525152526',
+  },
   'erik-the-red': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d2/Eric_the_Red.jpg/revision/latest?cb=20131021132236',
   },
@@ -423,6 +429,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'fallon': {
     'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/6/65/Fallon_D.png/revision/latest/scale-to-width-down/225?cb=20191125204325',
+  },
+  'fandral': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/68/Fandral_profile.jpg/revision/latest/scale-to-width-down/180?cb=20180423125928',
   },
   'farley-stillwell': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/ff/Farley_Stillwell_%28Spider-Man%29.png/revision/latest/scale-to-width-down/300?cb=20170826215701',
@@ -462,6 +471,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'fred-dukes': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/8/80/469px-Frederick_Dukes_%28Earth-10005%29-1-.jpg/revision/latest/window-crop/width/300/x-offset/66/y-offset/0/window-width/211/window-height/211?cb=20110612090835',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/6c/Blob.jpg/revision/latest/scale-to-width-down/300?cb=20131017213013',
+  },
+  'frigga': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/65/Frigga_Profile.png/revision/latest/scale-to-width-down/184?cb=20210513163108',
   },
   'fury': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a3/Nick_Fury_Infobox.png/revision/latest/scale-to-width-down/236?cb=20240802141551',
@@ -548,6 +560,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5b/Hawkeye_Infobox.jpg/revision/latest/scale-to-width-down/256?cb=20240222145717',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/ad/Hawkeye.jpg/revision/latest/scale-to-width-down/300?cb=20080802214946',
   },
+  'heimdall': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/ea/Heimdall_Infobox.jpg/revision/latest/scale-to-width-down/195?cb=20250203022212',
+  },
   'heinz-kruger': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ae/Fred_Clemson.jpg/revision/latest/scale-to-width-down/241?cb=20230730020156',
   },
@@ -573,6 +588,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'hobgoblin': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/2/2b/Hobgoblin.jpg/revision/latest/scale-to-width-down/289?cb=20111106022756',
+  },
+  'hogun': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c2/Hogun_Infobox.jpg/revision/latest/scale-to-width-down/174?cb=20171101203552',
   },
   'homer-ai': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/04/HOMER.jpg/revision/latest?cb=20131015182344',
@@ -630,6 +648,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'james-xavier': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d9/James_Xavier.PNG/revision/latest/scale-to-width-down/300?cb=20190324040334',
+  },
+  'jane-foster': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/db/Mighty_Thor_Infobox.jpg/revision/latest/scale-to-width-down/235?cb=20240802141811',
   },
   'janet-ruiz-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/1/11/Janet_Infobox.jpg/revision/latest/scale-to-width-down/258?cb=20260210165725',
@@ -785,6 +806,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'last-black-panther': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a5/Black_Panther_%28Future%29_Infobox.png/revision/latest/scale-to-width-down/244?cb=20250802003220',
+  },
+  'laufey': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/27/Laufey_Infobox.jpg/revision/latest/window-crop/width/300/x-offset/232/y-offset/0/window-width/484/window-height/484?cb=20240106184205',
   },
   'leech': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/3/32/Leech.png/revision/latest/scale-to-width-down/240?cb=20200321134532',
@@ -1202,6 +1226,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'shuri': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e2/BP-Shuri_%28In_Contact_With_T%27Challa%29.jpg/revision/latest/scale-to-width-down/300?cb=20180329024900',
   },
+  'sif': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a6/Lady_Sif_L%26T.png/revision/latest/scale-to-width-down/238?cb=20220908184504',
+  },
   'silver-sable': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/43/Silver_Sable.jpg/revision/latest/scale-to-width-down/300?cb=20131021153128',
   },
@@ -1401,6 +1428,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'vision': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6e/Vision_Infobox.jpg/revision/latest/scale-to-width-down/218?cb=20231024023951',
+  },
+  'volstagg': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/72/Volstagg_Infobox.jpg/revision/latest/scale-to-width-down/196?cb=20131115044436',
   },
   'vuk-dbari': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/f/f1/XMDP_Vuk_Textless_Character_Poster.jpg/revision/latest/scale-to-width-down/204?cb=20190429222519',

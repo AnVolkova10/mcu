@@ -142,6 +142,12 @@ export const locations = {
     kind: 'earth',
     coords: [55.7393, 37.2714],
   },
+  'asgard-royal-palace': {
+    name: 'Royal Palace',
+    country: 'Asgard',
+    kind: 'space',
+    node: 'asgard',
+  },
   'asteroid-m': {
     name: 'Asteroid M',
     place: 'Low Earth Orbit',
@@ -260,6 +266,12 @@ export const locations = {
     country: 'Canada',
     kind: 'earth',
     coords: [52.374, -126.7495],
+  },
+  'bifrost-bridge': {
+    name: 'Bifröst Bridge',
+    country: 'Asgard',
+    kind: 'space',
+    node: 'asgard',
   },
   'biomedica-enterprises': {
     name: 'Biomedica Enterprises',
@@ -1614,7 +1626,6 @@ export const locations = {
   },
   'jotunheim-glacial-fortress': {
     name: 'Jotunheim Glacial Fortress',
-    place: 'Frost Realm',
     country: 'Jotunheim',
     kind: 'space',
     node: 'jotunheim',
@@ -2127,6 +2138,13 @@ export const locations = {
     country: 'Bahamas',
     kind: 'earth',
     coords: [24.53, -76.79],
+  },
+  'mjolnir-crater-site': {
+    name: 'Crater Site',
+    place: 'New Mexico desert',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.3686, -106.8375],
   },
   'mkraan-crystal-nexus-world': {
     name: "Inside the M'Kraan Crystal",
@@ -2682,6 +2700,20 @@ export const locations = {
     country: 'North Sea',
     kind: 'earth',
     coords: [57.3, -1.2],
+  },
+  'puente-antiguo': {
+    name: 'Puente Antiguo',
+    place: 'New Mexico',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.3718, -105.95],
+  },
+  'puente-antiguo-bifrost-site': {
+    name: 'Bifrost Site',
+    place: 'Outside Puente Antiguo, New Mexico',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.4036, -105.989],
   },
   'pyramids-of-giza': {
     name: 'Pyramids of Giza',
