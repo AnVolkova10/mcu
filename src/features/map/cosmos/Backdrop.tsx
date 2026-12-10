@@ -4,7 +4,7 @@ import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber';
 import * as THREE from 'three';
 import landMask from './land-mask.webp';
 import { EARTH_RADIUS, bodyById, type Vec3 } from './layout';
-import { earthFragment, starFragment, starVertex, surfaceVertex } from './shaders';
+import { branchFragment, earthFragment, portalVertex, starFragment, starVertex, surfaceVertex } from './shaders';
 
 const TAU = Math.PI * 2;
 const ARMS = 4;
@@ -179,16 +179,42 @@ export function EarthCore({ orbits, onClick, onHover }: EarthCoreProps) {
   );
 }
 
-const TRUNK_GOLD = new THREE.Color('#fbbf24').multiplyScalar(1.5);
+/** Yggdrasil's gold, bright enough to bloom, and how much of it shows where a branch leaves Earth. */
+const BRANCH = {
+  uniforms: { uColor: { value: new THREE.Color('#fbbf24').multiplyScalar(1.5) }, uOpacity: { value: 0.42 } },
+  vertexShader: portalVertex,
+  fragmentShader: branchFragment,
+  transparent: true,
+  depthWrite: false,
+};
+/** How wide a branch still is where it reaches its realm, against where it leaves Earth. */
+const TIP = 0.18;
+const SEGMENTS = 64;
+const SIDES = 8;
+
+/** A tube along the branch that narrows from Earth to its realm, as a tree's branch does. */
+function branchGeometry(points: Vec3[], radius: number) {
+  const curve = new THREE.CatmullRomCurve3(points.map((p) => new THREE.Vector3(...p)));
+  const geometry = new THREE.TubeGeometry(curve, SEGMENTS, radius, SIDES, false);
+  const position = geometry.attributes.position;
+  const v = new THREE.Vector3();
+  for (let i = 0; i <= SEGMENTS; i++) {
+    const center = curve.getPointAt(i / SEGMENTS);
+    const scale = THREE.MathUtils.lerp(1, TIP, i / SEGMENTS);
+    for (let j = 0; j <= SIDES; j++) {
+      const k = i * (SIDES + 1) + j;
+      v.fromBufferAttribute(position, k).sub(center).multiplyScalar(scale).add(center);
+      position.setXYZ(k, v.x, v.y, v.z);
+    }
+  }
+  return geometry;
+}
 
 function Branch({ points, radius }: { points: Vec3[]; radius: number }) {
-  const geometry = useMemo(() => {
-    const curve = new THREE.CatmullRomCurve3(points.map((p) => new THREE.Vector3(...p)));
-    return new THREE.TubeGeometry(curve, 64, radius, 8, false);
-  }, [points, radius]);
+  const geometry = useMemo(() => branchGeometry(points, radius), [points, radius]);
   return (
     <mesh geometry={geometry}>
-      <meshBasicMaterial color={TRUNK_GOLD} transparent opacity={0.3} toneMapped={false} />
+      <shaderMaterial args={[BRANCH]} />
     </mesh>
   );
 }
@@ -196,19 +222,22 @@ function Branch({ points, radius }: { points: Vec3[]; radius: number }) {
 const MIDGARD: Vec3 = [0, 0, 0];
 const pos = (id: string): Vec3 => bodyById.get(id)?.position ?? MIDGARD;
 
-/** Each branch grows out of Earth, so it can leave with its realm without cutting off any other. */
+/** Each branch grows out of Earth, so it can leave with its realm without cutting off any other; `radius` is its width there. */
 const BRANCHES: { realm: string; points: Vec3[]; radius: number }[] = [
-  { realm: 'asgard', radius: 0.06, points: [MIDGARD, [0.4, 3.4, 0], [-0.9, 10, -0.6], pos('asgard')] },
-  { realm: 'niflheim', radius: 0.06, points: [MIDGARD, [-0.4, -3.4, 0], [0.9, -9, 1], pos('niflheim')] },
-  { realm: 'vanaheim', radius: 0.03, points: [MIDGARD, [0.4, 3.4, 0], [-0.5, 7, -0.3], [-3.5, 10.5, 1.2], pos('vanaheim')] },
-  { realm: 'alfheim', radius: 0.03, points: [MIDGARD, [0.4, 3.4, 0], [-0.5, 7, -0.3], [3.5, 10.5, -1.2], pos('alfheim')] },
-  { realm: 'jotunheim', radius: 0.03, points: [MIDGARD, [0.2, 2.6, 0], [-6, 5, -1.5], pos('jotunheim')] },
-  { realm: 'nidavellir', radius: 0.03, points: [MIDGARD, [0.2, 2.6, 0], [6, 5, 1.5], pos('nidavellir')] },
-  { realm: 'svartalfheim', radius: 0.03, points: [MIDGARD, [0.2, -3, 0.2], [-4, -4.5, 1.5], pos('svartalfheim')] },
-  { realm: 'muspelheim', radius: 0.03, points: [MIDGARD, [0.2, -3, 0.2], [4, -5.5, -1.5], pos('muspelheim')] },
+  { realm: 'asgard', radius: 0.13, points: [MIDGARD, [0.4, 3.4, 0], [-0.9, 10, -0.6], pos('asgard')] },
+  { realm: 'niflheim', radius: 0.13, points: [MIDGARD, [-0.4, -3.4, 0], [0.9, -9, 1], pos('niflheim')] },
+  { realm: 'vanaheim', radius: 0.065, points: [MIDGARD, [0.4, 3.4, 0], [-0.5, 7, -0.3], [-3.5, 10.5, 1.2], pos('vanaheim')] },
+  { realm: 'alfheim', radius: 0.065, points: [MIDGARD, [0.4, 3.4, 0], [-0.5, 7, -0.3], [3.5, 10.5, -1.2], pos('alfheim')] },
+  { realm: 'jotunheim', radius: 0.065, points: [MIDGARD, [0.2, 2.6, 0], [-6, 5, -1.5], pos('jotunheim')] },
+  { realm: 'nidavellir', radius: 0.065, points: [MIDGARD, [0.2, 2.6, 0], [6, 5, 1.5], pos('nidavellir')] },
+  { realm: 'svartalfheim', radius: 0.065, points: [MIDGARD, [0.2, -3, 0.2], [-4, -4.5, 1.5], pos('svartalfheim')] },
+  { realm: 'muspelheim', radius: 0.065, points: [MIDGARD, [0.2, -3, 0.2], [4, -5.5, -1.5], pos('muspelheim')] },
 ];
 
-/** The world tree: a luminous trunk through Midgard, with a branch to every realm on the map. */
+/**
+ * The world tree: a luminous trunk through Midgard, with a branch to every realm on the map. In Thor the Nine Realms are
+ * "linked to each other by the branches of Yggdrasil".
+ */
 export function Yggdrasil({ realms }: { realms: ReadonlySet<string> }) {
   return (
     <group>

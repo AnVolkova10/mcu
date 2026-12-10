@@ -222,3 +222,18 @@ export const starFragment = /* glsl */ `
     gl_FragColor = vec4(vColor, glow * vFade * uOpacity);
   }
 `;
+
+/**
+ * A branch of Yggdrasil, on a tube whose `vUv.x` runs from Earth (0) to its realm (1): full gold where it leaves Earth,
+ * fading out before it reaches the realm. It replaces a basic material, so unlike the others here it converts its color
+ * the way one does, and shows the same gold with or without the bloom.
+ */
+export const branchFragment = /* glsl */ `
+  uniform vec3 uColor;
+  uniform float uOpacity;
+  varying vec2 vUv;
+  void main() {
+    gl_FragColor = vec4(uColor, uOpacity * (1.0 - smoothstep(0.35, 1.0, vUv.x)));
+    #include <colorspace_fragment>
+  }
+`;
