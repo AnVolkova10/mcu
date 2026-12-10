@@ -2875,6 +2875,13 @@ export const locations = {
     kind: 'earth',
     coords: [25.448, -80.4791],
   },
+  'roxxon-gas-station-new-mexico': {
+    name: 'Roxxon Gas Station',
+    place: 'Gallup, New Mexico',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.5055, -108.8359],
+  },
   'roxxon-refinery': {
     name: 'Roxxon Refinery',
     place: 'Brooklyn, New York',
