@@ -382,9 +382,6 @@ const fixed = (i: number) => {
   return x - Math.floor(x);
 };
 
-/** How far Asgard leans its city toward the camera: it shows at 30 degrees, from any side. */
-const ISLAND_LEAN = 0.52;
-
 /** The rock under Asgard: an upturned cone, smooth where it meets the city and ragged toward its roots. */
 function rockGeometry(radius: number) {
   const height = radius * 0.95;
@@ -425,11 +422,11 @@ const BRIDGE = { angle: -0.35, length: 1.0, width: 0.07 };
 /**
  * Asgard, as Thor sees it: an island floating in space, a round golden city with the palace of Odin at its heart, the
  * water falling off every side into the void, the rock hanging below, and the Bifröst running from the rim to Heimdall's
- * observatory. The island faces the camera and leans its city toward it, so the city shows from any side; it turns slowly.
+ * observatory. The city stays level, like the orbits around it: from above it shows whole, from the side the falls hang
+ * under it. It turns slowly on its axis, never toward the camera.
  */
 export function Island({ body, dim }: WorldProps) {
   const { radius } = body;
-  const facing = useRef<THREE.Group>(null);
   const turning = useRef<THREE.Group>(null);
   const shapes = useMemo(() => ({ rock: rockGeometry(radius) }), [radius]);
   useEffect(() => () => shapes.rock.dispose(), [shapes]);
@@ -439,9 +436,8 @@ export function Island({ body, dim }: WorldProps) {
   const gold = useMemo(() => selfLit(body, spireFragment), [body]);
   const falls = useMemo(() => ({ ...selfLit(body, fallsFragment), ...LIGHT }), [body]);
   const bridge = useMemo(() => ({ ...selfLit(body, bifrostFragment), ...LIGHT }), [body]);
-  useFrame(({ camera }, delta) => {
+  useFrame((_, delta) => {
     for (const shader of [city, rock, falls, bridge]) shader.uniforms.uTime.value += delta;
-    facing.current?.lookAt(camera.position);
     if (turning.current) turning.current.rotation.y += delta * 0.05;
   });
   const length = radius * BRIDGE.length;
@@ -449,38 +445,34 @@ export function Island({ body, dim }: WorldProps) {
   const along = (d: number): [number, number, number] => [Math.cos(BRIDGE.angle) * d, 0, -Math.sin(BRIDGE.angle) * d];
   return (
     <group>
-      <group ref={facing}>
-        <group rotation={[ISLAND_LEAN, 0, 0]}>
-          <group ref={turning}>
-            <mesh rotation={[-Math.PI / 2, 0, 0]}>
-              <circleGeometry args={[radius, 96]} />
-              <shaderMaterial args={[city]} uniforms-uDim-value={dim} />
-            </mesh>
-            <mesh geometry={shapes.rock} rotation={[Math.PI, 0, 0]} position={[0, -radius * 0.475, 0]}>
-              <shaderMaterial args={[rock]} uniforms-uDim-value={dim} />
-            </mesh>
-            <mesh position={[0, -radius * 0.45, 0]} raycast={() => null}>
-              <cylinderGeometry args={[radius, radius * 1.08, radius * 0.9, 128, 1, true]} />
-              <shaderMaterial args={[falls]} uniforms-uDim-value={dim} />
-            </mesh>
-            {towers.map(({ x, z, height, width }, i) => (
-              <mesh key={i} position={[x, height / 2, z]}>
-                <coneGeometry args={[width, height, 6]} />
-                <shaderMaterial args={[gold]} uniforms-uDim-value={dim} />
-              </mesh>
-            ))}
-            <mesh rotation={[-Math.PI / 2, 0, BRIDGE.angle]} position={along(radius * 0.97 + length / 2)} raycast={() => null}>
-              <planeGeometry args={[length, radius * BRIDGE.width]} />
-              <shaderMaterial args={[bridge]} uniforms-uDim-value={dim} />
-            </mesh>
-            <group position={along(reach)}>
-              <mesh>
-                <sphereGeometry args={[radius * 0.09, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} />
-                <shaderMaterial args={[gold]} uniforms-uDim-value={dim} />
-              </mesh>
-              <Glow color="#fde68a" size={radius * 0.55} dim={dim} strength={0.7} />
-            </group>
-          </group>
+      <group ref={turning}>
+        <mesh rotation={[-Math.PI / 2, 0, 0]}>
+          <circleGeometry args={[radius, 96]} />
+          <shaderMaterial args={[city]} uniforms-uDim-value={dim} />
+        </mesh>
+        <mesh geometry={shapes.rock} rotation={[Math.PI, 0, 0]} position={[0, -radius * 0.475, 0]}>
+          <shaderMaterial args={[rock]} uniforms-uDim-value={dim} />
+        </mesh>
+        <mesh position={[0, -radius * 0.45, 0]} raycast={() => null}>
+          <cylinderGeometry args={[radius, radius * 1.08, radius * 0.9, 128, 1, true]} />
+          <shaderMaterial args={[falls]} uniforms-uDim-value={dim} />
+        </mesh>
+        {towers.map(({ x, z, height, width }, i) => (
+          <mesh key={i} position={[x, height / 2, z]}>
+            <coneGeometry args={[width, height, 6]} />
+            <shaderMaterial args={[gold]} uniforms-uDim-value={dim} />
+          </mesh>
+        ))}
+        <mesh rotation={[-Math.PI / 2, 0, BRIDGE.angle]} position={along(radius * 0.97 + length / 2)} raycast={() => null}>
+          <planeGeometry args={[length, radius * BRIDGE.width]} />
+          <shaderMaterial args={[bridge]} uniforms-uDim-value={dim} />
+        </mesh>
+        <group position={along(reach)}>
+          <mesh>
+            <sphereGeometry args={[radius * 0.09, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} />
+            <shaderMaterial args={[gold]} uniforms-uDim-value={dim} />
+          </mesh>
+          <Glow color="#fde68a" size={radius * 0.55} dim={dim} strength={0.7} />
         </group>
       </group>
       <Glow color={body.node.color} size={radius * 3.4} dim={dim} strength={0.3} />
