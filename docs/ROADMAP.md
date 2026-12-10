@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (55 producciones auditadas, 55 verificadas, 47 legacy de la v1).
+Estado actual: `npm run content -- status` (56 producciones auditadas, 56 verificadas, 46 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como _Stark Expo 1974_: se auditan en ese mismo orden.
 
@@ -68,6 +68,7 @@ Estado actual: `npm run content -- status` (55 producciones auditadas, 55 verifi
 - [x] _Iron Man_ (2008, Marvel Studios), la primera legacy de la v1 auditada
 - [x] _AccuTech Introducing The HazTech Exoskeleton_ (2010, Marvel Studios), aviso in-universe, contenido nuevo en Earth-616
 - [x] _Iron Man 2_ (2010, Marvel Studios)
+- [x] _The Incredible Hulk_ (2008, Marvel Studios)
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 

@@ -254,6 +254,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.732, -73.9909],
   },
+  'bella-coola': {
+    name: 'Bella Coola',
+    place: 'British Columbia',
+    country: 'Canada',
+    kind: 'earth',
+    coords: [52.374, -126.7495],
+  },
   'biomedica-enterprises': {
     name: 'Biomedica Enterprises',
     place: 'Unnamed city (Vancouver)',
@@ -617,6 +624,13 @@ export const locations = {
     kind: 'earth',
     coords: [34.0541, -118.2653],
   },
+  'ciudad-hidalgo': {
+    name: 'Ciudad Hidalgo',
+    place: 'Chiapas',
+    country: 'Mexico',
+    kind: 'earth',
+    coords: [14.6797, -92.1524],
+  },
   'clan-askani-sanctuary-citadel': {
     name: 'Clan Askani',
     place: 'Central North America',
@@ -708,6 +722,13 @@ export const locations = {
     country: 'International Waters',
     kind: 'earth',
     coords: [21.85, -81.05],
+  },
+  'culver-university': {
+    name: 'Culver University',
+    place: 'Abingdon, Virginia',
+    country: 'United States',
+    kind: 'earth',
+    coords: [36.7085, -81.962],
   },
   'cypress-hills-cemetery': {
     name: 'Cypress Hills Cemetery',
@@ -998,6 +1019,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.719, -73.842],
   },
+  'fort-johnson': {
+    name: 'Fort Johnson',
+    place: 'Everglades, Florida',
+    country: 'United States',
+    kind: 'earth',
+    coords: [25.3894, -80.6832],
+  },
   'four-freedoms-plaza': {
     name: 'Four Freedoms Plaza',
     place: 'Midtown Manhattan',
@@ -1132,6 +1160,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7527, -73.9773],
   },
+  'grayburn-college': {
+    name: 'Grayburn College',
+    place: 'West 121st Street, Manhattan, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.8055, -73.948],
+  },
   'great-wall-of-china': {
     name: 'Great Wall of China',
     place: 'Mutianyu, Beijing',
@@ -1153,6 +1188,13 @@ export const locations = {
     country: 'Switzerland',
     kind: 'earth',
     coords: [46.4751, 7.2862],
+  },
+  'guatemalan-forest': {
+    name: 'Guatemalan Forest',
+    place: 'San Marcos',
+    country: 'Guatemala',
+    kind: 'earth',
+    coords: [14.935, -91.92],
   },
   gulmira: {
     name: 'Gulmira',
@@ -1237,6 +1279,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.765, -73.9598],
+  },
+  harlem: {
+    name: 'Harlem',
+    place: '125th Street, Manhattan, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.8101, -73.95],
   },
   'harlem-police-warehouse': {
     name: 'Police Warehouse',
@@ -2037,6 +2086,13 @@ export const locations = {
     kind: 'earth',
     coords: [16.054, 108.202],
   },
+  milwaukee: {
+    name: 'Milwaukee',
+    place: 'Bay View, Milwaukee, Wisconsin',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.9912, -87.8962],
+  },
   'miriam-castle': {
     name: "Miriam's Castle",
     place: 'Transylvania',
@@ -2544,6 +2600,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7426, -74.0104],
   },
+  'pingo-doce-bottling-plant': {
+    name: 'Pingo Doce Bottling Plant',
+    place: 'Porto Verde, Rio de Janeiro',
+    country: 'Brazil',
+    kind: 'earth',
+    coords: [-22.9925, -43.2505],
+  },
   'plastic-prison': {
     name: 'Plastic Prison',
     place: 'Arlington, Virginia',
@@ -2777,6 +2840,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7796, -73.9268],
   },
+  rocinha: {
+    name: 'Rocinha',
+    place: 'Rio de Janeiro',
+    country: 'Brazil',
+    kind: 'earth',
+    coords: [-22.9885, -43.2482],
+  },
   'rockefeller-center': {
     name: 'Rockefeller Center',
     place: 'Manhattan, New York',
@@ -2797,6 +2867,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7932, -73.886],
+  },
+  'ross-bar': {
+    name: "Ross's Bar",
+    place: 'Florida City, Florida',
+    country: 'United States',
+    kind: 'earth',
+    coords: [25.448, -80.4791],
   },
   'roxxon-refinery': {
     name: 'Roxxon Refinery',
@@ -3001,6 +3078,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.8887, -77.026],
+  },
+  'smoky-mountain-national-forest': {
+    name: 'Smoky Mountain National Forest',
+    place: 'Great Smoky Mountains, Tennessee',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.747, -83.214],
   },
   'snowsnake-tower': {
     name: 'Snowsnake Tower',
@@ -3395,6 +3479,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7585, -73.9975],
+  },
+  'the-pentagon': {
+    name: 'The Pentagon',
+    place: 'Arlington, Virginia',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.8733, -77.0553],
   },
   'the-pentagon-subterranean-incarceration-facility': {
     name: 'Pentagon Prison',

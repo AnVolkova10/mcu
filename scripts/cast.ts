@@ -32,6 +32,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   coulson: ['Agent Coulson'],
   'dennis-carradine': ['Carjacker'],
   'dieter-reinhardt': ['Reinhardt'],
+  'doc-samson': ['Leonard'],
   dracula: ['Drake', 'Drake Creature'],
   'eli-damaskinos': ['Damaskinos'],
   'frankie-raye': ['Captain Raye'],
@@ -77,7 +78,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'shen-lu-wei': ['Shen'],
   'silvermane-noir': ['Finn Byrne'],
   'spider-carnage': ['Peter Parker'],
-  'stan-lee-creator': ['The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris', 'Man in Times Square', 'Willie Lumpkin', 'Waterhose Man', 'Rejected Wedding Guest'],
+  'stan-lee-creator': ['The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris', 'Man in Times Square', 'Willie Lumpkin', 'Waterhose Man', 'Rejected Wedding Guest', 'Milwaukee Man Drinking from Bottle'],
   'sue-storm': ['Sue Storm', 'Sue Richards'],
   'sunspot-roberto-da-costa': ['Roberto'],
   'syd-barrett': ['Sydney Barrett'],
@@ -104,7 +105,7 @@ const NOT_THEM: Record<string, readonly string[]> = {
   'miss-america-madeline-joyce': ['David Hayter'],
   'monica-rambeau': ['Azari Akbar'],
   'peggy-carter': ['Carole Ruggier'],
-  'stan-lee-creator': ['Grant Curtis'],
+  'stan-lee-creator': ['Grant Curtis', 'Dave Kiner'], // Kiner is "Man" in The Incredible Hulk, which matches "The Man"
   'steve-rogers': ['Kathy Garver'],
   'vanessa-brooks': ['Sonja Bennett'], // TMDB credits Vanessa Sims of Blade: The Series as "Vanessa Brooks"
   wasp: ['Hayley Lovitt'],

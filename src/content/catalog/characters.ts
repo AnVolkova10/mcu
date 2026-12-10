@@ -437,7 +437,13 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: [],
-    bio: "Scientist at Gamma Base and General Ross's daughter, who loves Bruce Banner and builds the Nutrient Bath with Doc Samson to cure him. Her father stops their wedding.",
+    bio: "Scientist and General Thaddeus Ross's daughter, who loves Bruce Banner.",
+    variants: {
+      'earth-616':
+        'She works with Bruce at Culver University and is hurt in the 2005 experiment that turns him into the Hulk. In 2010, dating the psychiatrist Leonard, she takes Bruce in, runs away with him to Samuel Sterns in New York and tells her father she will never forgive him.',
+      'earth-92131':
+        'In the animated series she works at Gamma Base, builds the Nutrient Bath with Doc Samson to cure Bruce, and her father stops their wedding.',
+    },
   },
   'big-wheel': {
     name: 'Jackson Weele',
@@ -1094,7 +1100,13 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['hulkbusters', 'gamma-mutates'],
-    bio: 'Gamma-powered psychiatrist who joins the Hulkbusters to fund his research and builds the Nutrient Bath with Betty Ross, which splits Bruce Banner from the Hulk.',
+    bio: 'Psychiatrist close to Betty Ross.',
+    variants: {
+      'earth-616':
+        "In 2010 he is Leonard, a psychiatrist dating Betty Ross at Culver University. When Bruce Banner comes back he calls General Ross, but after the battle he won't tell Ross where they have gone.",
+      'earth-92131':
+        'In the animated series he is a gamma-powered psychiatrist who joins the Hulkbusters to fund his research and builds the Nutrient Bath with Betty Ross, which splits Bruce Banner from the Hulk.',
+    },
   },
   'doctor-octopus': {
     name: 'Dr. Otto Octavius',
@@ -1294,9 +1306,11 @@ export const characters = {
     role: 'villain',
     status: 'alive',
     factions: ['gamma-mutates'],
-    origin: 'Zagreb, Croatia',
-    bio: 'Former spy bombarded with higher doses of gamma radiation than Banner, transforming permanently into a reptilian humanoid monster even stronger than a calm Hulk.',
+    origin: 'Russia / England',
+    bio: 'The man who becomes the Abomination, a gamma monster even stronger than the Hulk.',
     variants: {
+      'earth-616':
+        "He is a Royal Marine on loan to SOCOM, born in Russia and raised in England, 39 in 2010. After the Hulk beats his team in Brazil, Ross has him injected with a super-soldier serum; in New York he forces Samuel Sterns to give him Bruce Banner's blood, becomes the Abomination and is beaten by the Hulk in Harlem.",
       'earth-92131':
         'In the animated series the Abomination serves the Leader through a mind-control implant, until it is removed and he starts speaking for himself.',
     },
@@ -1939,6 +1953,8 @@ export const characters = {
     origin: 'Dayton, Ohio',
     bio: 'Gamma radiation scientist who shares his body with the Incredible Hulk.',
     variants: {
+      'earth-616':
+        "In 2005 an experiment at Culver University in Virginia, part of General Ross's revival of the super-soldier program, turns him into the Hulk, and he spends five years on the run. In 2010 Ross's men find him in Brazil; he goes back to Betty Ross, tries Samuel Sterns' antidote in New York and defeats the Abomination in Harlem, and a month later he is learning to control the change in Bella Coola.",
       'earth-92131':
         'In the animated series Bruce Banner was caught in the blast of a gamma test in New Mexico, years before 1996, while pushing Rick Jones to safety, and turns into the Hulk when provoked. In 1995 he fights the Thing in New York, where Doctor Doom learns who he is, the Leader throws him and Iron Man back to the time of the dinosaurs, and at the gamma bomb test he shields his younger self. In 1996 the Hulkbusters chase him across the country, and after a Nutrient Bath splits him from the Hulk and merges them again, he turns into a grey Hulk.',
     },
@@ -2428,6 +2444,14 @@ export const characters = {
       'earth-701306':
         'In the Fox films, in 2002, she brings Matt and Foggy an invitation to the Black & White Ball at The Grand Hotel.',
     },
+  },
+  'kathleen-sparr': {
+    name: 'Kathleen Sparr',
+    color: '#6b8e23',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['us-military'],
+    bio: "Major in the U.S. Army and General Ross's aide. In 2010 she brings him the report of gamma sickness in Milwaukee that leads to Bruce Banner in Brazil, briefs the team sent to take him alive and is with Ross at Culver University; in New York, while she questions Samuel Sterns, Emil Blonsky knocks her out.",
   },
   'kavita-rao': {
     name: 'Kavita Rao',
@@ -4068,7 +4092,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616':
-        'In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as "Hef" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as "Larry King" at the opening of the Stark Expo.',
+        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness.",
       'earth-10005':
         "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':
@@ -4280,7 +4304,13 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: ['hulkbusters', 'us-military'],
-    bio: "General in command of Gamma Base and Betty Ross's father, who has hunted the Hulk for years and leads the Hulkbusters. He stops his daughter's wedding to Bruce Banner, falls into a coma hunting the Grey Hulk, and wakes up ready to retire and get to know his future son-in-law. In 1997 he and Captain America guard Gyrich and Trask at the facility built to hold the Hulk, until Rogue breaks in.",
+    bio: "U.S. Army general and Betty Ross's father, who hunts the Hulk for years.",
+    variants: {
+      'earth-616':
+        'His revival of the super-soldier program turns Bruce Banner into the Hulk in 2005, and he hunts him for five years. In 2010 he has Emil Blonsky injected with a super-soldier serum, loses his daughter and has to let the Hulk stop the Abomination in Harlem; afterwards Tony Stark finds him drinking in a bar.',
+      'earth-92131':
+        "In the animated series he commands Gamma Base and leads the Hulkbusters, stops his daughter's wedding to Bruce Banner, falls into a coma hunting the Grey Hulk and wakes up ready to retire and get to know his future son-in-law. In 1997 he and Captain America guard Gyrich and Trask at the facility built to hold the Hulk, until Rogue breaks in.",
+    },
   },
   thanos: {
     name: 'Thanos',
@@ -4323,7 +4353,13 @@ export const characters = {
     role: 'villain',
     status: 'alive',
     factions: ['gamma-mutates'],
-    bio: "Bruce Banner's former lab assistant, changed by gamma rays into a genius with a huge green head. With two of the Mandarin's rings he opens a doorway to the past to kill the young Banner before the gamma bomb test, and Rhodes brings everyone back but him. By 1996 he schemes again from a desert lab to take the Hulk's power, moves his mind into the Hulk's body for a day, and restores his genius by draining Rick Jones.",
+    bio: 'Scientist whom gamma radiation turns into a genius, the Leader.',
+    variants: {
+      'earth-616':
+        "He is Mr. Blue, a cell biologist at Grayburn College in New York who helps Bruce Banner look for a cure online. In 2010 his antidote reverses one of Banner's transformations, but he has also made a supply of Banner's blood; Emil Blonsky forces him to use it on him, and a drop that falls into a cut on Sterns' forehead makes his head start to swell.",
+      'earth-92131':
+        "In the animated series he is Bruce Banner's former lab assistant, changed by gamma rays into a genius with a huge green head. With two of the Mandarin's rings he opens a doorway to the past to kill the young Banner before the gamma bomb test, and Rhodes brings everyone back but him. By 1996 he schemes again from a desert lab to take the Hulk's power, moves his mind into the Hulk's body for a day, and restores his genius by draining Rick Jones.",
+    },
   },
   'the-lion': {
     name: 'Nkati',

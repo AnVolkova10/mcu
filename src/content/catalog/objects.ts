@@ -102,6 +102,11 @@ export const objects = {
     kind: 'record',
     description: "The vampires' bible, written in blood in a dead language. The archivist Pearl decodes its prophecy of La Magra for Deacon Frost; Blade takes some of its pages, and in them Whistler reads of the blood god and the twelve.",
   },
+  'bruce-banner-blood': {
+    name: "Bruce Banner's Blood",
+    kind: 'material',
+    description: "Bruce Banner's gamma-charged blood. In 2010 a drop of it falls into a soda bottled in Brazil, gives a man in Milwaukee gamma sickness and leads General Ross to Banner. Samuel Sterns turns the samples Banner sent him into a large supply; Emil Blonsky has it injected and becomes the Abomination, and a drop that falls into a cut on Sterns' forehead starts to change him too.",
+  },
   'captain-america-motorcycle': {
     name: "Captain America's Motorcycle",
     kind: 'land-vehicle',
@@ -542,6 +547,11 @@ export const objects = {
     kind: 'record',
     description: 'The model of the 1974 Stark Expo beside which Howard Stark films his message for Tony, with the structure of a new element hidden in its layout. In 2010 Tony takes it from Stark Industries, scans it with Jarvis and synthesizes the element.',
   },
+  'sterns-antidote': {
+    name: "Samuel Sterns' Antidote",
+    kind: 'material',
+    description: "The antidote that Samuel Sterns develops online with Bruce Banner, who sends him data and blood as \"Mr. Green\". In 2010, in his lab at Grayburn College, it brings Banner back from a transformation, but Sterns can't tell whether it cured him or only stopped that one change; Banner jumps into Harlem not knowing whether he can still turn into the Hulk.",
+  },
   'steve-rogers-blood': {
     name: "Vial of Steve Rogers' Blood",
     kind: 'relic',
@@ -550,7 +560,7 @@ export const objects = {
   'super-soldier-serum': {
     name: 'Super Soldier Serum',
     kind: 'material',
-    description: 'Formula created by Dr. Abraham Erskine. An imperfect version turns Johann Schmidt into the Red Skull, the finished one makes Steve Rogers a super-soldier, and the last vial is lost the day Erskine is killed.',
+    description: "Formula created by Dr. Abraham Erskine. An imperfect version turns Johann Schmidt into the Red Skull, the finished one makes Steve Rogers a super-soldier, and the last vial is lost the day Erskine is killed. Decades later the Army revives the program: in 2010 General Ross has Emil Blonsky injected with one of its serums, which makes him faster and stronger and heals his broken bones, until he mixes it with Bruce Banner's blood and becomes the Abomination.",
   },
   'tablet-of-time': {
     name: 'Tablet of Time',

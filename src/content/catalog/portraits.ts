@@ -136,6 +136,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'betty-ross': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/86/Betty_Ross.jpg/revision/latest/scale-to-width-down/300?cb=20140901020811',
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/86/Betty_Ross.jpg/revision/latest/scale-to-width-down/219?cb=20160101141249',
   },
   'big-wheel': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/ce/Big_Wheel_Pilot.jpg/revision/latest/scale-to-width-down/300?cb=20150708045113',
@@ -334,6 +335,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'doc-samson': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/4d/Doc_Samson.jpg/revision/latest/scale-to-width-down/296?cb=20131021192023',
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/22/Leonard_Samson.jpg/revision/latest/scale-to-width-down/200?cb=20151017151845',
   },
   'doctor-octopus': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/3/37/Doctor_Octopus.jpg/revision/latest/scale-to-width-down/300?cb=20170926005257',
@@ -390,6 +392,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'emil-blonsky-abomination': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/77/ABOMIFAT.jpg/revision/latest?cb=20160704073532',
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a4/Abomination_Infobox.jpg/revision/latest/scale-to-width-down/208?cb=20231020212349',
   },
   'emma-frost': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/3/3b/Emma_Frost_promo_1.jpg/revision/latest/scale-to-width-down/216?cb=20120105133348',
@@ -726,6 +729,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'karnak': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/8e/Karnak.jpg/revision/latest/scale-to-width-down/170?cb=20131015181710',
+  },
+  'kathleen-sparr': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/78/Kathleen_Sparr.png/revision/latest/scale-to-width-down/257?cb=20250512043503',
   },
   'kavita-rao': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/3/3f/X-men-the-last-stand-lg.jpg/revision/latest/scale-to-width-down/214?cb=20200321213135',
@@ -1286,6 +1292,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'thaddeus-ross': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/68/General_Ross.jpg/revision/latest/scale-to-width-down/300?cb=20140901021236',
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1a/Red_Hulk_Infobox.png/revision/latest/scale-to-width-down/213?cb=20250610000230',
   },
   'thanos': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/27/Thanos_Infobox.png/revision/latest/scale-to-width-down/222?cb=20250119155740',
@@ -1298,6 +1305,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'the-leader-samuel-sterns': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/1/1d/Leader.jpg/revision/latest/scale-to-width-down/300?cb=20140901021847',
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c4/Samuel_Sterns_Infobox.jpg/revision/latest/scale-to-width-down/240?cb=20250304023043',
   },
   'the-lion': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/96/Lion_Infobox.png/revision/latest/scale-to-width-down/238?cb=20260725132546',

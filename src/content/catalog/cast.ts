@@ -146,6 +146,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Joe Pantoliano', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg' },
   ],
   'betty-ross': [
+    { actor: 'Liv Tyler', universe: 'earth-616', productions: ['the-incredible-hulk'], photo: '/rC6f9NoDN9l2tMgiEocIvnJi2tW.jpg' },
     { actor: 'Philece Sampler', universe: 'earth-92131', productions: ['incredible-hulk-tas-s1', 'incredible-hulk-tas-s2'], voice: true, photo: '/ixpsNGJUyZqfvvjY4WAf9Ak6CRm.jpg' },
     { actor: 'Genie Francis', universe: 'earth-92131', productions: ['incredible-hulk-tas-s1'], voice: true, photo: '/9x5NEX6GgcmPcucLCo5s693k3Tk.jpg' },
   ],
@@ -331,6 +332,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'dieter-reinhardt': [
     { actor: 'Ron Perlman', universe: 'earth-26320', productions: ['blade-ii'], photo: '/nfky6J9ueey1gMdWMNU9k9YdfGP.jpg' },
   ],
+  'doc-samson': [
+    { actor: 'Ty Burrell', universe: 'earth-616', productions: ['the-incredible-hulk'], photo: '/4dwlnG1dcEPAf2cjNsYbYJn5E8Y.jpg' },
+  ],
   'doctor-octopus': [
     { actor: 'Alfred Molina', universe: 'earth-96283', productions: ['spider-man-2'], photo: '/nJo91Czesn6z0d0pkfbDoVZY3sg.jpg' },
     { actor: 'Efrem Zimbalist Jr.', universe: 'earth-92131', productions: ['spider-man-tas-s1'], voice: true, photo: '/d1xwCJUtKxddiO3r1WAZQehd0is.jpg' },
@@ -387,6 +391,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'eli-damaskinos': [
     { actor: 'Thomas Kretschmann', universe: 'earth-26320', productions: ['blade-ii'], photo: '/7M0P39a3CVA22dJyv5YQEkTThU7.jpg' },
+  ],
+  'emil-blonsky-abomination': [
+    { actor: 'Tim Roth', universe: 'earth-616', productions: ['the-incredible-hulk'], photo: '/qSizF2i9gz6c6DbAC5RoIq8sVqX.jpg' },
   ],
   'emma-frost': [
     { actor: 'January Jones', universe: 'earth-10005', productions: ['x-men-first-class'], photo: '/9HYdabnECNzUPG9QcO9qLnZZG8h.jpg' },
@@ -737,6 +744,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'karnak': [
     { actor: 'Clyde Kusatsu', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/5dTSe1F9cnReZGHYzbCbVy7vbcf.jpg' },
+  ],
+  'kathleen-sparr': [
+    { actor: 'Christina Cabot', universe: 'earth-616', productions: ['the-incredible-hulk'], photo: '/h1vwbOfITSvDvDq8E9MVvWqMYSr.jpg' },
   ],
   'kavita-rao': [
     { actor: 'Shohreh Aghdashloo', universe: 'earth-10005', productions: ['x-men-the-last-stand'], photo: '/xBHzDDIShmxl1D4GI0QqT2k4gmG.jpg' },
@@ -1244,8 +1254,8 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Christopher Daniel Barnes', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/dE99eEJ9F8RweONabFIzb2p57iK.jpg' },
   ],
   'stan-lee-creator': [
+    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2', 'the-incredible-hulk'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2', 'spider-man-3'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
-    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
@@ -1320,6 +1330,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Dawnn Lewis', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/ppxGgmkTczev2VsiOSMfaGUy580.jpg' },
   ],
   'thaddeus-ross': [
+    { actor: 'William Hurt', universe: 'earth-616', productions: ['the-incredible-hulk', 'one-shot-the-consultant'], photo: '/j3mjmuHLBW4XQSw53C8Sh0Lh3ZQ.jpg' },
     { actor: 'John Vernon', universe: 'earth-92131', productions: ['incredible-hulk-tas-s1', 'incredible-hulk-tas-s2'], voice: true, photo: '/xlHU7X2FhjnZVxu7fjoguCWlXeC.jpg' },
     { actor: 'Michael Patrick McGill', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/kKKnwvtxhXaJtYpdZUtjXHO4f26.jpg' },
   ],
@@ -1336,6 +1347,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Todd Louiso', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/dkvuAxxXoCqGQrPNYHlELxL75q2.jpg' },
   ],
   'the-leader-samuel-sterns': [
+    { actor: 'Tim Blake Nelson', universe: 'earth-616', productions: ['the-incredible-hulk'], photo: '/rWuTGiAMaaHIJ30eRkQS23LbRSW.jpg' },
     { actor: 'Matt Frewer', universe: 'earth-92131', productions: ['iron-man-tas-s2', 'incredible-hulk-tas-s1', 'incredible-hulk-tas-s2'], voice: true, photo: '/ouicMpmW9O01nB1c7BzoOBHipKw.jpg' },
   ],
   'the-lion': [
@@ -1372,7 +1384,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Dorian Harewood', universe: 'earth-92131', productions: ['spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4'], voice: true, photo: '/2esRIntMQCkmpcwsfvTfiS20Boq.jpg' },
   ],
   'tony-stark': [
-    { actor: 'Robert Downey Jr.', universe: 'earth-616', productions: ['iron-man-2', 'iron-man-3', 'iron-man', 'one-shot-the-consultant', 'the-avengers', 'spider-man-homecoming', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg' },
+    { actor: 'Robert Downey Jr.', universe: 'earth-616', productions: ['iron-man-2', 'iron-man-3', 'iron-man', 'one-shot-the-consultant', 'the-incredible-hulk', 'the-avengers', 'spider-man-homecoming', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg' },
     { actor: 'Robert Hays', universe: 'earth-92131', productions: ['iron-man-tas-s1', 'iron-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s5'], voice: true, photo: '/pqu0hSAdHGItjP0iqkbTg4Ocv9w.jpg' },
   ],
   'trish-tilby': [
