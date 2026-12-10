@@ -71,7 +71,7 @@ function PanelHeader({ kicker, title, subtitle, color, visual, plain }: { kicker
         {visual}
         <div className="min-w-0">
           <p className="text-[11px] font-bold uppercase tracking-[0.2em]" style={{ color: color ? readableOn(color) : undefined }}>{kicker}</p>
-          <h2 className={`font-display leading-[0.9] ${title.length > 24 ? 'text-4xl' : 'text-5xl'}`}>{title}</h2>
+          <h2 className={`mt-1 font-display leading-[0.9] ${title.length > 24 ? 'text-4xl' : 'text-5xl'}`}>{title}</h2>
           {subtitle && <p className="mt-1 text-sm text-ink-muted">{subtitle}</p>}
         </div>
       </div>
