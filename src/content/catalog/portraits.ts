@@ -392,7 +392,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'emil-blonsky-abomination': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/77/ABOMIFAT.jpg/revision/latest?cb=20160704073532',
-    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a4/Abomination_Infobox.jpg/revision/latest/scale-to-width-down/208?cb=20231020212349',
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/83/Abomination_%28Emil_Blonsky%29.png/revision/latest/window-crop/width/300/x-offset/230/y-offset/16/window-width/768/window-height/768?cb=20220906091028',
   },
   'emma-frost': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/3/3b/Emma_Frost_promo_1.jpg/revision/latest/scale-to-width-down/216?cb=20120105133348',

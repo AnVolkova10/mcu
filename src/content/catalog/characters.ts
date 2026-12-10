@@ -4300,7 +4300,7 @@ export const characters = {
   'thaddeus-ross': {
     name: 'Thaddeus Ross',
     alias: 'Thunderbolt Ross',
-    color: '#b45309',
+    color: '#a7424c',
     role: 'secondary',
     status: 'alive',
     factions: ['hulkbusters', 'us-military'],

@@ -166,6 +166,7 @@ const FILES: Record<string, Record<string, FilePick>> = {
   'colossus-piotr-rasputin': { 'earth-10005': 'Colossus.jpg' },
   coulson: { 'earth-616': ['Phil Coulson Infobox.jpg', 0.2, 0.02, 0.6] },
   'daniel-sousa': { 'earth-616': ['Daniel Sousa.jpg', 0.25, 0.04, 0.5] },
+  'emil-blonsky-abomination': { 'earth-616': ['Abomination (Emil Blonsky).png', 0.12, 0.02, 0.4] }, // the owner wants the Abomination, not Tim Roth
   'ezekiel-sims': { 'earth-688': 'Ezekiel Sims MW.png' },
   falcon: { 'earth-616': 'Falcon-DontThankMe.jpg' },
   'father-everett': { 'earth-701306': ['Father Everett.jpg', 0.6, 0.09, 0.375] },
