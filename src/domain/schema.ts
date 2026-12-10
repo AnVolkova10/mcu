@@ -173,11 +173,12 @@ export type CosmosZone = 'orbit' | 'realms' | 'deep-space' | 'dimensions';
 export type PortalStyle = 'nebula' | 'doors' | 'crackle' | 'flames' | 'hollow' | 'snow' | 'gate' | 'kaleidoscope';
 
 /**
- * What a planet or moon shows instead of the plain banded sphere. `shattered`, `twin-suns` and `face` are more than a
- * surface: D'Bari in pieces around its burning core, Elysian with its two suns and its moons, and Ego, whose face turns
- * to whoever looks at it (Worlds.tsx).
+ * What a planet, moon or realm shows instead of the plain banded sphere. `shattered`, `twin-suns`, `face`, `island` and
+ * `crumbling` are more than a surface: D'Bari in pieces around its burning core, Elysian with its two suns and its moons,
+ * Ego, whose face turns to whoever looks at it, Asgard floating with its falls and the Bifröst, and Jotunheim falling to
+ * pieces (Worlds.tsx).
  */
-export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area' | 'city' | 'fog-fires' | 'toxic' | 'shattered' | 'twin-suns' | 'face';
+export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area' | 'city' | 'fog-fires' | 'toxic' | 'shattered' | 'twin-suns' | 'face' | 'island' | 'crumbling';
 
 /** What a station is instead of the plain ring: Asteroid M's rock, Mar-Vell's cloak, the paths of Low Earth orbit. */
 export type StationStyle = 'asteroid' | 'cloaked' | 'orbits';

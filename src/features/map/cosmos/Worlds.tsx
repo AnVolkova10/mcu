@@ -1,7 +1,8 @@
 /**
  * Worlds that are more than a surface. Three planets: D'Bari in pieces around its burning core, Elysian with its two
- * suns and its moons, and Ego, whose face turns to whoever looks at it. And a nexus: the M'Kraan Crystal of the Shi'ar,
- * with a whole galaxy inside. Their styles live in plain modules (planetStyles.ts, nexusStyles.ts), so the validator
+ * suns and its moons, and Ego, whose face turns to whoever looks at it. Two realms: Asgard, the floating island with its
+ * falls and the Bifröst, and Jotunheim, falling to pieces. And a nexus: the M'Kraan Crystal of the Shi'ar, with a whole
+ * galaxy inside. Their styles live in plain modules (planetStyles.ts, nexusStyles.ts), so the validator
  * knows their names; their shapes are here. Like every world of the Cosmos they light themselves: the scene has no lights.
  */
 import { useEffect, useMemo, useRef } from 'react';
@@ -10,7 +11,7 @@ import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { seedOf, type Body } from './layout';
 import { galaxyFragment, galaxyVertex, glassFragment, MKRAAN } from './nexusStyles';
-import { moonRockFragment, PLANET_SHADERS } from './planetStyles';
+import { bifrostFragment, fallsFragment, islandRockFragment, moonRockFragment, PLANET_SHADERS, spireFragment } from './planetStyles';
 import { glowFragment, portalVertex, surfaceVertex } from './shaders';
 
 interface WorldProps {
@@ -361,6 +362,174 @@ export function MKraan({ body, dim }: WorldProps) {
       </group>
       <Glow color="#fff1f2" size={radius * MKRAAN.galaxy * 0.9} dim={dim} strength={0.8} />
       <Glow color={body.node.color} size={radius * MKRAAN.tip * 2.2} dim={dim} strength={0.25} />
+    </group>
+  );
+}
+
+/** A surface that lights itself like any world of the Cosmos, in the world's color, with uniforms of its own. */
+const selfLit = (body: Body, fragmentShader: string, extra: Record<string, THREE.IUniform> = {}) => ({
+  uniforms: { uColor: { value: new THREE.Color(body.node.color) }, uSeed: { value: seedOf(body.node.id) }, uDim: { value: 1 }, uTime: { value: 0 }, ...extra },
+  vertexShader: surfaceVertex,
+  fragmentShader,
+});
+
+/** Light that adds up and shows from both sides: the falls of Asgard and the Bifröst. */
+const LIGHT = { transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide } as const;
+
+/** A fixed random number for each index, so the towers and the pieces are always those of the options sheet. */
+const fixed = (i: number) => {
+  const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;
+  return x - Math.floor(x);
+};
+
+/** How far Asgard leans its city toward the camera: it shows at 30 degrees, from any side. */
+const ISLAND_LEAN = 0.52;
+
+/** The rock under Asgard: an upturned cone, smooth where it meets the city and ragged toward its roots. */
+function rockGeometry(radius: number) {
+  const height = radius * 0.95;
+  const geometry = new THREE.ConeGeometry(radius * 0.96, height, 48, 8, true);
+  const p = geometry.attributes.position;
+  const v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i);
+    const k = 1 + 0.22 * Math.sin(v.x * 9 + v.y * 5) * Math.cos(v.z * 7 - v.y * 3) * (0.5 + v.y / height);
+    p.setXYZ(i, v.x * k, v.y, v.z * k);
+  }
+  geometry.computeVertexNormals();
+  return geometry;
+}
+
+/** Asgard's towers: the great one of the palace, two rings around it, and the rest across the city, lower toward the rim. */
+function towersOf(radius: number) {
+  const towers: { x: number; z: number; height: number; width: number }[] = [{ x: 0, z: 0, height: radius * 0.62, width: radius * 0.07 }];
+  for (let i = 0; i < 10; i++) {
+    const a = (i / 10) * Math.PI * 2;
+    towers.push({ x: Math.cos(a) * radius * 0.11, z: Math.sin(a) * radius * 0.11, height: radius * (0.26 + 0.16 * fixed(i + 200)), width: radius * 0.035 });
+  }
+  for (let i = 0; i < 14; i++) {
+    const a = (i / 14) * Math.PI * 2 + 0.2;
+    towers.push({ x: Math.cos(a) * radius * 0.2, z: Math.sin(a) * radius * 0.2, height: radius * (0.14 + 0.1 * fixed(i + 300)), width: radius * 0.03 });
+  }
+  for (let i = 0; i < 46; i++) {
+    const a = fixed(i) * Math.PI * 2;
+    const r = radius * (0.2 + 0.68 * Math.sqrt(fixed(i + 50)));
+    towers.push({ x: Math.cos(a) * r, z: Math.sin(a) * r, height: radius * (0.07 + 0.16 * fixed(i + 99) * (1 - r / radius)), width: radius * 0.018 });
+  }
+  return towers;
+}
+
+/** The Bifröst leaves the rim at this angle and runs this far, in radii of Asgard, to Heimdall's observatory. */
+const BRIDGE = { angle: -0.35, length: 1.0, width: 0.07 };
+
+/**
+ * Asgard, as Thor sees it: an island floating in space, a round golden city with the palace of Odin at its heart, the
+ * water falling off every side into the void, the rock hanging below, and the Bifröst running from the rim to Heimdall's
+ * observatory. The island faces the camera and leans its city toward it, so the city shows from any side; it turns slowly.
+ */
+export function Island({ body, dim }: WorldProps) {
+  const { radius } = body;
+  const facing = useRef<THREE.Group>(null);
+  const turning = useRef<THREE.Group>(null);
+  const shapes = useMemo(() => ({ rock: rockGeometry(radius) }), [radius]);
+  useEffect(() => () => shapes.rock.dispose(), [shapes]);
+  const towers = useMemo(() => towersOf(radius), [radius]);
+  const city = useMemo(() => selfLit(body, PLANET_SHADERS.island, { uR: { value: radius } }), [body, radius]);
+  const rock = useMemo(() => ({ ...selfLit(body, islandRockFragment), side: THREE.DoubleSide }), [body]);
+  const gold = useMemo(() => selfLit(body, spireFragment), [body]);
+  const falls = useMemo(() => ({ ...selfLit(body, fallsFragment), ...LIGHT }), [body]);
+  const bridge = useMemo(() => ({ ...selfLit(body, bifrostFragment), ...LIGHT }), [body]);
+  useFrame(({ camera }, delta) => {
+    for (const shader of [city, rock, falls, bridge]) shader.uniforms.uTime.value += delta;
+    facing.current?.lookAt(camera.position);
+    if (turning.current) turning.current.rotation.y += delta * 0.05;
+  });
+  const length = radius * BRIDGE.length;
+  const reach = radius * 0.97 + length;
+  const along = (d: number): [number, number, number] => [Math.cos(BRIDGE.angle) * d, 0, -Math.sin(BRIDGE.angle) * d];
+  return (
+    <group>
+      <group ref={facing}>
+        <group rotation={[ISLAND_LEAN, 0, 0]}>
+          <group ref={turning}>
+            <mesh rotation={[-Math.PI / 2, 0, 0]}>
+              <circleGeometry args={[radius, 96]} />
+              <shaderMaterial args={[city]} uniforms-uDim-value={dim} />
+            </mesh>
+            <mesh geometry={shapes.rock} rotation={[Math.PI, 0, 0]} position={[0, -radius * 0.475, 0]}>
+              <shaderMaterial args={[rock]} uniforms-uDim-value={dim} />
+            </mesh>
+            <mesh position={[0, -radius * 0.45, 0]} raycast={() => null}>
+              <cylinderGeometry args={[radius, radius * 1.08, radius * 0.9, 128, 1, true]} />
+              <shaderMaterial args={[falls]} uniforms-uDim-value={dim} />
+            </mesh>
+            {towers.map(({ x, z, height, width }, i) => (
+              <mesh key={i} position={[x, height / 2, z]}>
+                <coneGeometry args={[width, height, 6]} />
+                <shaderMaterial args={[gold]} uniforms-uDim-value={dim} />
+              </mesh>
+            ))}
+            <mesh rotation={[-Math.PI / 2, 0, BRIDGE.angle]} position={along(radius * 0.97 + length / 2)} raycast={() => null}>
+              <planeGeometry args={[length, radius * BRIDGE.width]} />
+              <shaderMaterial args={[bridge]} uniforms-uDim-value={dim} />
+            </mesh>
+            <group position={along(reach)}>
+              <mesh>
+                <sphereGeometry args={[radius * 0.09, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} />
+                <shaderMaterial args={[gold]} uniforms-uDim-value={dim} />
+              </mesh>
+              <Glow color="#fde68a" size={radius * 0.55} dim={dim} strength={0.7} />
+            </group>
+          </group>
+        </group>
+      </group>
+      <Glow color={body.node.color} size={radius * 3.4} dim={dim} strength={0.3} />
+    </group>
+  );
+}
+
+/** The pieces breaking off Jotunheim: where each falls from, toward the lower left and the camera's side. */
+const FALLING = Array.from({ length: 9 }, (_, i) => ({
+  way: new THREE.Vector3(-0.75 + 0.5 * (fixed(i) - 0.5), -0.35 - 0.4 * fixed(i + 7), 0.45 + 0.4 * (fixed(i + 11) - 0.5)).normalize(),
+  size: 0.07 + 0.08 * fixed(i + 3),
+  phase: fixed(i + 21),
+  speed: 0.05 + 0.04 * fixed(i + 31),
+}));
+
+/**
+ * Jotunheim, as Thor leaves it: a world of dark ice whose crevasses glow, falling to pieces. Shards break off one side,
+ * drift out and fall away into the abyss, slowly, one after another.
+ */
+export function Crumbling({ body, dim }: WorldProps) {
+  const { radius } = body;
+  const pieces = useRef<(THREE.Mesh | null)[]>([]);
+  const shapes = useMemo(() => FALLING.map((_, i) => chunkGeometry(i * 1.9)), []);
+  useEffect(() => () => shapes.forEach((geometry) => geometry.dispose()), [shapes]);
+  const ice = useMemo(() => selfLit(body, PLANET_SHADERS.crumbling), [body]);
+  useFrame(({ clock }, delta) => {
+    ice.uniforms.uTime.value += delta;
+    const t = clock.elapsedTime;
+    FALLING.forEach(({ way, phase, speed }, i) => {
+      const mesh = pieces.current[i];
+      if (!mesh) return;
+      const k = (phase + t * speed) % 1;
+      mesh.position.copy(way).multiplyScalar(radius * (0.98 + 0.9 * k));
+      mesh.position.y -= radius * 0.6 * k * k;
+      mesh.rotation.set(t * 0.3 + phase * 6, t * 0.2, phase * 3);
+      mesh.visible = k < 0.96;
+    });
+  });
+  return (
+    <group>
+      <mesh>
+        <sphereGeometry args={[radius, 64, 64]} />
+        <shaderMaterial args={[ice]} uniforms-uDim-value={dim} />
+      </mesh>
+      {FALLING.map(({ size }, i) => (
+        <mesh key={i} ref={(m) => { pieces.current[i] = m; }} geometry={shapes[i]} scale={radius * size} raycast={() => null}>
+          <shaderMaterial args={[ice]} uniforms-uDim-value={dim} />
+        </mesh>
+      ))}
     </group>
   );
 }

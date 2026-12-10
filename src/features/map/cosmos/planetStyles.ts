@@ -313,7 +313,114 @@ const LOOKS = {
       float edge = pow(rimOf(vNormal, vView), 3.0);
       gl_FragColor = vec4((surface + fire + uColor * edge * 0.72) * uDim, 1.0);
     }`,
+  // Asgard, the city on top of the floating island: blocks of gold, avenues out from the palace, a ring road and two
+  // canals, the lamps of its towers, and the stone rim where the water spills over the edge. The island is a disc in its
+  // own x-y plane, of radius uR (Worlds.tsx).
+  island: /* glsl */ `
+    uniform float uR;
+    ${cells}
+    void main() {
+      vec2 p = vPos.xy / uR;
+      float r = length(p);
+      float a = r > 0.001 ? atan(p.y, p.x) : 0.0;
+      vec2 c = cells(vec3(p * 13.0, uSeed));
+      float street = 1.0 - smoothstep(0.02, 0.07, c.y - c.x);
+      float avenue = (1.0 - smoothstep(0.0, 0.045, abs(sin(a * 4.0)) * r)) * smoothstep(0.12, 0.2, r);
+      float ring = 1.0 - smoothstep(0.0, 0.018, abs(r - 0.56));
+      float canal = clamp((1.0 - smoothstep(0.0, 0.022, abs(r - 0.38))) + (1.0 - smoothstep(0.0, 0.022, abs(r - 0.76))), 0.0, 1.0);
+      float block = hash(floor(vec3(p * 13.0, uSeed)));
+      vec3 gold = mix(uColor * 0.42, mix(uColor, vec3(1.0, 0.96, 0.84), 0.38), block);
+      vec3 ground = mix(gold, uColor * 0.16, clamp(street * 0.65 + avenue * 0.8 + ring * 0.6, 0.0, 1.0));
+      ground = mix(ground, vec3(0.04, 0.12, 0.26), canal);
+      float stone = smoothstep(0.9, 0.95, r);
+      ground = mix(ground, uColor * 0.22 + vec3(0.05, 0.04, 0.03), stone);
+      float palace = 1.0 - smoothstep(0.0, 0.16, r);
+      ground = mix(ground, mix(uColor, vec3(1.0, 0.97, 0.88), 0.5), palace);
+      ground *= 0.35 + 0.85 * clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+      float lamps = smoothstep(0.88, 0.97, noise(vec3(p * 70.0, uSeed))) * (1.0 - stone) * (1.0 - canal);
+      float twinkle = 0.7 + 0.3 * sin(uTime * 3.0 + hash(floor(vec3(p * 70.0, uSeed))) * 6.28);
+      float spill = (1.0 - smoothstep(0.0, 0.02, abs(r - 0.97))) * (0.6 + 0.4 * noise(vec3(a * 30.0, uTime * 2.0, 0.0)));
+      gl_FragColor = vec4((ground + vec3(1.0, 0.88, 0.6) * lamps * twinkle + vec3(0.75, 0.9, 1.0) * spill * 0.45 + uColor * palace * 0.35) * uDim, 1.0);
+    }`,
+  // Jotunheim: dark ice and rock, frost at the poles, crevasses that glow a cold blue and snow blowing across it. The
+  // pieces breaking off it wear the same ice (Worlds.tsx).
+  crumbling: /* glsl */ `
+    ${spin}
+    ${cells}
+    void main() {
+      vec3 n = normalize(vPos);
+      vec3 g = spinY(n, uTime * 0.01);
+      vec2 c = cells(g * 4.5 + uSeed);
+      float crack = 1.0 - smoothstep(0.0, 0.05, c.y - c.x);
+      vec2 f = cells(g * 12.0 + uSeed * 2.0);
+      float fine = 1.0 - smoothstep(0.0, 0.03, f.y - f.x);
+      float ice = fbm(g * 3.0 + uSeed);
+      vec3 frost = mix(uColor * 0.25, vec3(0.7, 0.84, 0.92), 0.3);
+      vec3 surface = mix(vec3(0.02, 0.035, 0.06), frost, smoothstep(0.4, 0.85, ice) * 0.4);
+      surface = mix(surface, vec3(0.75, 0.86, 0.96), smoothstep(0.75, 0.97, abs(n.y)) * 0.35);
+      float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+      surface *= 0.12 + 0.85 * light;
+      float pulse = 0.8 + 0.2 * sin(uTime * 0.8 + c.x * 5.0);
+      vec3 glow = mix(uColor, vec3(0.85, 0.97, 1.0), 0.3) * (crack * 1.1 + fine * 0.25) * pulse;
+      float snow = smoothstep(0.55, 0.85, fbm(vec3(g.x * 2.0 + uTime * 0.05, g.y * 7.0, g.z * 2.0) + uSeed + 7.0));
+      surface = mix(surface, vec3(0.8, 0.9, 1.0) * (0.25 + 0.6 * light), snow * 0.25);
+      float edge = pow(rimOf(vNormal, vView), 3.0);
+      gl_FragColor = vec4((surface + glow * (1.0 - snow * 0.6) + uColor * edge * 0.6) * uDim, 1.0);
+    }`,
 } as const satisfies Record<PlanetStyle, string>;
+
+/** Asgard's golden towers and Heimdall's observatory: brighter toward their tips (a cone's and a dome's uv.y is 1 there). */
+export const spireFragment = head + /* glsl */ `
+  varying vec2 vUv;
+  void main() {
+    float t = clamp(vUv.y, 0.0, 1.0);
+    vec3 col = mix(uColor * 0.5, mix(uColor, vec3(1.0, 0.97, 0.88), 0.55), t);
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    float edge = pow(rimOf(vNormal, vView), 2.0);
+    gl_FragColor = vec4((col * (0.45 + 0.8 * light) + uColor * edge * 0.8 + vec3(1.0, 0.95, 0.8) * smoothstep(0.85, 1.0, t) * 0.6) * uDim, 1.0);
+  }
+`;
+
+/** The rock under Asgard: dark stone with veins of gold, hanging into the void. */
+export const islandRockFragment = head + cells + /* glsl */ `
+  void main() {
+    float stone = fbm(vPos * 3.0 + uSeed);
+    vec2 c = cells(vPos * 4.0 + uSeed);
+    float vein = 1.0 - smoothstep(0.0, 0.04, c.y - c.x);
+    vec3 col = mix(vec3(0.07, 0.06, 0.06), vec3(0.24, 0.2, 0.16), stone);
+    col *= 0.3 + 0.9 * clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    float edge = pow(rimOf(vNormal, vView), 2.5);
+    gl_FragColor = vec4((col + uColor * vein * 0.45 + uColor * edge * 0.35) * uDim, 1.0);
+  }
+`;
+
+/** The water falling off every side of Asgard into the void: streaks running down a cylinder, fading into mist. */
+export const fallsFragment = head + /* glsl */ `
+  varying vec2 vUv;
+  void main() {
+    float down = 1.0 - vUv.y;
+    float streak = fbm(vec3(vUv.x * 160.0, vUv.y * 3.0 + uTime * 0.9, uSeed));
+    float sheet = smoothstep(0.35, 0.75, streak);
+    float fade = (1.0 - smoothstep(0.0, 1.0, down)) * smoothstep(0.0, 0.04, vUv.y);
+    vec3 col = mix(vec3(0.55, 0.75, 1.0), vec3(1.0), sheet * 0.6);
+    float a = (0.18 + 0.7 * sheet) * fade;
+    gl_FragColor = vec4(col * a * uDim, a);
+  }
+`;
+
+/** The Bifröst: a bridge of light in every color, along its uv.x, with pulses running out toward the observatory. */
+export const bifrostFragment = head + /* glsl */ `
+  varying vec2 vUv;
+  vec3 rainbow(float h) { return 0.5 + 0.5 * cos(6.28318 * (h + vec3(0.0, 0.33, 0.67))); }
+  void main() {
+    float across = vUv.y;
+    vec3 col = rainbow(across * 0.85 + 0.02);
+    float pulse = 0.65 + 0.35 * sin(vUv.x * 60.0 - uTime * 4.0);
+    float sides = smoothstep(0.0, 0.18, across) * (1.0 - smoothstep(0.82, 1.0, across));
+    float a = sides * pulse;
+    gl_FragColor = vec4(col * a * 1.4 * uDim, a);
+  }
+`;
 
 /** Elysian's moons: grey stone lit by its two suns, which the moons see from the same side as the world. */
 export const moonRockFragment = head + /* glsl */ `
