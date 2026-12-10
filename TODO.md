@@ -2,7 +2,7 @@
 
 La lista corta. Lo largo, con el porqué, está en [docs/ROADMAP.md](docs/ROADMAP.md).
 
-**Siempre:** cuando veas algo, o la lista de Aaron Perris llegue a algo que ya viste, lo auditamos juntos ([docs/AUDIT_GUIDE.md](docs/AUDIT_GUIDE.md)). *Blade* (1998), *X-Men* (2000), *Blade II*, *Spider-Man* (2002), *Daredevil* (2003), *X2*, *Madame Web*, *Spider-Man 2*, *Blade: Trinity*, *Spider-Man 3*, *Fantastic Four* (2005), *Elektra*, *Blade: The Series* T1, el video de Trish Walker, *X-Men: The Last Stand*, *Rise of the Silver Surfer*, *Iron Man*, el aviso de AccuTech, *Iron Man 2*, *The Incredible Hulk* y *A Funny Thing Happened…*, hechas.
+**Siempre:** cuando veas algo, o la lista de Aaron Perris llegue a algo que ya viste, lo auditamos juntos ([docs/AUDIT_GUIDE.md](docs/AUDIT_GUIDE.md)). *Blade* (1998), *X-Men* (2000), *Blade II*, *Spider-Man* (2002), *Daredevil* (2003), *X2*, *Madame Web*, *Spider-Man 2*, *Blade: Trinity*, *Spider-Man 3*, *Fantastic Four* (2005), *Elektra*, *Blade: The Series* T1, el video de Trish Walker, *X-Men: The Last Stand*, *Rise of the Silver Surfer*, *Iron Man*, el aviso de AccuTech, *Iron Man 2*, *The Incredible Hulk*, *A Funny Thing Happened…* y *The Consultant*, hechas.
 
 ## Ahora
 

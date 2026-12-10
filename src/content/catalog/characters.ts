@@ -1310,7 +1310,7 @@ export const characters = {
     bio: 'The man who becomes the Abomination, a gamma monster even stronger than the Hulk.',
     variants: {
       'earth-616':
-        "He is a Royal Marine on loan to SOCOM, born in Russia and raised in England, 39 in 2010. After the Hulk beats his team in Brazil, Ross has him injected with a super-soldier serum; in New York he forces Samuel Sterns to give him Bruce Banner's blood, becomes the Abomination and is beaten by the Hulk in Harlem.",
+        "He is a Royal Marine on loan to SOCOM, born in Russia and raised in England, 39 in 2010. After the Hulk beats his team in Brazil, Ross has him injected with a super-soldier serum; in New York he forces Samuel Sterns to give him Bruce Banner's blood, becomes the Abomination and is beaten by the Hulk in Harlem. Afterwards, held in General Ross's custody, he is the World Security Council's pick for the Avengers Initiative, until S.H.I.E.L.D. makes sure Ross refuses to release him.",
       'earth-92131':
         'In the animated series the Abomination serves the Leader through a mind-control implant, until it is removed and he starts speaking for himself.',
     },
@@ -2162,6 +2162,14 @@ export const characters = {
     factions: ['ssr', 'zero-matter'],
     origin: 'Los Angeles, California',
     bio: 'Isodyne Energy physicist left intangible by Zero Matter in 1947, who ends up cured and working with Howard Stark.',
+  },
+  'jasper-sitwell': {
+    name: 'Jasper Sitwell',
+    color: '#c2a14d',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['shield'],
+    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark.",
   },
   'jean-grey': {
     name: 'Jean Grey',
@@ -4307,7 +4315,7 @@ export const characters = {
     bio: "U.S. Army general and Betty Ross's father, who hunts the Hulk for years.",
     variants: {
       'earth-616':
-        'His revival of the super-soldier program turns Bruce Banner into the Hulk in 2005, and he hunts him for five years. In 2010 he has Emil Blonsky injected with a super-soldier serum, loses his daughter and has to let the Hulk stop the Abomination in Harlem; afterwards Tony Stark finds him drinking in a bar.',
+        "His revival of the super-soldier program turns Bruce Banner into the Hulk in 2005, and he hunts him for five years. In 2010 he has Emil Blonsky injected with a super-soldier serum, loses his daughter and has to let the Hulk stop the Abomination in Harlem; afterwards Tony Stark, sent by S.H.I.E.L.D. to wreck the World Security Council's request for Emil Blonsky, annoys him so much in a bar that he tries to have him thrown out, and Stark buys the place.",
       'earth-92131':
         "In the animated series he commands Gamma Base and leads the Hulkbusters, stops his daughter's wedding to Bruce Banner, falls into a coma hunting the Grey Hulk and wakes up ready to retire and get to know his future son-in-law. In 1997 he and Captain America guard Gyrich and Trask at the facility built to hold the Hulk, until Rogue breaks in.",
     },

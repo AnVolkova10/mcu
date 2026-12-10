@@ -709,6 +709,13 @@ export const locations = {
     kind: 'space',
     node: 'svartalfheim',
   },
+  'coulson-sitwell-diner': {
+    name: "Coulson and Sitwell's Diner",
+    place: 'Albuquerque, New Mexico',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.0802, -106.6074],
+  },
   'cray-cray-soundstage': {
     name: 'Music Video Soundstage',
     place: 'West Chelsea, Manhattan',

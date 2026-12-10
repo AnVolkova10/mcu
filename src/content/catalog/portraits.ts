@@ -652,6 +652,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'jason-wilkes': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/8c/Jason_Wilkes.jpg/revision/latest/scale-to-width-down/225?cb=20160225173447',
   },
+  'jasper-sitwell': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/fa/Eob6.jpg/revision/latest/scale-to-width-down/181?cb=20190925114801',
+  },
   'jean-grey': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/e/e8/JeanGreyFP.jpg/revision/latest/scale-to-width-down/223?cb=20160422202431',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/2/2b/Jean_Grey.jpg/revision/latest/scale-to-width-down/300?cb=20170610201805',

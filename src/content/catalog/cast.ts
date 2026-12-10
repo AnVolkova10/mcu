@@ -659,6 +659,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'jason-wilkes': [
     { actor: 'Reggie Austin', universe: 'earth-616', productions: ['agent-carter-s2'], photo: '/xTPTJVFA0z3NCR5PDzE9yPhBFGL.jpg' },
   ],
+  'jasper-sitwell': [
+    { actor: 'Maximiliano Hernández', universe: 'earth-616', productions: ['one-shot-the-consultant'], photo: '/yZYUmF4t7Wu3CWjAcSANvTlSop9.jpg' },
+  ],
   'jean-grey': [
     { actor: 'Famke Janssen', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/uvZGwNsLqe9NyA57Qlt46IkO8Bd.jpg' },
     { actor: 'Sophie Turner', universe: 'earth-10005', productions: ['x-men-dark-phoenix', 'x-men-apocalypse'], photo: '/8ur4aHFakVCinWk0cvrGO8qAUhv.jpg' },
