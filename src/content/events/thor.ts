@@ -28,7 +28,7 @@ export default defineEvents('thor', [
     title: 'Odin exiles a powerless Thor to Earth',
     text: [
       'In Asgard, before [Frigga](frigga), [Loki](loki) and the court, [Odin](odin) is about to proclaim his son [Thor](thor) heir to the throne when three Frost Giants break into the Weapons Vault to steal back their [Casket](object:casket-of-ancient-winters), and [the Destroyer](object:destroyer) kills them. Odin keeps his truce with [Laufey](laufey), but Thor wants revenge.',
-      "Against Odin's orders, Thor goes to Jotunheim with Loki, [Sif](sif) and the Warriors Three, [Fandral](fandral), [Hogun](hogun) and [Volstagg](volstagg), and [Heimdall](heimdall), the gatekeeper, lets them cross the Bifröst. Laufey lets them go, but a taunt sets Thor off and they fight; the giants' touch burns the others, but not Loki, and Fandral is badly wounded. Odin rides in with [Gungnir](object:gungnir) to save them, and Laufey tells him there will be war.",
+      "Against Odin's orders, Thor goes to Jotunheim with Loki, [Sif](sif) and the Warriors Three, [Fandral](fandral), [Hogun](hogun) and [Volstagg](volstagg), and [Heimdall](heimdall), the gatekeeper, lets them cross the [Bifröst](object:bifrost). Laufey lets them go, but a taunt sets Thor off and they fight; the giants' touch burns the others, but not Loki, and Fandral is badly wounded. Odin rides in with [Gungnir](object:gungnir) to save them, and Laufey tells him there will be war.",
       'At the Bifröst, Odin strips Thor of his power and banishes him to Earth, and casts [Mjolnir](object:mjolnir) after him with a spell: "Whosoever holds this hammer, if he be worthy, shall possess the power of Thor."',
       'Thor lands outside the town of Puente Antiguo, in New Mexico, and the hammer in the desert fifty miles to the west. The astrophysicist [Jane Foster](jane-foster), her mentor [Erik Selvig](erik-selvig) and her intern [Darcy Lewis](darcy-lewis), who are chasing the storm in their [van](object:jane-foster-van), run him over; when he comes to shouting at the sky for Heimdall, Darcy tasers him, and they take him to the hospital in town.',
     ],
@@ -46,6 +46,7 @@ export default defineEvents('thor', [
       { id: 'destroyer', at: ['odins-vault'] },
       { id: 'mjolnir', at: ['asgard-royal-palace', 'jotunheim-glacial-fortress', 'bifrost-bridge', 'mjolnir-crater-site'] },
       { id: 'gungnir', at: ['asgard-royal-palace', 'jotunheim-glacial-fortress', 'bifrost-bridge'] },
+      { id: 'bifrost', at: ['bifrost-bridge'] },
       { id: 'jane-foster-van', at: ['puente-antiguo-bifrost-site', 'puente-antiguo'] },
     ],
     deaths: [
@@ -122,7 +123,7 @@ export default defineEvents('thor', [
     text: [
       'In Asgard, [Sif](sif), [Fandral](fandral), [Hogun](hogun) and [Volstagg](volstagg) commit treason to bring Thor home, and [Heimdall](heimdall), sworn not to open the bridge for them, steps aside so they can cross it. [Loki](loki) strips Heimdall of his post, freezes him with the [Casket](object:casket-of-ancient-winters) and sends [the Destroyer](object:destroyer) after them: "Ensure my brother does not return!"',
       "The four find [Thor](thor) in Puente Antiguo and tell him that [Odin](odin) is alive. Where they landed, S.H.I.E.L.D. meets the Destroyer, and an agent asks [Coulson](coulson) whether it is one of [Stark](tony-stark)'s; it blasts them and walks into town. While Thor, [Jane Foster](jane-foster), [Erik Selvig](erik-selvig) and [Darcy Lewis](darcy-lewis) get people to safety, the warriors fight it and lose. Thor offers Loki his life for the town's, and the Destroyer strikes him down; the sacrifice proves him worthy, [Mjolnir](object:mjolnir) flies to his hand from its crater, and he destroys the Destroyer.",
-      "Thor promises Coulson his help if S.H.I.E.L.D. gives Jane back her things, flies her to the Bifrost site and kisses her goodbye, promising to return. Heimdall breaks free, kills the giant guarding him and brings them home. There Loki, who has let [Laufey](laufey) into Odin's chambers, kills him with [Gungnir](object:gungnir) in front of [Frigga](frigga), to look like Odin's savior, and turns the Bifröst on Jotunheim. Thor fights him and breaks the bridge to save Jotunheim; Odin wakes in time to catch his sons over the abyss, but at his \"No, Loki\", Loki lets go and falls into the void.",
+      "Thor promises Coulson his help if S.H.I.E.L.D. gives Jane back her things, flies her to the Bifrost site and kisses her goodbye, promising to return. Heimdall breaks free, kills the giant guarding him and brings them home. There Loki, who has let [Laufey](laufey) into Odin's chambers, kills him with [Gungnir](object:gungnir) in front of [Frigga](frigga), to look like Odin's savior, and turns the [Bifröst](object:bifrost) on Jotunheim. Thor fights him and breaks the bridge to save Jotunheim; Odin wakes in time to catch his sons over the abyss, but at his \"No, Loki\", Loki lets go and falls into the void.",
       'Thor tells Odin that he has much to learn. From the broken end of the bridge Heimdall tells him that Jane is searching for him; on Earth she is back at work with Darcy and Selvig.',
     ],
     locations: [
@@ -137,6 +138,7 @@ export default defineEvents('thor', [
       { id: 'destroyer', at: ['bifrost-bridge', 'puente-antiguo-bifrost-site', 'puente-antiguo'] },
       { id: 'mjolnir', at: ['mjolnir-crater-site', 'puente-antiguo', 'puente-antiguo-bifrost-site', 'asgard-royal-palace', 'bifrost-bridge'] },
       { id: 'gungnir', at: ['asgard-royal-palace', 'bifrost-bridge'] },
+      { id: 'bifrost', at: ['bifrost-bridge'] },
     ],
     deaths: [
       'laufey',

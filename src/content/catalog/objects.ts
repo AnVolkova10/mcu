@@ -57,6 +57,11 @@ export const objects = {
     kind: 'material',
     description: "Marcus Van Sciver's project in Detroit, which the Pure Bloods of the House of Chthon fund as a vaccine against garlic, silver and sunlight. In 2006 Shen finds that it is a virus that kills only Pure Bloods: Marcus tests it on the Pure Blood Alex, and Blade releases it on the Pure Bloods of Chthon at their Conclave in Toronto.",
   },
+  bifrost: {
+    name: 'Bifröst',
+    kind: 'technology',
+    description: "The way between the realms, which Heimdall, the gatekeeper, opens and closes from Asgard's Rainbow Bridge; left open, its full power tears a world apart. In 2010 Odin banishes Thor to Earth through it, and Loki turns it on Jotunheim, until Thor breaks the bridge to save the giants.",
+  },
   blackbird: {
     name: 'Blackbird',
     kind: 'aircraft',
