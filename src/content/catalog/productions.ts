@@ -96,7 +96,9 @@ export const productions = {
     released: '2013–2014',
     network: 'ABC',
     universe: 'earth-616',
-    status: 'legacy',
+    status: 'audited',
+    verified: true,
+    description: "The first season of ABC's series: Phil Coulson, back from the dead, leads a small S.H.I.E.L.D. team aboard the Bus against Centipede and the Clairvoyant, until Hydra rises inside S.H.I.E.L.D. and he is left to rebuild it as its Director.",
     poster: '/1CaKyPcZvzzMSwbNFJObxNsxTkK.jpg',
   },
   'agents-of-shield-s2': {

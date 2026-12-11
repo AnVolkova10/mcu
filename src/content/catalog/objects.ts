@@ -57,6 +57,11 @@ export const objects = {
     kind: 'material',
     description: "Marcus Van Sciver's project in Detroit, which the Pure Bloods of the House of Chthon fund as a vaccine against garlic, silver and sunlight. In 2006 Shen finds that it is a virus that kills only Pure Bloods: Marcus tests it on the Pure Blood Alex, and Blade releases it on the Pure Bloods of Chthon at their Conclave in Toronto.",
   },
+  'berserker-staff': {
+    name: 'Berserker Staff',
+    kind: 'weapon',
+    description: "An Asgardian staff that gives great strength and rage, split in three and hidden centuries ago by Elliot Randolph. In 2013 S.H.I.E.L.D. recovers it from Norway, Seville and Ireland; in 2014 Hydra takes it from the Fridge, and Melinda May uses it to bring down Garrett's base in Havana.",
+  },
   bifrost: {
     name: 'Bifröst',
     kind: 'technology',
@@ -132,10 +137,20 @@ export const objects = {
     kind: 'relic',
     description: "The source of the Frost Giants' power, which can bury a world in ice. In 965 Laufey turns it on Earth, until Odin takes it from Jotunheim to his Weapons Vault in Asgard. In 2010 three Frost Giants try to steal it back; it shows Loki that he is a Frost Giant, and he uses it to freeze Heimdall and to hold the Bifröst open on Jotunheim, until Thor breaks the bridge.",
   },
+  'centipede-serum': {
+    name: 'Centipede Serum',
+    kind: 'material',
+    description: "Centipede's blend of alien metal, gamma radiation, the super-soldier serum and Extremis, worn in a device on the forearm. In 2013 and 2014 it makes its subjects strong, and unstabilized it makes them explode.",
+  },
   cerebro: {
     name: 'Cerebro',
     kind: 'technology',
     description: "Machine built by Hank McCoy that amplifies Charles Xavier's telepathy to locate mutants. The first one he builds, at Division X, is destroyed in Sebastian Shaw's attack. Around 2004, in the original timeline, Mystique sabotages it and leaves Xavier in a coma, and Jean Grey uses it to find Magneto. Weeks later William Stryker takes parts of it from the school and builds a copy at Alkali Lake, where he makes Xavier use it against every mutant and Magneto turns it against humans. In the animated series, Xavier uses it to show Bishop's memories of 2055, and Jean Grey wears one of its helmets to break into the Juggernaut's mind. With Xavier gone, Jean uses it to find a tear in the astral plane, to search for him and to calm Rogue's mind, and a portable projector shows Graydon Creed a hologram of his father. Later it picks up the signal of a Shi'ar prison ship buried under Manhattan. In the reality of Legion, around 1955, Charles uses a machine of his own, a forerunner of it, to find Amahl Farouk in Morocco.",
+  },
+  'chitauri-helmet': {
+    name: 'Chitauri Helmet',
+    kind: 'relic',
+    description: "A helmet kept by volunteer firemen from the clean-up of New York, which carries a Chitauri virus. In 2013 it kills three of them in Pennsylvania, infects Jemma Simmons and goes with Coulson's team to the Sandbox, where she and Leo Fitz make a cure from it.",
   },
   'chitauri-mothership': {
     name: 'Chitauri Mothership',
@@ -247,6 +262,11 @@ export const objects = {
     kind: 'technology',
     description: "The keys to the Red Skull's Doomsday Device, which the Six American Warriors divide among themselves in World War II after Captain America and the Skull are trapped in its vortex. Decades later the Device is opened again.",
   },
+  dwarfs: {
+    name: 'D.W.A.R.F.s',
+    kind: 'technology',
+    description: "Leo Fitz and Jemma Simmons's small flying drones, named after the seven dwarfs. In 2013 they help take back the Bus from Camilla Reyes's soldiers.",
+  },
   edta: {
     name: 'EDTA',
     kind: 'material',
@@ -266,6 +286,11 @@ export const objects = {
     name: "Elektra's Sai",
     kind: 'weapon',
     description: "Elektra Natchios's pair of sai. In 2002 she stabs Daredevil through the shoulder with one, and Bullseye kills her with one of them. Brought back to life, in 2004 she kills DeMarco, Kirigi and Typhoid with them.",
+  },
+  'eye-implant': {
+    name: 'Eye Implant',
+    kind: 'technology',
+    description: "A bionic eye that lets a handler see what its wearer sees, give orders and kill them. In 2013 Akela Amador and Centipede's soldiers wear one, and Mike Peterson wakes with one after his supposed death.",
   },
   'eye-of-agamotto': {
     name: 'Eye of Agamotto',
@@ -317,10 +342,20 @@ export const objects = {
     kind: 'weapon',
     description: 'The cannon that Peggy Carter and Howard Stark fire at Stark Pictures to drive the Zero Matter out of Whitney Frost.',
   },
+  'gh-325': {
+    name: 'GH-325',
+    kind: 'material',
+    description: 'The drug, taken from the body of a blue-skinned alien kept at the Guest House, that brings Phil Coulson back from the dead in 2012 and saves Skye in 2014; Raina makes a copy of it for John Garrett.',
+  },
   'goblin-glider': {
     name: 'Goblin Glider',
     kind: 'aircraft',
     description: "The glider of the Goblins. The Hobgoblin flies one when Norman Osborn hires him to kill the Kingpin, and the Green Goblin, Osborn's second self, tows a tied-up Peter Parker behind his to the George Washington Bridge. In the Raimi films it is a military prototype built by Oscorp; in 2002 Norman Osborn takes it as the Green Goblin, and on Roosevelt Island it impales him when Spider-Man dodges it. In 2004 Harry Osborn finds one in a secret room of the Osborn penthouse. In 2005 Harry Osborn rides a board-shaped one, and Venom impales him on it.",
+  },
+  gravitonium: {
+    name: 'Gravitonium',
+    kind: 'material',
+    description: "A rare element that distorts gravity. In 2013 Ian Quinn's supply swallows Franklin Hall, and S.H.I.E.L.D. hides it under the Fridge, where Hydra takes it for Quinn in 2014.",
   },
   'green-goblin-armor': {
     name: 'Green Goblin Armor',
@@ -427,6 +462,11 @@ export const objects = {
     kind: 'spacecraft',
     description: "The ship of Lilandra, princess and later Majestrix of the Shi'ar. In the Phoenix Saga the Starjammers take the M'Kraan Crystal from it, and on the Moon Jean Grey runs into its beam and dies.",
   },
+  lola: {
+    name: 'Lola',
+    kind: 'land-vehicle',
+    description: "Phil Coulson's red Corvette, which can fly. He drives it off the Bus in 2013, and in 2014 he escapes in it with Skye until Deathlok shoots it.",
+  },
   'magneto-helmet': {
     name: "Magneto's Helmet",
     kind: 'technology',
@@ -487,6 +527,11 @@ export const objects = {
     kind: 'weapon',
     description: "A weapon that takes a mutant's powers away, built by the Defense Department from Forge's early designs. The X-Cutioner fires one at Magneto at the United Nations, and Storm takes the blast.",
   },
+  'night-night-gun': {
+    name: 'Night-Night Gun',
+    kind: 'weapon',
+    description: "Leo Fitz and Jemma Simmons's sleep gun, later made a pistol. In 2013 Grant Ward stops Mike Peterson with it at Union Station, and Simmons knocks out Jasper Sitwell with one at the Hub.",
+  },
   nitramene: {
     name: 'Nitramene',
     kind: 'material',
@@ -497,6 +542,11 @@ export const objects = {
     kind: 'technology',
     description: 'The fusion reactor Otto Octavius designs to run on tritium, in the Raimi films. In 2004 the first one runs out of control at his demonstration and kills his wife; as Doctor Octopus he builds a bigger one on an abandoned Hudson pier and, back in his right mind, drowns it in the river.',
   },
+  'overkill-device': {
+    name: 'Overkill Device',
+    kind: 'weapon',
+    description: 'A weapon of South Ossetian separatists that fires enemy weapons from afar; in 2013 Grant Ward and Leo Fitz disable it.',
+  },
   'panther-habit': {
     name: 'Panther Habit',
     kind: 'weapon',
@@ -506,6 +556,11 @@ export const objects = {
     name: 'Performance Enhancers',
     kind: 'material',
     description: "Oscorp's human performance enhancers, a vapor that gives rats an 800 percent increase in strength and, in one trial, drives a rat to violence and insanity. In 2002 Norman Osborn breathes it to save Oscorp's military contract, and it makes him stronger and gives him a second self, the Green Goblin. In 2004 Harry Osborn finds them in his father's secret room. In 2005 Harry Osborn breathes them to fight Peter.",
+  },
+  'peruvian-0-8-4': {
+    name: 'Peruvian 0-8-4',
+    kind: 'weapon',
+    description: 'A Hydra weapon powered by Tesseract technology, found in an Inca temple in Peru in 2013 and sent to the Slingshot, which only pretends to shoot such things into the sun. In 2014 Hydra takes it from the Fridge, and Phil Coulson vaporizes John Garrett with it.',
   },
   'pumpkin-bombs': {
     name: 'Pumpkin Bombs',
@@ -641,6 +696,11 @@ export const objects = {
     name: 'Terrigen Mist',
     kind: 'material',
     description: 'The mist that gives the Inhumans of Attilan their powers.',
+  },
+  'the-bus': {
+    name: 'The Bus',
+    kind: 'aircraft',
+    description: "S.H.I.E.L.D.'s Airborne Mobile Command Station, refitted in 2013 as the plane of Phil Coulson's team. In 2014 Grant Ward flies it off for Hydra, and the team gets it back at Cybertek's factory.",
   },
   'time-dilation-accelerator': {
     name: 'Time-Dilation Accelerator',

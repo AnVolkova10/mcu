@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (62 producciones auditadas, 62 verificadas, 41 legacy de la v1).
+Estado actual: `npm run content -- status` (63 producciones auditadas, 63 verificadas, 40 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como _Stark Expo 1974_: se auditan en ese mismo orden.
 
@@ -75,6 +75,7 @@ Estado actual: `npm run content -- status` (62 producciones auditadas, 62 verifi
 - [x] _The Avengers_ (2012, Marvel Studios)
 - [x] _Item 47_ (2012, One-Shot)
 - [x] _Rappin' with Cap_ (2017, Marvel Studios), los avisos del Capi, contenido nuevo en Earth-616
+- [x] _Agents of S.H.I.E.L.D._ T1 (2013–2014, ABC)
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 
@@ -130,6 +131,12 @@ Estado actual: `npm run content -- status` (62 producciones auditadas, 62 verifi
 - _Runaways_ T1–T3 y la trama principal de _Ant-Man and the Wasp_ (2018). Estaban en el HTML de 2021 y se perdieron en la migración de la v2; el texto original sigue en el historial de git (`git show 57d9a2f:index.html`).
 - _Avengers: Endgame_ y todo lo posterior a Infinity War (Fase 4 en adelante).
 - _Spider-Man Unlimited_ (Counter-Earth).
+
+**Fuera de la lista de Perris (pendiente).** A Perris le faltan unas 120 producciones de pantalla, de 74 universos de Marvel Database. Es lo que encontró la búsqueda del 11/12/2026, cuyo detalle está en la carpeta local `.research/perris-gaps/`, que git no guarda. Quien mantiene el proyecto decidió seguir con Perris de guía y dejarlas para después. Cuando se retomen, van primero:
+
+- Las que caen en universos que el archivo ya tiene: _Guardians' Inferno_ y _Spidey Tracker_ (MCU), _X-Men: The Mutant Watch_ y _Deadpool: No Good Deed_ (X-Men de Fox), el noticiero de _Spider-Man 2_ (Raimi) y _Blade: Blood Thirsty_ (Blade).
+- _Marvel's Rocket & Groot_ (2017, 12 cortos animados; para Marvel Database, su propia realidad, Earth-TRN717).
+- Las versiones extendidas que agregan escenas, como _The Rogue Cut_ o _Spider-Man 2.1_: van como escenas extra de la película ya auditada, no como producciones nuevas.
 
 ## Ideas
 

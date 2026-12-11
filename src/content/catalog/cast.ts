@@ -16,6 +16,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Oliver Muirhead', universe: 'earth-92131', productions: ['spider-man-tas-s4'], voice: true, photo: '/mdvW3EWZZYLi3zIkB7a9fm0wl8O.jpg' },
     { actor: 'Malcolm McDowell', universe: 'earth-92131', productions: ['spider-man-tas-s2'], voice: true, photo: '/hL8ep4Hqj6izX7IlzE7Bbcfq62w.jpg' },
   ],
+  'ace-peterson': [
+    { actor: 'Ajani Wrighster', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/lRfRQNZgBIi8ECfri8m2wjZkN7W.jpg' },
+  ],
   'achilles': [
     { actor: 'Adam Michael Gold', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/8MNqU2IeoSojqrgVHPqLPf6LSxS.jpg' },
   ],
@@ -76,11 +79,17 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'angie-martinelli': [
     { actor: 'Lyndsy Fonseca', universe: 'earth-616', productions: ['agent-carter-s1'], photo: '/xPbbiLpUpmaHIVnyR3BAfG1tm5S.jpg' },
   ],
+  'anne-weaver': [
+    { actor: 'Christine Adams', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/2np4ewcLpNF9c4SnSml57XRifPo.jpg' },
+  ],
   'annihilus': [
     { actor: 'Clyde Kusatsu', universe: 'earth-92131', productions: ['fantastic-four-tas-s1'], voice: true, photo: '/5dTSe1F9cnReZGHYzbCbVy7vbcf.jpg' },
   ],
   'ant-man': [
     { actor: 'Paul Rudd', universe: 'earth-616', productions: ['ant-man', 'captain-america-civil-war'], photo: '/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg' },
+  ],
+  'antoine-triplett': [
+    { actor: 'B.J. Britt', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/9uxuWSAgeLSNqSA1gPI9t9Sa4Ej.jpg' },
   ],
   'anton-vanko': [
     { actor: 'Evgeniy Lazarev', universe: 'earth-616', productions: ['iron-man-2'], photo: '/tg9h0K1HKpbfeCFIkWHjYvdn5WF.jpg' },
@@ -111,6 +120,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'ashley-kafka': [
     { actor: 'Barbara Goodson', universe: 'earth-92131', productions: ['spider-man-tas-s3', 'spider-man-tas-s5'], voice: true, photo: '/tiLlOlaP5boOpL9RKKzQGb1RQAN.jpg' },
+  ],
+  'audrey-nathan': [
+    { actor: 'Amy Acker', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/9lpLwfscOoG4jyYIH761SRnm09U.jpg' },
   ],
   'avalanche': [
     { actor: 'Rod Coneybeare', universe: 'earth-92131', productions: ['x-men-tas-s1'], voice: true },
@@ -155,6 +167,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'big-wheel': [
     { actor: 'Michael Des Barres', universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true, photo: '/1XVPUgGP7xJC7IP4ALNltHx2C1c.jpg' },
+  ],
+  'billy-koenig': [
+    { actor: 'Patton Oswalt', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg' },
   ],
   'bishop-lucas-bishop': [
     { actor: 'Omar Sy', universe: 'earth-10005', productions: ['x-men-days-of-future-past'], photo: '/Uuy6WuizieB4fOIGFp0gY90Yq2.jpg' },
@@ -352,6 +367,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Benedict Cumberbatch', universe: 'earth-616', productions: ['doctor-strange', 'thor-ragnarok', 'avengers-infinity-war'], photo: '/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg' },
     { actor: 'John Vernon', universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true, photo: '/xlHU7X2FhjnZVxu7fjoguCWlXeC.jpg' },
   ],
+  'donnie-gill': [
+    { actor: 'Dylan Minnette', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/acjK192xObchDXIHv17OjE5FkK0.jpg' },
+  ],
   'dormammu': [
     { actor: 'Ed Gilbert', universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true, photo: '/uuyoM4Bo3zzmsDoOPzr5JeJaMdE.jpg' },
   ],
@@ -385,6 +403,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'edgar-vance': [
     { actor: 'John Michael Higgins', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/1McAEXIhRW2Q3LJsX3os90UXcJz.jpg' },
   ],
+  'edison-po': [
+    { actor: 'Cullen Douglas', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/kvLrnUvvSvEqe71GJaknrNvqIGc.jpg' },
+  ],
   'edwin-jarvis': [
     { actor: "James D'Arcy", universe: 'earth-616', productions: ['agent-carter-s1', 'agent-carter-s2'], photo: '/6CInTvBeLwXLx2id9TgaULaVEO4.jpg' },
   ],
@@ -401,6 +422,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'eli-damaskinos': [
     { actor: 'Thomas Kretschmann', universe: 'earth-26320', productions: ['blade-ii'], photo: '/7M0P39a3CVA22dJyv5YQEkTThU7.jpg' },
   ],
+  'elliot-randolph': [
+    { actor: 'Peter MacNicol', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/8gizugTP8hykdfBkOY0Qg0aqpiP.jpg' },
+  ],
   'emil-blonsky-abomination': [
     { actor: 'Tim Roth', universe: 'earth-616', productions: ['the-incredible-hulk'], photo: '/qSizF2i9gz6c6DbAC5RoIq8sVqX.jpg' },
   ],
@@ -415,6 +439,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: "Adetokumboh M'Cormack", universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1'], voice: true, photo: '/p8yvhgwB1L9JlKf2mhRjgwIQsei.jpg' },
     { actor: 'Ross Marquand', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1'], voice: true, photo: '/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg' },
     { actor: 'James Blendick', universe: 'earth-92131', productions: ['x-men-tas-s5'], voice: true },
+  ],
+  'eric-koenig': [
+    { actor: 'Patton Oswalt', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg' },
   ],
   'erik-killmonger': [
     { actor: 'Michael B. Jordan', universe: 'earth-616', productions: ['black-panther'], photo: '/515xNvaMC6xOEOlo0sFqW69ZqUH.jpg' },
@@ -460,7 +487,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Jennifer Hale', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg' },
   ],
   'felix-blake': [
-    { actor: 'Titus Welliver', universe: 'earth-616', productions: ['one-shot-item-47'], photo: '/3hTwn7Maktr6ONq1VvfqyRacjiv.jpg' },
+    { actor: 'Titus Welliver', universe: 'earth-616', productions: ['one-shot-item-47', 'agents-of-shield-s1'], photo: '/3hTwn7Maktr6ONq1VvfqyRacjiv.jpg' },
   ],
   'fin-fang-foom': [
     { actor: 'Neil Ross', universe: 'earth-92131', productions: ['iron-man-tas-s1', 'iron-man-tas-s2'], voice: true, photo: '/pNgkQKw5k6z9kscDnOAwstcmNnt.jpg' },
@@ -548,10 +575,15 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Richard Epcar', universe: 'earth-92131', productions: ['x-men-tas-s3'], voice: true, photo: '/pF0Op20iZhixQguaia25DSiyP6V.jpg' },
   ],
   'glenn-talbot': [
+    { actor: 'Adrian Pasdar', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/4KdM69ljovbLumGoVe8ct9s6GJm.jpg' },
     { actor: 'Kevin Schon', universe: 'earth-92131', productions: ['incredible-hulk-tas-s1'], voice: true, photo: '/cqMh5iClrOHgEOjiJHJJ5PyFPqZ.jpg' },
   ],
   'gorgon': [
     { actor: 'Michael Dorn', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/6mVjb0YsidC0gW9P8mXMkQirfcK.jpg' },
+  ],
+  'grant-ward': [
+    { actor: 'Brett Dalton', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/tetrTHW9QZoQRiuzPQa5JETQCJv.jpg' },
+    { actor: 'Austin Lyon', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/dpHQ2zYdWBidQbGJNbSmQEZSAX3.jpg' },
   ],
   'graydon-creed': [
     { actor: 'John Stocker', universe: 'earth-92131', productions: ['x-men-tas-s2'], voice: true, photo: '/Aqz4LEZmrpnRCd1ru4y0A3jaoo7.jpg' },
@@ -637,6 +669,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'hypnotia': [
     { actor: 'Linda Holdahl', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true, photo: '/4rrKFFphe1N0xGVeLeGaIvMZgxW.jpg' },
   ],
+  'ian-quinn': [
+    { actor: 'David Conrad', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/3A8ZF3G6LfeHbYhGiwLjShueYyK.jpg' },
+  ],
   'iceman-bobby-drake': [
     { actor: 'Shawn Ashmore', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-the-last-stand', 'x-men-days-of-future-past'], photo: '/tXA1gFtsp9HWnzlQsaZSoZC8L4r.jpg' },
   ],
@@ -675,7 +710,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Álex González', universe: 'earth-10005', productions: ['x-men-first-class'], photo: '/wSshBfOlhrRbHG7SRJp8nDeOtnD.jpg' },
   ],
   'jared-nomak': [
-    { actor: 'Luke Goss', universe: 'earth-26320', productions: ['blade-ii'], photo: '/bHdc67gZFzZ7RJmgYbMtfaCOT4R.jpg' },
+    { actor: 'Luke Goss', universe: 'earth-26320', productions: ['blade-ii'], photo: '/umjHJpsrNxxDqUxGyvLAaR1oub0.jpg' },
   ],
   'jarko-grimwood': [
     { actor: 'Paul Levesque', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/gOeQvjY8B9E81f3hDjOTmxx9ig4.jpg' },
@@ -690,13 +725,16 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Reggie Austin', universe: 'earth-616', productions: ['agent-carter-s2'], photo: '/xTPTJVFA0z3NCR5PDzE9yPhBFGL.jpg' },
   ],
   'jasper-sitwell': [
-    { actor: 'Maximiliano Hernández', universe: 'earth-616', productions: ['thor', 'one-shot-the-consultant', 'the-avengers', 'one-shot-item-47'], photo: '/yZYUmF4t7Wu3CWjAcSANvTlSop9.jpg' },
+    { actor: 'Maximiliano Hernández', universe: 'earth-616', productions: ['thor', 'one-shot-the-consultant', 'the-avengers', 'one-shot-item-47', 'agents-of-shield-s1', 'captain-america-the-winter-soldier'], photo: '/yZYUmF4t7Wu3CWjAcSANvTlSop9.jpg' },
   ],
   'jean-grey': [
     { actor: 'Famke Janssen', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/uvZGwNsLqe9NyA57Qlt46IkO8Bd.jpg' },
     { actor: 'Sophie Turner', universe: 'earth-10005', productions: ['x-men-dark-phoenix', 'x-men-apocalypse'], photo: '/8ur4aHFakVCinWk0cvrGO8qAUhv.jpg' },
     { actor: 'Catherine Disher', universe: 'earth-92131', productions: ['x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'x-men-tas-s4', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/4KQR1ke8UdW4y0HMUCARIAG4Dwk.jpg' },
     { actor: 'Jennifer Hale', universe: 'earth-92131', productions: ['x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg' },
+  ],
+  'jemma-simmons': [
+    { actor: 'Elizabeth Henstridge', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/ohoSW1kYL3GMlFgGWuLEC1IzjmE.jpg' },
   ],
   'jennifer-walters-she-hulk': [
     { actor: 'Cree Summer', universe: 'earth-92131', productions: ['incredible-hulk-tas-s2'], voice: true, photo: '/7DRq0zPUUWu55pUbnc2roVnzOJ9.jpg' },
@@ -715,6 +753,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'john-flynn': [
     { actor: 'Bradley Whitford', universe: 'earth-616', productions: ['one-shot-agent-carter'], photo: '/oeDv2qZWTxELLaNtOIoeG72leNY.jpg' },
+  ],
+  'john-garrett': [
+    { actor: 'Bill Paxton', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/aLdNe6mt1cSi2zWlUYRregzfis5.jpg' },
   ],
   'john-hardesky': [
     { actor: 'John Phillip Law', universe: 'earth-92131', productions: ['spider-man-tas-s4'], voice: true, photo: '/3QTz9geTTDwSt8NGJrc3JY3UGfs.jpg' },
@@ -842,6 +883,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'lenny-busker': [
     { actor: 'Aubrey Plaza', universe: 'earth-19264', productions: ['legion-s1', 'legion-s2', 'legion-s3'], photo: '/ejtGfjOAvUHBdVc3xTIV1HtJBi9.jpg' },
   ],
+  'leo-fitz': [
+    { actor: 'Iain De Caestecker', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/1xYV3gY412Sy2f5LE2gi5is0GaV.jpg' },
+  ],
   'leonard-kirk': [
     { actor: 'Hamish Linklater', universe: 'earth-121698', productions: ['fantastic-four-2005'], photo: '/ksTXQnWuKvmcVcbmHrvGaDof0P2.jpg' },
   ],
@@ -858,6 +902,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'loki': [
     { actor: 'Tom Hiddleston', universe: 'earth-616', productions: ['thor', 'the-avengers', 'thor-the-dark-world', 'thor-ragnarok', 'avengers-infinity-war'], photo: '/mclHxMm8aPlCPKptP67257F5GPo.jpg' },
+  ],
+  'lorelei': [
+    { actor: 'Elena Satine', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/vVBpK4bIrbl6VDtKGjdIxDKx32f.jpg' },
   ],
   'luke-cage': [
     { actor: 'Mike Colter', universe: 'earth-616', productions: ['luke-cage-s1', 'jessica-jones-s1', 'the-defenders-s1', 'luke-cage-s2', 'jessica-jones-s3'], photo: '/9LG9AzoY2ak6M2kwhKlGkLOUUot.jpg' },
@@ -881,6 +928,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'mar-vell-wendy-lawson': [
     { actor: 'Annette Bening', universe: 'earth-616', productions: ['captain-marvel'], photo: '/kGslMAWcpv8MKzODhDRDkFE0uX7.jpg' },
+  ],
+  'marcus-daniels': [
+    { actor: 'Patrick Brennan', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/dEJbh3gfwYMg5q0vdCpx9l3cMmh.jpg' },
   ],
   'marcus-van-sciver': [
     { actor: 'Neil Jackson', universe: 'earth-26320', productions: ['blade-the-series-s1'], photo: '/gzRKy6Q4lU2euuBh1bXXQMFDyRk.jpg' },
@@ -956,6 +1006,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'michael-morbius': [
     { actor: 'Nick Jameson', universe: 'earth-92131', productions: ['spider-man-tas-s2', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/rOvaOcNigOLPeZkAFipAwBEJQF6.jpg' },
+  ],
+  'mike-peterson': [
+    { actor: 'J. August Richards', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/6UdvucJpYJipyoTPlKLJU6u90CJ.jpg' },
   ],
   'miles-warren': [
     { actor: 'Jonathan Harris', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/6UFydJAV96p3h3LLpq8xP4S8sh1.jpg' },
@@ -1132,6 +1185,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'racquel': [
     { actor: 'Traci Lords', universe: 'earth-26320', productions: ['blade-1998'], photo: '/y7xFjyOuxDUuqCGdhtP0Kttigil.jpg' },
   ],
+  'raina': [
+    { actor: 'Ruth Negga', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/eUnSUgbD050mKSCqOJvXplAiF9S.jpg' },
+  ],
   'rakim': [
     { actor: 'Gary Anthony Williams', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/96BbiV8rQOeGyoDxgrepRd6lUjm.jpg' },
   ],
@@ -1254,7 +1310,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Letitia Wright', universe: 'earth-616', productions: ['black-panther', 'avengers-infinity-war'], photo: '/f7PevpEeBqwzACPhoZ8K3ktrKvE.jpg' },
   ],
   'sif': [
-    { actor: 'Jaimie Alexander', universe: 'earth-616', productions: ['thor'], photo: '/21IQHPAXNUHiqPrpIYr4X8h2wmf.jpg' },
+    { actor: 'Jaimie Alexander', universe: 'earth-616', productions: ['thor', 'agents-of-shield-s1'], photo: '/21IQHPAXNUHiqPrpIYr4X8h2wmf.jpg' },
   ],
   'silver-sable': [
     { actor: 'Mira Furlan', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/230eF35kgW0Jo2II1LmGPlRuw8a.jpg' },
@@ -1293,7 +1349,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Christopher Daniel Barnes', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/dE99eEJ9F8RweONabFIzb2p57iK.jpg' },
   ],
   'stan-lee-creator': [
-    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2', 'thor', 'the-incredible-hulk', 'the-avengers'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
+    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2', 'thor', 'the-incredible-hulk', 'the-avengers', 'agents-of-shield-s1'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2', 'spider-man-3'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
@@ -1320,6 +1376,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Alexandra Shipp', universe: 'earth-10005', productions: ['x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/98AfO5NSqWnlhIxjSg08gGYdxUG.jpg' },
     { actor: 'Alison Sealy-Smith', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-tas-s5', 'x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/w4TSJBggA4c1YnXenKIOHYwuLla.jpg' },
     { actor: 'Iona Morris', universe: 'earth-92131', productions: ['x-men-tas-s1', 'spider-man-tas-s5'], voice: true, photo: '/4Ij1bKHykl7w61Vqnygz17djyPp.jpg' },
+  ],
+  'streiten': [
+    { actor: 'Ron Glass', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/wXkS9e8VZPWlc7jK3AaMXZ2OTUx.jpg' },
   ],
   'su-yin': [
     { actor: 'Julia Kato', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/vaw5C90D6ZUBsaoWLSSpfThF9VE.jpg' },
@@ -1479,6 +1538,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Simon Templeman', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/g0c8inA8Kboiqr6uGRq4gcesrK5.jpg' },
     { actor: 'Neil Ross', universe: 'earth-92131', productions: ['fantastic-four-tas-s1'], voice: true, photo: '/pNgkQKw5k6z9kscDnOAwstcmNnt.jpg' },
     { actor: 'Tom Kane', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/sq49aVP56G50Nr5kCL7Ove6Z9jE.jpg' },
+  ],
+  'victoria-hand': [
+    { actor: 'Saffron Burrows', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/2qMLZh9XWquBt7TZF9wmDiOtJdm.jpg' },
   ],
   'vision': [
     { actor: 'Paul Bettany', universe: 'earth-616', productions: ['avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/awlH20l93cgHOIDPNP6FCnGuIJy.jpg' },

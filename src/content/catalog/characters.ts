@@ -40,6 +40,14 @@ export const characters = {
         'In the animated series he works with Blade against Morbius, tells Terri Lee how Blade came to be, and keeps the serum that holds back his thirst.',
     },
   },
+  'ace-peterson': {
+    name: 'Ace Peterson',
+    color: '#b5e09e',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: "Mike Peterson's son, held by Centipede and then Hydra to control his father until Skye frees him in 2014.",
+  },
   achilles: {
     name: 'Achilles',
     color: '#c2410c',
@@ -229,6 +237,14 @@ export const characters = {
     origin: 'New York City',
     bio: 'Waitress at the L&L Automat and aspiring actress who becomes the friend of Peggy Carter in New York.',
   },
+  'anne-weaver': {
+    name: 'Anne Weaver',
+    color: '#897abd',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['shield'],
+    bio: 'Head of the S.H.I.E.L.D. Academy of Science and Technology, which holds out against Hydra in 2014.',
+  },
   annihilus: {
     name: 'Annihilus',
     color: '#84cc16',
@@ -247,6 +263,14 @@ export const characters = {
     factions: ['avengers', 'pym-technologies', 'quantum-explorers'],
     origin: 'San Francisco, California',
     bio: 'Master thief turned size-changing Avenger and explorer of the Quantum Realm.',
+  },
+  'antoine-triplett': {
+    name: 'Antoine Triplett',
+    color: '#e0c076',
+    role: 'hero',
+    status: 'deceased',
+    factions: ['shield'],
+    bio: "Garrett's specialist and the grandson of a Howling Commando, who sides with Coulson when Garrett is unmasked in 2014.",
   },
   'anton-vanko': {
     name: 'Anton Vanko',
@@ -330,6 +354,14 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "Psychiatrist at Ravencroft who treats Eddie Brock and helps separate him from the symbiote. Carnage kidnaps her, and Venom saves her by dragging Carnage into Dormammu's realm.",
+  },
+  'audrey-nathan': {
+    name: 'Audrey Nathan',
+    color: '#c4a4fe',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: 'Cellist from Portland and the woman Phil Coulson loved, who believes him dead; in 2014 he saves her from Marcus Daniels without letting her see him.',
   },
   avalanche: {
     name: 'Avalanche',
@@ -461,6 +493,14 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: 'Boss of a jet-pack gang who rolls through the streets in a giant wheel, until Spider-Man and Rocket Racer send it into the water.',
+  },
+  'billy-koenig': {
+    name: 'Billy Koenig',
+    color: '#79f07b',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "Eric Koenig's brother, who runs the Playground, the base where Coulson starts rebuilding S.H.I.E.L.D. in 2014.",
   },
   'bishop-lucas-bishop': {
     name: 'Lucas Bishop',
@@ -888,7 +928,7 @@ export const characters = {
     status: 'alive',
     factions: ['shield', 'avengers'],
     origin: 'Manitowoc, Wisconsin',
-    bio: 'Heart of S.H.I.E.L.D., architect of the Avengers Initiative and director of the underground agency.',
+    bio: "Heart of S.H.I.E.L.D., architect of the Avengers Initiative and director of the underground agency. Killed by Loki in 2012 and brought back days later with an alien drug, he leads his own team aboard the Bus and, after Hydra's rise in 2014, becomes Director of S.H.I.E.L.D.",
   },
   crease: {
     name: 'Crease',
@@ -1159,6 +1199,14 @@ export const characters = {
         'In the animated series he feels the Phoenix leave Earth from his Sanctum Sanctorum, appears again during the rampage of the Dark Phoenix, and once more when Wolverine, Rogue and Gambit meet Nightcrawler. In 1996 he and Spider-Man keep Baron Mordo from freeing Dormammu, and he and She-Hulk enter the mind of Bruce Banner to drive out an alien that has taken his body.',
     },
   },
+  'donnie-gill': {
+    name: 'Donnie Gill',
+    color: '#4be9fc',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['shield', 'hydra'],
+    bio: 'Gifted S.H.I.E.L.D. Academy cadet whose freezing machine kills his friend Seth in 2014 and leaves him able to freeze things.',
+  },
   dormammu: {
     name: 'Dormammu',
     color: '#f97316',
@@ -1256,6 +1304,14 @@ export const characters = {
     factions: ['familiars'],
     bio: 'Forensic psychiatrist and, for five years, a familiar of the vampires, who calls Blade a sociopath on television. In 2004 he drugs Blade at police headquarters to hand him over, and Drake kills him and takes his shape.',
   },
+  'edison-po': {
+    name: 'Edison Po',
+    color: '#ff6362',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['centipede'],
+    bio: "Centipede's strategist, broken out of prison in 2013 to torture Coulson, until the Clairvoyant kills him over the phone.",
+  },
   'edward-addison': {
     name: 'Edward Addison',
     alias: 'Captain Addison',
@@ -1323,6 +1379,14 @@ export const characters = {
     factions: [],
     bio: 'Pureblood overlord of the Vampire Nation, centuries old, and father of Nyssa and Nomak. To rid vampires of their weaknesses he creates the Reapers, with Nomak as their first, failed carrier; in 1999 he uses Blade to hunt them in Prague, and Nomak kills him.',
   },
+  'elliot-randolph': {
+    name: 'Elliot Randolph',
+    color: '#b2631a',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['asgard'],
+    bio: 'An Asgardian warrior who stayed on Earth and, as a professor in Seville, helps S.H.I.E.L.D. recover the Berserker Staff he had hidden centuries before.',
+  },
   'emil-blonsky-abomination': {
     name: 'Emil Blonsky',
     alias: 'The Abomination',
@@ -1364,6 +1428,14 @@ export const characters = {
       'earth-92131':
         "In the animated series, around 3000 BC, the young En Sabah Nur leads the Sandstormers against the pharaoh Rama-Tut, meets X-Men lost in time and becomes Apocalypse by taking the power of the living starship Ship. He later gathers psychics at the Axis of Time to remake the universe, until they banish him to the astral plane, from which he comes back in the body of Fabian Cortez. After Genosha falls in 1997 he walks its ruins with one of Gambit's cards; in 1998 he raises Gambit as his Horseman, his own body dies in Athens, and Rogue seals his mind in a crystal that Cable keeps. In 3960 the X-Men take his citadel, and he flees to the 1990s.",
     },
+  },
+  'eric-koenig': {
+    name: 'Eric Koenig',
+    color: '#40c95d',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['shield'],
+    bio: "The S.H.I.E.L.D. agent who keeps Fury's secret base, Providence, until Grant Ward kills him in 2014.",
   },
   'erik-killmonger': {
     name: 'Erik Stevens',
@@ -1498,7 +1570,7 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: ['shield'],
-    bio: "S.H.I.E.L.D. agent. In 2012, after the Battle of New York, he tracks the bank robberies committed with a working Chitauri gun and sends Jasper Sitwell to retrieve it and neutralize the robbers; Sitwell brings them back as recruits instead, and one of them, Claire Wise, becomes Blake's assistant.",
+    bio: "S.H.I.E.L.D. agent. In 2012, after the Battle of New York, he tracks the bank robberies committed with a working Chitauri gun and sends Jasper Sitwell to retrieve it and neutralize the robbers; Sitwell brings them back as recruits instead, and one of them, Claire Wise, becomes Blake's assistant. In 2013 he orders Coulson to dump the infected Jemma Simmons; in 2014, hunting the Clairvoyant, he is left in critical condition by Deathlok.",
   },
   'fin-fang-foom': {
     name: 'Fin Fang Foom',
@@ -1616,6 +1688,8 @@ export const characters = {
     origin: 'Earth / S.A.B.E.R. Station',
     bio: 'Former Director of S.H.I.E.L.D. and founder of the Avengers.',
     variants: {
+      'earth-616':
+        'In 2012 he has Coulson brought back from the dead, and in 2014, believed dead, he makes him Director of S.H.I.E.L.D.',
       'earth-92131':
         "In the animated series he is one of the Howling Commandos who blow up the Red Skull's facility in France in 1944, and in the 1993 that Cable erases he watches the Senate hearing on the plague at S.H.I.E.L.D. In 1994 the government fakes his death, and from the S.H.I.E.L.D. Helicarrier he and Spider-Man stop the Chameleon. In 1995 he works with Tony Stark against A.I.M. and asks him to stop Iron Man in the Armor Wars. In 1996 S.H.I.E.L.D. holds John Hardesky, who carries the super-soldier formula in his memory, and in 1997 it joins Spider-Man and the Six Forgotten Warriors against Electro, who takes over its Helicarrier.",
     },
@@ -1769,9 +1843,15 @@ export const characters = {
     name: 'Glenn Talbot',
     color: '#4b5563',
     role: 'secondary',
-    status: 'alive',
+    status: 'variable',
     factions: ['hulkbusters', 'us-military'],
-    bio: "Major and field commander of General Ross's Hulkbusters, who in the end refuses to follow Ross when he stops Betty's wedding.",
+    bio: 'Officer of the U.S. military.',
+    variants: {
+      'earth-616':
+        "U.S. Air Force colonel who, after S.H.I.E.L.D.'s fall in 2014, hunts Coulson's team and storms Providence, led there by Maria Hill, who then sides with Coulson.",
+      'earth-92131':
+        "Major and field commander of General Ross's Hulkbusters, who in the end refuses to follow Ross when he stops Betty's wedding.",
+    },
   },
   goose: {
     name: 'Goose',
@@ -1795,6 +1875,14 @@ export const characters = {
       'earth-92131':
         'In the animated series his stomp shakes the ground. He tracks Medusa to New York, fights the Thing and takes her home to Attilan.',
     },
+  },
+  'grant-ward': {
+    name: 'Grant Ward',
+    color: '#219ed5',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['shield', 'hydra'],
+    bio: "S.H.I.E.L.D. specialist whom John Garrett pulled out of juvenile detention in 1999 and raised for Hydra. On Coulson's team from 2013, he gives himself away in 2014 by killing Victoria Hand to free Garrett, and ends the season as Coulson's prisoner.",
   },
   'graydon-creed': {
     name: 'Graydon Creed',
@@ -2061,6 +2149,14 @@ export const characters = {
     factions: [],
     bio: "Hypnotist in the service of the Mandarin. She sinks the Russian submarine Prometheus with its crew under her spell, lures Rachel Carpenter to trap Iron Man and hides a spell in the Mandarin's diary.",
   },
+  'ian-quinn': {
+    name: 'Ian Quinn',
+    color: '#d0dd16',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['centipede'],
+    bio: "Billionaire head of Quinn Worldwide who chases gravitonium, shoots Skye on the Clairvoyant's orders and in 2014 sells Deathlok soldiers to the military.",
+  },
   'iceman-bobby-drake': {
     name: 'Bobby Drake',
     alias: 'Iceman',
@@ -2253,7 +2349,7 @@ export const characters = {
     role: 'secondary',
     status: 'deceased',
     factions: ['shield'],
-    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark. In 2010 he is at S.H.I.E.L.D.'s crater site in New Mexico, and he and Coulson are the first to face the Destroyer. In 2012, on the Helicarrier, he finds Loki in Stuttgart by facial recognition. Days after the Battle of New York, he tracks a couple robbing banks with a working Chitauri gun to a motel in Key West and, instead of neutralizing them as ordered, brings them into S.H.I.E.L.D.",
+    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark. In 2010 he is at S.H.I.E.L.D.'s crater site in New Mexico, and he and Coulson are the first to face the Destroyer. In 2012, on the Helicarrier, he finds Loki in Stuttgart by facial recognition. Days after the Battle of New York, he tracks a couple robbing banks with a working Chitauri gun to a motel in Key West and, instead of neutralizing them as ordered, brings them into S.H.I.E.L.D. In 2013 Jemma Simmons knocks him out with a Night-Night pistol at the Hub; in 2014 he joins the hunt for the Clairvoyant until he is sent to the Lemurian Star.",
   },
   'jean-grey': {
     name: 'Jean Grey',
@@ -2268,6 +2364,14 @@ export const characters = {
       'earth-10005':
         "In the original timeline of the Fox films, her powers grow after Liberty Island, around 2004. At Alkali Lake she frees Cyclops from William Stryker's control, then leaves the X-Men's jet, holds back the flood from the burst dam and lifts the jet to safety, and is believed dead; a shape like a phoenix rises from the lake. Around 1986, as a girl, she shows her power to Xavier and Erik Lehnsherr at her parents' home. Around 2006 her telekinesis, which had kept her alive in a cocoon, brings her back from Alkali Lake as the Phoenix: she kills Scott and Xavier, sides with Magneto, and on Alcatraz asks Logan to save her, and he kills her.",
     },
+  },
+  'jemma-simmons': {
+    name: 'Jemma Simmons',
+    color: '#f09da3',
+    role: 'hero',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "S.H.I.E.L.D. biochemist, the Simmons of Fitz-Simmons, on Coulson's team from 2013. She survives a Chitauri virus by jumping from the Bus, and in 2014 saves Skye with GH-325.",
   },
   'jennifer-walters-she-hulk': {
     name: 'Jennifer Walters',
@@ -2327,6 +2431,15 @@ export const characters = {
     factions: ['ssr'],
     origin: 'United States',
     bio: 'Superior of Peggy Carter at the SSR in New York in 1946, who keeps her behind a desk until Howard Stark calls.',
+  },
+  'john-garrett': {
+    name: 'John Garrett',
+    alias: 'The Clairvoyant',
+    color: '#d33d2c',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['shield', 'hydra', 'centipede', 'cyborgs'],
+    bio: 'Veteran S.H.I.E.L.D. agent, Hydra officer and patient zero of Project Deathlok since 1990, who recruits Grant Ward and, as the Clairvoyant, runs Centipede. Coulson kills him at Cybertek in 2014.',
   },
   'john-hardesky': {
     name: 'John Hardesky',
@@ -2737,6 +2850,14 @@ export const characters = {
     factions: [],
     bio: "A patient at Clockworks and David's friend, killed when Syd unleashes her power in David's body. The Shadow King wears her face until he gives her a new body made from Amy's; she ends up at David's side in his commune and takes her own life.",
   },
+  'leo-fitz': {
+    name: 'Leo Fitz',
+    color: '#49d2ac',
+    role: 'hero',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "S.H.I.E.L.D. engineer, the Fitz of Fitz-Simmons, who builds the team's gadgets aboard the Bus from 2013. In 2014 Ward drops him and Simmons into the sea and he barely survives.",
+  },
   'leonard-kirk': {
     name: 'Leonard',
     color: '#94a3b8',
@@ -2825,6 +2946,14 @@ export const characters = {
     factions: [],
     bio: 'Son of Tong-Zing, monarch of the hidden valley of Anavrin, banished long ago for his love of machines. He hunts the medallion that leads home and tries to seize the throne, until the Hulk beats him.',
   },
+  lorelei: {
+    name: 'Lorelei',
+    color: '#fb8bd4',
+    role: 'villain',
+    status: 'alive',
+    factions: ['asgard'],
+    bio: "Asgardian enchantress who escapes Asgard's dungeons during the Dark Elves' attack and enslaves men on Earth in 2014, until Sif collars her and takes her home.",
+  },
   'luke-cage': {
     name: 'Luke Cage',
     color: '#f59e0b',
@@ -2899,6 +3028,14 @@ export const characters = {
     origin: 'Hala (Kree Empire)',
     bio: 'Renegade Kree scientist who rejected imperial warmongering, infiltrated the U.S. Air Force as Dr. Wendy Lawson, and harnessed the Tesseract to build a light-speed engine to relocate Skrull refugees.',
   },
+  'marcus-daniels': {
+    name: 'Marcus Daniels',
+    color: '#b247b3',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: "A man who drains energy, held in the Fridge for years; freed by Hydra in 2014, he goes after the cellist Audrey Nathan and dies when Coulson's team overloads him.",
+  },
   'marcus-van-sciver': {
     name: 'Marcus Van Sciver',
     color: '#6d28d9',
@@ -2914,7 +3051,7 @@ export const characters = {
     status: 'deceased',
     factions: ['shield', 'avengers'],
     origin: 'Chicago, Illinois',
-    bio: "Deputy Director of S.H.I.E.L.D. and Nick Fury's most trusted right hand.",
+    bio: "Deputy Director of S.H.I.E.L.D. and Nick Fury's most trusted right hand. In 2013 she puts Ward on Coulson's team; in 2014, after S.H.I.E.L.D. falls, she helps Coulson against Hydra and goes to work for Stark.",
   },
   'maria-rambeau': {
     name: 'Maria Rambeau',
@@ -3035,7 +3172,7 @@ export const characters = {
     status: 'alive',
     factions: ['shield'],
     origin: 'Earth',
-    bio: 'Legendary S.H.I.E.L.D. combat pilot and martial artist known as The Cavalry.',
+    bio: "Legendary S.H.I.E.L.D. combat pilot and martial artist known as The Cavalry. She joins Coulson's team in 2013 as its pilot and secretly reports to Fury on his health.",
   },
   'may-parker': {
     name: 'May Parker',
@@ -3134,6 +3271,15 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "ESU student and Peter Parker's rival for the post of Curt Connors's assistant. A bat bites him at a borrowed Neogenic Recombinator and he becomes a living vampire who drains people of plasma; found hibernating in a cave, he wakes again in New York and follows the vampire Miriam to Europe with Blade and the Black Cat, and fights her in Transylvania.",
+  },
+  'mike-peterson': {
+    name: 'Mike Peterson',
+    alias: 'Deathlok',
+    color: '#92ac18',
+    role: 'hero',
+    status: 'alive',
+    factions: ['shield', 'cyborgs'],
+    bio: "A laid-off factory worker and father whom Centipede gives powers in 2013. Rebuilt by Cybertek's Project Deathlok, he serves Garrett while Hydra holds his son, Ace, until he turns on him in 2014 and leaves to make amends.",
   },
   'miles-warren': {
     name: 'Miles Warren',
@@ -3672,6 +3818,14 @@ export const characters = {
     factions: ['house-of-erebus'],
     bio: "Vampire who lures a young man to Deacon Frost's blood club. Blade kills her there with his shotgun.",
   },
+  raina: {
+    name: 'Raina',
+    color: '#dd6cd6',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['centipede', 'inhumans'],
+    bio: "Centipede's recruiter, the girl in the flower dress, who serves the Clairvoyant and Garrett and in 2014 brings Skye's photo to her father.",
+  },
   rakim: {
     name: 'Rakim',
     color: '#818cf8',
@@ -4073,7 +4227,7 @@ export const characters = {
     status: 'alive',
     factions: ['asgard'],
     origin: 'Asgard (Nine Realms)',
-    bio: "Asgardian warrior and Thor's friend since childhood, one of the fiercest warriors of her realm. In 2010 she fights beside him in Jotunheim and goes to Earth with the Warriors Three to bring him home, where they take on the Destroyer.",
+    bio: "Asgardian warrior and Thor's friend since childhood, one of the fiercest warriors of her realm. In 2010 she fights beside him in Jotunheim and goes to Earth with the Warriors Three to bring him home, where they take on the Destroyer. In 2014 she comes to Earth after Lorelei and takes her back to Asgard with Coulson's help.",
   },
   'silver-sable': {
     name: 'Silver Sable',
@@ -4128,9 +4282,9 @@ export const characters = {
     color: '#fb923c',
     role: 'hero',
     status: 'alive',
-    factions: ['shield', 'secret-warriors', 'inhumans'],
+    factions: ['shield', 'secret-warriors', 'inhumans', 'rising-tide'],
     origin: 'Hunan, China',
-    bio: 'Inhuman seismic agent, hacker, and director of the Secret Warriors.',
+    bio: "Inhuman seismic agent, hacker, and director of the Secret Warriors. Found as an 0-8-4 in Hunan in 1989, she grows up as Skye, a hacker of the Rising Tide, and joins Coulson's team in 2013.",
   },
   snowman: {
     name: 'Snowman',
@@ -4202,7 +4356,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616':
-        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York.",
+        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York. In 2014 he rides a train through the Italian Alps as Coulson's team hunts a Cybertek package.",
       'earth-10005':
         "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':
@@ -4267,6 +4421,14 @@ export const characters = {
       'earth-10005':
         "In the original timeline of the Fox films, around 2004, she and Jean Grey find Nightcrawler in a church in Boston. At Alkali Lake she rescues the students William Stryker captured, with Nightcrawler, and breaks Jason Stryker's hold on Xavier with a snowstorm. Around 2006, after Xavier dies, she keeps the school open, kills Callisto on Alcatraz and then runs the school.",
     },
+  },
+  streiten: {
+    name: 'Streiten',
+    color: '#34a69f',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['shield'],
+    bio: 'S.H.I.E.L.D. doctor brought in at the seventh operation that brings Coulson back in 2012, who tells him the truth about Tahiti in 2013.',
   },
   'su-yin': {
     name: 'Su Yin',
@@ -4777,6 +4939,14 @@ export const characters = {
       'earth-121698':
         "In the Fox films he is the CEO of Von Doom Industries. In 2005 the cosmic storm on his space station starts turning his body to metal and gives him power over electricity. Ruined, he kills Ned Cecil, powers Reed's machine to make Ben human, puts on a mask from Latveria and calls himself Doom, until the four leave him a statue that is shipped to Latveria. In 2007 the Silver Surfer's energy wakes him in Latveria and heals him in Greenland; General Hager brings him into the hunt, and he steals the Surfer's board, kills Hager and is last seen sinking in Shanghai's harbor.",
     },
+  },
+  'victoria-hand': {
+    name: 'Victoria Hand',
+    color: '#9964e5',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['shield'],
+    bio: "Head of S.H.I.E.L.D.'s Hub, who leads the search for the kidnapped Coulson in 2013 and stays loyal when Hydra rises in 2014, until Grant Ward kills her.",
   },
   vision: {
     name: 'Vision',
