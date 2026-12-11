@@ -267,6 +267,13 @@ export const locations = {
     kind: 'earth',
     coords: [52.374, -126.7495],
   },
+  'bennie-claire-motel': {
+    name: "Bennie and Claire's Motel",
+    place: 'Key West, Florida',
+    country: 'United States',
+    kind: 'earth',
+    coords: [24.5629, -81.7756],
+  },
   'bifrost-bridge': {
     name: 'Bifröst Bridge',
     country: 'Asgard',
@@ -983,6 +990,13 @@ export const locations = {
     coords: [40.8448, -73.8648],
     approximate: true,
   },
+  'farmers-merchants-bank': {
+    name: 'Farmers & Merchants Bank',
+    place: 'Allentown, Pennsylvania',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.6006, -75.4764],
+  },
   'farouks-palace': {
     name: "Farouk's Palace",
     place: 'Mouassine, Marrakesh medina',
@@ -996,6 +1010,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7578, -73.991],
+  },
+  'felix-blake-office': {
+    name: "Felix Blake's Office",
+    place: 'Tribeca, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.72, -74.009],
   },
   'fiftieth-street-station': {
     name: '50th Street Station',
@@ -2714,6 +2735,13 @@ export const locations = {
     country: 'North Sea',
     kind: 'earth',
     coords: [57.3, -1.2],
+  },
+  'psa-studio': {
+    name: 'PSA Studio',
+    place: 'Brooklyn Navy Yard, Brooklyn',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7011, -73.9674],
   },
   'puente-antiguo': {
     name: 'Puente Antiguo',

@@ -145,6 +145,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'ben-urich': [
     { actor: 'Joe Pantoliano', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg' },
   ],
+  'bennie-pollack': [
+    { actor: 'Jesse Bradford', universe: 'earth-616', productions: ['one-shot-item-47'], photo: '/aT3eZzGDMKrwlYgHtwBH4KHKa64.jpg' },
+  ],
   'betty-ross': [
     { actor: 'Liv Tyler', universe: 'earth-616', productions: ['the-incredible-hulk'], photo: '/rC6f9NoDN9l2tMgiEocIvnJi2tW.jpg' },
     { actor: 'Philece Sampler', universe: 'earth-92131', productions: ['incredible-hulk-tas-s1', 'incredible-hulk-tas-s2'], voice: true, photo: '/ixpsNGJUyZqfvvjY4WAf9Ak6CRm.jpg' },
@@ -243,6 +246,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'chupa': [
     { actor: 'Matt Schulze', universe: 'earth-26320', productions: ['blade-ii'], photo: '/1dPinwDyFIEN30wUQG9Mm3Emnjh.jpg' },
+  ],
+  'claire-wise': [
+    { actor: 'Lizzy Caplan', universe: 'earth-616', productions: ['one-shot-item-47'], photo: '/cHs9pPpjcEMpWrGmrAYAn0QOE78.jpg' },
   ],
   'clark-debussy': [
     { actor: 'Hamish Linklater', universe: 'earth-19264', productions: ['legion-s1', 'legion-s2', 'legion-s3'], photo: '/ksTXQnWuKvmcVcbmHrvGaDof0P2.jpg' },
@@ -452,6 +458,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'felicia-hardy': [
     { actor: 'Jennifer Hale', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/oNQCrdiSm0mABCcE5YaHwuZQK8X.jpg' },
+  ],
+  'felix-blake': [
+    { actor: 'Titus Welliver', universe: 'earth-616', productions: ['one-shot-item-47'], photo: '/3hTwn7Maktr6ONq1VvfqyRacjiv.jpg' },
   ],
   'fin-fang-foom': [
     { actor: 'Neil Ross', universe: 'earth-92131', productions: ['iron-man-tas-s1', 'iron-man-tas-s2'], voice: true, photo: '/pNgkQKw5k6z9kscDnOAwstcmNnt.jpg' },
@@ -681,7 +690,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Reggie Austin', universe: 'earth-616', productions: ['agent-carter-s2'], photo: '/xTPTJVFA0z3NCR5PDzE9yPhBFGL.jpg' },
   ],
   'jasper-sitwell': [
-    { actor: 'Maximiliano Hernández', universe: 'earth-616', productions: ['thor', 'one-shot-the-consultant', 'the-avengers'], photo: '/yZYUmF4t7Wu3CWjAcSANvTlSop9.jpg' },
+    { actor: 'Maximiliano Hernández', universe: 'earth-616', productions: ['thor', 'one-shot-the-consultant', 'the-avengers', 'one-shot-item-47'], photo: '/yZYUmF4t7Wu3CWjAcSANvTlSop9.jpg' },
   ],
   'jean-grey': [
     { actor: 'Famke Janssen', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/uvZGwNsLqe9NyA57Qlt46IkO8Bd.jpg' },
@@ -1295,7 +1304,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Chris Pratt', universe: 'earth-616', productions: ['guardians-of-the-galaxy-vol-2', 'guardians-of-the-galaxy', 'avengers-infinity-war'], photo: '/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg' },
   ],
   'steve-rogers': [
-    { actor: 'Chris Evans', universe: 'earth-616', productions: ['captain-america-the-first-avenger', 'the-avengers', 'captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/3bOGNsHlrswhyW79uvIHH1V43JI.jpg' },
+    { actor: 'Chris Evans', universe: 'earth-616', productions: ['captain-america-the-first-avenger', 'the-avengers', 'spider-man-homecoming', 'captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/3bOGNsHlrswhyW79uvIHH1V43JI.jpg' },
     { actor: 'Josh Keaton', universe: 'earth-92131', productions: ['x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg' },
     { actor: 'Lawrence Bayne', universe: 'earth-92131', productions: ['x-men-tas-s5'], voice: true, photo: '/mfb2WumVLTAHFE0FVvKWvEjgmV5.jpg' },
     { actor: 'David Hayter', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/zj0knrkaYOHbBEf6WyfGU30hjgx.jpg' },

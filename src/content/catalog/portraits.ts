@@ -134,6 +134,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'ben-urich': {
     'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/5/58/BenUrich.jpg/revision/latest/scale-to-width-down/300?cb=20161127201918',
   },
+  'bennie-pollack': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6f/BennyPollack-Item47.png/revision/latest/scale-to-width-down/185?cb=20230923172815',
+  },
   'betty-ross': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/86/Betty_Ross.jpg/revision/latest/scale-to-width-down/300?cb=20140901020811',
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/86/Betty_Ross.jpg/revision/latest/scale-to-width-down/219?cb=20160101141249',
@@ -243,6 +246,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'chupa': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/e/ea/Chupa.jpg/revision/latest/scale-to-width-down/281?cb=20090529184636',
+  },
+  'claire-wise': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/ea/ClaireWise-Item47.png/revision/latest/scale-to-width-down/248?cb=20230923172909',
   },
   'clark-debussy': {
     'earth-19264': 'https://static.wikia.nocookie.net/legiontv/images/2/2d/Clark_Season_3_pic_2.jpg/revision/latest/scale-to-width-down/300?cb=20190624201510',
@@ -441,6 +447,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'felicia-hardy': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d1/Cat.jpg/revision/latest/scale-to-width-down/300?cb=20080817141144',
+  },
+  'felix-blake': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/85/Felix_Blake_Watchdogs.png/revision/latest/scale-to-width-down/243?cb=20160331150214',
   },
   'fin-fang-foom': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/c0/Fin_Fang_Foom.jpg/revision/latest/scale-to-width-down/300?cb=20160520045544',

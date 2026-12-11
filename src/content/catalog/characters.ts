@@ -431,6 +431,14 @@ export const characters = {
     factions: [],
     bio: 'New York Post reporter who writes about urban legends, Daredevil and the Kingpin. In 2002 he works out that Matt Murdock is Daredevil, then decides not to publish it.',
   },
+  'bennie-pollack': {
+    name: 'Bennie Pollack',
+    color: '#56eb9b',
+    role: 'anti-hero',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "Benjamin \"Bennie\" Pollack gets a dead Chitauri gun working after the Battle of New York in 2012, and he and Claire Wise rob five banks with it, from Allentown to Savannah. Caught by Jasper Sitwell in a motel in Key West, he joins S.H.I.E.L.D.'s R&D think tank to help reverse-engineer the alien tech.",
+  },
   'betty-ross': {
     name: 'Betty Ross',
     color: '#f9a8d4',
@@ -793,6 +801,14 @@ export const characters = {
     status: 'deceased',
     factions: ['bloodpack'],
     bio: "Vampire of the Bloodpack who blames Whistler for Priest's death. In the sewers of Prague he turns on him, Whistler releases Reaper pheromones, and the Reapers devour him.",
+  },
+  'claire-wise': {
+    name: 'Claire Wise',
+    color: '#de5f99',
+    role: 'anti-hero',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "Bennie Pollack's partner, who in 2012, after the Battle of New York, talks him into robbing banks with the Chitauri gun he got working: \"that thing fell out of the sky into our laps\". Caught by Jasper Sitwell in a motel in Key West, she becomes Felix Blake's assistant at S.H.I.E.L.D., though she doesn't know how to make coffee.",
   },
   'clark-debussy': {
     name: 'Clark DeBussy',
@@ -1475,6 +1491,14 @@ export const characters = {
     status: 'alive',
     factions: ['hardy-foundation', 'street-level-heroes'],
     bio: "Anastasia Hardy's daughter and Peter Parker's college classmate, kidnapped by Doctor Octopus and later engaged to Jason Phillips, the Hobgoblin. The Kingpin turns her into the Black Cat with a recreated super-soldier serum; she becomes Spider-Man's partner and follows the vampire Miriam to Europe. She comes back for Peter's wedding, and Spider-Man pulls her out of a fight with Miriam in Transylvania into the Secret Wars, where they kiss.",
+  },
+  'felix-blake': {
+    name: 'Felix Blake',
+    color: '#cd7769',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "S.H.I.E.L.D. agent. In 2012, after the Battle of New York, he tracks the bank robberies committed with a working Chitauri gun and sends Jasper Sitwell to retrieve it and neutralize the robbers; Sitwell brings them back as recruits instead, and one of them, Claire Wise, becomes Blake's assistant.",
   },
   'fin-fang-foom': {
     name: 'Fin Fang Foom',
@@ -2229,7 +2253,7 @@ export const characters = {
     role: 'secondary',
     status: 'deceased',
     factions: ['shield'],
-    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark. In 2010 he is at S.H.I.E.L.D.'s crater site in New Mexico, and he and Coulson are the first to face the Destroyer. In 2012, on the Helicarrier, he finds Loki in Stuttgart by facial recognition.",
+    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark. In 2010 he is at S.H.I.E.L.D.'s crater site in New Mexico, and he and Coulson are the first to face the Destroyer. In 2012, on the Helicarrier, he finds Loki in Stuttgart by facial recognition. Days after the Battle of New York, he tracks a couple robbing banks with a working Chitauri gun to a motel in Key West and, instead of neutralizing them as ordered, brings them into S.H.I.E.L.D.",
   },
   'jean-grey': {
     name: 'Jean Grey',

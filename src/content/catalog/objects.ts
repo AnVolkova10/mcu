@@ -387,6 +387,11 @@ export const objects = {
     kind: 'weapon',
     description: "The giant armor Obadiah Stane has built in Sector 16, under the big arc reactor of Stark Industries, from the wreck of Tony Stark's first one. In 2008, powered by the reactor he tears out of Tony's chest, it fights Iron Man until Pepper Potts overloads the big reactor and Stane dies.",
   },
+  'item-47': {
+    name: 'Item 47',
+    kind: 'weapon',
+    description: 'A Chitauri gun left over from the Battle of New York: of the 47 known alien objects that hit the ground after the portal closed above Manhattan, the only one that still works, because Bennie Pollack got it working. In 2012 he and Claire Wise rob five banks with it, from Allentown to Savannah, until Jasper Sitwell catches them in a motel in Key West.',
+  },
   'jane-foster-van': {
     name: "Jane Foster's Van",
     kind: 'land-vehicle',
