@@ -115,7 +115,8 @@ export const ZONES = [
   { id: 'orbit', label: 'Earth orbit', position: [0, 6, 19], target: [0, 0, 0] },
   // A little above Asgard, which stays level: from below it would show only its rock.
   { id: 'realms', label: 'The Nine Realms', position: [0, 30, 60], target: [0, 3, 0] },
-  { id: 'deep-space', label: 'Deep space', position: [0, 88, 100], target: [0, -12, 0] },
+  // A little farther back since Sanctuary joined the arm: the worlds at its far end clear the filters.
+  { id: 'deep-space', label: 'Deep space', position: [0, 92, 106], target: [0, -12, 0] },
   { id: 'dimensions', label: 'Dimensions', position: [0, 36, 112], target: [0, 34, -40] },
 ] as const satisfies readonly Zone[];
 
