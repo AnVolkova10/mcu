@@ -1,6 +1,7 @@
 /**
- * Worlds that are more than a surface. Three planets: D'Bari in pieces around its burning core, Elysian with its two
- * suns and its moons, and Ego, whose face turns to whoever looks at it. Two realms: Asgard, the floating island with its
+ * Worlds that are more than a surface. Four planets: D'Bari in pieces around its burning core, Elysian with its two
+ * suns and its moons, Ego, whose face turns to whoever looks at it, and Sanctuary, Thanos's throne on its rock before a
+ * nebula. Two realms: Asgard, the floating island with its
  * falls and the Bifröst, and Jotunheim, falling to pieces. And a nexus: the M'Kraan Crystal of the Shi'ar, with a whole
  * galaxy inside. Their styles live in plain modules (planetStyles.ts, nexusStyles.ts), so the validator
  * knows their names; their shapes are here. Like every world of the Cosmos they light themselves: the scene has no lights.
@@ -11,7 +12,7 @@ import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { seedOf, type Body } from './layout';
 import { galaxyFragment, galaxyVertex, glassFragment, MKRAAN } from './nexusStyles';
-import { bifrostFragment, fallsFragment, islandRockFragment, moonRockFragment, PLANET_SHADERS, spireFragment } from './planetStyles';
+import { bifrostFragment, fallsFragment, islandRockFragment, moonRockFragment, nebulaFragment, PLANET_SHADERS, spireFragment, throneFragment } from './planetStyles';
 import { glowFragment, portalVertex, surfaceVertex } from './shaders';
 
 interface WorldProps {
@@ -522,6 +523,117 @@ export function Crumbling({ body, dim }: WorldProps) {
           <shaderMaterial args={[ice]} uniforms-uDim-value={dim} />
         </mesh>
       ))}
+    </group>
+  );
+}
+
+/**
+ * A jagged, faceted rock about two units across. A mesa has a flat top for a plateau and an underside drawn down into
+ * a ragged root; any other is a crag all round.
+ */
+function jaggedGeometry(seed: number, mesa: boolean) {
+  const geometry = new THREE.IcosahedronGeometry(1, 3);
+  const p = geometry.attributes.position;
+  const v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    const n = v.fromBufferAttribute(p, i).normalize();
+    const crag = 1 + 0.18 * Math.sin(5.1 * n.x + seed) * Math.sin(4.3 * n.z + seed * 0.7) + 0.08 * Math.sin(11 * n.x + 9 * n.z + seed);
+    let y = n.y * crag;
+    if (mesa && y > 0.3) y = 0.3 + (y - 0.3) * 0.08;
+    else if (mesa && y < 0) y *= 1.3 + 0.35 * Math.sin(6 * n.x + seed) * Math.cos(5 * n.z);
+    const wide = mesa ? 1.15 : 1;
+    p.setXYZ(i, n.x * crag * wide, y, n.z * crag * wide);
+  }
+  const faceted = geometry.toNonIndexed();
+  faceted.computeVertexNormals();
+  geometry.dispose();
+  return faceted;
+}
+
+/** The crags around the plateau of Sanctuary's rock: [angle, distance from the center, height, lean outward]. */
+const CRAGS = Array.from({ length: 9 }, (_, i) => [(i / 9) * Math.PI * 2 + 0.5 * fixed(i + 900), 0.78 + 0.2 * fixed(i + 910), 0.22 + 0.4 * fixed(i + 920), 0.15 + 0.25 * fixed(i + 930)] as const);
+
+/** The belt of loose rocks around Sanctuary, the asteroid field where the Chitauri gather. */
+const BELT = Array.from({ length: 26 }, (_, i) => ({
+  angle: (i / 26) * Math.PI * 2 + 0.2 * fixed(i + 1000),
+  distance: 1.75 + 0.5 * fixed(i + 1010),
+  height: 0.16 * (fixed(i + 1020) - 0.5),
+  size: 0.035 + 0.06 * fixed(i + 1030),
+  spin: 0.2 + 0.5 * fixed(i + 1040),
+}));
+
+/** Thanos's throne: three steps and the high-backed seat, facing +z, in rock units, on top of the plateau. */
+const THRONE: { size: [number, number, number]; at: [number, number, number]; tilt?: number }[] = [
+  { size: [0.62, 0.05, 0.62], at: [0, 0.325, 0] },
+  { size: [0.44, 0.05, 0.44], at: [0, 0.375, -0.03] },
+  { size: [0.28, 0.05, 0.28], at: [0, 0.425, -0.06] },
+  { size: [0.17, 0.06, 0.15], at: [0, 0.48, -0.04] },
+  { size: [0.18, 0.36, 0.04], at: [0, 0.63, -0.1] },
+  { size: [0.03, 0.16, 0.03], at: [0.085, 0.86, -0.1], tilt: -0.35 },
+  { size: [0.03, 0.16, 0.03], at: [-0.085, 0.86, -0.1], tilt: 0.35 },
+];
+
+/**
+ * Sanctuary, Thanos's domain at the edge of the stars, as the films show him on his throne: a floating rock with crags
+ * around its plateau and a belt of loose rocks, before the blue and violet nebula of its sky. Like Asgard it stays level
+ * and turns slowly; the nebula is only light, so it always faces the camera.
+ */
+export function ThroneRock({ body, dim }: WorldProps) {
+  const { radius } = body;
+  const turning = useRef<THREE.Group>(null);
+  const belt = useRef<THREE.Group>(null);
+  const rocks = useRef<(THREE.Mesh | null)[]>([]);
+  const shapes = useMemo(() => ({ mesa: jaggedGeometry(seedOf(body.node.id), true), crag: jaggedGeometry(2.1, false), chunks: [0, 1, 2, 3].map((i) => chunkGeometry(i * 2.3 + 1)) }), [body.node.id]);
+  useEffect(() => () => { shapes.mesa.dispose(); shapes.crag.dispose(); shapes.chunks.forEach((g) => g.dispose()); }, [shapes]);
+  const rock = useMemo(() => selfLit(body, PLANET_SHADERS.throne), [body]);
+  const metal = useMemo(() => selfLit(body, throneFragment), [body]);
+  const sky = useMemo(() => ({ ...selfLit(body, nebulaFragment), ...LIGHT }), [body]);
+  useFrame((_, delta) => {
+    rock.uniforms.uTime.value += delta;
+    sky.uniforms.uTime.value += delta;
+    if (turning.current) turning.current.rotation.y += delta * 0.04;
+    if (belt.current) belt.current.rotation.y += delta * 0.07;
+    rocks.current.forEach((m, i) => { if (m) { m.rotation.x += delta * BELT[i].spin; m.rotation.y += delta * BELT[i].spin * 0.7; } });
+  });
+  return (
+    <group>
+      <Billboard>
+        <mesh raycast={() => null}>
+          <planeGeometry args={[radius * 5.5, radius * 5.5]} />
+          <shaderMaterial args={[sky]} uniforms-uDim-value={dim} />
+        </mesh>
+      </Billboard>
+      <group scale={radius * 0.9}>
+        <group ref={turning}>
+          <mesh geometry={shapes.mesa}>
+            <shaderMaterial args={[rock]} uniforms-uDim-value={dim} />
+          </mesh>
+          {CRAGS.map(([angle, distance, height, lean], i) => (
+            <mesh key={i} geometry={shapes.crag} position={[Math.cos(angle) * distance, 0.3 + height * 0.45, Math.sin(angle) * distance]} rotation={[Math.sin(angle) * lean, angle, -Math.cos(angle) * lean]} scale={[0.09, height, 0.09]}>
+              <shaderMaterial args={[rock]} uniforms-uDim-value={dim} />
+            </mesh>
+          ))}
+          {THRONE.map(({ size, at, tilt = 0 }, i) => (
+            <mesh key={i} position={at} rotation={[0, 0, tilt]}>
+              <boxGeometry args={size} />
+              <shaderMaterial args={[metal]} uniforms-uDim-value={dim} />
+            </mesh>
+          ))}
+          <group position={[0, 0.66, -0.16]}>
+            <Glow color={body.node.color} size={0.7} dim={dim} strength={0.55} />
+          </group>
+        </group>
+        <group rotation={[0.22, 0, 0.1]}>
+          <group ref={belt}>
+            {BELT.map(({ angle, distance, height, size }, i) => (
+              <mesh key={i} ref={(m) => { rocks.current[i] = m; }} geometry={shapes.chunks[i % 4]} position={[Math.cos(angle) * distance, height, Math.sin(angle) * distance]} scale={size} raycast={() => null}>
+                <shaderMaterial args={[rock]} uniforms-uDim-value={dim} />
+              </mesh>
+            ))}
+          </group>
+        </group>
+      </group>
+      <Glow color={body.node.color} size={radius * 3.6} dim={dim} strength={0.6} />
     </group>
   );
 }

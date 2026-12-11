@@ -50,6 +50,23 @@ const sideSun = /* glsl */ `
   float sideLightOf(vec3 normal) { return clamp(dot(normal, normalize(vec3(-0.8, 0.32, 0.25))), 0.0, 1.0); }
 `;
 
+/** Sanctuary's rock: dark basalt, broken by fissures that glow in its color and pulse slowly, lit at the rim. */
+const sanctuaryRock = /* glsl */ `
+  ${cells}
+  void main() {
+    float stone = fbm(vPos * 3.0 + uSeed);
+    vec2 c = cells(vPos * 3.4 + uSeed);
+    float crack = (1.0 - smoothstep(0.0, 0.035, c.y - c.x)) * smoothstep(0.45, 0.7, fbm(vPos * 2.0 + uSeed + 5.0));
+    vec3 col = mix(vec3(0.025, 0.02, 0.04), uColor * 0.3 + vec3(0.04, 0.035, 0.05), stone);
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    col *= 0.35 + light;
+    float pulse = 0.65 + 0.35 * sin(uTime * 0.8 + c.x * 7.0);
+    vec3 glow = mix(uColor, vec3(0.8, 0.7, 1.0), 0.2) * crack * 1.2 * pulse;
+    float edge = pow(rimOf(vNormal, vView), 2.5);
+    gl_FragColor = vec4((col + glow + uColor * edge * 0.6) * uDim, 1.0);
+  }
+`;
+
 const LOOKS = {
   // The Beyonder's paradise: continents, shallow seas and clouds, all in its own color. He speeds up time there,
   // so its days pass in seconds: the ground spins by under the light and the clouds race over it.
@@ -367,6 +384,9 @@ const LOOKS = {
       float edge = pow(rimOf(vNormal, vView), 3.0);
       gl_FragColor = vec4((surface + glow * (1.0 - snow * 0.6) + uColor * edge * 0.6) * uDim, 1.0);
     }`,
+  // Sanctuary, Thanos's domain at the edge of the stars: the rock under his throne. Its shape, with the throne, the crags,
+  // the belt of rocks and the nebula, is in Worlds.tsx.
+  throne: sanctuaryRock,
 } as const satisfies Record<PlanetStyle, string>;
 
 /** Asgard's golden towers and Heimdall's observatory: brighter toward their tips (a cone's and a dome's uv.y is 1 there). */
@@ -432,6 +452,35 @@ export const moonRockFragment = head + /* glsl */ `
     float a = clamp(dot(n, normalize(uSunA)), 0.0, 1.0);
     float b = clamp(dot(n, normalize(uSunB)), 0.0, 1.0);
     gl_FragColor = vec4(stone * (0.08 + a * 0.9 + b * 0.6) * uDim, 1.0);
+  }
+`;
+
+/** Thanos's throne and its steps: dark metal, lit at the edges in Sanctuary's color. */
+export const throneFragment = head + /* glsl */ `
+  void main() {
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    vec3 metal = mix(vec3(0.015, 0.013, 0.02), vec3(0.09, 0.08, 0.11), light);
+    float edge = pow(rimOf(vNormal, vView), 2.0);
+    gl_FragColor = vec4((metal + uColor * edge) * uDim, 1.0);
+  }
+`;
+
+/** The nebula of Sanctuary's sky: wisps of blue and violet that drift slowly, thinning out toward the edge. */
+export const nebulaFragment = head + /* glsl */ `
+  varying vec2 vUv;
+  void main() {
+    vec2 p = vUv * 2.0 - 1.0;
+    float r = length(p);
+    float t = uTime * 0.015;
+    vec3 q = vec3(p * 1.6, uSeed);
+    float warp = fbm(q + vec3(t, -t, 0.0));
+    float cloud = fbm(q * 1.4 + vec3(warp * 1.7, warp * 1.1 + t, 2.0));
+    float wisps = smoothstep(0.42, 0.82, cloud);
+    float body = 1.0 - smoothstep(0.25, 1.0, r);
+    vec3 col = mix(vec3(0.12, 0.2, 0.55), uColor * 1.1, smoothstep(0.45, 0.85, cloud));
+    col += vec3(0.9, 0.85, 1.0) * smoothstep(0.78, 0.95, cloud) * 0.35;
+    float a = wisps * body * 0.85;
+    gl_FragColor = vec4(col * a * uDim, a);
   }
 `;
 

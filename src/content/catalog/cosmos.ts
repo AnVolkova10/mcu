@@ -164,6 +164,7 @@ export const cosmosNodes = {
     name: 'Sanctuary',
     zone: 'deep-space',
     look: 'planet',
+    style: 'throne',
     color: '#8b5cf6',
     description: "Thanos's rocky domain in deep space, where the Chitauri army gathers.",
   },

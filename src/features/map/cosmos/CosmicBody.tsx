@@ -11,7 +11,7 @@ import { PORTAL_SHADERS } from './portalStyles';
 import { coronaFragment, planetFragment, portalFragment, portalVertex, sunFragment, surfaceVertex } from './shaders';
 import { Asteroid, Cloaked, LOW_ORBIT_LABEL, LowOrbit, type ShapeProps } from './Stations';
 import { LOW_ORBIT } from './stationStyles';
-import { Crumbling, Face, Island, MKraan, Shattered, TwinSuns } from './Worlds';
+import { Crumbling, Face, Island, MKraan, Shattered, ThroneRock, TwinSuns } from './Worlds';
 
 /** A drag that begins on a world moves the camera; only a still press counts as a click. */
 export const CLICK_TOLERANCE = 4;
@@ -39,7 +39,7 @@ export function WorldLabel({ x = 0, y, z = 0, children }: { x?: number; y: numbe
 }
 
 /** Planets that are more than a surface draw their own shape (Worlds.tsx); any other planet is a sphere in its style. */
-const PLANET_SHAPES: Partial<Record<CosmosStyle, (props: { body: Body; dim: number }) => ReactNode>> = { shattered: Shattered, 'twin-suns': TwinSuns, face: Face, island: Island, crumbling: Crumbling };
+const PLANET_SHAPES: Partial<Record<CosmosStyle, (props: { body: Body; dim: number }) => ReactNode>> = { shattered: Shattered, 'twin-suns': TwinSuns, face: Face, island: Island, crumbling: Crumbling, throne: ThroneRock };
 
 function Planet({ body, dim }: { body: Body; dim: number }) {
   const Shape = body.node.style && PLANET_SHAPES[body.node.style];
