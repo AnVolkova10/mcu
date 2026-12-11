@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (59 producciones auditadas, 59 verificadas, 43 legacy de la v1).
+Estado actual: `npm run content -- status` (60 producciones auditadas, 60 verificadas, 42 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como _Stark Expo 1974_: se auditan en ese mismo orden.
 
@@ -72,6 +72,7 @@ Estado actual: `npm run content -- status` (59 producciones auditadas, 59 verifi
 - [x] _A Funny Thing Happened on the Way to Thor's Hammer_ (2011, One-Shot)
 - [x] _Thor_ (2011, Marvel Studios)
 - [x] _The Consultant_ (2011, One-Shot)
+- [x] _The Avengers_ (2012, Marvel Studios)
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 

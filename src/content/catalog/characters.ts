@@ -1381,7 +1381,7 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: ['shield'],
-    bio: "Astrophysicist and Jane Foster's mentor, who taught at a university with her father and grew up with the Norse myths. In 2010, in New Mexico, he gets Thor out of S.H.I.E.L.D. custody as \"Dr. Donald Blake\", and afterwards Nick Fury asks him to study the Tesseract, while Loki whispers in his ear.",
+    bio: "Astrophysicist and Jane Foster's mentor, who taught at a university with her father and grew up with the Norse myths. In 2010, in New Mexico, he gets Thor out of S.H.I.E.L.D. custody as \"Dr. Donald Blake\", and afterwards Nick Fury asks him to study the Tesseract, while Loki whispers in his ear. In 2012 Loki enslaves him with his scepter and has him build the device that opens a portal over Manhattan for the Chitauri; freed, he tells Natasha Romanoff how to close it, and he hands the Tesseract to Thor to take to Asgard.",
   },
   'erik-the-red': {
     name: 'Erik the Red',
@@ -2006,7 +2006,7 @@ export const characters = {
     bio: 'Gamma radiation scientist who shares his body with the Incredible Hulk.',
     variants: {
       'earth-616':
-        "In 2005 an experiment at Culver University in Virginia, part of General Ross's revival of the super-soldier program, turns him into the Hulk, and he spends five years on the run. In 2010 Ross's men find him in Brazil; he goes back to Betty Ross, tries Samuel Sterns' antidote in New York and defeats the Abomination in Harlem, and a month later he is learning to control the change in Bella Coola.",
+        "In 2005 an experiment at Culver University in Virginia, part of General Ross's revival of the super-soldier program, turns him into the Hulk, and he spends five years on the run. In 2010 Ross's men find him in Brazil; he goes back to Betty Ross, tries Samuel Sterns' antidote in New York and defeats the Abomination in Harlem, and a month later he is learning to control the change in Bella Coola. In 2012, after more than a year without an incident, Natasha Romanoff finds him working as a doctor in Calcutta and brings him in to track the Tesseract; on the Helicarrier he turns into the Hulk and falls from the sky, and in the Battle of New York he turns at will and smashes Loki.",
       'earth-92131':
         'In the animated series Bruce Banner was caught in the blast of a gamma test in New Mexico, years before 1996, while pushing Rick Jones to safety, and turns into the Hulk when provoked. In 1995 he fights the Thing in New York, where Doctor Doom learns who he is, the Leader throws him and Iron Man back to the time of the dinosaurs, and at the gamma bomb test he shields his younger self. In 1996 the Hulkbusters chase him across the country, and after a Nutrient Bath splits him from the Hulk and merges them again, he turns into a grey Hulk.',
     },
@@ -2162,7 +2162,7 @@ export const characters = {
     role: 'hero',
     status: 'deceased',
     factions: [],
-    bio: 'Astrophysicist who studies the bridges between worlds. In 2010, chasing a storm outside Puente Antiguo, New Mexico, she runs over Thor, just banished from Asgard; S.H.I.E.L.D. seizes her research, she drives him to his hammer, and after he leaves she keeps looking for a way to reach him.',
+    bio: 'Astrophysicist who studies the bridges between worlds. In 2010, chasing a storm outside Puente Antiguo, New Mexico, she runs over Thor, just banished from Asgard; S.H.I.E.L.D. seizes her research, she drives him to his hammer, and after he leaves she keeps looking for a way to reach him. In 2012, after Loki takes Selvig, S.H.I.E.L.D. moves her to a remote observatory in Tromsø.',
   },
   'janet-ruiz-noir': {
     name: 'Janet Ruiz',
@@ -2204,7 +2204,7 @@ export const characters = {
     role: 'secondary',
     status: 'deceased',
     factions: ['stark-industries', 'artificial-intelligences'],
-    bio: "Tony Stark's artificial intelligence, who runs his house in Malibu. In 2008 he helps Tony build and fly his new armors. In 2010 he helps Tony find and synthesize a new element for his arc reactor.",
+    bio: "Tony Stark's artificial intelligence, who runs his house in Malibu. In 2008 he helps Tony build and fly his new armors. In 2010 he helps Tony find and synthesize a new element for his arc reactor. In 2012 he runs Stark Tower in New York, hacks S.H.I.E.L.D.'s files for Tony from the Helicarrier, and flies with him through the portal over Manhattan.",
   },
   'jason-stryker': {
     name: 'Jason Stryker',
@@ -2229,7 +2229,7 @@ export const characters = {
     role: 'secondary',
     status: 'deceased',
     factions: ['shield'],
-    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark. In 2010 he is at S.H.I.E.L.D.'s crater site in New Mexico, and he and Coulson are the first to face the Destroyer.",
+    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark. In 2010 he is at S.H.I.E.L.D.'s crater site in New Mexico, and he and Coulson are the first to face the Destroyer. In 2012, on the Helicarrier, he finds Loki in Stuttgart by facial recognition.",
   },
   'jean-grey': {
     name: 'Jean Grey',
@@ -2885,7 +2885,7 @@ export const characters = {
   },
   'maria-hill': {
     name: 'Maria Hill',
-    color: '#2dd4bf',
+    color: '#f9c3f6',
     role: 'hero',
     status: 'deceased',
     factions: ['shield', 'avengers'],
@@ -3501,7 +3501,7 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['stark-industries'],
-    bio: "Tony Stark's personal assistant. In 2008 she helps him swap the reactor in his chest and keeps the first one in a glass case, finds Obadiah Stane's betrayal in his files and overloads the big arc reactor to stop him. In 2010 Tony makes her CEO of Stark Industries, and at the Stark Expo she has Justin Hammer arrested.",
+    bio: "Tony Stark's personal assistant. In 2008 she helps him swap the reactor in his chest and keeps the first one in a glass case, finds Obadiah Stane's betrayal in his files and overloads the big arc reactor to stop him. In 2010 Tony makes her CEO of Stark Industries, and at the Stark Expo she has Justin Hammer arrested. In 2012 she celebrates with Tony the night Stark Tower lights up on its own reactor, and leaves for Washington the night Coulson brings him the Avengers files.",
   },
   pietro: {
     name: 'Pietro Maximoff',
@@ -4178,7 +4178,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616':
-        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck.",
+        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York.",
       'earth-10005':
         "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':
@@ -4456,6 +4456,14 @@ export const characters = {
     factions: ['hatut-zeraze', 'wakanda'],
     origin: 'Wakanda',
     bio: "Former captain of Wakanda's Royal Guard and War Dog who deserted with Vibranium artifacts and ruled a pirate fleet as the Lion. He dies in 1260 BC, blowing up his throne rather than surrender to Noni.",
+  },
+  'the-other': {
+    name: 'The Other',
+    color: '#9a8c98',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    bio: "Hooded servant of Thanos who commands the Chitauri for him. In 2012 he sends Loki to take the Tesseract from Earth in exchange for a Chitauri army, threatens him with his master's wrath if he fails, and after the defeat in New York warns his master that to challenge the humans is to court death.",
   },
   'the-punisher': {
     name: 'Frank Castle',

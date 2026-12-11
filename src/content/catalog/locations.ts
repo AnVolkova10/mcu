@@ -385,6 +385,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7583, -73.9876],
   },
+  'brooklyn-boxing-gym': {
+    name: 'Boxing Gym',
+    place: 'Gowanus, Brooklyn',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.6792, -73.9885],
+  },
   'brooklyn-bridge': {
     name: 'Brooklyn Bridge',
     place: 'New York City',
@@ -436,6 +443,13 @@ export const locations = {
     country: 'France',
     kind: 'earth',
     coords: [48.8693, 2.3313],
+  },
+  calcutta: {
+    name: 'Calcutta',
+    place: 'Dhapa, West Bengal',
+    country: 'India',
+    kind: 'earth',
+    coords: [22.5478, 88.4002],
   },
   'caliban-industries': {
     name: 'Caliban Industries',
@@ -2986,6 +3000,11 @@ export const locations = {
     kind: 'earth',
     coords: [37.7694, -122.4822],
   },
+  sanctuary: {
+    name: 'Sanctuary',
+    kind: 'space',
+    node: 'sanctuary',
+  },
   'sanctum-sanctorum': {
     name: 'Sanctum Sanctorum',
     place: 'Greenwich Village, New York',
@@ -3027,6 +3046,13 @@ export const locations = {
     country: 'China',
     kind: 'earth',
     coords: [31.2276, 121.4963],
+  },
+  'shawarma-palace': {
+    name: 'Shawarma Palace',
+    place: 'Midtown, Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7508, -73.979],
   },
   'shiar-imperial-crown-world-chandilar': {
     name: "Shi'ar Imperial Crown World Chandilar",
@@ -3138,6 +3164,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [31.05, -103.75],
+  },
+  'solenski-plaza': {
+    name: '114 Solenski Plaza',
+    place: 'Danilovsky District, Moscow',
+    country: 'Russia',
+    kind: 'earth',
+    coords: [55.6979, 37.6476],
   },
   'spaulding-chemical-plant': {
     name: 'Spaulding Chemical Plant',
@@ -3353,6 +3386,13 @@ export const locations = {
     kind: 'earth',
     coords: [-3.25, 37.45],
   },
+  'stuttgart-koenigstrasse': {
+    name: '28 Königstraße',
+    place: 'Stuttgart, Baden-Württemberg',
+    country: 'Germany',
+    kind: 'earth',
+    coords: [48.7791, 9.1784],
+  },
   'subterranean-cavern-kingdom': {
     name: "The Mole Man's Kingdom",
     place: 'Under Rockefeller Center, Manhattan',
@@ -3394,6 +3434,13 @@ export const locations = {
     country: 'Japan',
     kind: 'earth',
     coords: [34.8657, 138.5423],
+  },
+  'swabian-jura-forest': {
+    name: 'Forest near Stuttgart',
+    place: 'Swabian Jura, Baden-Württemberg',
+    country: 'Germany',
+    kind: 'earth',
+    coords: [48.5834, 9.5015],
   },
   'talos-building': {
     name: 'Talos Building',

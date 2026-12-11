@@ -50,7 +50,7 @@ export const objects = {
   'arc-reactor': {
     name: 'Arc Reactor',
     kind: 'technology',
-    description: "Stark Industries' power source. A big one, built as a publicity stunt, powers the company's factory in Long Beach. In 2008, in a Ten Rings cave, Tony Stark builds a miniature one to keep the shrapnel out of his heart and power his first armor; back home he builds a stronger one, and Pepper Potts keeps the first in a glass case. Obadiah Stane steals the new one for his own armor, Tony survives with the first, and Pepper overloads the big one to stop Stane. In 2010 the palladium in Tony's reactor is poisoning him; Ivan Vanko, who has built one from his father's blueprints, powers his whips with it, and Tony replaces the palladium with a new element his father hid in the model of the 1974 Stark Expo.",
+    description: "Stark Industries' power source. A big one, built as a publicity stunt, powers the company's factory in Long Beach. In 2008, in a Ten Rings cave, Tony Stark builds a miniature one to keep the shrapnel out of his heart and power his first armor; back home he builds a stronger one, and Pepper Potts keeps the first in a glass case. Obadiah Stane steals the new one for his own armor, Tony survives with the first, and Pepper overloads the big one to stop Stane. In 2010 the palladium in Tony's reactor is poisoning him; Ivan Vanko, who has built one from his father's blueprints, powers his whips with it, and Tony replaces the palladium with a new element his father hid in the model of the 1974 Stark Expo. In 2012 one powers Stark Tower in New York, and Selvig's portal device draws on it until it runs on its own; the one in Tony's chest stops Loki's scepter from enslaving him.",
   },
   aurora: {
     name: 'Aurora',
@@ -120,7 +120,12 @@ export const objects = {
   'captain-america-shield': {
     name: "Captain America's Shield",
     kind: 'weapon',
-    description: "Round Vibranium shield that Howard Stark gives Steve Rogers in London in 1943. It goes down with him in the Valkyrie and is found in the ice in 2011. Howard keeps a prototype of it: in 2010 Coulson finds it among Howard's things in Tony Stark's house, and Tony uses it to level his particle accelerator. In the animated universe Captain America carries it in occupied France, against the Red Skull's Doomsday Device and on the Beyonder's Battleworld.",
+    description: "Round Vibranium shield that Howard Stark gives Steve Rogers in London in 1943. It goes down with him in the Valkyrie and is found in the ice in 2011. Howard keeps a prototype of it: in 2010 Coulson finds it among Howard's things in Tony Stark's house, and Tony uses it to level his particle accelerator. In 2012 Steve carries it again: he fights Loki with it in Stuttgart, it stops a blow of Mjolnir in a forest, and he fights with it in the Battle of New York. In the animated universe Captain America carries it in occupied France, against the Red Skull's Doomsday Device and on the Beyonder's Battleworld.",
+  },
+  'captain-america-trading-cards': {
+    name: 'Captain America Trading Cards',
+    kind: 'record',
+    description: "Phil Coulson's vintage set of Captain America trading cards, near mint, which took him a couple of years to collect. In 2012 he never gets Steve Rogers to sign them: after his death Nick Fury throws them, stained with his blood, in front of Steve and Tony Stark to pull the team together, though Maria Hill points out they were in Coulson's locker, not his jacket.",
   },
   'casket-of-ancient-winters': {
     name: 'Casket of Ancient Winters',
@@ -131,6 +136,11 @@ export const objects = {
     name: 'Cerebro',
     kind: 'technology',
     description: "Machine built by Hank McCoy that amplifies Charles Xavier's telepathy to locate mutants. The first one he builds, at Division X, is destroyed in Sebastian Shaw's attack. Around 2004, in the original timeline, Mystique sabotages it and leaves Xavier in a coma, and Jean Grey uses it to find Magneto. Weeks later William Stryker takes parts of it from the school and builds a copy at Alkali Lake, where he makes Xavier use it against every mutant and Magneto turns it against humans. In the animated series, Xavier uses it to show Bishop's memories of 2055, and Jean Grey wears one of its helmets to break into the Juggernaut's mind. With Xavier gone, Jean uses it to find a tear in the astral plane, to search for him and to calm Rogue's mind, and a portable projector shows Graydon Creed a hologram of his father. Later it picks up the signal of a Shi'ar prison ship buried under Manhattan. In the reality of Legion, around 1955, Charles uses a machine of his own, a forerunner of it, to find Amahl Farouk in Morocco.",
+  },
+  'chitauri-mothership': {
+    name: 'Chitauri Mothership',
+    kind: 'spacecraft',
+    description: 'The ship that commands the Chitauri army beyond the portal Loki opens over Manhattan. In 2012 Tony Stark flies a nuclear missile through the portal into it, and when it explodes every Chitauri on Earth falls dead.',
   },
   'cloak-of-levitation': {
     name: 'Cloak of Levitation',
@@ -335,7 +345,7 @@ export const objects = {
   'hawkeye-bow': {
     name: "Hawkeye's Bow",
     kind: 'weapon',
-    description: "The bow of Clint Barton, Hawkeye. In 2010 he covers Thor with it from above at S.H.I.E.L.D.'s crater site in New Mexico. In the animated series he fights with Force Works.",
+    description: "The bow of Clint Barton, Hawkeye. In 2010 he covers Thor with it from above at S.H.I.E.L.D.'s crater site in New Mexico. In 2012, under Loki's spell, he blows up an engine of the Helicarrier with an explosive arrow; freed, he calls out targets from a rooftop in the Battle of New York. In the animated series he fights with Force Works.",
   },
   'haztech-exoskeleton': {
     name: 'HazTech Exoskeleton',
@@ -362,10 +372,15 @@ export const objects = {
     kind: 'technology',
     description: "Collars that shut off a mutant's powers. Genosha puts them on the mutants it enslaves, and in 1992 the soldiers who take the X-Men away put them on their prisoners.",
   },
+  iridium: {
+    name: 'Iridium',
+    kind: 'material',
+    description: "A rare metal found in meteorites. In 2012, under Loki's spell, Clint Barton steals it from a lab in Stuttgart so that Erik Selvig's device can hold its portal open as wide and as long as Loki wants.",
+  },
   'iron-man-armor': {
     name: 'Iron Man Armor',
     kind: 'weapon',
-    description: "The armor of Tony Stark, Iron Man, rebuilt again and again. In 2008 he builds the first one with Ho Yinsen in a Ten Rings cave in Afghanistan and flies out in it; back home he builds a second one and a third in gold-titanium alloy painted hot rod red, and frees Gulmira in it, while Obadiah Stane has his own built from the wreck of the first. In 2010 he drops into the Stark Expo in one, fights Ivan Vanko in Monaco in a briefcase armor, wears one drunk at his birthday party, where James Rhodes takes the second one, and fights Vanko's drones at the Stark Expo in a new one. In the animated series its stolen designs end up in the armors of his enemies, and the Mandarin learns who he is when it fails at the Heart of Darkness.",
+    description: "The armor of Tony Stark, Iron Man, rebuilt again and again. In 2008 he builds the first one with Ho Yinsen in a Ten Rings cave in Afghanistan and flies out in it; back home he builds a second one and a third in gold-titanium alloy painted hot rod red, and frees Gulmira in it, while Obadiah Stane has his own built from the wreck of the first. In 2010 he drops into the Stark Expo in one, fights Ivan Vanko in Monaco in a briefcase armor, wears one drunk at his birthday party, where James Rhodes takes the second one, and fights Vanko's drones at the Stark Expo in a new one. In 2012 he flies one to Stuttgart, fights Thor in a forest and restarts a Helicarrier engine in it; at Stark Tower a new one, the Mark VII, catches him when Loki throws him out of a window, and in it he carries a nuclear missile through the portal over Manhattan. In the animated series its stolen designs end up in the armors of his enemies, and the Mandarin learns who he is when it fails at the Heart of Darkness.",
   },
   'iron-monger-armor': {
     name: 'Iron Monger Armor',
@@ -440,7 +455,7 @@ export const objects = {
   mjolnir: {
     name: 'Mjolnir',
     kind: 'weapon',
-    description: 'The hammer of Thor, forged in the heart of a dying star. In 2010 Odin casts it after the banished Thor with a spell that lets only the worthy lift it; it lands in a crater in the New Mexico desert, where S.H.I.E.L.D. builds a compound around it and Thor fails to lift it, until his sacrifice before the Destroyer brings it back to his hand. In the animated series its power fuels the blast of Galactus that destroys Ego, and Thor carries it when he and the Hulk stop a gamma plague under Detroit.',
+    description: "The hammer of Thor, forged in the heart of a dying star. In 2010 Odin casts it after the banished Thor with a spell that lets only the worthy lift it; it lands in a crater in the New Mexico desert, where S.H.I.E.L.D. builds a compound around it and Thor fails to lift it, until his sacrifice before the Destroyer brings it back to his hand. In 2012 Thor brings it to Earth after Loki: Captain America's shield stops a blow of it in a forest, and in the Battle of New York Thor calls down lightning with it from the spire of the Chrysler Building. In the animated series its power fuels the blast of Galactus that destroys Ego, and Thor carries it when he and the Hulk stop a gamma plague under Detroit.",
   },
   'mkraan-crystal': {
     name: "M'Kraan Crystal",
@@ -507,6 +522,11 @@ export const objects = {
     kind: 'technology',
     description: 'Device of a future Wakanda that looks across history and other realities. The last Black Panther uses it to find the moment that could save her world.',
   },
+  quinjet: {
+    name: 'Quinjet',
+    kind: 'aircraft',
+    description: "S.H.I.E.L.D.'s jets. In 2012 Phil Coulson flies Steve Rogers to the Helicarrier in one; in another Natasha Romanoff flies Loki out of Stuttgart as a prisoner, until Thor pulls him out over the mountains; Clint Barton attacks the Helicarrier from one and Loki escapes in it; and Steve, Natasha and Barton fly one to New York, where it is shot down.",
+  },
   'reaper-pheromones': {
     name: 'Reaper Pheromones',
     kind: 'material',
@@ -517,6 +537,11 @@ export const objects = {
     kind: 'weapon',
     description: "A silver nitrate explosive built by Scud, which Blade sticks to the back of Reinhardt's head in Prague in 1999 to keep the Bloodpack in line. Scud says it is a dud, but when Reinhardt pulls it off and tosses it to him, Blade sets it off and kills him.",
   },
+  'selvig-portal-device': {
+    name: "Selvig's Portal Device",
+    kind: 'technology',
+    description: "The device Erik Selvig builds around the Tesseract under Loki's spell, with iridium to keep its portal stable. In 2012, on the roof of Stark Tower, it opens the portal over Manhattan for the Chitauri behind a barrier nothing can break, until Natasha Romanoff shuts it down with Loki's scepter, through a safeguard Selvig built in.",
+  },
   sentinels: {
     name: 'Sentinels',
     kind: 'technology',
@@ -525,7 +550,7 @@ export const objects = {
   'shield-helicarrier': {
     name: 'S.H.I.E.L.D. Helicarrier',
     kind: 'aircraft',
-    description: 'The flying aircraft carrier of S.H.I.E.L.D., over New York Harbor. Nick Fury runs his agents from it, and Electro takes it over and demands to rule the world.',
+    description: "The flying aircraft carrier of S.H.I.E.L.D. In 2012 Nick Fury gathers the Avengers on it and holds Loki in a cell built for the Hulk, until Loki's agents knock out one of its engines and he escapes; during the Battle of New York a jet takes off from it with a nuclear missile for Manhattan. In the animated series it hovers over New York Harbor, Nick Fury runs his agents from it, and Electro takes it over and demands to rule the world.",
   },
   ship: {
     name: 'Ship',

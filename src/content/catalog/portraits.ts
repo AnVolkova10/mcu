@@ -1340,6 +1340,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'the-lion': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/96/Lion_Infobox.png/revision/latest/scale-to-width-down/238?cb=20260725132546',
   },
+  'the-other': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/99/The_other.jpg/revision/latest/scale-to-width-down/162?cb=20140809163045',
+  },
   'the-punisher': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1c/Punisher_Infobox.png/revision/latest/scale-to-width-down/227?cb=20261109132156',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/0c/Punisher.jpg/revision/latest/scale-to-width-down/300?cb=20100813133921',

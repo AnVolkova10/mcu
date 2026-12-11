@@ -137,7 +137,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'ben-parker': [
     { actor: 'Cliff Robertson', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-3'], photo: '/8pH2RWCPtXKzT9P33MbzgnzPlF0.jpg' },
-    { actor: 'Adam Scott', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/b82C29R6fGiPoqIglQ4lzS6q2YX.jpg' },
+    { actor: 'Adam Scott', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/6FAkJAUfGSXoUFTkhZNItvQgrmj.jpg' },
   ],
   'ben-reilly-noir': [
     { actor: 'Nicolas Cage', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/y1RtezurZYveYkVNRht7CwEgSYY.jpg' },
@@ -189,7 +189,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Brett Halsey', universe: 'earth-92131', productions: ['x-men-tas-s1'], voice: true, photo: '/mPfkWXhMJTiNEOAGVBNxngM9YW9.jpg' },
   ],
   'bucky-barnes': [
-    { actor: 'Sebastian Stan', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'captain-america-civil-war', 'black-panther', 'avengers-infinity-war'], photo: '/mLqE91qUnE8fbfMvsXD7BcWJKNK.jpg' },
+    { actor: 'Sebastian Stan', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'captain-america-civil-war', 'black-panther', 'avengers-infinity-war'], photo: '/v20RLWst39klatsqUgSrwHxhwee.jpg' },
   ],
   'bullseye': [
     { actor: 'Colin Farrell', universe: 'earth-701306', productions: ['daredevil-2003'], photo: '/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg' },
@@ -420,7 +420,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Matthew Waterson', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1'], voice: true, photo: '/eqL4KlMVQrL5yZrF1YDXKz5gHIj.jpg' },
   ],
   'erik-selvig': [
-    { actor: 'Stellan Skarsgård', universe: 'earth-616', productions: ['thor'], photo: '/mW7xmtGV4y79kQGn0zkKVGDMAmw.jpg' },
+    { actor: 'Stellan Skarsgård', universe: 'earth-616', productions: ['thor', 'the-avengers'], photo: '/mW7xmtGV4y79kQGn0zkKVGDMAmw.jpg' },
   ],
   'erik-the-red': [
     { actor: 'Lawrence Bayne', universe: 'earth-92131', productions: ['x-men-tas-s3'], voice: true, photo: '/mfb2WumVLTAHFE0FVvKWvEjgmV5.jpg' },
@@ -672,7 +672,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Paul Levesque', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/gOeQvjY8B9E81f3hDjOTmxx9ig4.jpg' },
   ],
   'jarvis-ai': [
-    { actor: 'Paul Bettany', universe: 'earth-616', productions: ['iron-man', 'iron-man-2'], voice: true, photo: '/awlH20l93cgHOIDPNP6FCnGuIJy.jpg' },
+    { actor: 'Paul Bettany', universe: 'earth-616', productions: ['iron-man', 'iron-man-2', 'the-avengers'], voice: true, photo: '/awlH20l93cgHOIDPNP6FCnGuIJy.jpg' },
   ],
   'jason-stryker': [
     { actor: 'Michael Reid MacKay', universe: 'earth-10005', productions: ['x2'], photo: '/saOH793fvLOPlvx8YVGdFT2orA4.jpg' },
@@ -681,7 +681,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Reggie Austin', universe: 'earth-616', productions: ['agent-carter-s2'], photo: '/xTPTJVFA0z3NCR5PDzE9yPhBFGL.jpg' },
   ],
   'jasper-sitwell': [
-    { actor: 'Maximiliano Hernández', universe: 'earth-616', productions: ['thor', 'one-shot-the-consultant'], photo: '/yZYUmF4t7Wu3CWjAcSANvTlSop9.jpg' },
+    { actor: 'Maximiliano Hernández', universe: 'earth-616', productions: ['thor', 'one-shot-the-consultant', 'the-avengers'], photo: '/yZYUmF4t7Wu3CWjAcSANvTlSop9.jpg' },
   ],
   'jean-grey': [
     { actor: 'Famke Janssen', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000', 'x2', 'x-men-days-of-future-past'], photo: '/uvZGwNsLqe9NyA57Qlt46IkO8Bd.jpg' },
@@ -1077,7 +1077,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Hayley Atwell', universe: 'earth-616', productions: ['agent-carter-s2', 'captain-america-the-first-avenger', 'agents-of-shield-s2', 'one-shot-agent-carter', 'agent-carter-s1', 'captain-america-the-winter-soldier'], photo: '/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg' },
   ],
   'pepper-potts': [
-    { actor: 'Gwyneth Paltrow', universe: 'earth-616', productions: ['iron-man', 'iron-man-2'], photo: '/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg' },
+    { actor: 'Gwyneth Paltrow', universe: 'earth-616', productions: ['iron-man', 'iron-man-2', 'the-avengers'], photo: '/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg' },
   ],
   'pietro': [
     { actor: 'Aaron Taylor-Johnson', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'avengers-age-of-ultron'], photo: '/pFtHhih2XEaFaD3qOFyQW6q83br.jpg' },
@@ -1284,7 +1284,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Christopher Daniel Barnes', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/dE99eEJ9F8RweONabFIzb2p57iK.jpg' },
   ],
   'stan-lee-creator': [
-    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2', 'thor', 'the-incredible-hulk'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
+    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2', 'thor', 'the-incredible-hulk', 'the-avengers'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2', 'spider-man-3'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
@@ -1366,6 +1366,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'thanos': [
     { actor: 'Josh Brolin', universe: 'earth-616', productions: ['avengers-infinity-war'], photo: '/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg' },
+    { actor: 'Damion Poitier', universe: 'earth-616', productions: ['the-avengers'], photo: '/pt7I3aZpZfP8E5vKEM4KNtNEjb6.jpg' },
   ],
   'the-adversary': [
     { actor: 'Alison Sealy-Smith', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/w4TSJBggA4c1YnXenKIOHYwuLla.jpg' },
@@ -1382,6 +1383,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'the-lion': [
     { actor: 'Cress Williams', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/pIOyAg9U0eAUvs8N2Xca7uRKlOe.jpg' },
+  ],
+  'the-other': [
+    { actor: 'Alexis Denisof', universe: 'earth-616', productions: ['the-avengers'], photo: '/luTHwbaLutoKYWJSpk2WyuPasvk.jpg' },
   ],
   'the-punisher': [
     { actor: 'Jon Bernthal', universe: 'earth-616', productions: ['daredevil-s2', 'the-punisher-s1', 'the-punisher-s2'], photo: '/aSH27tGD4PJoCO54RQnARSSSIQy.jpg' },

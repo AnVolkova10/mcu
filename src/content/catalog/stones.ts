@@ -68,10 +68,26 @@ export const stones = {
       },
       {
         date: { year: 2012 },
+        location: 'project-pegasus',
+        holder: 'S.H.I.E.L.D., then Loki',
+        vessel: 'Tesseract',
+        note: 'The cube switches itself on and opens a portal; Loki comes through it and takes the cube, with Selvig and Barton under his spell.',
+        event: 'the-avengers.loki-steals-the-tesseract',
+      },
+      {
+        date: { year: 2012 },
         location: 'stark-tower',
         holder: 'Loki',
         vessel: "Selvig's portal device",
         note: 'Loki uses the cube to open the Chitauri portal over Manhattan.',
+        event: 'the-avengers.avengers-repel-chitauri',
+      },
+      {
+        date: { year: 2012 },
+        location: 'central-park',
+        holder: 'Thor',
+        vessel: 'Tesseract',
+        note: 'Selvig hands the cube to Thor in Central Park, and Thor takes it and Loki home to Asgard.',
         event: 'the-avengers.avengers-repel-chitauri',
       },
       {
@@ -216,10 +232,26 @@ export const stones = {
     journey: [
       {
         date: { year: 2012 },
-        location: 'stark-tower',
+        location: 'project-pegasus',
         holder: 'Loki',
         vessel: 'Chitauri Scepter',
-        note: 'Thanos arms Loki with the scepter for the invasion of New York.',
+        note: "Loki comes through the portal with the scepter the Other's master put in his hand, and uses it to kill S.H.I.E.L.D. agents and enslave Barton and Selvig.",
+        event: 'the-avengers.loki-steals-the-tesseract',
+      },
+      {
+        date: { year: 2012 },
+        location: 'helicarrier-over-new-york-harbor',
+        holder: 'S.H.I.E.L.D., then Loki',
+        vessel: 'Chitauri Scepter',
+        note: 'S.H.I.E.L.D. keeps the scepter in its lab after Loki surrenders in Stuttgart; Loki takes it back during the attack and kills Coulson with it.',
+        event: 'the-avengers.loki-escapes-the-helicarrier',
+      },
+      {
+        date: { year: 2012 },
+        location: 'stark-tower',
+        holder: 'Loki, then Natasha Romanoff',
+        vessel: 'Chitauri Scepter',
+        note: 'The scepter fails to enslave Tony Stark, and Natasha Romanoff uses it to close the portal over Manhattan.',
         event: 'the-avengers.avengers-repel-chitauri',
       },
       {

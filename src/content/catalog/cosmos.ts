@@ -160,6 +160,13 @@ export const cosmosNodes = {
     color: '#38bdf8',
     description: 'Home of the Nova Corps.',
   },
+  sanctuary: {
+    name: 'Sanctuary',
+    zone: 'deep-space',
+    look: 'planet',
+    color: '#8b5cf6',
+    description: "Thanos's rocky domain in deep space, where the Chitauri army gathers.",
+  },
   titan: {
     name: 'Titan',
     zone: 'deep-space',
