@@ -179,7 +179,7 @@ export type PortalStyle = 'nebula' | 'doors' | 'crackle' | 'flames' | 'hollow' |
  * Bifröst, Jotunheim falling to pieces, Sanctuary, Thanos's throne on its rock before a nebula, and Svartalfheim, the
  * Dark World, strewn with the wrecks of the Dark Elf fleet (Worlds.tsx).
  */
-export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area' | 'city' | 'fog-fires' | 'toxic' | 'shattered' | 'twin-suns' | 'face' | 'island' | 'crumbling' | 'throne' | 'ship-graveyard' | 'burning-forest';
+export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area' | 'city' | 'fog-fires' | 'toxic' | 'shattered' | 'twin-suns' | 'face' | 'island' | 'crumbling' | 'throne' | 'ship-graveyard' | 'burning-forest' | 'head-in-nebula';
 
 /** What a station is instead of the plain ring: Asteroid M's rock, Mar-Vell's cloak, the paths of Low Earth orbit. */
 export type StationStyle = 'asteroid' | 'cloaked' | 'orbits';

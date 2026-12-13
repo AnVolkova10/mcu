@@ -145,6 +145,7 @@ export const cosmosNodes = {
     name: 'Knowhere',
     zone: 'deep-space',
     look: 'planet',
+    style: 'head-in-nebula',
     color: '#fb7185',
     description: 'Mining colony built inside the severed head of a Celestial.',
   },

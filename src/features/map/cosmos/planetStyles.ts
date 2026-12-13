@@ -124,6 +124,32 @@ const forestOf = (fires: boolean) => /* glsl */ `
   }
 `;
 
+/**
+ * Knowhere: the severed head of a Celestial, dark bone and rock, with the lights of its mining city in its cracks, its eye
+ * sockets and the open neck it is mined through. vPos is the head in its own space, its face along +z.
+ */
+const celestialRock = /* glsl */ `
+  ${cells}
+  float eyeGlow(vec3 q, vec3 at) { return 1.0 - smoothstep(0.05, 0.2, length(q - at)); }
+  void main() {
+    vec3 q = vPos;
+    float bone = fbm(q * 4.0 + uSeed);
+    vec3 col = mix(vec3(0.1, 0.07, 0.06), vec3(0.42, 0.33, 0.26), bone);
+    vec2 c = cells(q * 9.0 + uSeed);
+    float crack = 1.0 - smoothstep(0.0, 0.05, c.y - c.x);
+    float lightsOn = smoothstep(0.5, 0.75, fbm(q * 3.0 + uSeed + 7.0));
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    col *= 0.18 + light * 0.9;
+    vec3 warm = mix(vec3(1.0, 0.45, 0.18), vec3(1.0, 0.85, 0.4), fbm(q * 20.0 + uSeed));
+    float eyes = max(eyeGlow(q, vec3(0.3, 0.15, 0.78)), eyeGlow(q, vec3(-0.3, 0.15, 0.78)));
+    float neck = 1.0 - smoothstep(-0.7, -0.64, q.y);
+    vec3 glow = warm * (crack * lightsOn * 0.8 + eyes * 1.4 + neck * (0.5 + crack * 1.2));
+    glow += uColor * crack * 0.12;
+    float edge = pow(rimOf(vNormal, vView), 2.6);
+    gl_FragColor = vec4((col + glow + uColor * edge * 0.45) * uDim, 1.0);
+  }
+`;
+
 const LOOKS = {
   // The Beyonder's paradise: continents, shallow seas and clouds, all in its own color. He speeds up time there,
   // so its days pass in seconds: the ground spins by under the light and the clouds race over it.
@@ -448,6 +474,8 @@ const LOOKS = {
   'ship-graveyard': ashWaste,
   // Vanaheim: its forest, with its villages burning.
   'burning-forest': forestOf(true),
+  // Knowhere: the Celestial's head, its city lit in the cracks and the eyes, before its nebula (the shape is in Worlds.tsx).
+  'head-in-nebula': celestialRock,
 } as const satisfies Record<PlanetStyle, string>;
 
 /** Asgard's golden towers and Heimdall's observatory: brighter toward their tips (a cone's and a dome's uv.y is 1 there). */
@@ -554,6 +582,25 @@ export const darkHullFragment = head + /* glsl */ `
     float slit = smoothstep(0.47, 0.5, vUv.x) * (1.0 - smoothstep(0.5, 0.53, vUv.x));
     float edge = pow(rimOf(vNormal, vView), 2.0);
     gl_FragColor = vec4((hull + vec3(1.0, 0.18, 0.08) * slit * 0.9 + uColor * edge * 0.35) * uDim, 1.0);
+  }
+`;
+
+/** Knowhere's sky: a nebula in red and amber, the colours its effects team says matter there. */
+export const emberNebulaFragment = head + /* glsl */ `
+  varying vec2 vUv;
+  void main() {
+    vec2 p = vUv * 2.0 - 1.0;
+    float r = length(p);
+    float t = uTime * 0.015;
+    vec3 q = vec3(p * 1.6, uSeed);
+    float warp = fbm(q + vec3(t, -t, 0.0));
+    float cloud = fbm(q * 1.4 + vec3(warp * 1.7, warp * 1.1 + t, 2.0));
+    float wisps = smoothstep(0.34, 0.76, cloud);
+    float body = 1.0 - smoothstep(0.3, 1.0, r);
+    vec3 col = mix(vec3(0.5, 0.08, 0.06), vec3(0.98, 0.62, 0.12), smoothstep(0.45, 0.85, cloud));
+    col += vec3(1.0, 0.9, 0.7) * smoothstep(0.78, 0.95, cloud) * 0.3;
+    float a = wisps * body;
+    gl_FragColor = vec4(col * a * uDim, a);
   }
 `;
 

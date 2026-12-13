@@ -1,7 +1,8 @@
 /**
- * Worlds that are more than a surface. Four planets: D'Bari in pieces around its burning core, Elysian with its two
- * suns and its moons, Ego, whose face turns to whoever looks at it, and Sanctuary, Thanos's throne on its rock before a
- * nebula. Two realms: Asgard, the floating island with its
+ * Worlds that are more than a surface. Six planets: D'Bari in pieces around its burning core, Elysian with its two
+ * suns and its moons, Ego, whose face turns to whoever looks at it, Knowhere, a Celestial's severed head before a red
+ * and amber nebula, Svartalfheim, a black waste sown with fallen Dark Elf ships, and Sanctuary, Thanos's throne on its
+ * rock before a nebula. Two realms: Asgard, the floating island with its
  * falls and the Bifröst, and Jotunheim, falling to pieces. And a nexus: the M'Kraan Crystal of the Shi'ar, with a whole
  * galaxy inside. Their styles live in plain modules (planetStyles.ts, nexusStyles.ts), so the validator
  * knows their names; their shapes are here. Like every world of the Cosmos they light themselves: the scene has no lights.
@@ -12,7 +13,7 @@ import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { seedOf, type Body } from './layout';
 import { galaxyFragment, galaxyVertex, glassFragment, MKRAAN } from './nexusStyles';
-import { bifrostFragment, darkHullFragment, fallsFragment, islandRockFragment, moonRockFragment, nebulaFragment, PLANET_SHADERS, spireFragment, throneFragment } from './planetStyles';
+import { bifrostFragment, darkHullFragment, emberNebulaFragment, fallsFragment, islandRockFragment, moonRockFragment, nebulaFragment, PLANET_SHADERS, spireFragment, throneFragment } from './planetStyles';
 import { glowFragment, portalVertex, surfaceVertex } from './shaders';
 
 interface WorldProps {
@@ -705,3 +706,78 @@ export function ShipGraveyard({ body, dim }: WorldProps) {
   );
 }
 
+/** Knowhere: a Celestial's severed head, its face along +z, the cranium broad, the jaw narrowing, the neck cut flat. */
+function celestialHeadGeometry() {
+  const geometry = new THREE.SphereGeometry(1, 120, 90);
+  const p = geometry.attributes.position;
+  const v = new THREE.Vector3();
+  const socket = (x: number, y: number, cx: number) => Math.exp(-((x - cx) ** 2 + (y - 0.15) ** 2) / 0.014);
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i);
+    let { x, y, z } = v;
+    const chin = y < -0.1 ? Math.min(1, (-0.1 - y) / 0.8) : 0;
+    x *= 0.82 * (1 - 0.38 * chin);
+    z *= 0.92 * (1 - 0.2 * chin);
+    y *= 1.08;
+    if (z > 0) {
+      z += 0.07 * Math.exp(-((y - 0.32) ** 2) / 0.006) * Math.max(0, 1 - Math.abs(x) * 1.6);
+      z -= 0.2 * (socket(x, y, 0.3) + socket(x, y, -0.3)) * z;
+      z += 0.08 * Math.exp(-(x ** 2) / 0.004) * Math.exp(-((y + 0.08) ** 2) / 0.03);
+      z -= 0.05 * Math.exp(-((y + 0.36) ** 2) / 0.002) * Math.max(0, 1 - Math.abs(x) * 2.5);
+    }
+    if (y < -0.7) y = -0.7;
+    const k = 1 + 0.035 * Math.sin(x * 9.1 + 1.3) * Math.sin(y * 7.7 + 2.1) * Math.sin(z * 8.3 + 0.7);
+    p.setXYZ(i, x * k, y, z * k);
+  }
+  geometry.computeVertexNormals();
+  return geometry;
+}
+
+/** The mining pods that fly in and out of Knowhere's neck: their orbit's tilt, distance, speed and where they start. */
+const PODS = Array.from({ length: 9 }, (_, i) => ({ tilt: (fixed(i + 1400) - 0.5) * 1.2, distance: 0.95 + 0.5 * fixed(i + 1410), speed: 0.2 + 0.3 * fixed(i + 1420), start: fixed(i + 1430) * Math.PI * 2 }));
+
+/**
+ * Knowhere: the Celestial's head before its red and amber nebula, with its mining pods going round. The head stays level
+ * and turns slowly: it is a dead Celestial, not a living face like Ego's, so it never turns to the camera.
+ */
+export function HeadInNebula({ body, dim }: WorldProps) {
+  const { radius } = body;
+  const head = useRef<THREE.Group>(null);
+  const pods = useRef<(THREE.Group | null)[]>([]);
+  const shape = useMemo(celestialHeadGeometry, []);
+  useEffect(() => () => shape.dispose(), [shape]);
+  const rock = useMemo(() => selfLit(body, PLANET_SHADERS['head-in-nebula']), [body]);
+  const sky = useMemo(() => ({ ...selfLit(body, emberNebulaFragment), ...LIGHT }), [body]);
+  useFrame((_, delta) => {
+    rock.uniforms.uTime.value += delta;
+    sky.uniforms.uTime.value += delta;
+    if (head.current) head.current.rotation.y += delta * 0.05;
+    pods.current.forEach((pod, i) => {
+      if (pod) pod.rotation.y += delta * PODS[i].speed;
+    });
+  });
+  return (
+    <group>
+      <Billboard>
+        <mesh raycast={() => null}>
+          <planeGeometry args={[radius * 5.5, radius * 5.5]} />
+          <shaderMaterial args={[sky]} uniforms-uDim-value={dim} />
+        </mesh>
+      </Billboard>
+      <group ref={head}>
+        <mesh geometry={shape} scale={radius}>
+          <shaderMaterial args={[rock]} uniforms-uDim-value={dim} />
+        </mesh>
+      </group>
+      {PODS.map(({ tilt, distance, start }, i) => (
+        <group key={i} rotation={[tilt, start, 0]}>
+          <group ref={(g) => { pods.current[i] = g; }}>
+            <group position={[distance * radius, -0.55 * radius, 0]}>
+              <Glow color="#ffcf7a" size={0.12 * radius} dim={dim} strength={0.9} />
+            </group>
+          </group>
+        </group>
+      ))}
+    </group>
+  );
+}
