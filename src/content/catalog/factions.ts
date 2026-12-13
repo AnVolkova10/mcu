@@ -14,6 +14,7 @@ export const factions = {
   'atlantean-royalty': { name: 'Atlantean Royalty' },
   automata: { name: 'Automata' },
   avengers: { name: 'Avengers' },
+  'black-clan': { name: 'Black Clan' },
   'black-order': { name: 'Black Order' },
   bloodpack: { name: 'Bloodpack' },
   'british-armed-forces': { name: 'British Armed Forces' },
@@ -150,6 +151,7 @@ export const factions = {
   'x-factor': { name: 'X-Factor' },
   'x-force': { name: 'X-Force' },
   'x-men': { name: 'X-Men' },
+  'yashida-industries': { name: 'Yashida Industries' },
   'zero-matter': { name: 'Zero Matter' },
 } as const satisfies Record<string, FactionInput>;
 

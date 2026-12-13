@@ -1284,6 +1284,18 @@ export const productions = {
     tmdbId: 1979,
     poster: '/9wRfzTcMyyzkQxVDqBHv8RwuZOv.jpg',
   },
+  'the-wolverine': {
+    kind: 'movie',
+    title: 'The Wolverine',
+    released: '2013',
+    network: '20th Century Fox',
+    universe: 'earth-10005',
+    status: 'audited',
+    verified: true,
+    description: "In 1945 Logan saves a young officer, Ichirō Yashida, from the atomic bomb on Nagasaki. In 2013, in the original timeline, the dying Yashida brings him to Japan: with his healing stifled, Logan protects Yashida's granddaughter Mariko from the Yakuza and her father, and finds Yashida alive inside the armor of the Silver Samurai.",
+    tmdbId: 76170,
+    poster: '/t2wVAcoRlKvEIVSbiYDb8d0QqqS.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

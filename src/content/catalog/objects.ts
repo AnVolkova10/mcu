@@ -192,6 +192,11 @@ export const objects = {
     kind: 'relic',
     description: "The family ring of the Damaskinos, a gift from Eli Damaskinos to his son Nomak. In 1999 Nomak hands it to Whistler in the sewers of Prague, so that Blade will learn the truth: the Reapers are Damaskinos's work.",
   },
+  danzan: {
+    name: 'Danzan',
+    kind: 'weapon',
+    description: "Centuries-old sword whose name means \"separator\". Ichirō Yashida offers it to Logan in 1945, after Logan saves him from the bomb on Nagasaki, and Logan asks him to keep it; in 2013 Yukio wields it in a bar in the Yukon and gives it to Logan on Yashida's behalf.",
+  },
   'daredevil-billy-club': {
     name: "Daredevil's Billy Club",
     kind: 'weapon',
@@ -617,6 +622,11 @@ export const objects = {
     kind: 'spacecraft',
     description: 'Living starship of beings from the stars, buried in the Egyptian desert as a lost temple. In the animated series, around 3000 BC, it gives En Sabah Nur the power that makes him Apocalypse. In 3960 it bonds with the young Nathan Summers and sends the X-Men home, and in 1998 Rogue wakes it again to save Gambit.',
   },
+  'silver-samurai-armor': {
+    name: 'Silver Samurai Armor',
+    kind: 'weapon',
+    description: "Giant suit of samurai armor made of adamantium, with swords that glow with heat, that keeps the dying Ichirō Yashida alive at his mountain facility. In 2013 it cuts off Logan's adamantium claws and drains his healing, until Logan tears it open and kills Yashida inside it.",
+  },
   'silver-surfer-board': {
     name: "Silver Surfer's Board",
     kind: 'spacecraft',
@@ -671,6 +681,11 @@ export const objects = {
     name: 'Super Soldier Serum',
     kind: 'material',
     description: "Formula created by Dr. Abraham Erskine. An imperfect version turns Johann Schmidt into the Red Skull, the finished one makes Steve Rogers a super-soldier, and the last vial is lost the day Erskine is killed. Decades later the Army revives the program: in 2010 General Ross has Emil Blonsky injected with one of its serums, which makes him faster and stronger and heals his broken bones, until he mixes it with Bruce Banner's blood and becomes the Abomination.",
+  },
+  'suppressant-bug': {
+    name: 'Suppressant Bug',
+    kind: 'technology',
+    description: "Robotic bug made by Dr. Green, Ichirō Yashida's doctor. In 2013 she slips one into Logan, where it latches onto his heart and stifles his healing, until he cuts it out at the Yashida estate.",
   },
   'tablet-of-time': {
     name: 'Tablet of Time',

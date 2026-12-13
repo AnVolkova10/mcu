@@ -244,7 +244,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Jim Cummings', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg' },
   ],
   'charles-xavier': [
-    { actor: 'Patrick Stewart', universe: 'earth-10005', productions: ['x-men-days-of-future-past', 'x-men-origins-wolverine', 'x-men-the-last-stand', 'x-men-2000', 'x2'], photo: '/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg' },
+    { actor: 'Patrick Stewart', universe: 'earth-10005', productions: ['x-men-days-of-future-past', 'x-men-origins-wolverine', 'x-men-the-last-stand', 'x-men-2000', 'x2', 'the-wolverine'], photo: '/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg' },
     { actor: 'James McAvoy', universe: 'earth-10005', productions: ['x-men-first-class', 'x-men-days-of-future-past', 'x-men-dark-phoenix', 'x-men-apocalypse'], photo: '/u4REKbm3zhFI2J5tVyqRovGRYUJ.jpg' },
     { actor: 'Harry Lloyd', universe: 'earth-19264', productions: ['legion-s3'], photo: '/qZSf6OzRpDaZdOCX6pynSRp6jVV.jpg' },
     { actor: 'Cedric Smith', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-tas-s5'], voice: true, photo: '/wW6TtXWBChAD4ANSxVV8r6g8aw5.jpg' },
@@ -447,8 +447,8 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Michael B. Jordan', universe: 'earth-616', productions: ['black-panther'], photo: '/515xNvaMC6xOEOlo0sFqW69ZqUH.jpg' },
   ],
   'erik-lehnsherr': [
+    { actor: 'Ian McKellen', universe: 'earth-10005', productions: ['x-men-2000', 'x-men-days-of-future-past', 'x-men-the-last-stand', 'x2', 'the-wolverine'], photo: '/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg' },
     { actor: 'Michael Fassbender', universe: 'earth-10005', productions: ['x-men-first-class', 'x-men-days-of-future-past', 'x-men-apocalypse', 'x-men-dark-phoenix'], photo: '/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg' },
-    { actor: 'Ian McKellen', universe: 'earth-10005', productions: ['x-men-2000', 'x-men-days-of-future-past', 'x-men-the-last-stand', 'x2'], photo: '/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg' },
     { actor: 'David Hemblen', universe: 'earth-92131', productions: ['x-men-tas-s1', 'x-men-tas-s4', 'x-men-tas-s5'], voice: true, photo: '/J4P6glhqi6wAVODKkuhiZm2dzM.jpg' },
     { actor: 'Matthew Waterson', universe: 'earth-92131', productions: ['x-men-97-s2', 'x-men-97-s1'], voice: true, photo: '/eqL4KlMVQrL5yZrF1YDXKz5gHIj.jpg' },
   ],
@@ -675,6 +675,10 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'iceman-bobby-drake': [
     { actor: 'Shawn Ashmore', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-the-last-stand', 'x-men-days-of-future-past'], photo: '/tXA1gFtsp9HWnzlQsaZSoZC8L4r.jpg' },
   ],
+  'ichiro-yashida': [
+    { actor: 'Hal Yamanouchi', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/xkVp8owZoRHs7hMD6ideMz61B4T.jpg' },
+    { actor: 'Ken Yamamura', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/hzAAtzS3NwmwPTqzmH3SSFRz3NS.jpg' },
+  ],
   'impossible-man': [
     { actor: 'Jess Harnell', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/zQ2zg7PL3ut4JhfXMKSRV4FMnxR.jpg' },
   ],
@@ -897,7 +901,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Morla Gorrondona', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/kgg24tREkmIcXN5IaLDpp5gaPfq.jpg' },
   ],
   'logan-wolverine': [
-    { actor: 'Hugh Jackman', universe: 'earth-10005', productions: ['x-men-origins-wolverine', 'x-men-first-class', 'x-men-days-of-future-past', 'x-men-apocalypse', 'x-men-2000', 'x2', 'x-men-the-last-stand'], photo: '/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg' },
+    { actor: 'Hugh Jackman', universe: 'earth-10005', productions: ['x-men-origins-wolverine', 'the-wolverine', 'x-men-first-class', 'x-men-days-of-future-past', 'x-men-apocalypse', 'x-men-2000', 'x2', 'x-men-the-last-stand'], photo: '/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg' },
     { actor: 'Cal Dodd', universe: 'earth-92131', productions: ['x-men-tas-s4', 'x-men-tas-s5', 'x-men-tas-s1', 'x-men-tas-s2', 'x-men-tas-s3', 'spider-man-tas-s2', 'x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/lnBlxGfIGnXxKkULmQ2bJYYbFNf.jpg' },
   ],
   'loki': [
@@ -943,6 +947,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'mariah-crawford': [
     { actor: 'Susan Beaubian', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s4'], voice: true, photo: '/q815QuPzyjV5ERLUgQqJOKnonXg.jpg' },
+  ],
+  'mariko-yashida': [
+    { actor: 'Tao Okamoto', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/ztnb6OVslOSaTILOvGVpUOCY88W.jpg' },
   ],
   'mark-miller': [
     { actor: 'Goran Višnjić', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/2jFpq46QPjCbRmmGYdW9WSVC47W.jpg' },
@@ -1088,6 +1095,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'nina-da-costa': [
     { actor: 'Christine Uhebe', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/gtz59ZOyHDK5TYmxOvTSJRL34j2.jpg' },
   ],
+  'noburo-mori': [
+    { actor: 'Brian Tee', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/ieqbktfBwcHkeikMfNDW94Yffzp.jpg' },
+  ],
   'noni': [
     { actor: 'Lynn Whitfield', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/eZEXQw3N6bNYx5vJRUayhkTibjj.jpg' },
     { actor: 'Winnie Harlow', universe: 'earth-616', productions: ['eyes-of-wakanda-s1'], voice: true, photo: '/gW2RPaNOPcOl3PksCjE8twDsiDd.jpg' },
@@ -1231,7 +1241,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Bradley Cooper', universe: 'earth-616', productions: ['guardians-of-the-galaxy', 'guardians-of-the-galaxy-vol-2', 'avengers-infinity-war'], voice: true, photo: '/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg' },
   ],
   'rocket-racer': [
-    { actor: "Billy 'Pop' Atmore", universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true },
+    { actor: "Billy 'Pop' Atmore", universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true, photo: '/l3TFm5Snwk3mmeJ5MQhaFv2XSgr.jpg' },
   ],
   'roger-dooley': [
     { actor: 'Shea Whigham', universe: 'earth-616', productions: ['agent-carter-s1'], photo: '/d3caK3l4UfbnzOxv95wLoFLZzMO.jpg' },
@@ -1303,6 +1313,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'shen-lu-wei': [
     { actor: 'Nelson Lee', universe: 'earth-26320', productions: ['blade-the-series-s1'], photo: '/3zKvaCGrZnxQLnlUxnCITeMp86K.jpg' },
   ],
+  'shingen-yashida': [
+    { actor: 'Hiroyuki Sanada', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/SOwDxhGnRccP2lAtssQ7TxCzOe.jpg' },
+  ],
   'shocker': [
     { actor: 'Jim Cummings', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg' },
   ],
@@ -1316,6 +1329,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Mira Furlan', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/230eF35kgW0Jo2II1LmGPlRuw8a.jpg' },
   ],
   'silver-samurai': [
+    { actor: 'Will Yun Lee', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/zR29E2BHrp6PF7bxD6bVq0nDZXm.jpg' },
     { actor: 'Denis Akiyama', universe: 'earth-92131', productions: ['x-men-tas-s4'], voice: true, photo: '/3tbch0bf53gf6YYVnBvPL61Vkaw.jpg' },
   ],
   'silver-surfer': [
@@ -1542,6 +1556,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'victoria-hand': [
     { actor: 'Saffron Burrows', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/2qMLZh9XWquBt7TZF9wmDiOtJdm.jpg' },
   ],
+  'viper': [
+    { actor: 'Svetlana Khodchenkova', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/xldEh62hTjgxcmJPAyDeBnwKFCg.jpg' },
+  ],
   'vision': [
     { actor: 'Paul Bettany', universe: 'earth-616', productions: ['avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/awlH20l93cgHOIDPNP6FCnGuIJy.jpg' },
   ],
@@ -1613,6 +1630,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'young-nathan-summers': [
     { actor: 'Michael Johnston', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/fbpcCkBzu43kMdlXxEAMuLhseL8.jpg' },
+  ],
+  'yukio': [
+    { actor: 'Rila Fukushima', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/raklPPc6AZcDnNrjmJu60FHxI2F.jpg' },
   ],
   'zoe-sommerfield': [
     { actor: 'Ginger Page', universe: 'earth-26320', productions: ['blade-trinity'] },

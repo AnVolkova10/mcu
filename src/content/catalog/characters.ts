@@ -796,7 +796,7 @@ export const characters = {
     bio: "World's most powerful telepath and genetics scholar who dreams of peaceful coexistence between mutants and humanity, founder of Xavier's School and the X-Men.",
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, around 2004, Lady Deathstrike captures him at Magneto's prison, and William Stryker uses his son, Jason, to make him turn a copy of Cerebro against every mutant. Days later Xavier brings Stryker's files to President McKenna. Around 1986 he and Erik Lehnsherr, still friends, visit young Jean Grey at her parents' home to recruit her. Around 2006, when Jean comes back as the Phoenix, he tries to reach her at that same house and she disintegrates him; his mind later wakes in the body of a man born without consciousness, a patient of Moira MacTaggert.",
+        "In the original timeline of the Fox films, around 2004, Lady Deathstrike captures him at Magneto's prison, and William Stryker uses his son, Jason, to make him turn a copy of Cerebro against every mutant. Days later Xavier brings Stryker's files to President McKenna. Around 1986 he and Erik Lehnsherr, still friends, visit young Jean Grey at her parents' home to recruit her. Around 2006, when Jean comes back as the Phoenix, he tries to reach her at that same house and she disintegrates him; his mind later wakes in the body of a man born without consciousness, a patient of Moira MacTaggert. In 2015, alive again, he and Magneto find Logan at an airport and ask for his help against a weapon humans are building.",
       'earth-19264':
         'In the reality of Legion, a telepath back from the war who meets Gabrielle in a mental hospital and marries her. Around 1955 he finds Amahl Farouk with a machine and defeats him, but Farouk hides in their baby son, David. In the new timeline the adult David warns him, Charles makes peace with Farouk, and he says he always wanted to be a teacher.',
     },
@@ -1458,7 +1458,7 @@ export const characters = {
     bio: 'Holocaust survivor and Master of Magnetism who believes mutantkind must defend itself by any means necessary against human prejudice.',
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, around 2004, William Stryker drugs him in his plastic prison to learn about Cerebro. He escapes with iron that Mystique slips into a guard's blood, saves the X-Men's jet, and at Alkali Lake turns Stryker's Cerebro against humans before leaving with Mystique and Pyro. Around 1986 he and Charles Xavier visit young Jean Grey at her parents' home. Around 2006 he raises an army against the mutant cure, takes Jean with him and moves the Golden Gate Bridge to attack Alcatraz, where Hank McCoy injects him with the cure; later, in a San Francisco park, a chess piece trembles at his touch.",
+        "In the original timeline of the Fox films, around 2004, William Stryker drugs him in his plastic prison to learn about Cerebro. He escapes with iron that Mystique slips into a guard's blood, saves the X-Men's jet, and at Alkali Lake turns Stryker's Cerebro against humans before leaving with Mystique and Pyro. Around 1986 he and Charles Xavier visit young Jean Grey at her parents' home. Around 2006 he raises an army against the mutant cure, takes Jean with him and moves the Golden Gate Bridge to attack Alcatraz, where Hank McCoy injects him with the cure; later, in a San Francisco park, a chess piece trembles at his touch. In 2015, with his power back, he and Xavier find Logan at an airport and ask for his help against a weapon humans are building.",
       'earth-92131':
         'In the animated series he offers mutants a home on Asteroid M, learns that Quicksilver and the Scarlet Witch are his children and nearly goes to war from Genosha when Xavier is shot. In 1997 Xavier leaves him the X-Men, and after Genosha falls he blacks out the Earth. Lost in ancient Egypt, he tries to make the young En Sabah Nur the first X-Man, and around 3000 BC Apocalypse kills him.',
     },
@@ -2173,6 +2173,15 @@ export const characters = {
         'One of the first X-Men, who left the team. He breaks into a government complex looking for Lorna Dane, and when she stays with X-Factor he goes back to his civilian life as Bobby Drake.',
     },
   },
+  'ichiro-yashida': {
+    name: 'Ichirō Yashida',
+    color: '#eddb8d',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['yashida-industries'],
+    origin: 'Japan',
+    bio: "Japanese army officer whom Logan saves from the atomic bomb at Nagasaki in 1945, and later the founder of Yashida Industries. Dying of cancer, he brings Logan to Tokyo, fakes his death and tries to take Logan's healing from inside the adamantium armor of the Silver Samurai.",
+  },
   'impossible-man': {
     name: 'Impossible Man',
     color: '#16a34a',
@@ -2362,7 +2371,7 @@ export const characters = {
     bio: 'Mutant telepath and telekinetic endowed with limitless psionic potential, capable of rearranging matter at the subatomic level and channeling the primordial Phoenix Force.',
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, her powers grow after Liberty Island, around 2004. At Alkali Lake she frees Cyclops from William Stryker's control, then leaves the X-Men's jet, holds back the flood from the burst dam and lifts the jet to safety, and is believed dead; a shape like a phoenix rises from the lake. Around 1986, as a girl, she shows her power to Xavier and Erik Lehnsherr at her parents' home. Around 2006 her telekinesis, which had kept her alive in a cocoon, brings her back from Alkali Lake as the Phoenix: she kills Scott and Xavier, sides with Magneto, and on Alcatraz asks Logan to save her, and he kills her.",
+        "In the original timeline of the Fox films, her powers grow after Liberty Island, around 2004. At Alkali Lake she frees Cyclops from William Stryker's control, then leaves the X-Men's jet, holds back the flood from the burst dam and lifts the jet to safety, and is believed dead; a shape like a phoenix rises from the lake. Around 1986, as a girl, she shows her power to Xavier and Erik Lehnsherr at her parents' home. Around 2006 her telekinesis, which had kept her alive in a cocoon, brings her back from Alkali Lake as the Phoenix: she kills Scott and Xavier, sides with Magneto, and on Alcatraz asks Logan to save her, and he kills her. In 2013 she haunts Logan's dreams and hallucinations, in the Yukon and in Japan, until he lets her go.",
     },
   },
   'jemma-simmons': {
@@ -2916,7 +2925,7 @@ export const characters = {
     bio: 'Centuries-old mutant warrior endowed with enhanced animal senses, a regenerative healing factor, retractable bone claws fused with indestructible Adamantium, and an iconic bad attitude.',
     variants: {
       'earth-10005':
-        "In the original timeline of the Fox films, around 2004, he finds nothing at Alkali Lake, where William Stryker gave him his adamantium skeleton. When Stryker raids Xavier's school, Logan follows him back there with the X-Men, kills Lady Deathstrike and leaves Stryker chained as the dam bursts. Around 2006 he finds Jean alive at Alkali Lake, follows her to Magneto's camp and leads the X-Men to Alcatraz, where he kills her as the Phoenix tears the island apart.",
+        "In August 1945, a prisoner of war outside Nagasaki, he saves a young officer, Ichirō Yashida, from the atomic bomb. In the original timeline of the Fox films, around 2004, he finds nothing at Alkali Lake, where William Stryker gave him his adamantium skeleton. When Stryker raids Xavier's school, Logan follows him back there with the X-Men, kills Lady Deathstrike and leaves Stryker chained as the dam bursts. Around 2006 he finds Jean alive at Alkali Lake, follows her to Magneto's camp and leads the X-Men to Alcatraz, where he kills her as the Phoenix tears the island apart. In 2013, still haunted by Jean, he goes to Japan to say goodbye to the dying Yashida: with his healing stifled by Viper's bug, he protects Yashida's granddaughter, Mariko, kills her father, Shingen, and loses his adamantium claws to the Silver Samurai armor before killing Yashida, alive inside it. Two years later Magneto and the living Xavier ask him for help.",
     },
   },
   loki: {
@@ -3070,6 +3079,15 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "Scientist whom Kraven comes to New York to take home with him. She makes the antidote that cures him, a serum for Peter Parker's mutation and the antidote that brings him back from the Man-Spider; later, infected by a virus in Africa and turned feral by Kraven's serum, she is only partly restored and leaves with Kraven.",
+  },
+  'mariko-yashida': {
+    name: 'Mariko Yashida',
+    color: '#f5b0d0',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['yashida-industries'],
+    origin: 'Japan',
+    bio: "Ichirō Yashida's granddaughter and heir, who fights with knives. Logan protects her from the Yakuza her father, Shingen, hires to kill her; she frees Logan from the Silver Samurai, stabs her grandfather with Logan's severed claws and takes over Yashida Industries.",
   },
   'mark-miller': {
     name: 'Mark Miller',
@@ -3514,6 +3532,15 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "Roberto da Costa's mother, at the head of the family fortune in Rio de Janeiro. She already knows her son is a mutant and asks him to keep it private, and at her fundraiser for Genosha she tells him to do what Bastion's Prime Sentinels say.",
+  },
+  'noburo-mori': {
+    name: 'Noburo Mori',
+    color: '#49a9ae',
+    role: 'villain',
+    status: 'alive',
+    factions: [],
+    origin: 'Japan',
+    bio: "Japan's Minister of Justice and Mariko Yashida's fiancé, who helps her father, Shingen, have the Yakuza kill her for a share of the fortune. Logan throws him from his apartment into a pool.",
   },
   noni: {
     name: 'Noni',
@@ -4203,6 +4230,15 @@ export const characters = {
     factions: ['vampire-hunters'],
     bio: "Blade's weaponsmith in Detroit, who makes his serum. In 2006 he finds that Aurora is a virus that kills only Pure Bloods; captured by the House of Chthon, he escapes when Krista Starr slips him a scalpel, and in Toronto he shoots her in the back as she saves Marcus Van Sciver from Blade.",
   },
+  'shingen-yashida': {
+    name: 'Shingen Yashida',
+    color: '#5286d3',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['yashida-industries'],
+    origin: 'Japan',
+    bio: "Ichirō Yashida's son, a skilled swordsman, who hides his father's debts from the company and, left out of the will, pays to have his daughter, Mariko, killed. Logan kills him at the family estate in Tokyo.",
+  },
   shocker: {
     name: 'Shocker',
     color: '#eab308',
@@ -4242,10 +4278,16 @@ export const characters = {
     alias: 'Silver Samurai',
     color: '#cbd5e1',
     role: 'villain',
-    status: 'alive',
-    factions: [],
+    status: 'variable',
+    factions: ['black-clan'],
     origin: 'Japan',
-    bio: 'Armored swordsman whose men demand money from a village in rural Japan. A device lets him teleport behind his enemies, until Wolverine sees the move coming and disables it.',
+    bio: 'Japanese warrior tied to the armor of the Silver Samurai.',
+    variants: {
+      'earth-10005':
+        "In the original timeline of the Fox films, Harada is not the Silver Samurai: he leads the Black Clan, the ninjas who have guarded the House of Yashida for seven centuries, and was Mariko Yashida's childhood sweetheart. In 2013 he helps Viper capture Logan for Ichirō Yashida, then turns on Yashida, who kills him from inside the Silver Samurai armor.",
+      'earth-92131':
+        'Armored swordsman whose men demand money from a village in rural Japan. A device lets him teleport behind his enemies, until Wolverine sees the move coming and disables it.',
+    },
   },
   'silver-surfer': {
     name: 'Norrin Radd',
@@ -4948,6 +4990,15 @@ export const characters = {
     factions: ['shield'],
     bio: "Head of S.H.I.E.L.D.'s Hub, who leads the search for the kidnapped Coulson in 2013 and stays loyal when Hydra rises in 2014, until Grant Ward kills her.",
   },
+  viper: {
+    name: 'Dr. Green',
+    alias: 'Viper',
+    color: '#3ec254',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['mutants'],
+    bio: "Mutant chemist, immune to every poison, who becomes Ichirō Yashida's oncologist. She plants a suppressant bug on Logan's heart to stifle his healing so that Yashida can take it, until Yukio kills her.",
+  },
   vision: {
     name: 'Vision',
     color: '#eab308',
@@ -5186,6 +5237,15 @@ export const characters = {
     factions: ['clan-askani'],
     origin: 'Westchester, New York',
     bio: 'Son of Scott Summers and Madelyne Pryor, born at Westchester Memorial in 1997. Mister Sinister infects him with a techno-organic virus, and Bishop takes him into the future to find a cure, but they are separated on the way and he grows up to be Cable; in 3960 he is a boy in the care of Mother Askani. There Ship bonds with him, setting him on the path to becoming Cable, and he sends the X-Men back to their own time.',
+  },
+  yukio: {
+    name: 'Yukio',
+    color: '#ff3966',
+    role: 'hero',
+    status: 'alive',
+    factions: ['mutants'],
+    origin: 'Japan',
+    bio: 'Mutant who can foresee how people will die, raised by Ichirō Yashida as a companion and protector for his granddaughter, Mariko. She brings Logan from the Yukon to Japan, fights at his side, kills Viper and leaves with him as his bodyguard.',
   },
   'zebediah-killgrave': {
     name: 'Zebediah Killgrave',

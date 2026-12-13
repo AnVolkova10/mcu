@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (63 producciones auditadas, 63 verificadas, 40 legacy de la v1).
+Estado actual: `npm run content -- status` (64 producciones auditadas, 64 verificadas, 40 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como _Stark Expo 1974_: se auditan en ese mismo orden.
 
@@ -76,6 +76,7 @@ Estado actual: `npm run content -- status` (63 producciones auditadas, 63 verifi
 - [x] _Item 47_ (2012, One-Shot)
 - [x] _Rappin' with Cap_ (2017, Marvel Studios), los avisos del Capi, contenido nuevo en Earth-616
 - [x] _Agents of S.H.I.E.L.D._ T1 (2013–2014, ABC)
+- [x] _The Wolverine_ (2013, Fox), contenido nuevo en la línea original de Fox
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 

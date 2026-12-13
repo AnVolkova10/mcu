@@ -661,6 +661,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/e/e6/740full-iceman-%28shawn-ashmore%29.jpg/revision/latest/window-crop/width/300/x-offset/222/y-offset/47/window-width/296/window-height/296?cb=20200516071931',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/02/Iceman.webp/revision/latest/scale-to-width-down/242?cb=20241211040844',
   },
+  'ichiro-yashida': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/4/48/Yashida-TW.png/revision/latest/scale-to-width-down/300?cb=20140611001950',
+  },
   'impossible-man': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/b/bd/Impossible_Man.jpg/revision/latest/scale-to-width-down/223?cb=20131021230713',
   },
@@ -934,6 +937,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'mariah-crawford': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/91/Calypso.jpg/revision/latest/scale-to-width-down/300?cb=20131015195017',
   },
+  'mariko-yashida': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/b/b1/Mariko3-TW.png/revision/latest/scale-to-width-down/300?cb=20140610183405',
+  },
   'mark-miller': {
     'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/0/0b/Mark_Miller.jpg/revision/latest/scale-to-width-down/298?cb=20090527210254',
   },
@@ -1072,6 +1078,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'nikolaos-natchios': {
     'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/8/80/Natchios.png/revision/latest/scale-to-width-down/300?cb=20191126205736',
+  },
+  'noburo-mori': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/e/e0/F_157628.jpg/revision/latest/scale-to-width-down/249?cb=20130704024007',
   },
   'noni': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/af/Noni_Infobox.png/revision/latest/scale-to-width-down/225?cb=20250810020252',
@@ -1284,6 +1293,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'shen-lu-wei': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/0/08/Lee_nelson_as_shen.jpg/revision/latest/scale-to-width-down/199?cb=20130818012134',
   },
+  'shingen-yashida': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/3/3e/Shingen-TW.png/revision/latest/scale-to-width-down/262?cb=20140610201537',
+  },
   'shocker': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/df/Shocker.jpg/revision/latest/scale-to-width-down/300?cb=20080719213614',
   },
@@ -1298,6 +1310,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'silver-samurai': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/9d/Silver_Samurai.jpg/revision/latest/scale-to-width-down/300?cb=20110214122546',
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/4/4f/Harada5-TW.png/revision/latest/scale-to-width-down/300?cb=20140608121849',
   },
   'silver-surfer': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/47/Surferff.jpg/revision/latest/window-crop/width/300/x-offset/77/y-offset/0/window-width/320/window-height/320?cb=20080722171122',
@@ -1496,6 +1509,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'victoria-hand': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/ec/Victoria_Hand_Infobox.jpg/revision/latest/scale-to-width-down/181?cb=20190606193954',
   },
+  'viper': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/0/07/Viper012.jpg/revision/latest/scale-to-width-down/198?cb=20200510220805',
+  },
   'vision': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6e/Vision_Infobox.jpg/revision/latest/scale-to-width-down/218?cb=20231024023951',
   },
@@ -1566,6 +1582,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'young-nathan-summers': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/cb/Nathan_Summers_%28Earth-92131%29_from_X-Men_%2797_Season_1_5_001.webp/revision/latest?cb=20241216010733',
+  },
+  'yukio': {
+    'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/9/94/YukioOT01.jpg/revision/latest/scale-to-width-down/227?cb=20200427190657',
   },
   'zebediah-killgrave': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/5/52/Purple_Man_%28XMTAS%29.PNG/revision/latest/scale-to-width-down/300?cb=20170223060106',

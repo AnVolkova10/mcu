@@ -451,6 +451,13 @@ export const locations = {
     coords: [35.5, -97.5],
     approximate: true,
   },
+  'bullet-train': {
+    name: 'Bullet Train',
+    place: 'Tōkaidō Shinkansen, Kawasaki',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [35.5811, 139.6705],
+  },
   'caesars-palace': {
     name: 'Caesars Palace',
     place: 'Las Vegas, Nevada',
@@ -1059,6 +1066,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.6006, -75.4764],
+  },
+  'faro-bar': {
+    name: 'Bar',
+    place: 'Faro, Yukon',
+    country: 'Canada',
+    kind: 'earth',
+    coords: [62.2297, -133.3553],
   },
   'farouks-palace': {
     name: "Farouk's Palace",
@@ -1988,6 +2002,13 @@ export const locations = {
     kind: 'earth',
     coords: [-13.1859, -72.5847],
   },
+  'logan-yukon-cave': {
+    name: "Logan's Cave",
+    place: 'Near Faro, Yukon',
+    country: 'Canada',
+    kind: 'earth',
+    coords: [62.29, -133.4],
+  },
   'london-eye': {
     name: 'London Eye',
     place: 'South Bank, London',
@@ -2029,6 +2050,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [34.0562, -118.2365],
+  },
+  'love-hotel': {
+    name: 'Love Hotel',
+    place: 'Fukuyama, Hiroshima',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [34.487, 133.364],
   },
   'low-earth-orbit-and-exosphere-space': {
     name: 'Earth Orbit',
@@ -2481,6 +2509,13 @@ export const locations = {
     kind: 'earth',
     coords: [38.4824, 22.501],
   },
+  'nagasaki-pow-camp': {
+    name: 'POW Camp',
+    place: 'Kōyagi, Nagasaki',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [32.6884, 129.8127],
+  },
   'natchios-mansion': {
     name: 'Natchios Mansion',
     place: 'The Highlands, Shoreline, Washington',
@@ -2579,6 +2614,13 @@ export const locations = {
     country: 'Egypt',
     kind: 'earth',
     coords: [29.844, 31.255],
+  },
+  'noburo-mori-apartment': {
+    name: "Noburo Mori's Apartment",
+    place: 'Moto-Azabu, Minato, Tokyo',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [35.6553, 139.7265],
   },
   'normandy-invasion-beachhead': {
     name: 'Normandy Beach',
@@ -4065,6 +4107,13 @@ export const locations = {
     kind: 'earth',
     coords: [63.55, -67.9],
   },
+  'ueno-station': {
+    name: 'Ueno Station',
+    place: 'Taitō, Tokyo',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [35.7134, 139.7767],
+  },
   'un-peace-legion-madripoor': {
     name: 'UN Peace Legion',
     place: 'Madripoor',
@@ -4134,6 +4183,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [41.97, -73.8],
+  },
+  'us-airport': {
+    name: 'Airport',
+    place: 'Queens, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.6441, -73.782],
   },
   'valkyrie-crash-site': {
     name: 'Tesseract Recovery Site',
@@ -4401,6 +4457,27 @@ export const locations = {
     kind: 'earth',
     coords: [41.3283, -73.5937],
   },
+  'yashida-estate-tokyo': {
+    name: 'Yashida Estate',
+    place: 'Shirokanedai, Minato, Tokyo',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [35.635, 139.726],
+  },
+  'yashida-house-nagasaki': {
+    name: 'Yashida House',
+    place: 'Fukahori, Nagasaki',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [32.6862, 129.8262],
+  },
+  'yashida-mountain-facility': {
+    name: 'Yashida Facility',
+    place: 'Ani, Kitaakita, Akita',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [39.9248, 140.539],
+  },
   zloda: {
     name: 'Zloda',
     place: 'Vitebsk Region',
@@ -4415,6 +4492,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.6755, -74.0115],
     approximate: true,
+  },
+  'zojo-ji': {
+    name: 'Zōjō-ji',
+    place: 'Shiba Park, Minato, Tokyo',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [35.6575, 139.7484],
   },
 } as const satisfies Record<string, LocationInput>;
 
