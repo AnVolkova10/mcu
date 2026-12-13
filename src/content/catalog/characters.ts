@@ -135,6 +135,16 @@ export const characters = {
     origin: 'New York City',
     bio: "Mayor of New York, elected with Silvermane's money, who turns on him by campaigning against Prohibition and tipping off the police. He wins re-election in 1933.",
   },
+  algrim: {
+    name: 'Algrim',
+    alias: 'Kurse',
+    color: '#fe5100',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['dark-elves'],
+    origin: 'Svartalfheim',
+    bio: "Malekith's lieutenant, who escapes with him around 2988 BC. In 2013 he gives his life to become Kurse, the last of the Kursed, lets the Asgardians take him prisoner, breaks out of their dungeons to bring down the palace's defenses and kills Frigga; on the Dark World Loki destroys him with one of his own grenades.",
+  },
   'alicia-masters': {
     name: 'Alicia Masters',
     color: '#d6a77a',
@@ -636,6 +646,15 @@ export const characters = {
         'In the animated series he builds Master Mold, which turns against him. Later Master Mold captures him, and he blows up its base with himself inside. In 1997 the X-Men find him with a backup Master Mold in the Sahara; Bastion makes him the first Prime Sentinel, and he survives his fall in Madripoor.',
     },
   },
+  bor: {
+    name: 'Bor',
+    color: '#f0de99',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['asgard'],
+    origin: 'Asgard',
+    bio: "King of Asgard before his son Odin. Around 2988 BC he leads the armies of Asgard against Malekith's Dark Elves on their own world, takes the Aether from Malekith during the Convergence and, unable to destroy it, orders it buried where no one will ever find it.",
+  },
   bova: {
     name: 'Bova',
     color: '#a16207',
@@ -1064,7 +1083,7 @@ export const characters = {
     role: 'civilian',
     status: 'alive',
     factions: [],
-    bio: 'Political science student who interns for Jane Foster for six college credits. In 2010, in New Mexico, she tasers Thor the night he falls from the sky.',
+    bio: 'Political science student who interns for Jane Foster for six college credits. In 2010, in New Mexico, she tasers Thor the night he falls from the sky. In 2013, in London, with an intern of her own, Ian Boothby, she leads Jane to the portals of the Convergence, gets Selvig out of a psychiatric hospital and helps plant his spikes in Greenwich.',
   },
   daredevil: {
     name: 'Matt Murdock',
@@ -1469,7 +1488,7 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: ['shield'],
-    bio: "Astrophysicist and Jane Foster's mentor, who taught at a university with her father and grew up with the Norse myths. In 2010, in New Mexico, he gets Thor out of S.H.I.E.L.D. custody as \"Dr. Donald Blake\", and afterwards Nick Fury asks him to study the Tesseract, while Loki whispers in his ear. In 2012 Loki enslaves him with his scepter and has him build the device that opens a portal over Manhattan for the Chitauri; freed, he tells Natasha Romanoff how to close it, and he hands the Tesseract to Thor to take to Asgard.",
+    bio: "Astrophysicist and Jane Foster's mentor, who taught at a university with her father and grew up with the Norse myths. In 2010, in New Mexico, he gets Thor out of S.H.I.E.L.D. custody as \"Dr. Donald Blake\", and afterwards Nick Fury asks him to study the Tesseract, while Loki whispers in his ear. In 2012 Loki enslaves him with his scepter and has him build the device that opens a portal over Manhattan for the Chitauri; freed, he tells Natasha Romanoff how to close it, and he hands the Tesseract to Thor to take to Asgard. In 2013, still shaken by Loki's control, he is arrested for running naked around Stonehenge; freed from a psychiatric hospital in London by Darcy and Ian, he helps Thor defeat Malekith in Greenwich with his gravimetric spikes.",
   },
   'erik-the-red': {
     name: 'Erik the Red',
@@ -1537,7 +1556,7 @@ export const characters = {
     status: 'deceased',
     factions: ['asgard', 'warriors-three'],
     origin: 'Asgard (Nine Realms)',
-    bio: "One of the Warriors Three, Thor's friends. In 2010 he is badly wounded in Jotunheim, and he goes to Earth with Sif to bring Thor home.",
+    bio: "One of the Warriors Three, Thor's friends. In 2010 he is badly wounded in Jotunheim, and he goes to Earth with Sif to bring Thor home. In 2013 he fights on Vanaheim and flies the skiff on which Thor, Jane and Loki escape Asgard.",
   },
   'farley-stillwell': {
     name: 'Farley Stillwell',
@@ -1677,7 +1696,7 @@ export const characters = {
     status: 'deceased',
     factions: ['asgard'],
     origin: 'Asgard (Nine Realms)',
-    bio: "Queen of Asgard, Odin's wife and the mother of Thor and Loki. In 2010 she keeps watch at Odin's bedside during the Odinsleep while Loki rules, and is there when Loki kills Laufey.",
+    bio: "Queen of Asgard, Odin's wife and the mother of Thor and Loki. In 2010 she keeps watch at Odin's bedside during the Odinsleep while Loki rules, and is there when Loki kills Laufey. In 2012 she sees Loki sentenced to the dungeons, and in 2013 she still visits him there through an illusion; she dies hiding Jane Foster from Malekith, run through by Kurse.",
   },
   fury: {
     name: 'Nick Fury',
@@ -1995,7 +2014,7 @@ export const characters = {
     status: 'deceased',
     factions: ['asgard'],
     origin: 'Asgard (Nine Realms)',
-    bio: "Gatekeeper of Asgard, who sees and hears across the Nine Realms from the end of the Bifröst. In 2010 he lets Sif and the Warriors Three go to Earth against King Loki's orders; Loki freezes him with the Casket of Ancient Winters, but he breaks free in time to bring Thor home.",
+    bio: "Gatekeeper of Asgard, who sees and hears across the Nine Realms from the end of the Bifröst. In 2010 he lets Sif and the Warriors Three go to Earth against King Loki's orders; Loki freezes him with the Casket of Ancient Winters, but he breaks free in time to bring Thor home. In 2013 he loses sight of Jane Foster during the Convergence, brings down a cloaked Dark Elf ship during the attack on Asgard, and commits treason to help Thor take Jane away.",
   },
   'heinz-kruger': {
     name: 'Heinz Kruger',
@@ -2077,7 +2096,7 @@ export const characters = {
     status: 'deceased',
     factions: ['asgard', 'warriors-three'],
     origin: 'Asgard (Nine Realms)',
-    bio: "One of the Warriors Three, Thor's friends. In 2010 he fights beside Thor in Jotunheim and goes to Earth with Sif to bring him home.",
+    bio: "One of the Warriors Three, Thor's friends. In 2010 he fights beside Thor in Jotunheim and goes to Earth with Sif to bring him home. In 2013, after the last battle of the war for the Nine Realms, he stays on Vanaheim, his home.",
   },
   'homer-ai': {
     name: 'H.O.M.E.R. (Heuristically Operative Matrix Emulation Rostrum)',
@@ -2148,6 +2167,14 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "Hypnotist in the service of the Mandarin. She sinks the Russian submarine Prometheus with its crew under her spell, lures Rachel Carpenter to trap Iron Man and hides a spell in the Mandarin's diary.",
+  },
+  'ian-boothby': {
+    name: 'Ian Boothby',
+    color: '#dd60f1',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: "Darcy Lewis's unpaid intern in London. In 2013 he helps her and Jane Foster chase the anomalies of the Convergence, poses as Erik Selvig's son to get him out of a psychiatric hospital, and plants Selvig's spikes in Greenwich, where he saves Darcy from three Dark Elves.",
   },
   'ian-quinn': {
     name: 'Ian Quinn',
@@ -2291,7 +2318,7 @@ export const characters = {
     role: 'hero',
     status: 'deceased',
     factions: [],
-    bio: 'Astrophysicist who studies the bridges between worlds. In 2010, chasing a storm outside Puente Antiguo, New Mexico, she runs over Thor, just banished from Asgard; S.H.I.E.L.D. seizes her research, she drives him to his hammer, and after he leaves she keeps looking for a way to reach him. In 2012, after Loki takes Selvig, S.H.I.E.L.D. moves her to a remote observatory in Tromsø.',
+    bio: "Astrophysicist who studies the bridges between worlds. In 2010, chasing a storm outside Puente Antiguo, New Mexico, she runs over Thor, just banished from Asgard; S.H.I.E.L.D. seizes her research, she drives him to his hammer, and after he leaves she keeps looking for a way to reach him. In 2012, after Loki takes Selvig, S.H.I.E.L.D. moves her to a remote observatory in Tromsø. In 2013, in London, she absorbs the Aether through a portal of the Convergence; Thor takes her to Asgard, Malekith draws it out of her on the Dark World, and in Greenwich she helps Thor defeat him with Erik Selvig's spikes.",
   },
   'janet-ruiz-noir': {
     name: 'Janet Ruiz',
@@ -3004,6 +3031,15 @@ export const characters = {
     factions: ['x-men', 'genosha-council'],
     origin: "Sinister's Bio-Vault",
     bio: "Clone of Jean Grey made by Mister Sinister; when he switched them, no one knows. As Scott Summers's wife she has their son, Nathan, then Sinister turns her into the Goblin Queen, until Jean frees her. She takes the name Madelyne Pryor, joins Genosha's council and dies when the island is destroyed.",
+  },
+  malekith: {
+    name: 'Malekith',
+    color: '#6b61c4',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['dark-elves'],
+    origin: 'Svartalfheim',
+    bio: 'Leader of the Dark Elves, who seeks to turn the universe back into the darkness before light with the Aether. Around 2988 BC Bor takes the Aether from him during the Convergence, and he sleeps aboard his ship with the last of his people for five thousand years; in 2013 its return wakes him: he attacks Asgard, draws the Aether out of Jane Foster on the Dark World and unleashes it in Greenwich, until Thor sends him back to the Dark World, where his own ship crushes him.',
   },
   mandarin: {
     name: 'The Mandarin',
@@ -3930,6 +3966,14 @@ export const characters = {
     factions: ['kingpin-syndicate', 'insidious-six'],
     bio: "The Kingpin's thug in rhino armor. He steals the Prometheum X from John Jameson's crashed shuttle, and later fights Spider-Man beside the Shocker.",
   },
+  richard: {
+    name: 'Richard',
+    color: '#b1cc46',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: "Jane Foster's date in London. In 2013 Darcy Lewis interrupts their lunch, and his call to ask her out again somehow reaches her on the Dark World, where it helps her and Thor find a portal home.",
+  },
   'richard-fisk': {
     name: 'Richard Fisk',
     color: '#e5e7eb',
@@ -4263,7 +4307,7 @@ export const characters = {
     status: 'alive',
     factions: ['asgard'],
     origin: 'Asgard (Nine Realms)',
-    bio: "Asgardian warrior and Thor's friend since childhood, one of the fiercest warriors of her realm. In 2010 she fights beside him in Jotunheim and goes to Earth with the Warriors Three to bring him home, where they take on the Destroyer. In 2014 she comes to Earth after Lorelei and takes her back to Asgard with Coulson's help.",
+    bio: "Asgardian warrior and Thor's friend since childhood, one of the fiercest warriors of her realm. In 2010 she fights beside him in Jotunheim and goes to Earth with the Warriors Three to bring him home, where they take on the Destroyer. In 2013 she fights the marauders on Vanaheim and the prisoners' riot in Asgard, helps Thor escape with Jane and Loki, and with Volstagg entrusts the Aether to the Collector. In 2014 she comes to Earth after Lorelei and takes her back to Asgard with Coulson's help.",
   },
   'silver-sable': {
     name: 'Silver Sable',
@@ -4398,7 +4442,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616':
-        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York. In 2014 he rides a train through the Italian Alps as Coulson's team hunts a Cybertek package.",
+        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York. In 2013, in a psychiatric hospital in London, Erik Selvig borrows his shoe to explain the Convergence, and he asks for it back. In 2014 he rides a train through the Italian Alps as Coulson's team hunts a Cybertek package.",
       'earth-10005':
         "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':
@@ -4570,6 +4614,15 @@ export const characters = {
     factions: ['skrulls', 'shield'],
     origin: 'Skrullos (Cosmic)',
     bio: 'Skrull general and shapeshifter who allied with Carol Danvers and Nick Fury to protect Skrull refugees.',
+  },
+  'taneleer-tivan': {
+    name: 'Taneleer Tivan',
+    alias: 'The Collector',
+    color: '#14b9b2',
+    role: 'cosmic',
+    status: 'alive',
+    factions: [],
+    bio: 'The Collector, who keeps living creatures and relics from across the galaxy in his museum. In 2013 Sif and Volstagg entrust him with the Aether, since the Tesseract is already in Asgard, and as they leave he says: "One down. Five to go."',
   },
   tattoo: {
     name: 'Tattoo',
@@ -5015,7 +5068,7 @@ export const characters = {
     status: 'deceased',
     factions: ['asgard', 'warriors-three'],
     origin: 'Asgard (Nine Realms)',
-    bio: "One of the Warriors Three, Thor's friends, with an appetite to match his size. In 2010 he fights beside Thor in Jotunheim and goes to Earth with Sif to bring him home.",
+    bio: "One of the Warriors Three, Thor's friends, with an appetite to match his size. In 2010 he fights beside Thor in Jotunheim and goes to Earth with Sif to bring him home. In 2013 he fights on Vanaheim, holds off the guards so that Thor can escape Asgard, and with Sif entrusts the Aether to the Collector.",
   },
   'vuk-dbari': {
     name: 'Vuk',

@@ -67,6 +67,63 @@ const sanctuaryRock = /* glsl */ `
   }
 `;
 
+/**
+ * The Dark World: black volcanic sand and gravel, dunes combed by the wind, ash blowing across it and, here and there,
+ * a lava field still glowing. `uStill` stops its ground from turning, for the shapes that turn the whole world instead.
+ */
+const ashWaste = /* glsl */ `
+  uniform float uStill;
+  ${spin}
+  ${cells}
+  void main() {
+    vec3 n = normalize(vPos);
+    vec3 g = spinY(n, uTime * 0.008 * (1.0 - uStill));
+    float ground = fbm(g * 3.5 + uSeed);
+    float dunes = fbm(vec3(g.x * 9.0, g.y * 2.5, g.z * 9.0) + uSeed * 2.0);
+    vec3 sand = mix(vec3(0.01, 0.01, 0.012), vec3(0.06, 0.056, 0.062), ground);
+    sand = mix(sand, vec3(0.1, 0.095, 0.1), smoothstep(0.55, 0.8, dunes) * 0.5);
+    vec2 c = cells(g * 5.0 + uSeed);
+    float lava = (1.0 - smoothstep(0.0, 0.045, c.y - c.x)) * smoothstep(0.6, 0.72, fbm(g * 2.4 + uSeed + 3.0));
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    vec3 col = sand * (0.18 + 0.9 * light);
+    float ash = smoothstep(0.55, 0.85, fbm(vec3(g.x * 2.0 + uTime * 0.03, g.y * 6.0, g.z * 2.0) + uSeed + 9.0));
+    col = mix(col, vec3(0.16, 0.155, 0.165) * (0.3 + 0.7 * light), ash * 0.25);
+    vec3 ember = vec3(1.0, 0.3, 0.05) * lava * (0.75 + 0.35 * sin(uTime * 1.3 + c.x * 9.0)) * 1.3;
+    float edge = pow(rimOf(vNormal, vView), 3.0);
+    gl_FragColor = vec4((col + ember + uColor * edge * 0.4) * uDim, 1.0);
+  }
+`;
+
+/** Vanaheim's forest: dense canopy, winding rivers, meadows and low mist; `fires` adds its burning villages. */
+const forestOf = (fires: boolean) => /* glsl */ `
+  ${spin}
+  void main() {
+    vec3 n = normalize(vPos);
+    vec3 g = spinY(n, uTime * 0.01);
+    float canopy = fbm(g * 6.0 + uSeed);
+    float fine = fbm(g * 22.0 + uSeed * 1.7);
+    vec3 leaf = mix(vec3(0.05, 0.2, 0.07), uColor * 0.45, 0.3);
+    vec3 col = mix(vec3(0.015, 0.07, 0.03), leaf, smoothstep(0.3, 0.75, canopy * 0.7 + fine * 0.3));
+    float river = 1.0 - smoothstep(0.0, 0.011, abs(fbm(g * 2.2 + uSeed + 5.0) - 0.5));
+    col = mix(col, vec3(0.03, 0.09, 0.13), river * 0.8);
+    col = mix(col, vec3(0.22, 0.28, 0.1), smoothstep(0.72, 0.86, fbm(g * 4.0 + uSeed + 11.0)) * 0.45);
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    col *= 0.2 + light;
+    ${fires ? `float camps = step(0.6, fbm(g * 3.0 + uSeed + 7.0));
+    float smoke = smoothstep(0.5, 0.8, fbm(vec3(g.x * 7.0 + uTime * 0.05, g.y * 7.0 + uTime * 0.03, g.z * 7.0) + uSeed + 13.0)) * camps;
+    col = mix(col, vec3(0.14, 0.13, 0.13) * (0.3 + 0.7 * light), smoke * 0.7);
+    float heat = noise(g * 18.0 + uSeed);
+    float spark = smoothstep(0.76, 0.9, heat) * camps;
+    float flicker = 0.65 + 0.35 * sin(uTime * 6.0 + hash(floor(g * 18.0 + uSeed)) * 6.28);
+    col += vec3(1.0, 0.35, 0.05) * smoothstep(0.62, 0.9, heat) * camps * 0.3;
+    col += vec3(1.0, 0.5, 0.12) * spark * flicker * 2.2;` : ''}
+    float mist = smoothstep(0.55, 0.85, fbm(vec3(g.x * 3.0 + uTime * 0.02, g.y * 3.0, g.z * 3.0) + uSeed + 2.0));
+    col = mix(col, vec3(0.7, 0.78, 0.75) * (0.25 + 0.75 * light), mist * 0.3);
+    float edge = pow(rimOf(vNormal, vView), 3.0);
+    gl_FragColor = vec4((col + uColor * edge * 0.55) * uDim, 1.0);
+  }
+`;
+
 const LOOKS = {
   // The Beyonder's paradise: continents, shallow seas and clouds, all in its own color. He speeds up time there,
   // so its days pass in seconds: the ground spins by under the light and the clouds race over it.
@@ -387,6 +444,10 @@ const LOOKS = {
   // Sanctuary, Thanos's domain at the edge of the stars: the rock under his throne. Its shape, with the throne, the crags,
   // the belt of rocks and the nebula, is in Worlds.tsx.
   throne: sanctuaryRock,
+  // Svartalfheim, the Dark World: its ash waste, under the wrecks of the Dark Elf fleet (the wrecks are in Worlds.tsx).
+  'ship-graveyard': ashWaste,
+  // Vanaheim: its forest, with its villages burning.
+  'burning-forest': forestOf(true),
 } as const satisfies Record<PlanetStyle, string>;
 
 /** Asgard's golden towers and Heimdall's observatory: brighter toward their tips (a cone's and a dome's uv.y is 1 there). */
@@ -481,6 +542,18 @@ export const nebulaFragment = head + /* glsl */ `
     col += vec3(0.9, 0.85, 1.0) * smoothstep(0.78, 0.95, cloud) * 0.35;
     float a = wisps * body * 0.85;
     gl_FragColor = vec4(col * a * uDim, a);
+  }
+`;
+
+/** The Dark Elf ships: black hulls, their edges catching the light, and a dim red glow along their slits. */
+export const darkHullFragment = head + /* glsl */ `
+  varying vec2 vUv;
+  void main() {
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    vec3 hull = mix(vec3(0.012, 0.012, 0.016), vec3(0.08, 0.08, 0.09), light);
+    float slit = smoothstep(0.47, 0.5, vUv.x) * (1.0 - smoothstep(0.5, 0.53, vUv.x));
+    float edge = pow(rimOf(vNormal, vView), 2.0);
+    gl_FragColor = vec4((hull + vec3(1.0, 0.18, 0.08) * slit * 0.9 + uColor * edge * 0.35) * uDim, 1.0);
   }
 `;
 

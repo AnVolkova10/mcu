@@ -40,6 +40,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'alfred-morris-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/2/25/Alfred_Morris.png/revision/latest/scale-to-width-down/300?cb=20260712044841',
   },
+  'algrim': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6b/Algrim_Kursed.png/revision/latest/scale-to-width-down/284?cb=20140914185653',
+  },
   'alicia-masters': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/ad/Alicia_Masters.jpg/revision/latest/scale-to-width-down/300?cb=20150324031855',
     'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/6/67/Alicia_Masters_1.jpg/revision/latest?cb=20111127215019',
@@ -200,6 +203,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'bolivar-trask': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/c/cf/Bolivar_Trask-1-.png/revision/latest/scale-to-width-down/247?cb=20140220011250',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/b/bf/Bolivar_Trask.jpg/revision/latest/scale-to-width-down/300?cb=20170708002633',
+  },
+  'bor': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/62/Bor.png/revision/latest/scale-to-width-down/245?cb=20231130172425',
   },
   'bucky-barnes': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/21/Winter_Soldier_Infobox.jpg/revision/latest/scale-to-width-down/225?cb=20250425194747',
@@ -654,6 +660,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'hypnotia': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/5/5d/Hypnotia.jpg/revision/latest/scale-to-width-down/300?cb=20080801000331',
   },
+  'ian-boothby': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/42/Ian_Boothby.png/revision/latest/scale-to-width-down/203?cb=20230926032013',
+  },
   'ian-quinn': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/38/Ian_Quinn.png/revision/latest/scale-to-width-down/248?cb=20141123230337',
   },
@@ -912,6 +921,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'madelyne-pryor-goblin-queen': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/3/34/Goblin_Queen_%2897%29.jpg/revision/latest/scale-to-width-down/238?cb=20250826031201',
+  },
+  'malekith': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b1/Malekith-TextlessPoster1.jpg/revision/latest/scale-to-width-down/251?cb=20231022145132',
   },
   'mandarin': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/68/Mandarin.jpg/revision/latest/scale-to-width-down/300?cb=20160520010730',
@@ -1203,6 +1215,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'rhino': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/73/Charge.jpg/revision/latest/scale-to-width-down/300?cb=20080729151836',
   },
+  'richard': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c6/Richard.jpg/revision/latest/scale-to-width-down/197?cb=20230926031703',
+  },
   'richard-fisk': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/b/b6/Richard_Fisk.png/revision/latest/scale-to-width-down/253?cb=20131014013815',
   },
@@ -1387,6 +1402,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'talos': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a1/Talos_Infobox.png/revision/latest/scale-to-width-down/186?cb=20250204001702',
+  },
+  'taneleer-tivan': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/0d/Collector_Infobox.jpg/revision/latest/scale-to-width-down/218?cb=20231022154628',
   },
   'tattoo': {
     'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/6/64/Tattoo.jpg/revision/latest/scale-to-width-down/300?cb=20090526234032',

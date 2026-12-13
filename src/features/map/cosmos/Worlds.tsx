@@ -12,7 +12,7 @@ import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { seedOf, type Body } from './layout';
 import { galaxyFragment, galaxyVertex, glassFragment, MKRAAN } from './nexusStyles';
-import { bifrostFragment, fallsFragment, islandRockFragment, moonRockFragment, nebulaFragment, PLANET_SHADERS, spireFragment, throneFragment } from './planetStyles';
+import { bifrostFragment, darkHullFragment, fallsFragment, islandRockFragment, moonRockFragment, nebulaFragment, PLANET_SHADERS, spireFragment, throneFragment } from './planetStyles';
 import { glowFragment, portalVertex, surfaceVertex } from './shaders';
 
 interface WorldProps {
@@ -637,3 +637,71 @@ export function ThroneRock({ body, dim }: WorldProps) {
     </group>
   );
 }
+
+/** One Dark Elf ship, its base at the origin and its length along +y: an Ark is a tall hull with a crossbar, a Harrow a blade. */
+function DarkShip({ ark, shader, dim }: { ark: boolean; shader: THREE.ShaderMaterialParameters; dim: number }) {
+  return ark ? (
+    <group>
+      <mesh position={[0, 0.5, 0]}>
+        <boxGeometry args={[0.12, 1, 0.2]} />
+        <shaderMaterial args={[shader]} uniforms-uDim-value={dim} />
+      </mesh>
+      <mesh position={[0, 0.72, 0]}>
+        <boxGeometry args={[0.62, 0.08, 0.12]} />
+        <shaderMaterial args={[shader]} uniforms-uDim-value={dim} />
+      </mesh>
+    </group>
+  ) : (
+    <mesh position={[0, 0.5, 0]}>
+      <boxGeometry args={[0.08, 1, 0.015]} />
+      <shaderMaterial args={[shader]} uniforms-uDim-value={dim} />
+    </mesh>
+  );
+}
+
+/** The wrecks on the Dark World: where each one stands out of the ground, how far it leans, its size in radii, Ark or Harrow. */
+const WRECKS: { way: [number, number, number]; lean: number; size: number; ark: boolean }[] = [
+  { way: [0.3, 0.75, 0.6], lean: 0.35, size: 0.32, ark: true },
+  { way: [-0.55, 0.5, 0.65], lean: -0.3, size: 0.27, ark: true },
+  { way: [0.72, 0.25, 0.65], lean: 0.5, size: 0.24, ark: true },
+  { way: [-0.2, 0.9, -0.35], lean: 0.2, size: 0.3, ark: true },
+  { way: [-0.4, -0.3, 0.86], lean: 0.45, size: 0.25, ark: true },
+  { way: [0.05, 0.62, 0.78], lean: 1.25, size: 0.2, ark: false },
+  { way: [-0.75, 0.15, 0.62], lean: 1.3, size: 0.18, ark: false },
+  { way: [0.6, 0.6, -0.5], lean: 1.2, size: 0.2, ark: false },
+  { way: [0.35, 0.1, 0.93], lean: 1.35, size: 0.17, ark: false },
+];
+
+/** How a wreck sits: its +y along the ground's normal, then leaning by `lean` about its own x. */
+const sitting = (way: [number, number, number], lean: number) =>
+  new THREE.Quaternion().setFromUnitVectors(UP, new THREE.Vector3(...way).normalize()).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), lean));
+
+/**
+ * Svartalfheim: the Dark World's black ash waste, with the wrecks of the Dark Elf fleet standing out of it, the
+ * Arks like crosses and the Harrows like blades. The ground turns with the whole world, so the wrecks stay put on it.
+ */
+export function ShipGraveyard({ body, dim }: WorldProps) {
+  const { radius } = body;
+  const turning = useRef<THREE.Group>(null);
+  const ground = useMemo(() => selfLit(body, PLANET_SHADERS['ship-graveyard'], { uStill: { value: 1 } }), [body]);
+  const hull = useMemo(() => selfLit(body, darkHullFragment), [body]);
+  const wrecks = useMemo(() => WRECKS.map(({ way, lean, size, ark }) => ({ at: new THREE.Vector3(...way).normalize().multiplyScalar(radius * 0.93), turn: sitting(way, lean), size: size * radius, ark })), [radius]);
+  useFrame((_, delta) => {
+    ground.uniforms.uTime.value += delta;
+    if (turning.current) turning.current.rotation.y += delta * 0.03;
+  });
+  return (
+    <group ref={turning}>
+      <mesh>
+        <sphereGeometry args={[radius, 64, 64]} />
+        <shaderMaterial args={[ground]} uniforms-uDim-value={dim} />
+      </mesh>
+      {wrecks.map(({ at, turn, size, ark }, i) => (
+        <group key={i} position={at} quaternion={turn} scale={size}>
+          <DarkShip ark={ark} shader={hull} dim={dim} />
+        </group>
+      ))}
+    </group>
+  );
+}
+

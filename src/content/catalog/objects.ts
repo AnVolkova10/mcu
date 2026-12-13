@@ -52,6 +52,11 @@ export const objects = {
     kind: 'technology',
     description: "Stark Industries' power source. A big one, built as a publicity stunt, powers the company's factory in Long Beach. In 2008, in a Ten Rings cave, Tony Stark builds a miniature one to keep the shrapnel out of his heart and power his first armor; back home he builds a stronger one, and Pepper Potts keeps the first in a glass case. Obadiah Stane steals the new one for his own armor, Tony survives with the first, and Pepper overloads the big one to stop Stane. In 2010 the palladium in Tony's reactor is poisoning him; Ivan Vanko, who has built one from his father's blueprints, powers his whips with it, and Tony replaces the palladium with a new element his father hid in the model of the 1974 Stark Expo. In 2012 one powers Stark Tower in New York, and Selvig's portal device draws on it until it runs on its own; the one in Tony's chest stops Loki's scepter from enslaving him.",
   },
+  'asgardian-skiff': {
+    name: 'Asgardian Skiff',
+    kind: 'aircraft',
+    description: "The flying boats of Asgard's army, with anti-gravity engines and rotary guns. In 2013 they defend the city against the Dark Elves' Harrows, and Fandral flies one out of the palace for Thor, Jane Foster and Loki, who steers it through a secret crack in the mountains to the Dark World.",
+  },
   aurora: {
     name: 'Aurora',
     kind: 'material',
@@ -65,7 +70,7 @@ export const objects = {
   bifrost: {
     name: 'Bifröst',
     kind: 'technology',
-    description: "The way between the realms, which Heimdall, the gatekeeper, opens and closes from Asgard's Rainbow Bridge; left open, its full power tears a world apart. In 2010 Odin banishes Thor to Earth through it, and Loki turns it on Jotunheim, until Thor breaks the bridge to save the giants.",
+    description: "The way between the realms, which Heimdall, the gatekeeper, opens and closes from Asgard's Rainbow Bridge; left open, its full power tears a world apart. In 2010 Odin banishes Thor to Earth through it, and Loki turns it on Jotunheim, until Thor breaks the bridge to save the giants. In 2013, rebuilt, it carries Thor to Vanaheim and back, and to London to bring Jane Foster to Asgard; after the Dark Elves' attack Odin has it closed.",
   },
   blackbird: {
     name: 'Blackbird',
@@ -206,6 +211,16 @@ export const objects = {
     name: 'Daredevil Suit',
     kind: 'weapon',
     description: 'Red leather suit with a horned mask that Matt Murdock wears as Daredevil in the Fox films. In 2002 he fights Bullseye and Wilson Fisk in it, and Elektra stabs him through it with her sai.',
+  },
+  'dark-elf-ark': {
+    name: 'Dark Elf Ark',
+    kind: 'spacecraft',
+    description: "The great warships of the Dark Elves, which carry their Harrow fighters and can cloak themselves even from Heimdall. Around 2988 BC Malekith escapes Bor's army in the last of them, where he and his people sleep for five thousand years; in 2013 he attacks Asgard from it, leaves the Dark World in it with the Aether and lands it in Greenwich, where, sent after him to the Dark World by Erik Selvig, it falls on Malekith and crushes him.",
+  },
+  'dark-elf-harrow': {
+    name: 'Dark Elf Harrow',
+    kind: 'spacecraft',
+    description: "The blade-shaped fighters of the Dark Elves, launched from their Ark. In 2013 they attack Asgard, and Malekith's crashes into the throne room; Thor steals that one to escape with Jane Foster and Loki, and knocks the head off a statue of his grandfather Bor with it.",
   },
   daystar: {
     name: 'Daystar',
@@ -357,6 +372,11 @@ export const objects = {
     kind: 'aircraft',
     description: "The glider of the Goblins. The Hobgoblin flies one when Norman Osborn hires him to kill the Kingpin, and the Green Goblin, Osborn's second self, tows a tied-up Peter Parker behind his to the George Washington Bridge. In the Raimi films it is a military prototype built by Oscorp; in 2002 Norman Osborn takes it as the Green Goblin, and on Roosevelt Island it impales him when Spider-Man dodges it. In 2004 Harry Osborn finds one in a secret room of the Osborn penthouse. In 2005 Harry Osborn rides a board-shaped one, and Venom impales him on it.",
   },
+  'gravimetric-spikes': {
+    name: 'Gravimetric Spikes',
+    kind: 'technology',
+    description: 'The devices Erik Selvig builds in London to steady the focal point of the Convergence. In 2013, taped together and planted around the Old Royal Naval College in Greenwich, they let Jane Foster and Selvig throw the Dark Elves across the worlds, send Malekith back to the Dark World piece by piece and then send his falling ship after him.',
+  },
   gravitonium: {
     name: 'Gravitonium',
     kind: 'material',
@@ -505,7 +525,7 @@ export const objects = {
   mjolnir: {
     name: 'Mjolnir',
     kind: 'weapon',
-    description: "The hammer of Thor, forged in the heart of a dying star. In 2010 Odin casts it after the banished Thor with a spell that lets only the worthy lift it; it lands in a crater in the New Mexico desert, where S.H.I.E.L.D. builds a compound around it and Thor fails to lift it, until his sacrifice before the Destroyer brings it back to his hand. In 2012 Thor brings it to Earth after Loki: Captain America's shield stops a blow of it in a forest, and in the Battle of New York Thor calls down lightning with it from the spire of the Chrysler Building. In the animated series its power fuels the blast of Galactus that destroys Ego, and Thor carries it when he and the Hulk stop a gamma plague under Detroit.",
+    description: "The hammer of Thor, forged in the heart of a dying star. In 2010 Odin casts it after the banished Thor with a spell that lets only the worthy lift it; it lands in a crater in the New Mexico desert, where S.H.I.E.L.D. builds a compound around it and Thor fails to lift it, until his sacrifice before the Destroyer brings it back to his hand. In 2012 Thor brings it to Earth after Loki: Captain America's shield stops a blow of it in a forest, and in the Battle of New York Thor calls down lightning with it from the spire of the Chrysler Building. In 2013 Thor ends the war for the Nine Realms with it on Vanaheim, scars Malekith with its lightning when he kills Frigga, strikes the Aether with it on the Dark World in vain, and fights Malekith across the worlds in Greenwich. In the animated series its power fuels the blast of Galactus that destroys Ego, and Thor carries it when he and the Hulk stop a gamma plague under Detroit.",
   },
   'mkraan-crystal': {
     name: "M'Kraan Crystal",

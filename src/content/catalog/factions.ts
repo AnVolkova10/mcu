@@ -32,6 +32,7 @@ export const factions = {
   'coven-of-chaos': { name: 'Coven of Chaos' },
   cyborgs: { name: 'Cyborgs' },
   'daily-bugle': { name: 'Daily Bugle' },
+  'dark-elves': { name: 'Dark Elves' },
   'daughters-of-the-dragon': { name: 'Daughters of the Dragon' },
   'dbari-empire': { name: "D'Bari Empire" },
   defenders: { name: 'Defenders' },

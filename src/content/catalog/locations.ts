@@ -764,9 +764,7 @@ export const locations = {
     coords: [40.7108, -73.8452],
   },
   'convergence-nexus-and-svartalfheim-wastes': {
-    name: 'Convergence Nexus & Svartalfheim Wastes',
-    place: 'Dark Realm',
-    country: 'Svartalfheim',
+    name: 'The Dark World',
     kind: 'space',
     node: 'svartalfheim',
   },
@@ -1461,6 +1459,13 @@ export const locations = {
     kind: 'earth',
     coords: [39.28, -95.0],
   },
+  'hayes-abandoned-factory': {
+    name: 'Abandoned Factory',
+    place: 'Hayes, London',
+    country: 'United Kingdom',
+    kind: 'earth',
+    coords: [51.5047, -0.424],
+  },
   'helicarrier-over-new-york-harbor': {
     name: 'S.H.I.E.L.D. Helicarrier',
     place: 'Over New York Harbor',
@@ -1764,6 +1769,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7476, -73.9724],
   },
+  'jane-foster-london-lab': {
+    name: "Jane's Lab",
+    place: 'Southwark, London',
+    country: 'United Kingdom',
+    kind: 'earth',
+    coords: [51.5055, -0.0905],
+  },
   'japanese-wedding-garden': {
     name: 'Wedding Garden',
     place: 'Lake Ashi, Hakone',
@@ -1805,6 +1817,11 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7687, -73.9905],
+  },
+  jotunheim: {
+    name: 'Jotunheim',
+    kind: 'space',
+    node: 'jotunheim',
   },
   'jotunheim-glacial-fortress': {
     name: 'Jotunheim Glacial Fortress',
@@ -3529,6 +3546,13 @@ export const locations = {
     kind: 'earth',
     coords: [55.6979, 37.6476],
   },
+  'south-bank-restaurant': {
+    name: 'Restaurant',
+    place: 'South Bank, London',
+    country: 'United Kingdom',
+    kind: 'earth',
+    coords: [51.5083, -0.1083],
+  },
   'spaulding-chemical-plant': {
     name: 'Spaulding Chemical Plant',
     place: 'Hunts Point, the Bronx',
@@ -3918,6 +3942,13 @@ export const locations = {
     kind: 'earth',
     coords: [48.5, -112.0],
   },
+  'the-gherkin': {
+    name: 'The Gherkin',
+    place: '30 St Mary Axe, City of London',
+    country: 'United Kingdom',
+    kind: 'earth',
+    coords: [51.5145, -0.0803],
+  },
   'the-grand-hotel': {
     name: 'The Grand Hotel',
     place: 'Fifth Avenue and 57th Street, Manhattan',
@@ -4221,6 +4252,11 @@ export const locations = {
     kind: 'earth',
     coords: [42.3317, -83.064],
   },
+  vanaheim: {
+    name: 'Vanaheim',
+    kind: 'space',
+    node: 'vanaheim',
+  },
   'vance-office': {
     name: "Vance's Office",
     place: 'Unnamed city (Vancouver)',
@@ -4345,6 +4381,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7164, -73.8414],
+  },
+  'west-kensington-psychiatric-hospital': {
+    name: 'Psychiatric Hospital',
+    place: 'West Kensington, London',
+    country: 'United Kingdom',
+    kind: 'earth',
+    coords: [51.4965, -0.2128],
   },
   'westchester-memorial-hospital': {
     name: 'Westchester Memorial',

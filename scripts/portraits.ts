@@ -125,6 +125,7 @@ const PAGES: Record<string, Record<string, string>> = {
   rakim: { 'earth-616': 'Rakim (War Dogs)' },
   raza: { 'earth-616': 'Raza Hamidmi al-Wazar' },
   'reed-richards': { 'earth-121698': 'Reed Richards (Earth-121698)' },
+  richard: { 'earth-616': 'Richard Madison' },
   'robbie-robertson-noir': { 'earth-96283': 'Joseph Robertson' },
   'rosalie-octavius': { 'earth-96283': 'Rosalie Octavius' },
   roshi: { 'earth-701306': 'Roshi' },
