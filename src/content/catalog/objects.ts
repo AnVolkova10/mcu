@@ -37,6 +37,11 @@ export const objects = {
     kind: 'material',
     description: 'Nearly unbreakable metal that William Stryker makes from a meteorite Team X finds in Nigeria. He bonds it to the skeleton of Logan, arms Weapon XI with it and uses it in the bullets that take Logan\'s memory. Around 2004, in the original timeline, Logan kills Lady Deathstrike with it in liquid form in the lab where he got his skeleton. In the animated series, Wolverine\'s skeleton is laced with it too, and Canada\'s Department H wants to learn how, or cut it out of him.',
   },
+  'air-force-one': {
+    name: 'Air Force One',
+    kind: 'aircraft',
+    description: "The President's plane. In 2013 Savin boards it in the Iron Patriot armor, kills the President's guards, sends President Ellis away inside the armor and blows a hole in it over Miami; Tony Stark catches the thirteen people sucked out.",
+  },
   'alien-costume': {
     name: 'Alien Costume',
     kind: 'weapon',
@@ -50,7 +55,7 @@ export const objects = {
   'arc-reactor': {
     name: 'Arc Reactor',
     kind: 'technology',
-    description: "Stark Industries' power source. A big one, built as a publicity stunt, powers the company's factory in Long Beach. In 2008, in a Ten Rings cave, Tony Stark builds a miniature one to keep the shrapnel out of his heart and power his first armor; back home he builds a stronger one, and Pepper Potts keeps the first in a glass case. Obadiah Stane steals the new one for his own armor, Tony survives with the first, and Pepper overloads the big one to stop Stane. In 2010 the palladium in Tony's reactor is poisoning him; Ivan Vanko, who has built one from his father's blueprints, powers his whips with it, and Tony replaces the palladium with a new element his father hid in the model of the 1974 Stark Expo. In 2012 one powers Stark Tower in New York, and Selvig's portal device draws on it until it runs on its own; the one in Tony's chest stops Loki's scepter from enslaving him.",
+    description: "Stark Industries' power source. A big one, built as a publicity stunt, powers the company's factory in Long Beach. In 2008, in a Ten Rings cave, Tony Stark builds a miniature one to keep the shrapnel out of his heart and power his first armor; back home he builds a stronger one, and Pepper Potts keeps the first in a glass case. Obadiah Stane steals the new one for his own armor, Tony survives with the first, and Pepper overloads the big one to stop Stane. In 2010 the palladium in Tony's reactor is poisoning him; Ivan Vanko, who has built one from his father's blueprints, powers his whips with it, and Tony replaces the palladium with a new element his father hid in the model of the 1974 Stark Expo. In 2012 one powers Stark Tower in New York, and Selvig's portal device draws on it until it runs on its own; the one in Tony's chest stops Loki's scepter from enslaving him. In 2014, after surgery to take out the shrapnel, Tony throws the one in his chest into the sea at the ruins of his Malibu house.",
   },
   'asgardian-skiff': {
     name: 'Asgardian Skiff',
@@ -307,6 +312,11 @@ export const objects = {
     kind: 'weapon',
     description: "Elektra Natchios's pair of sai. In 2002 she stabs Daredevil through the shoulder with one, and Bullseye kills her with one of them. Brought back to life, in 2004 she kills DeMarco, Kirigi and Typhoid with them.",
   },
+  extremis: {
+    name: 'Extremis',
+    kind: 'material',
+    description: "Maya Hansen's treatment that recodes the brain's repair system so that a living thing regrows what it has lost. In 1999 it makes a plant regrow and then explode. A.I.M. turns it into a cure for injured veterans that lets them heal and burn, but bodies that reject it explode, and Aldrich Killian passes the explosions off as the Mandarin's bombings. In 2013 Killian injects Pepper Potts with it, and Tony Stark stabilizes her.",
+  },
   'eye-implant': {
     name: 'Eye Implant',
     kind: 'technology',
@@ -440,7 +450,7 @@ export const objects = {
   'iron-man-armor': {
     name: 'Iron Man Armor',
     kind: 'weapon',
-    description: "The armor of Tony Stark, Iron Man, rebuilt again and again. In 2008 he builds the first one with Ho Yinsen in a Ten Rings cave in Afghanistan and flies out in it; back home he builds a second one and a third in gold-titanium alloy painted hot rod red, and frees Gulmira in it, while Obadiah Stane has his own built from the wreck of the first. In 2010 he drops into the Stark Expo in one, fights Ivan Vanko in Monaco in a briefcase armor, wears one drunk at his birthday party, where James Rhodes takes the second one, and fights Vanko's drones at the Stark Expo in a new one. In 2012 he flies one to Stuttgart, fights Thor in a forest and restarts a Helicarrier engine in it; at Stark Tower a new one, the Mark VII, catches him when Loki throws him out of a window, and in it he carries a nuclear missile through the portal over Manhattan. In the animated series its stolen designs end up in the armors of his enemies, and the Mandarin learns who he is when it fails at the Heart of Darkness.",
+    description: "The armor of Tony Stark, Iron Man, rebuilt again and again. In 2008 he builds the first one with Ho Yinsen in a Ten Rings cave in Afghanistan and flies out in it; back home he builds a second one and a third in gold-titanium alloy painted hot rod red, and frees Gulmira in it, while Obadiah Stane has his own built from the wreck of the first. In 2010 he drops into the Stark Expo in one, fights Ivan Vanko in Monaco in a briefcase armor, wears one drunk at his birthday party, where James Rhodes takes the second one, and fights Vanko's drones at the Stark Expo in a new one. In 2012 he flies one to Stuttgart, fights Thor in a forest and restarts a Helicarrier engine in it; at Stark Tower a new one, the Mark VII, catches him when Loki throws him out of a window, and in it he carries a nuclear missile through the portal over Manhattan. In the animated series its stolen designs end up in the armors of his enemies, and the Mandarin learns who he is when it fails at the Heart of Darkness. By 2013 Tony has built dozens more, up to the Mark 42, whose pieces fly to him on command and which he can also pilot from afar; it carries him from his collapsing house in Malibu to Tennessee. On the Roxxon Norco, at his House Party Protocol, Jarvis flies all the others into battle, and then destroys them all in the Clean Slate Protocol.",
   },
   'iron-monger-armor': {
     name: 'Iron Monger Armor',
@@ -622,6 +632,11 @@ export const objects = {
     kind: 'weapon',
     description: "A silver nitrate explosive built by Scud, which Blade sticks to the back of Reinhardt's head in Prague in 1999 to keep the Bloodpack in line. Scud says it is a dud, but when Reinhardt pulls it off and tosses it to him, Blade sets it off and kills him.",
   },
+  'roxxon-norco': {
+    name: 'Roxxon Norco',
+    kind: 'watercraft',
+    description: "A Roxxon oil tanker that spilled a million gallons of crude off Pensacola, impounded in a ship graveyard. In 2013 Aldrich Killian uses it to stage President Ellis's execution, and the battle with Iron Man's armors wrecks it.",
+  },
   'selvig-portal-device': {
     name: "Selvig's Portal Device",
     kind: 'technology',
@@ -780,7 +795,7 @@ export const objects = {
   'war-machine-armor': {
     name: 'War Machine Armor',
     kind: 'weapon',
-    description: "Tony Stark's second armor, the Mark II, which James Rhodes takes from Tony's birthday party in 2010 and flies to Edwards Air Force Base. There Justin Hammer loads it with weapons, and Rhodes wears it at the Stark Expo, where Ivan Vanko takes control of it until Natasha Romanoff gives it back to him; he keeps it.",
+    description: "Tony Stark's second armor, the Mark II, which James Rhodes takes from Tony's birthday party in 2010 and flies to Edwards Air Force Base. There Justin Hammer loads it with weapons, and Rhodes wears it at the Stark Expo, where Ivan Vanko takes control of it until Natasha Romanoff gives it back to him; he keeps it. In 2013 it is painted red, white and blue and renamed the Iron Patriot. A.I.M. takes it from Rhodes, Savin wears it aboard Air Force One and sends President Ellis to the Roxxon Norco inside it, and Rhodes gets it back there.",
   },
   'web-shooters': {
     name: 'Web-Shooters',

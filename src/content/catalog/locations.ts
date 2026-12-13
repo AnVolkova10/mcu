@@ -31,6 +31,13 @@ export const locations = {
     kind: 'earth',
     coords: [14.164, 38.896],
   },
+  'air-force-one': {
+    name: 'Air Force One',
+    place: 'Over Biscayne Bay, Miami',
+    country: 'United States',
+    kind: 'earth',
+    coords: [25.715, -80.19],
+  },
   'alcatraz-island': {
     name: 'Alcatraz Island',
     place: 'San Francisco Bay, California',
@@ -287,6 +294,20 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [24.5629, -81.7756],
+  },
+  'bern-conference-hotel': {
+    name: 'Conference Hotel',
+    place: 'Bern',
+    country: 'Switzerland',
+    kind: 'earth',
+    coords: [46.9535, 7.4486],
+  },
+  'beverly-grove-hospital': {
+    name: 'Hospital',
+    place: 'Beverly Grove, Los Angeles',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.0752, -118.3811],
   },
   'bifrost-bridge': {
     name: 'Bifröst Bridge',
@@ -628,6 +649,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [25.8005, -80.1265],
+  },
+  'chattanooga-memorial-hall': {
+    name: 'Memorial Hall',
+    place: 'Chattanooga, Tennessee',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.048, -85.3056],
   },
   'chester-williams-building': {
     name: 'Chester Williams Building',
@@ -1850,6 +1878,13 @@ export const locations = {
     kind: 'earth',
     coords: [27.7172, 85.324],
   },
+  'keener-residence': {
+    name: 'Keener House',
+    place: 'Rose Hill, Tennessee',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.353, -88.718],
+  },
   'kelly-beach': {
     name: 'Beach',
     place: 'Rye, Westchester County, New York',
@@ -2129,6 +2164,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7079, -74.0017],
+  },
+  'mandarin-mansion-miami': {
+    name: "The Mandarin's Mansion",
+    place: 'Miami, Florida',
+    country: 'United States',
+    kind: 'earth',
+    coords: [25.7447, -80.2116],
   },
   'mandarins-volcanic-lair': {
     name: "The Mandarin's Base",
@@ -2568,6 +2610,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.8081, -96.6997],
   },
+  'neptunes-net': {
+    name: "Neptune's Net",
+    place: 'Malibu, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.0533, -118.9626],
+  },
   'neuherzl-monastery': {
     name: 'Neuherzl Monastery',
     place: 'Bavarian Alps',
@@ -2667,6 +2716,13 @@ export const locations = {
     coords: [48.853, 2.3499],
   },
   'nova-corps-citadel': { name: 'Nova Corps Citadel', country: 'Xandar', kind: 'space', node: 'xandar' },
+  'number-one-observatory-circle': {
+    name: 'Number One Observatory Circle',
+    place: 'Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.923, -77.0655],
+  },
   'nypd-headquarters': {
     name: 'NYPD Headquarters',
     place: 'Civic Center, Manhattan',
@@ -2780,6 +2836,13 @@ export const locations = {
     country: 'England',
     kind: 'earth',
     coords: [51.7548, -1.2544],
+  },
+  'pakistan-sweatshop': {
+    name: 'Sportswear Sweatshop',
+    place: 'Sialkot',
+    country: 'Pakistan',
+    kind: 'earth',
+    coords: [32.4868, 74.5161],
   },
   'panchos-bar': {
     name: "Pancho's Bar",
@@ -3239,6 +3302,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7932, -73.886],
   },
+  'rose-hill-tennessee': {
+    name: 'Rose Hill',
+    place: 'Chester County, Tennessee',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.3431, -88.7176],
+  },
   'rosies-desert-oasis': {
     name: "Rosie's Desert Oasis",
     place: 'Clark County, Nevada',
@@ -3266,6 +3336,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [35.5055, -108.8359],
+  },
+  'roxxon-norco': {
+    name: 'Roxxon Norco',
+    place: 'Port of Miami, Florida',
+    country: 'United States',
+    kind: 'earth',
+    coords: [25.77, -80.156],
   },
   'roxxon-refinery': {
     name: 'Roxxon Refinery',
@@ -3850,6 +3927,13 @@ export const locations = {
     country: 'Wakanda',
     kind: 'earth',
     coords: [5.3, 35.52],
+  },
+  'tcl-chinese-theatre': {
+    name: 'TCL Chinese Theatre',
+    place: 'Hollywood, Los Angeles',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.1021, -118.341],
   },
   'telethon-studio': {
     name: 'Telethon Studio',

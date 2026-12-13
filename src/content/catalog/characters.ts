@@ -104,6 +104,14 @@ export const characters = {
     factions: [],
     bio: "Supermodel and wife of MODOK. The Mandarin's warriors take her captive at Emerald Cove, in Sardinia, until she escapes and Force Works and MODOK drive them off.",
   },
+  'aldrich-killian': {
+    name: 'Aldrich Killian',
+    color: '#a33e25',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['aim'],
+    bio: "Founder of the think tank Advanced Idea Mechanics (A.I.M.). In Bern on New Year's Eve 1999, Tony Stark leaves him, still disabled, waiting on a roof. He cures himself with Maya Hansen's Extremis, turns injured veterans into Extremis soldiers, and hides the explosions of those who reject it behind a terrorist he invents, the Mandarin, played by Trevor Slattery. In 2013 he takes Pepper Potts and President Ellis, and dies on the Roxxon Norco when Pepper kills him.",
+  },
   'alethea-faber-noir': {
     name: 'Dr. Alethea Faber',
     color: '#5eead4',
@@ -1398,6 +1406,14 @@ export const characters = {
     factions: [],
     bio: 'Pureblood overlord of the Vampire Nation, centuries old, and father of Nyssa and Nomak. To rid vampires of their weaknesses he creates the Reapers, with Nomak as their first, failed carrier; in 1999 he uses Blade to hunt them in Prague, and Nomak kills him.',
   },
+  'ellen-brandt': {
+    name: 'Ellen Brandt',
+    color: '#e5339c',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['aim'],
+    bio: "An injured veteran whom Aldrich Killian recruits for Extremis. In 2013, posing as a Homeland Security agent in Rose Hill, Tennessee, she kills the sheriff to get Chad Davis's file, and dies when Tony Stark blows up a diner kitchen around her.",
+  },
   'elliot-randolph': {
     name: 'Elliot Randolph',
     color: '#b2631a',
@@ -1977,7 +1993,16 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: ['stark-industries'],
-    bio: "Tony Stark's driver and bodyguard. In 2008 he drives Tony and Pepper Potts from the plane that brings Tony back from Afghanistan to a cheeseburger and to his press conference. In 2010 he and Pepper ram Ivan Vanko with their car in Monaco, and he helps Natasha Romanoff break into Hammer Industries.",
+    bio: "Tony Stark's driver and bodyguard. In 2008 he drives Tony and Pepper Potts from the plane that brings Tony back from Afghanistan to a cheeseburger and to his press conference. In 2010 he and Pepper ram Ivan Vanko with their car in Monaco, and he helps Natasha Romanoff break into Hammer Industries. In 2013, as head of security at Stark Industries, he follows Killian's man Savin to the Chinese Theatre and ends up in a coma after an Extremis explosion; he wakes up later.",
+  },
+  'harley-keener': {
+    name: 'Harley Keener',
+    color: '#0999b2',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    origin: 'Rose Hill, Tennessee',
+    bio: "A boy from Rose Hill, Tennessee, whose father left when he was little. In 2013 Tony Stark, stranded and believed dead, hides his armor in Harley's garage; Harley helps him investigate the Rose Hill explosion and gets the suit back to him, and Tony later fills his garage with new equipment.",
   },
   'harry-osborn': {
     name: 'Harry Osborn',
@@ -2137,7 +2162,7 @@ export const characters = {
     bio: 'Gamma radiation scientist who shares his body with the Incredible Hulk.',
     variants: {
       'earth-616':
-        "In 2005 an experiment at Culver University in Virginia, part of General Ross's revival of the super-soldier program, turns him into the Hulk, and he spends five years on the run. In 2010 Ross's men find him in Brazil; he goes back to Betty Ross, tries Samuel Sterns' antidote in New York and defeats the Abomination in Harlem, and a month later he is learning to control the change in Bella Coola. In 2012, after more than a year without an incident, Natasha Romanoff finds him working as a doctor in Calcutta and brings him in to track the Tesseract; on the Helicarrier he turns into the Hulk and falls from the sky, and in the Battle of New York he turns at will and smashes Loki.",
+        "In 2005 an experiment at Culver University in Virginia, part of General Ross's revival of the super-soldier program, turns him into the Hulk, and he spends five years on the run. In 2010 Ross's men find him in Brazil; he goes back to Betty Ross, tries Samuel Sterns' antidote in New York and defeats the Abomination in Harlem, and a month later he is learning to control the change in Bella Coola. In 2012, after more than a year without an incident, Natasha Romanoff finds him working as a doctor in Calcutta and brings him in to track the Tesseract; on the Helicarrier he turns into the Hulk and falls from the sky, and in the Battle of New York he turns at will and smashes Loki. In 2014 Tony Stark tells him the whole story of the Mandarin, and he falls asleep at the start.",
       'earth-92131':
         'In the animated series Bruce Banner was caught in the blast of a gamma test in New Mexico, years before 1996, while pushing Rick Jones to safety, and turns into the Hulk when provoked. In 1995 he fights the Thing in New York, where Doctor Doom learns who he is, the Leader throws him and Iron Man back to the time of the dinosaurs, and at the gamma bomb test he shields his younger self. In 1996 the Hulkbusters chase him across the country, and after a Nutrient Bath splits him from the Hulk and merges them again, he turns into a grey Hulk.',
     },
@@ -2360,7 +2385,7 @@ export const characters = {
     role: 'secondary',
     status: 'deceased',
     factions: ['stark-industries', 'artificial-intelligences'],
-    bio: "Tony Stark's artificial intelligence, who runs his house in Malibu. In 2008 he helps Tony build and fly his new armors. In 2010 he helps Tony find and synthesize a new element for his arc reactor. In 2012 he runs Stark Tower in New York, hacks S.H.I.E.L.D.'s files for Tony from the Helicarrier, and flies with him through the portal over Manhattan.",
+    bio: "Tony Stark's artificial intelligence, who runs his house in Malibu. In 2008 he helps Tony build and fly his new armors. In 2010 he helps Tony find and synthesize a new element for his arc reactor. In 2012 he runs Stark Tower in New York, hacks S.H.I.E.L.D.'s files for Tony from the Helicarrier, and flies with him through the portal over Manhattan. In 2013 he flies the Mark 42 from Malibu to Tennessee, traces the Mandarin to Miami and leads the House Party Protocol on the Roxxon Norco before destroying every armor.",
   },
   'jason-stryker': {
     name: 'Jason Stryker',
@@ -3242,6 +3267,14 @@ export const characters = {
         "In the Raimi films her husband, Ben, is killed in 2002. That autumn the Green Goblin attacks her at home while she prays, and she ends up in the hospital. In 2004 the bank takes her house, Doctor Octopus takes her hostage during a robbery, and Spider-Man saves her; Peter confesses to her that he let Ben's killer go. In 2005 she gives Peter her engagement ring for Mary Jane and tells him that revenge is like a poison.",
     },
   },
+  'maya-hansen': {
+    name: 'Maya Hansen',
+    color: '#88b463',
+    role: 'anti-hero',
+    status: 'deceased',
+    factions: ['aim'],
+    bio: "Botanist and biological DNA coder who invents Extremis and spends New Year's Eve 1999 with Tony Stark in Bern. She takes Aldrich Killian's money and runs a team of 40 at A.I.M.; in 2013 she helps him take Pepper Potts to make Tony fix Extremis, turns against him, and he shoots her.",
+  },
   mccabe: {
     name: 'McCabe',
     color: '#ca8a04',
@@ -3734,7 +3767,7 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['stark-industries'],
-    bio: "Tony Stark's personal assistant. In 2008 she helps him swap the reactor in his chest and keeps the first one in a glass case, finds Obadiah Stane's betrayal in his files and overloads the big arc reactor to stop him. In 2010 Tony makes her CEO of Stark Industries, and at the Stark Expo she has Justin Hammer arrested. In 2012 she celebrates with Tony the night Stark Tower lights up on its own reactor, and leaves for Washington the night Coulson brings him the Avengers files.",
+    bio: "Tony Stark's personal assistant. In 2008 she helps him swap the reactor in his chest and keeps the first one in a glass case, finds Obadiah Stane's betrayal in his files and overloads the big arc reactor to stop him. In 2010 Tony makes her CEO of Stark Industries, and at the Stark Expo she has Justin Hammer arrested. In 2012 she celebrates with Tony the night Stark Tower lights up on its own reactor, and leaves for Washington the night Coulson brings him the Avengers files. In 2013 she turns down Aldrich Killian's Extremis; he kidnaps her and injects her with it, she survives a 200-foot fall and kills him, and Tony stabilizes her.",
   },
   pietro: {
     name: 'Pietro Maximoff',
@@ -3758,6 +3791,14 @@ export const characters = {
     status: 'alive',
     factions: ['x-factor', 'x-men', 'mutants'],
     bio: "Mutant with power over magnetism, Magneto's daughter, raised by Charles Xavier and once an X-Man. As a member of X-Factor, the government's team of mutants, she is found there by Iceman and later held by the Phalanx. In 1998 Val Cooper dismisses her from X-Factor, she destroys Danger, and she fights beside the X-Men again.",
+  },
+  'president-ellis': {
+    name: 'President Ellis',
+    color: '#5163ff',
+    role: 'secondary',
+    status: 'alive',
+    factions: [],
+    bio: 'President of the United States. In 2013 he rebrands War Machine as the Iron Patriot against the Mandarin, and is taken from Air Force One sealed in the Iron Patriot armor, to be burned on live television aboard the Roxxon Norco, until James Rhodes frees him.',
   },
   'president-mckenna': {
     name: 'President McKenna',
@@ -4162,6 +4203,14 @@ export const characters = {
     origin: 'The Savage Land, Antarctica',
     bio: 'Physician infected by mutant pterodactyl genetic parasites who transforms into a winged predatory bio-drainer when absorbing the life energy of other mutants.',
   },
+  savin: {
+    name: 'Savin',
+    color: '#f7806c',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['aim'],
+    bio: "Aldrich Killian's Extremis enforcer. In 2013 he hands Extremis to Taggart before the Chinese Theatre blows up, leads the helicopters that destroy Tony Stark's house, hunts Tony in Rose Hill, and takes the Iron Patriot armor aboard Air Force One to kidnap President Ellis, where Tony kills him.",
+  },
   'scarlet-witch': {
     name: 'Wanda Maximoff',
     alias: 'Scarlet Witch',
@@ -4442,7 +4491,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616':
-        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York. In 2013, in a psychiatric hospital in London, Erik Selvig borrows his shoe to explain the Convergence, and he asks for it back. In 2014 he rides a train through the Italian Alps as Coulson's team hunts a Cybertek package.",
+        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York. In 2013, in a psychiatric hospital in London, Erik Selvig borrows his shoe to explain the Convergence, and he asks for it back. In December 2013 he judges a Christmas beauty pageant in Tennessee while Tony Stark hides in a TV van outside. In 2014 he rides a train through the Italian Alps as Coulson's team hunts a Cybertek package.",
       'earth-10005':
         "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':
@@ -4876,6 +4925,14 @@ export const characters = {
     origin: 'North America (2055, Earth-92131)',
     bio: 'Time-traveling mutant who opens his way through time by draining life energy. Master Mold sends him from 2055 to kill the young Charles Xavier at Bard College in 1959, until a message from his future self makes him give up.',
   },
+  'trevor-slattery': {
+    name: 'Trevor Slattery',
+    color: '#a63fda',
+    role: 'secondary',
+    status: 'alive',
+    factions: [],
+    bio: "English stage actor whom Aldrich Killian pays in drugs, plastic surgery and a palace in Miami to play the Mandarin, the terrorist who claims the explosions of Killian's Extremis soldiers. In 2013 Tony Stark finds him there, and he is arrested.",
+  },
   'trish-tilby': {
     name: 'Trish Tilby',
     color: '#f472b6',
@@ -5005,6 +5062,14 @@ export const characters = {
     factions: ['council-of-nine'],
     origin: 'United States',
     bio: 'Mentor of Jack Thompson and government agent of the Council of Nine. Whitney Frost kills him in 1947.',
+  },
+  'vice-president-rodriguez': {
+    name: 'Vice President Rodriguez',
+    color: '#b6770b',
+    role: 'villain',
+    status: 'alive',
+    factions: [],
+    bio: "Vice President of the United States who sides with Aldrich Killian, who promises Extremis to give his daughter back her leg, so that he would take power when President Ellis dies. In 2013 he ignores Tony Stark and James Rhodes's warning during his Christmas dinner, and is arrested.",
   },
   'victor-creed': {
     name: 'Victor Creed',

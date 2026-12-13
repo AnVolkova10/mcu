@@ -36,6 +36,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'alana-ulanova': [
     { actor: 'Sarah Douglas', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true, photo: '/76YfRJyQodMIBiuO33slvSYEQhS.jpg' },
   ],
+  'aldrich-killian': [
+    { actor: 'Guy Pearce', universe: 'earth-616', productions: ['iron-man-3'], photo: '/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg' },
+  ],
   'alethea-faber-noir': [
     { actor: 'Amy Aquino', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/59E061EJyEl2CLcBd12p9Vi7q0B.jpg' },
   ],
@@ -428,6 +431,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'eli-damaskinos': [
     { actor: 'Thomas Kretschmann', universe: 'earth-26320', productions: ['blade-ii'], photo: '/7M0P39a3CVA22dJyv5YQEkTThU7.jpg' },
   ],
+  'ellen-brandt': [
+    { actor: 'Stephanie Szostak', universe: 'earth-616', productions: ['iron-man-3'], photo: '/ejqFLxGCQ2CTRr63P4qgqVTpAFP.jpg' },
+  ],
   'elliot-randolph': [
     { actor: 'Peter MacNicol', universe: 'earth-616', productions: ['agents-of-shield-s1'], photo: '/8gizugTP8hykdfBkOY0Qg0aqpiP.jpg' },
   ],
@@ -614,7 +620,10 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Ryan Reynolds', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/trzgptffGvAlAT6MEu01fz47cLW.jpg' },
   ],
   'happy-hogan': [
-    { actor: 'Jon Favreau', universe: 'earth-616', productions: ['iron-man', 'iron-man-2'], photo: '/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg' },
+    { actor: 'Jon Favreau', universe: 'earth-616', productions: ['iron-man-3', 'iron-man', 'iron-man-2'], photo: '/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg' },
+  ],
+  'harley-keener': [
+    { actor: 'Ty Simpkins', universe: 'earth-616', productions: ['iron-man-3'], photo: '/wrcCDIekFJhdWxqMdPFSiO8zjkK.jpg' },
   ],
   'harry-osborn': [
     { actor: 'James Franco', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-3', 'spider-man-2'], photo: '/bjmAntHGiibLZixH8nTNVBzaFQn.jpg' },
@@ -645,7 +654,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'David Warner', universe: 'earth-92131', productions: ['spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/AlsZcAY2c4chfOxMW69gHQzH1B2.jpg' },
   ],
   'ho-yinsen': [
-    { actor: 'Shaun Toub', universe: 'earth-616', productions: ['iron-man'], photo: '/6fuJ9D50bYuMAhrlEgVqzgqF0LU.jpg' },
+    { actor: 'Shaun Toub', universe: 'earth-616', productions: ['iron-man-3', 'iron-man'], photo: '/6fuJ9D50bYuMAhrlEgVqzgqF0LU.jpg' },
   ],
   'hobgoblin': [
     { actor: 'Mark Hamill', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3'], voice: true, photo: '/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg' },
@@ -730,7 +739,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Paul Levesque', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/gOeQvjY8B9E81f3hDjOTmxx9ig4.jpg' },
   ],
   'jarvis-ai': [
-    { actor: 'Paul Bettany', universe: 'earth-616', productions: ['iron-man', 'iron-man-2', 'the-avengers'], voice: true, photo: '/awlH20l93cgHOIDPNP6FCnGuIJy.jpg' },
+    { actor: 'Paul Bettany', universe: 'earth-616', productions: ['iron-man', 'iron-man-2', 'the-avengers', 'iron-man-3'], voice: true, photo: '/awlH20l93cgHOIDPNP6FCnGuIJy.jpg' },
   ],
   'jason-stryker': [
     { actor: 'Michael Reid MacKay', universe: 'earth-10005', productions: ['x2'], photo: '/saOH793fvLOPlvx8YVGdFT2orA4.jpg' },
@@ -1000,6 +1009,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Linda Gary', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3'], voice: true, photo: '/6HVYuYlTJ5KsAV5ivXgjxcEocMp.jpg' },
     { actor: 'Julie Bennett', universe: 'earth-92131', productions: ['spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/eUq768AdZsXCa7UTyaUV7Yx4VLq.jpg' },
   ],
+  'maya-hansen': [
+    { actor: 'Rebecca Hall', universe: 'earth-616', productions: ['iron-man-3'], photo: '/coC58ANiDbqRIyle5zEl9QDektf.jpg' },
+  ],
   'mccabe': [
     { actor: 'Colin Cunningham', universe: 'earth-701306', productions: ['elektra-2005'], photo: '/5ooKQ9tpLZDtDc5dHeREdvAWAOJ.jpg' },
   ],
@@ -1162,7 +1174,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Hayley Atwell', universe: 'earth-616', productions: ['agent-carter-s2', 'captain-america-the-first-avenger', 'agents-of-shield-s2', 'one-shot-agent-carter', 'agent-carter-s1', 'captain-america-the-winter-soldier'], photo: '/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg' },
   ],
   'pepper-potts': [
-    { actor: 'Gwyneth Paltrow', universe: 'earth-616', productions: ['iron-man', 'iron-man-2', 'the-avengers'], photo: '/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg' },
+    { actor: 'Gwyneth Paltrow', universe: 'earth-616', productions: ['iron-man', 'iron-man-2', 'the-avengers', 'iron-man-3'], photo: '/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg' },
   ],
   'pietro': [
     { actor: 'Aaron Taylor-Johnson', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'avengers-age-of-ultron'], photo: '/pFtHhih2XEaFaD3qOFyQW6q83br.jpg' },
@@ -1170,6 +1182,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'polaris-lorna-dane': [
     { actor: 'Carolina Ravassa', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/uMSIPlQT8OGdlDTbavjwqy3LV0B.jpg' },
+  ],
+  'president-ellis': [
+    { actor: 'William Sadler', universe: 'earth-616', productions: ['iron-man-3'], photo: '/rWeb2kjYCA7V9MC9kRwRpm57YoY.jpg' },
   ],
   'president-mckenna': [
     { actor: 'Cotter Smith', universe: 'earth-10005', productions: ['x2'], photo: '/dmz3uYC2XLMulmvQYzqGVaqLmRw.jpg' },
@@ -1289,6 +1304,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'santiago': [
     { actor: 'José María Yázpik', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/GEV4PnIhxAAPxIHvsyhdLUjnSv.jpg' },
   ],
+  'savin': [
+    { actor: 'James Badge Dale', universe: 'earth-616', productions: ['iron-man-3'], photo: '/lnm8Jm11btONDU7dzPk9liuMibk.jpg' },
+  ],
   'scarlet-witch': [
     { actor: 'Elizabeth Olsen', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg' },
     { actor: 'Katherine Moffat', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true, photo: '/A5BPQyzE5CVeypPCsK6nmz8nJl9.jpg' },
@@ -1379,7 +1397,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Christopher Daniel Barnes', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/dE99eEJ9F8RweONabFIzb2p57iK.jpg' },
   ],
   'stan-lee-creator': [
-    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2', 'thor', 'the-incredible-hulk', 'the-avengers', 'thor-the-dark-world', 'agents-of-shield-s1'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
+    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2', 'thor', 'the-incredible-hulk', 'the-avengers', 'thor-the-dark-world', 'iron-man-3', 'agents-of-shield-s1'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2', 'spider-man-3'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
@@ -1522,6 +1540,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Robert Downey Jr.', universe: 'earth-616', productions: ['iron-man-2', 'iron-man-3', 'iron-man', 'one-shot-the-consultant', 'the-incredible-hulk', 'the-avengers', 'spider-man-homecoming', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war'], photo: '/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg' },
     { actor: 'Robert Hays', universe: 'earth-92131', productions: ['iron-man-tas-s1', 'iron-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s5'], voice: true, photo: '/pqu0hSAdHGItjP0iqkbTg4Ocv9w.jpg' },
   ],
+  'trevor-slattery': [
+    { actor: 'Ben Kingsley', universe: 'earth-616', productions: ['iron-man-3'], photo: '/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg' },
+  ],
   'trish-tilby': [
     { actor: 'Donna Jay Fulks', universe: 'earth-92131', productions: ['x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/jesXurl3VQF32SccYx2afIAUVJo.jpg' },
   ],
@@ -1558,6 +1579,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'vernon-masters': [
     { actor: 'Kurtwood Smith', universe: 'earth-616', productions: ['agent-carter-s2'], photo: '/7dqsk4NYbNZNnmppv2zPuf1hKBn.jpg' },
+  ],
+  'vice-president-rodriguez': [
+    { actor: 'Miguel Ferrer', universe: 'earth-616', productions: ['iron-man-3'], photo: '/n6VZ8OQmozHmnJQRwR55gBH8Tl0.jpg' },
   ],
   'victor-creed': [
     { actor: 'Liev Schreiber', universe: 'earth-10005', productions: ['x-men-origins-wolverine'], photo: '/26G7QjSb5ZazgWb9XB2X6SwcILQ.jpg' },

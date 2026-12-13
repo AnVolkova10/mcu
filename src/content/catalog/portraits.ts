@@ -34,6 +34,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'akeya': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c6/Akeya_Infobox.png/revision/latest/scale-to-width-down/201?cb=20250804004240',
   },
+  'aldrich-killian': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c0/Aldrich_Killian_Infobox.jpeg/revision/latest/scale-to-width-down/199?cb=20210418203927',
+  },
   'alex-summers': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/5/59/Havok_XMFC_Textless.jpg/revision/latest/scale-to-width-down/231?cb=20240115033232',
   },
@@ -426,6 +429,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'eli-damaskinos': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/6/63/Eli_Damaskinos.jpg/revision/latest/scale-to-width-down/189?cb=20151102092148',
   },
+  'ellen-brandt': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/75/Ellen_Brandt_Profile.jpg/revision/latest/scale-to-width-down/300?cb=20210419004541',
+  },
   'elliot-randolph': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a8/Elliot_Randolph.jpg/revision/latest/scale-to-width-down/200?cb=20160121014323',
   },
@@ -597,6 +603,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'happy-hogan': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/89/Happy_Hogan_Infobox.png/revision/latest/scale-to-width-down/192?cb=20240807203350',
+  },
+  'harley-keener': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c2/Harley_Keener.png/revision/latest/scale-to-width-down/182?cb=20221203155727',
   },
   'harry-osborn': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/7/79/GGharry.jpg/revision/latest/scale-to-width-down/300?cb=20080729011743',
@@ -990,6 +999,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/ae/Auntmay.jpg/revision/latest/scale-to-width-down/300?cb=20080720215521',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/d/d0/Aunt_May.jpg/revision/latest/scale-to-width-down/300?cb=20090609215046',
   },
+  'maya-hansen': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3f/Maya.jpg/revision/latest/scale-to-width-down/182?cb=20210906013855',
+  },
   'mccabe': {
     'earth-701306': 'https://static.wikia.nocookie.net/marvelmovies/images/a/a2/McCabe.jpg/revision/latest?cb=20111224035704',
   },
@@ -1150,6 +1162,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'polaris-lorna-dane': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/e/ec/Lorna.jpg/revision/latest/scale-to-width-down/300?cb=20110211003034',
   },
+  'president-ellis': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/06/Matthew_Ellis.png/revision/latest/scale-to-width-down/194?cb=20250114171116',
+  },
   'president-mckenna': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/4/4c/PresidentMcKenna-X2.png/revision/latest/scale-to-width-down/240?cb=20140609095721',
   },
@@ -1272,6 +1287,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'sauron-karl-lykos': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/46/Sauron.png/revision/latest/scale-to-width-down/230?cb=20130914235611',
+  },
+  'savin': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/84/Coldblood.jpg/revision/latest/scale-to-width-down/240?cb=20230901194728',
   },
   'scarlet-witch': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/60/Scarlet_Witch_Infobox.jpg/revision/latest/scale-to-width-down/235?cb=20250203231704',
@@ -1479,6 +1497,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'trevor-fitzroy': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/95/Fitzroy.jpg/revision/latest/scale-to-width-down/271?cb=20131021180530',
   },
+  'trevor-slattery': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/22/TrevorSlatteryShangChi.jpeg/revision/latest/scale-to-width-down/208?cb=20231210194425',
+  },
   'trish-walker': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/80/Trish_Walker.jpg/revision/latest/scale-to-width-down/215?cb=20221120194040',
   },
@@ -1515,6 +1536,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'vernon-masters': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ae/Vernon_Masters.jpg/revision/latest/scale-to-width-down/200?cb=20160205201526',
+  },
+  'vice-president-rodriguez': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d9/Rodriguez2.png/revision/latest/scale-to-width-down/244?cb=20170214144957',
   },
   'victor-creed': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/7/7e/Sabretooth_02.jpg/revision/latest/scale-to-width-down/227?cb=20110613064951',
