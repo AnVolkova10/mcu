@@ -1302,6 +1302,18 @@ export const productions = {
     tmdbId: 76170,
     poster: '/t2wVAcoRlKvEIVSbiYDb8d0QqqS.jpg',
   },
+  'the-amazing-spider-man': {
+    kind: 'movie',
+    title: 'The Amazing Spider-Man',
+    released: '2012',
+    network: 'Columbia Pictures',
+    universe: 'earth-120703',
+    status: 'audited',
+    verified: true,
+    description: "In 2012 a spider bred from his missing father's research bites Peter Parker, a Queens high school senior, at Oscorp. After his uncle Ben is killed he becomes Spider-Man and stops his father's old partner, Curt Connors, who has turned himself into the Lizard; Gwen Stacy's father dies helping him.",
+    tmdbId: 1930,
+    poster: '/3zbb5XD0hEA8IpAcUmv1J9Rej3B.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

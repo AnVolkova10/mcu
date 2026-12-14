@@ -461,6 +461,8 @@ export const characters = {
         "In 2003 he is a New York paramedic and Cassie Webb's partner, who brings her back after she drowns. While his brother, Richard, is away he stays with Richard's wife, Mary, hides Julia, Mattie and Anya there for Cassie, and is beside Mary when her son, Peter, is born.",
       'earth-96283':
         "In the Raimi films he is May's husband, an electrician laid off at 68 after 35 years at his plant. In 2002 he tells Peter that with great power comes great responsibility, and that night, outside the New York Public Library, Flint Marko's gun goes off by accident while Marko takes his car, and Ben dies. In 2004 Peter tells him, in a dream, that he is Spider-Man no more.",
+      'earth-120703':
+        "In the Webb films he is Richard's brother and May's husband, who takes in Peter around 1999. In 2012 he tells Peter that his father believed that if you could do good things for other people you had a moral obligation to do them, and that night, out looking for Peter after an argument, he is shot by a thief Peter had let go.",
     },
   },
   'ben-reilly-noir': {
@@ -757,11 +759,13 @@ export const characters = {
     name: 'Captain Stacy',
     color: '#1d4ed8',
     role: 'secondary',
-    status: 'alive',
+    status: 'variable',
     factions: [],
     bio: 'New York police captain and the father of Gwen Stacy.',
     variants: {
       'earth-96283': "In the Raimi films, in 2005, he tells Peter and May Parker that Flint Marko, not Dennis Carradine, shot Ben Parker. He is at the crane accident that nearly kills Gwen and at Harry Osborn's funeral.",
+      'earth-120703':
+        "In the Webb films he is Captain George Stacy, Gwen's father, who hunts Spider-Man as a vigilante. In 2012 he learns that Spider-Man is Peter Parker, lets him go after the Lizard and fights beside him on the roof of Oscorp Tower, where the Lizard mortally wounds him; dying, he makes Peter promise to leave Gwen out of it.",
     },
   },
   'carol-danvers': {
@@ -1002,13 +1006,15 @@ export const characters = {
     color: '#22c55e',
     role: 'anti-hero',
     status: 'alive',
-    factions: ['esu-science-faculty'],
+    factions: ['esu-science-faculty', 'oscorp'],
     bio: "Scientist who lost an arm, and Peter Parker's teacher.",
     variants: {
       'earth-92131':
         "In the animated series he is an ESU professor and Peter Parker's teacher. He uses his Neogenic Recombinator to regrow his missing arm and turns into the Lizard, until Spider-Man turns him back; later he turns again and leads a band of lizards from the sewers, until a genetic bomb cures him. He gives the bride away at Peter's wedding, and on the Beyonder's planet, the Lizard once more, he joins the heroes when Mister Fantastic wakes his mind.",
       'earth-96283':
         "In the Raimi films, in 2002, he fires Peter Parker from his job for coming in late. In 2004 he is Peter's physics professor at Columbia and a friend of Otto Octavius, and warns Peter that he will fail him. In 2005 he examines the black substance Peter brings him and finds it is a symbiote that amplifies its host.",
+      'earth-120703':
+        "In the Webb films he is a one-armed herpetologist at Oscorp and the old partner of Peter's father, Richard, in cross-species genetics. In 2012, fired by Rajit Ratha, he tests his lizard formula on himself and becomes the Lizard; he tries to turn New York into lizards from Oscorp Tower until Spider-Man's antidote turns him back, and ends in a cell, where a man in the shadows asks him whether he told Peter the truth about his father.",
     },
   },
   'curtis-webb': {
@@ -1644,6 +1650,8 @@ export const characters = {
         "In the animated series he is Peter Parker's college classmate and dates Felicia Hardy. Dressed as Spider-Man for a frat party, he is carried off by the Spider-Slayer and unmasked on live television.",
       'earth-96283':
         "In the Raimi films he is Peter Parker's classmate at Midtown High and Mary Jane's boyfriend. In 2002 Peter, newly bitten, beats him in a fight in the cafeteria, and Mary Jane leaves him at graduation. In 2005 he is at Harry Osborn's funeral.",
+      'earth-120703':
+        "In the Webb films, in 2012, he is a bully at Midtown Science High School who beats Peter Parker and is humiliated by him on the basketball court. After Ben Parker's death he says he is sorry, and by the end he wears a Spider-Man T-shirt.",
     },
   },
   forge: {
@@ -1955,6 +1963,8 @@ export const characters = {
     bio: "Peter Parker's classmate and the daughter of Captain Stacy.",
     variants: {
       'earth-96283': "In the Raimi films she is Peter's lab partner in Dr. Connors's class at Columbia and a model. In 2005 Spider-Man saves her from a runaway crane, she gives him the key to the city and kisses him, and Peter, in the black suit, takes her to the jazz club where Mary Jane sings.",
+      'earth-120703':
+        "In the Webb films she is Peter Parker's classmate at Midtown Science High School, a senior and Curt Connors's head intern at Oscorp. In 2012 she learns that Peter is Spider-Man, makes the antidote that cures the Lizard and loses her father, who made Peter promise to leave her out of it.",
     },
   },
   hammerhead: {
@@ -3217,6 +3227,8 @@ export const characters = {
     variants: {
       'earth-688':
         "In 2003 she is pregnant, and her brother-in-law, Ben, stays with her while her husband, Richard, is away. Four weeks early she goes into labor and, after Cassie Webb draws Ezekiel Sims away, gives birth to her son, Peter, at St. Timothy's, with Ben beside her.",
+      'earth-120703':
+        'In the Webb films, around 1999, she and her husband, Richard, leave their four-year-old son, Peter, with Ben and May the night their house is broken into, and disappear.',
     },
   },
   'master-mold': {
@@ -3283,6 +3295,8 @@ export const characters = {
         "In the animated series she lives with Peter and hides the bills she cannot pay. She sets him up on a blind date with Mary Jane Watson, and is hurt when the Hobgoblin kidnaps Harry Osborn. She gives Peter her and Uncle Ben's wedding rings, and tells him that his parents were accused of being Russian spies.",
       'earth-96283':
         "In the Raimi films her husband, Ben, is killed in 2002. That autumn the Green Goblin attacks her at home while she prays, and she ends up in the hospital. In 2004 the bank takes her house, Doctor Octopus takes her hostage during a robbery, and Spider-Man saves her; Peter confesses to her that he let Ben's killer go. In 2005 she gives Peter her engagement ring for Mary Jane and tells him that revenge is like a poison.",
+      'earth-120703':
+        'In the Webb films she and her husband, Ben, take in Peter around 1999 when his parents leave him with them. In 2012 Ben is killed, and she waits up for Peter, telling him that secrets have a cost.',
     },
   },
   'maya-hansen': {
@@ -3651,6 +3665,8 @@ export const characters = {
         "In the animated series he heads Oscorp, in debt to the Kingpin. He pays for Spencer Smythe's Spider-Slayer and hires the Hobgoblin to kill Wilson Fisk. A gas explosion at Oscorp makes him the Green Goblin, a second self who learns that Peter Parker is Spider-Man and falls into limbo with Mary Jane; from there he calls his son Harry to become the Goblin, and watches Peter's wedding in rage.",
       'earth-96283':
         "In the Raimi films, in 2002, he tests Oscorp's performance enhancers on himself to save a military contract, and they give him a second self, the Green Goblin, who kills Oscorp's rivals and its board. He learns that Peter Parker is Spider-Man and dies on Roosevelt Island, impaled by his own glider, asking Peter not to tell Harry. In 2004 his image appears to Harry in a mirror and asks him to avenge him. In 2005 his image comes back to set Harry against Peter.",
+      'earth-120703':
+        "In the Webb films, in 2012, he is Oscorp's dying founder, and Rajit Ratha pushes Curt Connors's work to save him. He is not seen.",
     },
   },
   'nyssa-damaskinos': {
@@ -3948,6 +3964,14 @@ export const characters = {
     factions: ['centipede', 'inhumans'],
     bio: "Centipede's recruiter, the girl in the flower dress, who serves the Clairvoyant and Garrett and in 2014 brings Skye's photo to her father.",
   },
+  'rajit-ratha': {
+    name: 'Rajit Ratha',
+    color: '#b521af',
+    role: 'villain',
+    status: 'alive',
+    factions: ['oscorp'],
+    bio: "An Oscorp executive and Curt Connors's superior. In 2012 he presses Connors to start human trials to save the dying Norman Osborn, fires him when he refuses and takes the formula to test on veterans as a flu shot; on the Williamsburg Bridge the Lizard throws his car over the side, and Spider-Man catches it.",
+  },
   rakim: {
     name: 'Rakim',
     color: '#818cf8',
@@ -4040,6 +4064,14 @@ export const characters = {
     status: 'alive',
     factions: ['fisk-enterprises'],
     bio: "Wilson Fisk's son, who hires Peter Parker at Fisk-Tronics and frames him for selling government secrets, until Daredevil and Spider-Man prove it and he is convicted.",
+  },
+  'richard-parker': {
+    name: 'Richard Parker',
+    color: '#01d9f3',
+    role: 'secondary',
+    status: 'presumably-dead',
+    factions: ['oscorp'],
+    bio: "Peter Parker's father, a scientist who worked on cross-species genetics with Curt Connors at Oscorp and bred the spiders whose bite gives Peter his powers. Around 1999, after his study is broken into, he and his wife, Mary, leave four-year-old Peter with his brother, Ben, and vanish with his research.",
   },
   'rick-jones': {
     name: 'Rick Jones',
@@ -4498,6 +4530,8 @@ export const characters = {
         'In the animated series he is a college student who sells photos of Spider-Man to the Daily Bugle. In 1994 an alien suit bonds with him for a few days and makes him stronger and angrier, until the bell of an old church tears it off. In 1995 his mutation turns him into the Man-Spider until Mariah Crawford brings him back, and the Vulture steals his youth for a while. In 1996 he loses Mary Jane in limbo and proposes to the Mary Jane who comes back. In 1997 he marries her, learns that she is a clone, leads the heroes of the Secret Wars and the Spider-Men against Spider-Carnage, and sets off with Madame Web to find the real Mary Jane; by the end of the year they are together again in New York.',
       'earth-96283':
         "In the Raimi films, a genetically engineered spider bites him on a school trip to Columbia University in 2002, and the death of his uncle Ben teaches him that with great power comes great responsibility. That autumn, as Spider-Man, he defeats the Green Goblin, his best friend's father, and tells Mary Jane they can only be friends to keep her safe. In 2004 he starts losing his powers, gives up being Spider-Man for a while, and gets them back to stop Doctor Octopus on an elevated train and at his pier; Harry and Mary Jane learn who he is. In 2005 an alien symbiote bonds with him as a black suit and brings out his worst, until he tears it off in a bell tower; he forgives Flint Marko, who shot Ben, and loses Harry.",
+      'earth-120703':
+        "In the Webb films his parents, Richard and Mary, leave him with Ben and May around 1999, when he is four. In 2012, a senior at Midtown Science High School, he is bitten by a spider bred from his father's research at Oscorp, and his uncle Ben is shot by a thief he let go. As Spider-Man, with web-shooters of his own making, he stops his father's old partner, Curt Connors, who has turned into the Lizard, and promises the dying Captain Stacy to stay away from Gwen, a promise he hints he won't keep.",
     },
   },
   'stan-lee-creator': {
@@ -4516,6 +4550,8 @@ export const characters = {
         "In a reality where Spider-Man is a comic-book character, he is his creator. After Spider-Carnage's defeat Spider-Man visits him there and takes him web-swinging to thank him.",
       'earth-96283':
         "In the Raimi films, in 2002, he pulls a girl out of the way of falling debris when the Green Goblin attacks the World Unity Festival in Times Square. In 2004 he pulls a woman away from falling debris during Spider-Man's fight with Doctor Octopus at a bank. In 2005 he tells Peter in Times Square that one person can make a difference.",
+      'earth-120703':
+        'In the Webb films, in 2012, he is the librarian at Midtown Science High School, listening to music on headphones while Spider-Man and the Lizard fight behind him.',
       'earth-121698':
         "In the Fox Fantastic Four films, in 2005, he is Willie Lumpkin, the mailman who welcomes Reed Richards back to the Baxter Building. In 2007, as himself, he is turned away from Reed and Sue's wedding: \"Yeah, nice try, buddy.\"",
       'earth-701306':

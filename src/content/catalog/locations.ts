@@ -522,6 +522,13 @@ export const locations = {
     kind: 'earth',
     coords: [51.7, -116.1],
   },
+  'canal-street-sewers': {
+    name: 'Sewers',
+    place: 'Under Canal Street, Lower Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7192, -74.0018],
+  },
   'cape-canaveral': {
     name: 'Cape Canaveral',
     place: 'Florida',
@@ -2367,6 +2374,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.769, -73.989],
   },
+  'midtown-science-high-school': {
+    name: 'Midtown Science High School',
+    place: 'Turtle Bay, Midtown Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7542, -73.9695],
+  },
   'miles-lydon-apartment': {
     name: "Miles Lydon's Apartment",
     place: '2108 Lavaca Street, Austin',
@@ -2731,6 +2745,13 @@ export const locations = {
     coords: [40.7123, -74.0017],
     approximate: true,
   },
+  'nypd-headquarters-bowling-green': {
+    name: 'NYPD Headquarters',
+    place: 'Bowling Green, Lower Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7041, -74.0138],
+  },
   'oakland-centipede-lab': {
     name: 'Centipede Lab',
     place: 'West Oakland',
@@ -2802,6 +2823,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7215, -73.9605],
   },
+  'oscorp-tower': {
+    name: 'Oscorp Tower',
+    place: 'West 57th Street, Midtown Manhattan',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7666, -73.9836],
+  },
   'oscorp-tower-57': {
     name: 'Oscorp Building',
     place: 'East 57th Street, Midtown Manhattan',
@@ -2871,6 +2899,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7104, -73.855],
+  },
+  'parker-house-forest-hills': {
+    name: 'Parker House',
+    place: 'Forest Hills, Queens',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7262, -73.853],
   },
   'particle-physics-test-facility': {
     name: 'Particle Physics Test Facility',
@@ -3695,6 +3730,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7448, -73.8857],
+  },
+  'stacy-apartment': {
+    name: "The Stacys' Apartment",
+    place: 'West 81st Street, Upper West Side',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7829, -73.9724],
   },
   'standard-oil-depot': {
     name: 'Standard Oil Depot',
@@ -4521,6 +4563,13 @@ export const locations = {
     country: 'Great Britain',
     kind: 'earth',
     coords: [51.5196, -0.059],
+  },
+  'williamsburg-bridge': {
+    name: 'Williamsburg Bridge',
+    place: 'East River, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.7136, -73.9718],
   },
   'wonder-studios': {
     name: 'Wonder Studios',

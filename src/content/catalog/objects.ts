@@ -187,6 +187,11 @@ export const objects = {
     kind: 'relic',
     description: 'The gem that gives Cain Marko the power of the Juggernaut. A stranger takes that power with it, and once Cain gets it back he throws the gem into space.',
   },
+  'cross-species-formula': {
+    name: 'Cross-Species Formula',
+    kind: 'material',
+    description: "Curt Connors's formula with lizard DNA, completed with Richard Parker's decay rate algorithm. In 2012 it regrows a three-legged mouse's leg at Oscorp; Rajit Ratha takes it to test on veterans, Connors injects himself with it and becomes the Lizard, and he tries to spread it over New York from Oscorp Tower.",
+  },
   'cyclops-motorcycle': {
     name: "Cyclops' Motorcycle",
     kind: 'land-vehicle',
@@ -241,6 +246,11 @@ export const objects = {
     name: 'Death Seed',
     kind: 'relic',
     description: 'A gift of the Celestial Eson the Searcher. Aboard Ship, in ancient Egypt, it gives En Sabah Nur the power that makes him Apocalypse.',
+  },
+  'decay-rate-algorithm': {
+    name: 'Decay Rate Algorithm',
+    kind: 'record',
+    description: "Richard Parker's equation, the piece Curt Connors's cross-species work was missing. In 2012 Peter finds it in his father's briefcase and gives it to Connors, whose formula works with it.",
   },
   destroyer: {
     name: 'Destroyer',
@@ -372,6 +382,11 @@ export const objects = {
     kind: 'weapon',
     description: 'The cannon that Peggy Carter and Howard Stark fire at Stark Pictures to drive the Zero Matter out of Whitney Frost.',
   },
+  'ganali-device': {
+    name: 'Ganali Device',
+    kind: 'technology',
+    description: "Oscorp's machine to turn a serum into a cloud over a neighbourhood or a whole city, shelved because it could spread a toxin. In 2012 the Lizard loads it with his formula on the roof of Oscorp Tower, and Peter Parker swaps in the antidote.",
+  },
   'gh-325': {
     name: 'GH-325',
     kind: 'material',
@@ -497,6 +512,11 @@ export const objects = {
     kind: 'spacecraft',
     description: "The ship of Lilandra, princess and later Majestrix of the Shi'ar. In the Phoenix Saga the Starjammers take the M'Kraan Crystal from it, and on the Moon Jean Grey runs into its beam and dies.",
   },
+  'lizard-antidote': {
+    name: 'Lizard Antidote',
+    kind: 'material',
+    description: "The cure for Curt Connors's formula. In 2012 Gwen Stacy makes it in Oscorp's lab, her father carries it to the roof of Oscorp Tower, and its cloud turns Connors and the police officers back into men.",
+  },
   lola: {
     name: 'Lola',
     kind: 'land-vehicle',
@@ -597,6 +617,11 @@ export const objects = {
     kind: 'weapon',
     description: 'A Hydra weapon powered by Tesseract technology, found in an Inca temple in Peru in 2013 and sent to the Slingshot, which only pretends to shoot such things into the sun. In 2014 Hydra takes it from the Fridge, and Phil Coulson vaporizes John Garrett with it.',
   },
+  'peter-parker-skateboard': {
+    name: "Peter's Skateboard",
+    kind: 'land-vehicle',
+    description: "Peter Parker's skateboard in the Webb films. In 2012 he rides it at Midtown Science High School and carries it to Oscorp, where he is bitten.",
+  },
   'pumpkin-bombs': {
     name: 'Pumpkin Bombs',
     kind: 'weapon',
@@ -675,7 +700,7 @@ export const objects = {
   'spider-man-suit': {
     name: 'Spider-Man Suit',
     kind: 'weapon',
-    description: "Red and blue suit with a raised silver web that Peter Parker designs and wears as Spider-Man in the Raimi films. Its first version, in 2002, is a homemade wrestling costume with a red mask, which he still wears when he chases Ben Parker's carjacker; that autumn a Green Goblin bomb blows off half of the mask on Roosevelt Island. In 2004 Peter throws it in a trash can, a garbage man sells it to Jameson, and Peter takes it back from the Bugle to fight Doctor Octopus, losing the mask on an elevated train. In 2005 Peter falls asleep in it the night the symbiote bonds with him, and wears it again for the last fight with Venom and the Sandman.",
+    description: "Red and blue suit with a raised silver web that Peter Parker designs and wears as Spider-Man in the Raimi films. Its first version, in 2002, is a homemade wrestling costume with a red mask, which he still wears when he chases Ben Parker's carjacker; that autumn a Green Goblin bomb blows off half of the mask on Roosevelt Island. In 2004 Peter throws it in a trash can, a garbage man sells it to Jameson, and Peter takes it back from the Bugle to fight Doctor Octopus, losing the mask on an elevated train. In 2005 Peter falls asleep in it the night the symbiote bonds with him, and wears it again for the last fight with Venom and the Sandman. In the Webb films Peter makes his own in 2012, a spandex suit with a mask modeled on a luchador poster, which he lends to a boy on the Williamsburg Bridge.",
   },
   'spider-slayers': {
     name: 'Spider-Slayers',
@@ -800,7 +825,7 @@ export const objects = {
   'web-shooters': {
     name: 'Web-Shooters',
     kind: 'weapon',
-    description: "The devices on Peter Parker's wrists that shoot his webs as Spider-Man.",
+    description: "The devices on Peter Parker's wrists that shoot his webs as Spider-Man. In the Webb films Peter builds a pair in 2012 that fire biocable, the spider silk Oscorp developed.",
   },
   'whistler-garlic-spray': {
     name: "Whistler's Garlic Spray",

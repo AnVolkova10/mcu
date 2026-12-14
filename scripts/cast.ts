@@ -27,6 +27,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'anastasia-hardy': ['Mrs. Hardy'],
   'anne-weaver': ['Weaver'],
   'archangel-warren-worthington': ['Angel'],
+  'ben-parker': ['Uncle Ben'],
   'ben-urich': ['Urich'],
   'charles-xavier': ['Xavier'],
   'constance-webb': ['Constance'],
@@ -70,7 +71,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'mark-miller': ['Mark'],
   'martin-vreede': ['Chief Martin Vreede'],
   'mary-jane-clone': ['Mary Jane Watson'],
-  'may-parker': ['Aunt May Parker'],
+  'may-parker': ['Aunt May Parker', 'Aunt May'],
   medusa: ['Madam Medusa'],
   morrat: ['Warlord Morrat'],
   'nikolaos-natchios': ['Natchios'],
@@ -91,7 +92,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'silver-samurai': ['Harada'],
   'silvermane-noir': ['Finn Byrne'],
   'spider-carnage': ['Peter Parker'],
-  'stan-lee-creator': ['Pageant Judge', 'Debonair Gentleman', 'The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris', 'Man in Times Square', 'Willie Lumpkin', 'Waterhose Man', 'Rejected Wedding Guest', 'Milwaukee Man Drinking from Bottle', 'Stan the Man'],
+  'stan-lee-creator': ['School Librarian', 'Pageant Judge', 'Debonair Gentleman', 'The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris', 'Man in Times Square', 'Willie Lumpkin', 'Waterhose Man', 'Rejected Wedding Guest', 'Milwaukee Man Drinking from Bottle', 'Stan the Man'],
   'sue-storm': ['Sue Storm', 'Sue Richards'],
   'sunspot-roberto-da-costa': ['Roberto'],
   'syd-barrett': ['Sydney Barrett'],
@@ -119,6 +120,7 @@ const NOT_THEM: Record<string, readonly string[]> = {
   'miss-america-madeline-joyce': ['David Hayter'],
   'monica-rambeau': ['Azari Akbar'],
   'peggy-carter': ['Carole Ruggier'],
+  'spider-man': ['Max Charles'], // "Peter Parker (Age 4)" in The Amazing Spider-Man, the child
   'stan-lee-creator': ['Grant Curtis', 'Dave Kiner'], // Kiner is "Man" in The Incredible Hulk, which matches "The Man"
   'steve-rogers': ['Kathy Garver'],
   'vanessa-brooks': ['Sonja Bennett'], // TMDB credits Vanessa Sims of Blade: The Series as "Vanessa Brooks"

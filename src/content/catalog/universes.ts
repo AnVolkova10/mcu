@@ -82,6 +82,14 @@ export const universes = {
     description:
       "The reality of Tim Story's Fantastic Four films, where a cosmic storm on Victor von Doom's space station gives Reed Richards, Sue and Johnny Storm and Ben Grimm their powers and turns Victor's body to metal.",
   },
+  'earth-120703': {
+    name: 'Earth-120703',
+    label: 'Amazing Spider-Man',
+    short: '120703',
+    color: '#9333ea',
+    description:
+      "The reality of Marc Webb's The Amazing Spider-Man films, where a spider bred from Richard Parker's research at Oscorp bites his son, Peter, years after Richard and his wife, Mary, left the boy with his uncle and aunt and vanished.",
+  },
 } as const satisfies Record<string, UniverseInput>
 
 export type UniverseId = keyof typeof universes

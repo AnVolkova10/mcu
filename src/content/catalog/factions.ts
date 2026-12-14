@@ -96,6 +96,7 @@ export const factions = {
   'omega-mutants': { name: 'Omega Mutants' },
   'operation-zero-tolerance': { name: 'Operation: Zero Tolerance' },
   'organized-crime': { name: 'Organized crime' },
+  oscorp: { name: 'Oscorp' },
   'oscorp-board': { name: 'Oscorp Board' },
   'project-pegasus': { name: 'Project P.E.G.A.S.U.S.' },
   'project-rebirth': { name: 'Project Rebirth' },

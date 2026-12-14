@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (67 producciones auditadas, 67 verificadas, 37 legacy de la v1).
+Estado actual: `npm run content -- status` (68 producciones auditadas, 68 verificadas, 37 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como _Stark Expo 1974_: se auditan en ese mismo orden.
 
@@ -80,6 +80,7 @@ Estado actual: `npm run content -- status` (67 producciones auditadas, 67 verifi
 - [x] _Thor: The Dark World_ (2013, Marvel Studios)
 - [x] _Iron Man 3_ (2013, Marvel Studios)
 - [x] _All Hail the King_ (2014, One-Shot)
+- [x] _The Amazing Spider-Man_ (2012, Sony), universo nuevo: Earth-120703, Amazing Spider-Man
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 
