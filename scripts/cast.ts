@@ -46,6 +46,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'gitano-dragonetti': ['Dragonetti'],
   'glenn-talbot': ['Major Talbot'],
   'grant-ward': ['Teenage Grant Ward'],
+  'gustav-fiers': ['Man in the Shadows'], // his credit in The Amazing Spider-Man; The Amazing Spider-Man 2 names him
   'happy-hogan': ['Hogan'],
   'henry-gyrich': ['Henry Gyrich', 'Henry Guyrich'],
   'herbert-landon': ['Landon'],

@@ -1990,6 +1990,14 @@ export const characters = {
     origin: 'Planet X (Cosmic)',
     bio: 'Flora colossus and loyal Guardian of the Galaxy.',
   },
+  'gustav-fiers': {
+    name: 'Gustav Fiers',
+    color: '#8a3ee0',
+    role: 'villain',
+    status: 'alive',
+    factions: [],
+    bio: 'A man in the shadows who visits Curt Connors in his cell in 2012 to ask whether he told Peter Parker the truth about his father.',
+  },
   'gwen-stacy': {
     name: 'Gwen Stacy',
     color: '#fde047',

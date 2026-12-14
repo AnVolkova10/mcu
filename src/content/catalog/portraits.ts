@@ -604,6 +604,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'groot': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/57/Groot_Infobox.png/revision/latest/scale-to-width-down/215?cb=20260126002142',
   },
+  'gustav-fiers': {
+    'earth-120703': 'https://static.wikia.nocookie.net/marvelmovies/images/1/10/Gustav_Fiers_TAS2.png/revision/latest/scale-to-width-down/220?cb=20190211120545',
+  },
   'gwen-stacy': {
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/5/53/Gwen_Stacy.jpg/revision/latest/scale-to-width-down/217?cb=20080414081534',
     'earth-120703': 'https://static.wikia.nocookie.net/marvelmovies/images/9/9b/Gwen_Stacy_01_TAS-M2.jpg/revision/latest/scale-to-width-down/224?cb=20140406190807',

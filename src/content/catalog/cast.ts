@@ -620,6 +620,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'groot': [
     { actor: 'Vin Diesel', universe: 'earth-616', productions: ['guardians-of-the-galaxy', 'avengers-infinity-war'], voice: true, photo: '/nZdVry7lnUkE24PnXakok9okvL4.jpg' },
   ],
+  'gustav-fiers': [
+    { actor: 'Michael Massee', universe: 'earth-120703', productions: ['the-amazing-spider-man'], photo: '/swlvVVcDhaJztxr3fgB04YGoX6I.jpg' },
+  ],
   'gwen-stacy': [
     { actor: 'Emma Stone', universe: 'earth-120703', productions: ['the-amazing-spider-man'], photo: '/mstXxlDqhoK0s0molsNpskJ1wLH.jpg' },
     { actor: 'Bryce Dallas Howard', universe: 'earth-96283', productions: ['spider-man-3'], photo: '/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg' },

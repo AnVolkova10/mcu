@@ -62,7 +62,7 @@ export default defineEvents('the-amazing-spider-man', [
       "The Lizard comes for Peter at school, where the librarian, [Stan Lee](stan-lee-creator), keeps listening to music while they fight behind him. In the sewers Peter finds his lab and learns that Connors means to spread the formula over the city from the top of Oscorp Tower with the [Ganali device](object:ganali-device), and he asks Gwen to make an [antidote](object:lizard-antidote) in Oscorp's lab. Surfacing near Canal Street, the Lizard turns police officers into lizards and heads north on Seventh Avenue.",
       "Stacy unmasks the wounded Spider-Man, recognizes Peter and lets him go. Jack's father has the crane operators on Sixth Avenue swing their booms over the street to give him a path, and on the roof of Oscorp Tower, while Stacy holds the Lizard off, Peter swaps the antidote into the device, and its cloud turns Connors and the officers back. Dying of the wounds the Lizard gave him, Stacy tells Peter that the city needs him and makes him promise to leave Gwen out of it.",
       "Connors is arrested. Peter watches Stacy's funeral from a rooftop, tells Gwen he can't see her anymore, and she guesses that her father made him promise. May tells him that if there's one thing he is, it's good, and he listens again to the voicemail [Ben](ben-parker) left him the night he died. Late to class again, Peter tells his teacher it won't happen again; told not to make promises he can't keep, he whispers to Gwen that those are the best kind.",
-      "In his cell, Connors is visited by a man in the shadows who asks whether he told the boy the truth about his father. Connors says he didn't and tells him to leave Peter alone.",
+      "In his cell, Connors is visited by a man in the shadows, [Gustav Fiers](gustav-fiers), who asks whether he told the boy the truth about his father. Connors says he didn't and tells him to leave Peter alone.",
     ],
     locations: [
       'midtown-science-high-school',
@@ -95,6 +95,7 @@ export default defineEvents('the-amazing-spider-man', [
       'ben-parker': [],
       'norman-osborn': [],
       'richard-parker': [],
+      'gustav-fiers': [],
     },
   },
 ]);
