@@ -22,14 +22,11 @@ export default defineEvents('thor-the-dark-world', [
     date: { year: 2012, order: 25 },
     title: 'Odin sentences Loki to the dungeons for life',
     text: [
-      'In Asgard, [Loki](loki) is brought in chains before [Odin](odin) and [Frigga](frigga) for his crimes on Earth, where, he says, he only went down to rule its people as a benevolent god. Odin answers that his birthright was to die as a child on a frozen rock, that Frigga is the only reason he is still alive, and sentences him to spend the rest of his days in the dungeons, never to see her again. [Thor](thor), he says, must first undo the damage Loki has done and bring order to the Nine Realms, and then he will be king.',
+      'In Asgard, [Loki](loki) is brought in chains before [Odin](odin) and [Frigga](frigga) for his crimes on Earth, where, he says, he only went down to rule its people as a benevolent god. Odin answers that his birthright was to die as a child on a frozen rock, that Frigga is the only reason he is still alive, and sentences him to spend the rest of his days in the dungeons, never to see her again. Thor, he says, must first undo the damage Loki has done and bring order to the Nine Realms, and then he will be king.',
     ],
     locations: [
       'asgard-royal-palace',
     ],
-    whereabouts: {
-      thor: [],
-    },
   },
   {
     id: 'thor-stops-malekith',
@@ -38,7 +35,7 @@ export default defineEvents('thor-the-dark-world', [
     text: [
       "On Vanaheim, [Thor](thor), [Sif](sif), [Fandral](fandral), [Volstagg](volstagg) and [Hogun](hogun) defeat the marauders in the last battle of the war to bring peace to the Nine Realms, in chaos since the [Bifröst](object:bifrost) was destroyed. Thor smashes their stone giant with [Mjolnir](object:mjolnir), and Hogun stays with his people. In Asgard, [Odin](odin) tells Thor that he is ready for the throne and should forget Jane Foster's fleeting mortal life; at night, at the end of the rebuilt bridge, [Heimdall](heimdall) tells him that the Convergence, the alignment of the worlds, is coming, and that he cannot see Jane.",
       "In London, where she came at [Erik Selvig](erik-selvig)'s call, [Jane Foster](jane-foster) is at lunch on a date with [Richard](richard) when [Darcy Lewis](darcy-lewis) bursts in: her instruments show readings like the ones Selvig was rambling about. That morning, at Stonehenge, Selvig himself stripped naked and frightened tourists with his equipment, shouting that he was trying to save them, and the police took him in. With Darcy's own intern, [Ian Boothby](ian-boothby), they reach an abandoned factory where children show them objects that vanish into thin air and sometimes come back; Jane falls through one of these portals into a dark place where [the Aether](stone:reality) lies hidden, and it enters her body.",
-      "Five hours later she comes back to the factory, where Thor, who came down to look for her, finds her in the rain; she slaps him to make sure he is real, and again for staying away. When a police officer tries to arrest her, a force inside her throws him back, and Thor takes her to Asgard. There the healers find something they do not know, and it throws back the guards Odin sends to take her home. In his library Odin recognizes the Aether: a relic older than the universe, the Dark Elves' weapon, which turns matter into dark matter and feeds on its host's life, taken from Malekith by his father, [Bor](bor). The Dark Elves, he says, are dead.",
+      "Five hours later she comes back to the factory, where Thor, who came down to look for her, finds her in the rain; she slaps him to make sure he is real, and again for staying away. When a police officer tries to arrest her, a force inside her throws him back, and Thor takes her to Asgard. There the healers find something they do not know, and it throws back the guards Odin sends to take her home. In his library Odin recognizes the Aether: a relic older than the universe, the Dark Elves' weapon, which turns matter into dark matter and feeds on its host's life, taken from Malekith by his father, Bor. The Dark Elves, he says, are dead.",
       'But its awakening wakes [Malekith](malekith) and the last Dark Elves aboard their [ship](object:dark-elf-ark). On the Dark World, before the ruins of his people, he swears to reclaim the Aether and make the Asgardians suffer as his people suffered, and his lieutenant [Algrim](algrim) gives his life to become the last of the Kursed, with a fiery stone that Malekith drives into him.',
     ],
     locations: [
@@ -70,7 +67,6 @@ export default defineEvents('thor-the-dark-world', [
       'erik-selvig': ['stonehenge'],
       malekith: ['convergence-nexus-and-svartalfheim-wastes'],
       algrim: ['convergence-nexus-and-svartalfheim-wastes'],
-      bor: [],
     },
   },
   {
@@ -79,7 +75,7 @@ export default defineEvents('thor-the-dark-world', [
     title: 'The Dark Elves attack Asgard, and Frigga dies protecting Jane',
     text: [
       'The next morning, among the marauders that [Fandral](fandral) and [Volstagg](volstagg) march into the dungeons under the palace is [Algrim](algrim), disguised as one of them. From his cell [Loki](loki) watches, and [Frigga](frigga), who visits him through an illusion, cannot get him to call her his mother. [Thor](thor) explains the Convergence to [Jane Foster](jane-foster) and introduces her to his mother.',
-      "In his cell Algrim becomes Kurse and sets the prisoners free; Loki, left behind, points him to the stairs on the left. Among the prisoners who escape, by Sif's account, is [Lorelei](lorelei) (enemy of the agents of S.H.I.E.L.D. in 2014). While Thor, [Sif](sif), Fandral and Volstagg put down the riot, [Heimdall](heimdall) brings down a cloaked Dark Elf ship from the bridge, but the [Harrows](object:dark-elf-harrow) pour out of [Malekith](malekith)'s [ship](object:dark-elf-ark), Kurse knocks out the palace's shield, and Malekith's Harrow crashes into the throne room.",
+      "In his cell Algrim becomes Kurse and sets the prisoners free; Loki, left behind, points him to the stairs on the left. Among the prisoners who escape, by Sif's account, is Lorelei (enemy of the agents of S.H.I.E.L.D. in 2014). While Thor, [Sif](sif), Fandral and Volstagg put down the riot, [Heimdall](heimdall) brings down a cloaked Dark Elf ship from the bridge, but the [Harrows](object:dark-elf-harrow) pour out of [Malekith](malekith)'s [ship](object:dark-elf-ark), Kurse knocks out the palace's shield, and Malekith's Harrow crashes into the throne room.",
       "[Odin](odin) sends Jane away with Frigga. In her chambers Frigga duels Malekith and hides Jane behind an illusion, and when he finds her out, Kurse runs her through. Thor arrives too late and burns Malekith's face with lightning from [Mjolnir](object:mjolnir), and the two escape. That night Asgard sends Frigga and its dead out on burning boats, over the falls at the edge of the realm.",
     ],
     locations: [
@@ -107,7 +103,6 @@ export default defineEvents('thor-the-dark-world', [
       volstagg: ['asgard-royal-palace'],
       malekith: ['asgard-royal-palace'],
       algrim: ['asgard-royal-palace'],
-      lorelei: [],
     },
   },
   {

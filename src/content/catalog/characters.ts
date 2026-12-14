@@ -3709,8 +3709,6 @@ export const characters = {
         "In the animated series he heads Oscorp, in debt to the Kingpin. He pays for Spencer Smythe's Spider-Slayer and hires the Hobgoblin to kill Wilson Fisk. A gas explosion at Oscorp makes him the Green Goblin, a second self who learns that Peter Parker is Spider-Man and falls into limbo with Mary Jane; from there he calls his son Harry to become the Goblin, and watches Peter's wedding in rage.",
       'earth-96283':
         "In the Raimi films, in 2002, he tests Oscorp's performance enhancers on himself to save a military contract, and they give him a second self, the Green Goblin, who kills Oscorp's rivals and its board. He learns that Peter Parker is Spider-Man and dies on Roosevelt Island, impaled by his own glider, asking Peter not to tell Harry. In 2004 his image appears to Harry in a mirror and asks him to avenge him. In 2005 his image comes back to set Harry against Peter.",
-      'earth-120703':
-        "In the Webb films, in 2012, he is Oscorp's dying founder, and Rajit Ratha pushes Curt Connors's work to save him. He is not seen.",
     },
   },
   'nyssa-damaskinos': {

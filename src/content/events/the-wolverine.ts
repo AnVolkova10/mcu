@@ -54,7 +54,7 @@ export default defineEvents('the-wolverine', [
     title: 'Logan flees south with Mariko as his healing fails',
     branch: 'fox-original',
     text: [
-      "At [Yashida](ichiro-yashida)'s funeral at Zōjō-ji, where the armor of the Silver Samurai stands watch over his coffin, [Logan](logan-wolverine) meets Mariko's fiancé, the Minister of Justice [Noburo Mori](noburo-mori). Yakuza disguised as monks try to seize [Mariko](mariko-yashida): [Yukio](yukio) fights them, [Harada](silver-samurai) shoots them with arrows from the rooftops, and Logan, shot and slow to heal, gets her away through the city to Ueno Station and onto a bullet train heading south. At the temple, Noburo tells reporters that the attack is the Yakuza's answer to his fight against organized crime, and [Shingen](shingen-yashida) tells Yukio that she is only a doll for a child who has outgrown her.",
+      "At Yashida's funeral at Zōjō-ji, where the armor of the Silver Samurai stands watch over his coffin, [Logan](logan-wolverine) meets Mariko's fiancé, the Minister of Justice [Noburo Mori](noburo-mori). Yakuza disguised as monks try to seize [Mariko](mariko-yashida): [Yukio](yukio) fights them, [Harada](silver-samurai) shoots them with arrows from the rooftops, and Logan, shot and slow to heal, gets her away through the city to Ueno Station and onto a bullet train heading south. At the temple, Noburo tells reporters that the attack is the Yakuza's answer to his fight against organized crime, and [Shingen](shingen-yashida) tells Yukio that she is only a doll for a child who has outgrown her.",
       'On the train, Logan fights off the Yakuza who followed them, out on its roof. He and Mariko get off and hide in a love hotel, where he collapses from blood loss and Hitoshi, a veterinary student and the grandson of Mieko from the hotel, stitches him up. Elsewhere, [Dr. Green](viper) tells Harada, who serves the House of Yashida, that she has weakened Logan so that he can be taken, and orders him to find the two before the Yakuza do.',
       "The next day they take a bus to the Yashida family's house just outside Nagasaki. Mariko tells Logan that Harada was her childhood sweetheart, that her grandfather has left her his company in a will to be read in three days, and that her father arranged her engagement to Noburo. In Tokyo, Shingen presses the police and Noburo to find her. Helping clear a tree that has fallen across the road, Logan recognizes the camp where he hid from the bomb with Yashida. That night he and Mariko sleep together, and he tells her about Jean, whom he killed.",
       "In the morning, Yakuza drag Mariko away from the house. Logan catches one of them, who names Noburo as the man who hired them, and Yukio, who has had a vision of Logan's death, arrives to find him.",
@@ -76,7 +76,6 @@ export default defineEvents('the-wolverine', [
       'noburo-mori': ['zojo-ji', 'yashida-estate-tokyo'],
       'shingen-yashida': ['zojo-ji', 'yashida-estate-tokyo'],
       viper: [],
-      'ichiro-yashida': [],
     },
   },
   {
