@@ -179,7 +179,7 @@ Si hay eventos con `order: 10` y `order: 20`, el tuyo va entre ellos con `order:
 
 Cada personaje enlazado en el texto queda asociado al evento solo; no hace falta listarlo aparte.
 
-**Solo se enlaza a quien se ve o se oye en el evento:** en persona, en un video o una pantalla, en un flashback, por radio, por teléfono o en un mensaje de voz. A quien solo se nombra, o aparece en una foto, un retrato, una revista o un expediente, no se lo enlaza: queda como texto, porque el enlace lo suma al elenco del evento y a su recorrido. Las excepciones las decide quien mantiene el proyecto, una por una; por ahora, solo el Mandarín de *All Hail the King*. Y al revés: si se sabe quién es alguien que la obra no nombra, se lo nombra y se lo enlaza, como a Gustav Fiers, el hombre de las sombras de *The Amazing Spider-Man*.
+**Solo se enlaza a quien se ve o se oye en el evento:** en persona, en un video o una pantalla, por radio, por teléfono o en un mensaje de voz. Quien aparece en un flashback se enlaza en el evento de la fecha del flashback, no en el que lo recuerda. A quien solo se nombra, o aparece en una foto, un retrato, una revista o un expediente, no se lo enlaza: queda como texto, porque el enlace lo suma al elenco del evento y a su recorrido. Las excepciones las decide quien mantiene el proyecto, una por una; por ahora, solo el Mandarín de *All Hail the King*. Y al revés: si se sabe quién es alguien que la obra no nombra, se lo nombra y se lo enlaza, como a Gustav Fiers, el hombre de las sombras de *The Amazing Spider-Man*.
 
 ### Paso 8 · Personajes
 

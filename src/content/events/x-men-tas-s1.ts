@@ -131,7 +131,7 @@ export default defineEvents('x-men-tas-s1', [
     segment: 'E11–E12',
     title: 'Bishop arrives from 2055 to stop an assassination in Washington',
     text: [
-      '[Bishop](bishop-lucas-bishop) arrives from 2055 to stop an assassination by an X-Man that, his rebels believe, led to the rule of the [Sentinels](object:sentinels), and takes [Gambit](gambit-remy-lebeau) for the killer. At the Capitol, [Mystique](raven-darkholme), posing as Gambit, tries to shoot Senator [Robert Kelly](senator-robert-kelly); the real Gambit stops her, Bishop is pulled back to 2055, and Mystique tells [Rogue](rogue-anna-marie) that she is her foster mother. Then [Magneto](erik-lehnsherr) takes the senator.',
+      '[Bishop](bishop-lucas-bishop) arrives from 2055 to stop an assassination by an X-Man that, his rebels believe, led to the rule of the [Sentinels](object:sentinels), and takes [Gambit](gambit-remy-lebeau) for the killer. At the Capitol, [Mystique](raven-darkholme), posing as Gambit, tries to shoot Senator [Robert Kelly](senator-robert-kelly); the real Gambit stops her, Bishop is pulled back to 2055, and Mystique tells [Rogue](rogue-anna-marie) that she is her foster mother. Then Magneto takes the senator.',
     ],
     cast: ['hank-mccoy', 'charles-xavier', 'logan-wolverine', 'avalanche', 'pyro', 'fred-dukes', 'cyclops-scott-summers', 'storm-ororo-munroe', 'jean-grey', 'jubilee-jubilation-lee'],
     locations: ['washington-detention-center', 'xaviers-school-for-gifted-youngsters', 'united-states-capitol-building'],
@@ -144,7 +144,6 @@ export default defineEvents('x-men-tas-s1', [
       'bishop-lucas-bishop': ['xaviers-school-for-gifted-youngsters', 'united-states-capitol-building'],
       'raven-darkholme': ['united-states-capitol-building'],
       'senator-robert-kelly': ['united-states-capitol-building'],
-      'erik-lehnsherr': [],
       'hank-mccoy': ['washington-detention-center'],
       'charles-xavier': ['xaviers-school-for-gifted-youngsters'],
       'logan-wolverine': ['xaviers-school-for-gifted-youngsters'],
