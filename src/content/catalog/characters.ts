@@ -2087,6 +2087,14 @@ export const characters = {
     factions: [],
     bio: "Scientist at the Brand Corporation who promises the Kingpin an army of super-mutants while turning Beast's old research into a serum that destroys mutants. He falls into his own serum, mutates into a creature that feeds on electricity, and shrinks back half-changed.",
   },
+  herman: {
+    name: 'Herman',
+    color: '#feb255',
+    role: 'secondary',
+    status: 'deceased',
+    factions: [],
+    bio: 'Seagate Prison inmate who serves Trevor Slattery as his butler and bodyguard. In 2014 he fights Jackson Norriss when the documentary filmmaker turns out to be a Ten Rings agent, and Norriss kills him.',
+  },
   'high-evolutionary': {
     name: 'Herbert Wyndham',
     alias: 'High Evolutionary',
@@ -2299,6 +2307,14 @@ export const characters = {
     factions: ['ssr'],
     origin: 'United States',
     bio: 'Ambitious SSR agent who clashes with Peggy Carter and becomes chief in New York. In 1947 he is shot in his Los Angeles hotel room by someone after her file.',
+  },
+  'jackson-norriss': {
+    name: 'Jackson Norriss',
+    color: '#0996fa',
+    role: 'villain',
+    status: 'alive',
+    factions: ['ten-rings'],
+    bio: "Ten Rings agent who poses as a documentary filmmaker to interview Trevor Slattery, the actor who played the Mandarin, in Seagate Prison. In 2014, on the last day of the interviews, he kills the guards and Trevor's butler, Herman, and breaks Trevor out for the real Mandarin, whose name Trevor took.",
   },
   'jacques-dernier': {
     name: 'Jacques Dernier',
@@ -2637,7 +2653,7 @@ export const characters = {
     status: 'alive',
     factions: ['hammer-industries'],
     origin: 'United Kingdom / United States',
-    bio: "Head of Hammer Industries and Tony Stark's rival. In 2010 he fails to copy the Iron Man armor, breaks Ivan Vanko out of prison to build him drones, and is arrested when Vanko turns them on the Stark Expo.",
+    bio: "Head of Hammer Industries and Tony Stark's rival. In 2010 he fails to copy the Iron Man armor, breaks Ivan Vanko out of prison to build him drones, and is arrested when Vanko turns them on the Stark Expo. By 2014 he is an inmate of Seagate Prison, jealous of the fame of a fellow inmate, Trevor Slattery.",
     variants: {
       'earth-92131':
         'In the animated series he secretly finances super-criminals and sabotage to take over Stark Enterprises.',
@@ -3071,10 +3087,12 @@ export const characters = {
     color: '#059669',
     role: 'villain',
     status: 'alive',
-    factions: ['makluan-ring-bearers'],
+    factions: ['makluan-ring-bearers', 'ten-rings'],
     origin: 'Valley of Spirits, China',
     bio: 'Centuries-old warlord wielding the ten Makluan alien power rings who commands an army of supervillains and seeks total mastery over world technology and the destruction of Tony Stark.',
     variants: {
+      'earth-616':
+        'Aldrich Killian has the actor Trevor Slattery play a Mandarin he created. The real one, a Ten Rings agent tells Trevor in 2014, is a warrior-king who inspired men through the Middle Ages, historically associated with the Ten Rings; angry that Trevor took his name, he has him broken out of Seagate Prison. He is only named.',
       'earth-92131':
         "In the animated series he is Arnold Brock, who leads Hypnotia, Dreadknight, Blacklash, Blizzard, Grey Gargoyle and Whirlwind, with MODOK and Justin Hammer, against Force Works. He works out that Tony Stark is Iron Man, until a robot double of Tony fools him. In 1995 he loses his rings destroying the dragons' portal beside Iron Man, hunts them down one by one, covers Manhattan with the mist of the Heart of Darkness and unmasks Tony, until Iron Man destroys the Heart and leaves him to mountain bandits.",
     },
@@ -4931,7 +4949,8 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: [],
-    bio: "English stage actor whom Aldrich Killian pays in drugs, plastic surgery and a palace in Miami to play the Mandarin, the terrorist who claims the explosions of Killian's Extremis soldiers. In 2013 Tony Stark finds him there, and he is arrested.",
+    origin: 'Liverpool, England',
+    bio: "Stage actor from Liverpool. He lands his first role, Boatswain in The Tempest, in 1964, and is in America for his big break, Caged Heat, a CBS pilot the network never picks up, when his mother dies in 1986. Aldrich Killian pays him in drugs, plastic surgery and a palace in Miami to play the Mandarin, the terrorist who claims the explosions of Killian's Extremis soldiers; in 2013 Tony Stark finds him there, and he is arrested. In 2014, a celebrity in Seagate Prison, he is broken out by Jackson Norriss, a Ten Rings agent sent by the real Mandarin, whose name he took.",
   },
   'trish-tilby': {
     name: 'Trish Tilby',

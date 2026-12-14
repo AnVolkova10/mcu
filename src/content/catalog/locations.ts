@@ -3442,6 +3442,13 @@ export const locations = {
     kind: 'earth',
     coords: [33.95, -119.4],
   },
+  'seagate-prison': {
+    name: 'Seagate Prison',
+    place: 'Off the coast of Georgia',
+    country: 'United States',
+    kind: 'earth',
+    coords: [31.9696, -80.8961],
+  },
   'seattle-pool-hall': {
     name: 'Pool Hall',
     place: 'Pioneer Square, Seattle',

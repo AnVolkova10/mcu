@@ -653,6 +653,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   'herbert-landon': [
     { actor: 'David Warner', universe: 'earth-92131', productions: ['spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/AlsZcAY2c4chfOxMW69gHQzH1B2.jpg' },
   ],
+  'herman': [
+    { actor: 'Lester Speight', universe: 'earth-616', productions: ['one-shot-all-hail-the-king'], photo: '/p7Grah3dcQSsWY2nrnZe7l1s9Md.jpg' },
+  ],
   'ho-yinsen': [
     { actor: 'Shaun Toub', universe: 'earth-616', productions: ['iron-man-3', 'iron-man'], photo: '/6fuJ9D50bYuMAhrlEgVqzgqF0LU.jpg' },
   ],
@@ -716,6 +719,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'jack-thompson': [
     { actor: 'Chad Michael Murray', universe: 'earth-616', productions: ['agent-carter-s1', 'agent-carter-s2'], photo: '/jIkzUQUVLkgn3HFMFRJBDAD0OLj.jpg' },
+  ],
+  'jackson-norriss': [
+    { actor: 'Scoot McNairy', universe: 'earth-616', productions: ['one-shot-all-hail-the-king'], photo: '/oP2LJEqupxVZ2XdEW1lN5Q5LF3M.jpg' },
   ],
   'jacques-dernier': [
     { actor: 'Bruno Ricci', universe: 'earth-616', productions: ['captain-america-the-first-avenger'], photo: '/5TEcxfaGk0JQ7okScyJt9ujTWM3.jpg' },
@@ -823,7 +829,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Sydney Sweeney', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/qYiaSl0Eb7G3VaxOg8PxExCFwon.jpg' },
   ],
   'justin-hammer': [
-    { actor: 'Sam Rockwell', universe: 'earth-616', productions: ['iron-man-2'], photo: '/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg' },
+    { actor: 'Sam Rockwell', universe: 'earth-616', productions: ['iron-man-2', 'one-shot-all-hail-the-king'], photo: '/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg' },
     { actor: 'Tony Steedman', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true, photo: '/dG50B4tpFWVVWqjKLvpu2ydQu1V.jpg' },
     { actor: 'Efrem Zimbalist Jr.', universe: 'earth-92131', productions: ['iron-man-tas-s2'], voice: true, photo: '/d1xwCJUtKxddiO3r1WAZQehd0is.jpg' },
   ],
@@ -1541,7 +1547,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Robert Hays', universe: 'earth-92131', productions: ['iron-man-tas-s1', 'iron-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s5'], voice: true, photo: '/pqu0hSAdHGItjP0iqkbTg4Ocv9w.jpg' },
   ],
   'trevor-slattery': [
-    { actor: 'Ben Kingsley', universe: 'earth-616', productions: ['iron-man-3'], photo: '/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg' },
+    { actor: 'Ben Kingsley', universe: 'earth-616', productions: ['iron-man-3', 'one-shot-all-hail-the-king'], photo: '/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg' },
   ],
   'trish-tilby': [
     { actor: 'Donna Jay Fulks', universe: 'earth-92131', productions: ['x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/jesXurl3VQF32SccYx2afIAUVJo.jpg' },

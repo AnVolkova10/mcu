@@ -634,6 +634,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'herbert-landon': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/ce/Landon.jpg/revision/latest/scale-to-width-down/300?cb=20080803225456',
   },
+  'herman': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/fe/Herman.png/revision/latest/scale-to-width-down/238?cb=20140406044914',
+  },
   'high-evolutionary': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/3/36/High_Evolutionary_XM.jpg/revision/latest?cb=20130915015518',
   },
@@ -700,6 +703,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'jack-thompson': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6c/Jack_Thompson.jpg/revision/latest/window-crop/width/300/x-offset/275/y-offset/0/window-width/407/window-height/407?cb=20200408133141',
+  },
+  'jackson-norriss': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/82/Jackson-Norris-Profile.png/revision/latest/scale-to-width-down/191?cb=20150823205834',
   },
   'jacques-dernier': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c1/JacquesDernierProfilePic.jpg/revision/latest/scale-to-width-down/183?cb=20200604164221',
@@ -936,6 +942,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'mandarin': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/68/Mandarin.jpg/revision/latest/scale-to-width-down/300?cb=20160520010730',
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3a/Wenwu_Infobox.jpg/revision/latest/scale-to-width-down/242?cb=20231210193802',
   },
   'mantis': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/27/Mantis_Infobox.jpg/revision/latest/scale-to-width-down/234?cb=20241126000747',
