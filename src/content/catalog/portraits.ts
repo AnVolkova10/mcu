@@ -258,6 +258,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/b/bf/George_Stacy_S3.png/revision/latest/scale-to-width-down/218?cb=20250918044507',
     'earth-120703': 'https://static.wikia.nocookie.net/marvelmovies/images/2/2c/CaptainGeorgeStacy-TASM.jpg/revision/latest/scale-to-width-down/246?cb=20140125235447',
   },
+  'carina': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4e/Krylorian.png/revision/latest/scale-to-width-down/272?cb=20150120062333',
+  },
   'carol-danvers': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3d/Captain_Marvel_Profile.png/revision/latest/scale-to-width-down/252?cb=20240120054800',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/c0/Ms_Marvel.jpg/revision/latest/scale-to-width-down/300?cb=20140223075904',
@@ -316,8 +319,14 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'constance-webb': {
     'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/5/57/Constance_Webb_MW.png/revision/latest/scale-to-width-down/222?cb=20251214222659',
   },
+  'corpsman-dey': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e2/Rhomann.jpg/revision/latest/scale-to-width-down/226?cb=20140716220810',
+  },
   'corsair-christopher-summers': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/64/Corsair.PNG/revision/latest/scale-to-width-down/300?cb=20180120224746',
+  },
+  'cosmo': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/80/Cosmo_Vol3_Infobox.jpg/revision/latest/scale-to-width-down/214?cb=20231113215156',
   },
   'coulson': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/98/Phil_Coulson_Infobox.jpg/revision/latest/window-crop/width/300/x-offset/168/y-offset/24/window-width/505/window-height/505?cb=20250203215516',
@@ -384,6 +393,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'debbie-mcilvane': {
     'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b2/Debbie_McIlvane.jpg/revision/latest?cb=20130730054018',
+  },
+  'denarian-saal': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a1/Denarian_Saal.png/revision/latest/scale-to-width-down/269?cb=20141126084059',
   },
   'dennis-carradine': {
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b1/Carradine.png/revision/latest/scale-to-width-down/194?cb=20261001222031',
@@ -698,6 +710,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'howard-stark': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/f6/Howard_Stark_Infobox.png/revision/latest/scale-to-width-down/209?cb=20191004205535',
   },
+  'howard-the-duck': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d0/Howard_duck.png/revision/latest/scale-to-width-down/247?cb=20230707222901',
+  },
   'howard-walters-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/4/42/Howard_Walters.png/revision/latest/scale-to-width-down/243?cb=20260529171410',
   },
@@ -906,6 +921,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'korath': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/71/Korath_the_Pursuer_Infobox.jpg/revision/latest/scale-to-width-down/233?cb=20231022161110',
   },
+  'kraglin': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4e/Kraglin_Obfonteri_Infobox.jpg/revision/latest/scale-to-width-down/300?cb=20241128003917',
+  },
   'krang': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/8a/Krang.jpg/revision/latest/scale-to-width-down/300?cb=20170805205036',
   },
@@ -1089,6 +1107,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'mercury': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/c/c5/Mercury.jpg/revision/latest/scale-to-width-down/194?cb=20090528210921',
   },
+  'meredith-quill': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b9/Meredith_Quill_Infobox.png/revision/latest/scale-to-width-down/212?cb=20250210011219',
+  },
   'michael-carter': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/73/Michael_Carter_2.png/revision/latest/scale-to-width-down/258?cb=20160204090047',
   },
@@ -1179,6 +1200,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/9/96/GG.jpg/revision/latest/scale-to-width-down/300?cb=20100227112648',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/7/73/Goblin_Poster_Textless.jpg/revision/latest/scale-to-width-down/168?cb=20221206034902',
     'earth-120703': 'https://static.wikia.nocookie.net/marvelmovies/images/e/ea/Norman_Osborn_TAS2.png/revision/latest/scale-to-width-down/300?cb=20190123210558',
+  },
+  'nova-prime': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b7/Irani.jpg/revision/latest/scale-to-width-down/185?cb=20210514042159',
   },
   'nyssa-damaskinos': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/5/56/Nyssa.jpg/revision/latest/scale-to-width-down/204?cb=20090529184318',
@@ -1533,6 +1557,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'the-beyonder': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/64/Beyonder.jpg/revision/latest/scale-to-width-down/300?cb=20080801201431',
   },
+  'the-broker': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5a/Christopher_Fairbank_Marvel.png/revision/latest/scale-to-width-down/213?cb=20190604134326',
+  },
   'the-leader-samuel-sterns': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/1/1d/Leader.jpg/revision/latest/scale-to-width-down/300?cb=20140901021847',
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c4/Samuel_Sterns_Infobox.jpg/revision/latest/scale-to-width-down/240?cb=20250304023043',
@@ -1711,6 +1738,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'yon-rogg': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/23/Yon-Rogg_Textless_Poster.jpg/revision/latest/scale-to-width-down/240?cb=20231025001232',
+  },
+  'yondu-udonta': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9b/Yondu_Infobox.png/revision/latest/scale-to-width-down/218?cb=20250204003244',
   },
   'young-nathan-summers': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/cb/Nathan_Summers_%28Earth-92131%29_from_X-Men_%2797_Season_1_5_001.webp/revision/latest?cb=20241216010733',

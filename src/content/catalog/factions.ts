@@ -93,6 +93,7 @@ export const factions = {
   'nelson-and-murdock': { name: 'Nelson & Murdock' },
   nightstalkers: { name: 'Nightstalkers' },
   'nine-realms-protectors': { name: 'Nine Realms Protectors' },
+  'nova-corps': { name: 'Nova Corps' },
   'omega-mutants': { name: 'Omega Mutants' },
   'operation-zero-tolerance': { name: 'Operation: Zero Tolerance' },
   'organized-crime': { name: 'Organized crime' },

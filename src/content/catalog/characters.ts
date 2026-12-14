@@ -819,6 +819,14 @@ export const characters = {
         "In the Webb films he is Captain George Stacy, Gwen's father, who hunts Spider-Man as a vigilante. In 2012 he learns that Spider-Man is Peter Parker, lets him go after the Lizard and fights beside him on the roof of Oscorp Tower, where the Lizard mortally wounds him; dying, he makes Peter promise to leave Gwen out of it.",
     },
   },
+  carina: {
+    name: 'Carina',
+    color: '#c40a8f',
+    role: 'secondary',
+    status: 'deceased',
+    factions: [],
+    bio: "The Collector's servant, whom he treats as a slave. In 2013 she presents him to Sif and Volstagg; in 2014, tired of serving him, she grabs the Power Stone, which destroys her and his museum.",
+  },
   'carol-danvers': {
     name: 'Carol Danvers',
     alias: 'Captain Marvel',
@@ -1001,6 +1009,14 @@ export const characters = {
     factions: [],
     bio: 'Spider researcher and the mother of Cassandra Webb. In 1973, pregnant, she searches the Peruvian Amazon for a spider that could cure her unborn daughter; her guard, Ezekiel Sims, shoots her and steals it, and she dies giving birth.',
   },
+  'corpsman-dey': {
+    name: 'Corpsman Dey',
+    color: '#70e9b9',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['nova-corps'],
+    bio: "Nova Corps officer on Xandar, who once arrested Peter Quill for petty theft. In 2014 he arrests him again with Gamora, Rocket and Groot, vouches for Quill's warning before Nova Prime, and after the battle, as a Denarian, shows the Guardians their rebuilt ship: his wife and daughter are alive because of them.",
+  },
   'corsair-christopher-summers': {
     name: 'Christopher Summers',
     alias: 'Corsair',
@@ -1010,6 +1026,14 @@ export const characters = {
     factions: ['starjammers'],
     origin: 'United States',
     bio: "Captain of the Starjammers, a band of space pirates, and father of Scott Summers, who believed him dead. The Shi'ar killed his wife. Hunted on Earth by a Shi'ar officer, he finds his son and makes peace with him.",
+  },
+  cosmo: {
+    name: 'Cosmo',
+    color: '#a0724b',
+    role: 'secondary',
+    status: 'alive',
+    factions: [],
+    bio: "A dog, one of the living specimens the Collector keeps in his museum on Knowhere. In 2014, after the Power Stone blasts the museum apart, Cosmo licks the Collector's face as he sits drinking in its ruins.",
   },
   coulson: {
     name: 'Phil Coulson',
@@ -1236,6 +1260,14 @@ export const characters = {
     factions: [],
     bio: "Ben Grimm's fiancée in the Fox Fantastic Four films. In 2005, when he comes back from Victor von Doom's space station turned to rock, she runs from him, and on the Brooklyn Bridge she silently ends their engagement.",
   },
+  'denarian-saal': {
+    name: 'Denarian Saal',
+    color: '#a9d3f9',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['nova-corps'],
+    bio: "Nova Corps officer. In 2014 he sends Quill's band to the Kyln and, over Xandar, leads the Nova fighters that lock into a net to hold up the Dark Aster, until Ronan destroys them with the Power Stone and kills him.",
+  },
   'dennis-carradine': {
     name: 'Dennis Carradine',
     color: '#52525b',
@@ -1362,7 +1394,7 @@ export const characters = {
     status: 'alive',
     factions: ['guardians-of-the-galaxy'],
     origin: 'Kylos (Cosmic)',
-    bio: 'Fierce warrior driven by honor and loyalty to his adopted family.',
+    bio: "Fierce warrior driven by honor and loyalty to his adopted family. Ronan killed his wife and daughter. In 2014 he joins Quill's band in the Kyln, calls Ronan to Knowhere and loses to him, then kills Korath on the Dark Aster and helps hold the Power Stone against Ronan.",
   },
   dreadknight: {
     name: 'Bram Velsing',
@@ -1875,7 +1907,7 @@ export const characters = {
     status: 'alive',
     factions: ['guardians-of-the-galaxy', 'black-order', 'ravagers'],
     origin: 'Zen-Whoberi (Cosmic)',
-    bio: 'Adopted daughter of Thanos who rebelled to become a Guardian of the Galaxy.',
+    bio: "Adopted daughter of Thanos who rebelled to become a Guardian of the Galaxy. In 2014 Thanos lends her to Ronan, but she means to sell the Orb to the Collector; she joins Quill's band, nearly dies in open space outside Knowhere, beats Nebula on the Dark Aster and helps hold the Power Stone against Ronan.",
   },
   gargoyle: {
     name: 'The Gargoyle',
@@ -2049,7 +2081,7 @@ export const characters = {
     status: 'alive',
     factions: ['guardians-of-the-galaxy', 'avengers'],
     origin: 'Planet X (Cosmic)',
-    bio: 'Flora colossus and loyal Guardian of the Galaxy.',
+    bio: "Flora colossus and loyal Guardian of the Galaxy. In 2014 he hunts Quill for Yondu's bounty with Rocket; when the Dark Aster crashes on Xandar he shields his friends with his branches and is shattered, and a cutting of him grows into a small Groot.",
   },
   'gustav-fiers': {
     name: 'Gustav Fiers',
@@ -2260,6 +2292,14 @@ export const characters = {
     factions: ['stark-industries', 'ssr', 'shield'],
     origin: 'New York',
     bio: 'Visionary engineer, founder of Stark Industries and co-founder of S.H.I.E.L.D.',
+  },
+  'howard-the-duck': {
+    name: 'Howard the Duck',
+    color: '#fea47c',
+    role: 'secondary',
+    status: 'alive',
+    factions: [],
+    bio: 'A talking duck, one of the living specimens the Collector keeps in his museum on Knowhere. In 2014, after the Power Stone blasts the museum apart, he sits with the Collector in its ruins and mocks him for letting Cosmo lick his face.',
   },
   'howard-walters-noir': {
     name: 'Howard Walters',
@@ -2937,7 +2977,15 @@ export const characters = {
     status: 'deceased',
     factions: ['starforce', 'accusers'],
     origin: 'Hala (Kree Empire)',
-    bio: 'Cybernetically augmented Starforce combatant and loyal warrior who fought alongside Carol Danvers in 1995 before defecting to Ronan the Accuser in 2014.',
+    bio: 'Cybernetically augmented Starforce combatant and loyal warrior who fought alongside Carol Danvers in 1995. In 2014 he serves Ronan: he corners Peter Quill with the Orb on Morag, and Drax kills him on the Dark Aster.',
+  },
+  kraglin: {
+    name: 'Kraglin',
+    color: '#687c02',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['ravagers'],
+    bio: "Yondu Udonta's right hand among the Ravagers. In 2014 he welcomes the captured Peter Quill home aboard Yondu's ship, fights Ronan's forces over Xandar and, leaving, tells Yondu it was probably good they never delivered Quill to his father.",
   },
   krang: {
     name: 'Krang',
@@ -3515,6 +3563,14 @@ export const characters = {
     factions: ['house-of-erebus'],
     bio: "Deacon Frost's lover. She takes Gitano Dragonetti to the coast to die in the sun, and Karen Jenson kills her with Whistler's garlic spray in the Temple of Eternal Night.",
   },
+  'meredith-quill': {
+    name: 'Meredith Quill',
+    color: '#fac092',
+    role: 'civilian',
+    status: 'deceased',
+    factions: [],
+    bio: "Peter Quill's mother, who tells him that his father was an angel made of pure light. She dies in a Missouri hospital in 1988, leaving him a last present: a second mixtape and a letter.",
+  },
   'michael-carter': {
     name: 'Michael Carter',
     color: '#f472b6',
@@ -3734,7 +3790,7 @@ export const characters = {
     status: 'alive',
     factions: ['guardians-of-the-galaxy', 'avengers', 'black-order'],
     origin: 'Luphom Prime (Cosmic)',
-    bio: 'Cybernetically enhanced assassin daughter of Thanos who broke free to become a Guardian of the Galaxy.',
+    bio: 'Cybernetically enhanced assassin daughter of Thanos who broke free to become a Guardian of the Galaxy. In 2014 Thanos lends her to Ronan; she takes the Orb from Gamora outside Knowhere, sides with Ronan against Thanos, and flees Xandar after losing to Gamora.',
   },
   'ned-cecil': {
     name: 'Ned Cecil',
@@ -3808,6 +3864,14 @@ export const characters = {
       'earth-96283':
         "In the Raimi films, in 2002, he tests Oscorp's performance enhancers on himself to save a military contract, and they give him a second self, the Green Goblin, who kills Oscorp's rivals and its board. He learns that Peter Parker is Spider-Man and dies on Roosevelt Island, impaled by his own glider, asking Peter not to tell Harry. In 2004 his image appears to Harry in a mirror and asks him to avenge him. In 2005 his image comes back to set Harry against Peter.",
     },
+  },
+  'nova-prime': {
+    name: 'Nova Prime',
+    color: '#ddcd56',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['nova-corps'],
+    bio: "Leader of the Nova Corps on Xandar, who signed the peace treaty with the Kree Empire. In 2014 she sends the Nova Corps against Ronan over Xandar on Quill's word, and tells Quill afterwards that he is only half human.",
   },
   'nyssa-damaskinos': {
     name: 'Nyssa Damaskinos',
@@ -4268,7 +4332,7 @@ export const characters = {
     status: 'alive',
     factions: ['guardians-of-the-galaxy', 'avengers'],
     origin: 'Counter-Earth / Halfworld (Cosmic)',
-    bio: 'Genetically enhanced tactical genius and captain of the Guardians.',
+    bio: "Genetically enhanced tactical genius and captain of the Guardians. In 2014, filed by the Nova Corps as Subject 89P13, the result of illegal genetic and cybernetic experiments, he hunts Quill for Yondu's bounty with Groot, plans their breakout from the Kyln, builds the Hadron Enforcer and crashes a Ravager ship into Ronan on Xandar.",
   },
   'rocket-racer': {
     name: 'Robert Farrell',
@@ -4310,7 +4374,7 @@ export const characters = {
     status: 'deceased',
     factions: ['accusers', 'kree-empire'],
     origin: 'Hala (Kree Empire)',
-    bio: 'Radical Kree military warlord and judicial Accuser who commanded ballistic orbital bombardments against Skrulls in 1995 before rebelling against the Nova Empire peace accord in 2014.',
+    bio: "Radical Kree military warlord and judicial Accuser who commanded ballistic orbital bombardments against Skrulls in 1995. In 2014, refusing the Kree Empire's peace treaty with Xandar, he hunts the Orb for Thanos, kills the Other, takes the Power Stone for himself and is destroyed by it on Xandar by the Guardians of the Galaxy.",
     variants: {
       'earth-92131':
         "In the animated series his Kree lose a battle to Deathbird and the Shi'ar Imperial Guard in 1997.",
@@ -4708,7 +4772,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616':
-        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York. In 2013, in a psychiatric hospital in London, Erik Selvig borrows his shoe to explain the Convergence, and he asks for it back. In December 2013 he judges a Christmas beauty pageant in Tennessee while Tony Stark hides in a TV van outside. In 2014 he rides a train through the Italian Alps as Coulson's team hunts a Cybertek package. In Washington he is the Smithsonian guard who finds Captain America's old uniform gone: \"I am so fired.\"",
+        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York. In 2013, in a psychiatric hospital in London, Erik Selvig borrows his shoe to explain the Convergence, and he asks for it back. In December 2013 he judges a Christmas beauty pageant in Tennessee while Tony Stark hides in a TV van outside. In 2014 he rides a train through the Italian Alps as Coulson's team hunts a Cybertek package. In Washington he is the Smithsonian guard who finds Captain America's old uniform gone: \"I am so fired.\" In 2014, on Xandar, Rocket mocks him as a 'class-A prevert' for chatting up a young woman.",
       'earth-10005':
         "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':
@@ -4731,7 +4795,7 @@ export const characters = {
     status: 'alive',
     factions: ['guardians-of-the-galaxy', 'ravagers'],
     origin: 'Missouri (Earth) / Cosmic',
-    bio: 'Human-Celestial hybrid and leader of the Guardians of the Galaxy.',
+    bio: "Human-Celestial hybrid and leader of the Guardians of the Galaxy. In 1988, the night his mother dies, Yondu's Ravagers take him from Earth. In 2014 he steals the Orb on Morag, escapes the Kyln with Gamora, Drax, Rocket and Groot, and with them holds the Power Stone to destroy Ronan on Xandar; the Nova Corps tell him he is only half human.",
   },
   'steve-rogers': {
     name: 'Steve Rogers',
@@ -4898,7 +4962,7 @@ export const characters = {
     role: 'cosmic',
     status: 'alive',
     factions: [],
-    bio: 'The Collector, who keeps living creatures and relics from across the galaxy in his museum. In 2013 Sif and Volstagg entrust him with the Aether, since the Tesseract is already in Asgard, and as they leave he says: "One down. Five to go."',
+    bio: 'The Collector, who keeps living creatures and relics from across the galaxy in his museum. In 2013 Sif and Volstagg entrust him with the Aether, since the Tesseract is already in Asgard, and as they leave he says: "One down. Five to go." In 2014 Gamora brings him the Orb; he opens it to show an Infinity Stone, and when his servant Carina grabs it, it blasts his museum apart. He is left drinking in its ruins with Cosmo the space dog and Howard the Duck.',
   },
   tattoo: {
     name: 'Tattoo',
@@ -4963,7 +5027,7 @@ export const characters = {
     status: 'deceased',
     factions: ['black-order', 'titan-survivors'],
     origin: 'Titan (Cosmic)',
-    bio: 'The Mad Titan who assembled the Infinity Gauntlet and wiped out half of all universal life.',
+    bio: "The Mad Titan who assembled the Infinity Gauntlet and wiped out half of all universal life. In 2014 Ronan hunts the Orb for him in exchange for Xandar's destruction, then takes its Infinity Stone for himself and defies him.",
   },
   'the-adversary': {
     name: 'The Adversary',
@@ -4980,6 +5044,14 @@ export const characters = {
     status: 'alive',
     factions: ['cosmic-entities'],
     bio: 'Entity beyond comprehension who works with Madame Web. To learn whether good is stronger than evil, he sets five villains loose on a paradise planet and has Spider-Man lead a team of heroes to free it, then erases their memories. Later he sends Spider-Man against Spider-Carnage with Spider-Men from other realities.',
+  },
+  'the-broker': {
+    name: 'The Broker',
+    color: '#8472fe',
+    role: 'civilian',
+    status: 'alive',
+    factions: [],
+    bio: 'Dealer on Xandar who has the Ravagers fetch the Orb for a buyer. In 2014 he refuses to touch it once he hears that Ronan wants it, and Yondu frightens him into naming the buyer.',
   },
   'the-hacker': {
     name: 'The Hacker',
@@ -5020,7 +5092,7 @@ export const characters = {
     role: 'villain',
     status: 'deceased',
     factions: [],
-    bio: "Hooded servant of Thanos who commands the Chitauri for him. In 2012 he sends Loki to take the Tesseract from Earth in exchange for a Chitauri army, threatens him with his master's wrath if he fails, and after the defeat in New York warns his master that to challenge the humans is to court death.",
+    bio: "Hooded servant of Thanos who commands the Chitauri for him. In 2012 he sends Loki to take the Tesseract from Earth in exchange for a Chitauri army, threatens him with his master's wrath if he fails, and after the defeat in New York warns his master that to challenge the humans is to court death. In 2014 he summons Ronan to Thanos over Gamora's betrayal, and Ronan kills him for raising his voice.",
   },
   'the-punisher': {
     name: 'Frank Castle',
@@ -5583,6 +5655,14 @@ export const characters = {
     factions: ['starforce', 'kree-empire'],
     origin: 'Hala (Kree Empire)',
     bio: 'Ruthless commander of the Kree Starforce who murdered Mar-Vell, abducted Carol Danvers, and manipulated her memories for six years before being overpowered and sent back to Hala as a warning.',
+  },
+  'yondu-udonta': {
+    name: 'Yondu Udonta',
+    color: '#0a63f4',
+    role: 'anti-hero',
+    status: 'deceased',
+    factions: ['ravagers'],
+    bio: 'Captain of a crew of Ravagers, who steers a deadly arrow by whistling. In 1988 his Ravagers, hired to deliver a boy from Earth to his father, take Peter Quill, and Yondu keeps him and raises him as one of them. In 2014 he puts a bounty on Quill for stealing the Orb, then helps him stop Ronan on Xandar for the promise of it, and leaves with a fake holding a troll doll.',
   },
   'young-nathan-summers': {
     name: 'Nathan Summers',

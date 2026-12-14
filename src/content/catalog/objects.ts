@@ -227,6 +227,11 @@ export const objects = {
     kind: 'weapon',
     description: 'Red leather suit with a horned mask that Matt Murdock wears as Daredevil in the Fox films. In 2002 he fights Bullseye and Wilson Fisk in it, and Elektra stabs him through it with her sai.',
   },
+  'dark-aster': {
+    name: 'Dark Aster',
+    kind: 'spacecraft',
+    description: "Ronan's Kree warship, some four kilometers wide. In 2014 he kills a Nova Corps officer aboard it and sets the Power Stone in his hammer there, and brings it down on Xandar, where the Guardians board it, Rocket crashes a Ravager ship into its flight deck and it falls on the city.",
+  },
   'dark-elf-ark': {
     name: 'Dark Elf Ark',
     kind: 'spacecraft',
@@ -311,6 +316,11 @@ export const objects = {
     name: 'D.W.A.R.F.s',
     kind: 'technology',
     description: "Leo Fitz and Jemma Simmons's small flying drones, named after the seven dwarfs. In 2013 they help take back the Bus from Camilla Reyes's soldiers.",
+  },
+  eclector: {
+    name: "Yondu's Ship",
+    kind: 'spacecraft',
+    description: "The great ship of Yondu Udonta's Ravagers, from which their small ships fly. In 2014 it picks Quill and Gamora out of open space outside Knowhere, and from it Yondu leads his Ravagers against Ronan over Xandar.",
   },
   edta: {
     name: 'EDTA',
@@ -402,6 +412,11 @@ export const objects = {
     kind: 'weapon',
     description: 'The cannon that Peggy Carter and Howard Stark fire at Stark Pictures to drive the Zero Matter out of Whitney Frost.',
   },
+  'gamora-sword': {
+    name: "Gamora's Sword",
+    kind: 'weapon',
+    description: "Gamora's folding sword. In 2014 she cuts off Groot's arms with it on Xandar and beats Nebula with it on the Dark Aster.",
+  },
   'ganali-device': {
     name: 'Ganali Device',
     kind: 'technology',
@@ -436,6 +451,11 @@ export const objects = {
     name: 'Gungnir',
     kind: 'weapon',
     description: 'The spear of the king of Asgard. Odin carries it against the Frost Giants in 965 and in 2010, when he rescues Thor in Jotunheim and banishes him; Loki takes it with the throne, kills Laufey with it and fights Thor with it on the Bifröst.',
+  },
+  'hadron-enforcer': {
+    name: 'Hadron Enforcer',
+    kind: 'weapon',
+    description: "The big gun Rocket builds in 2014 from parts of the Milano, 'for if you wanna blow up moons'. Drax threatens Yondu's ship with it, it does nothing to Ronan on the Dark Aster, and on Xandar Drax shatters Ronan's hammer with it.",
   },
   'hammer-drones': {
     name: 'Hammer Drones',
@@ -582,6 +602,11 @@ export const objects = {
     kind: 'material',
     description: 'A gas made by Howard Stark that destroyed Soviet soldiers at Finow. Johann Fennhoff tries it on a cinema audience and hypnotizes Howard into flying it over Times Square.',
   },
+  milano: {
+    name: 'Milano',
+    kind: 'spacecraft',
+    description: "Peter Quill's orange and blue ship. In 2014 he flies it to Morag for the Orb; the Nova Corps hold it at the Kyln, where his band escapes in it; Rocket builds the Hadron Enforcer from its parts; it threatens Yondu's ship, breaches the Dark Aster over Xandar and is wrecked in the crash, and the Nova Corps rebuild it for the Guardians.",
+  },
   'mind-control-serum': {
     name: 'Mind Control Serum',
     kind: 'material',
@@ -637,6 +662,11 @@ export const objects = {
     kind: 'material',
     description: 'An explosive among the inventions stolen from Howard Stark; one destroys a Roxxon refinery.',
   },
+  'nova-starblaster': {
+    name: 'Starblaster',
+    kind: 'spacecraft',
+    description: "The fighters of the Nova Corps, whose tractor beams subdue Quill's band on Xandar. In 2014, led by Denarian Saal, they lock together into an energy net under the Dark Aster until Ronan destroys them with the Power Stone.",
+  },
   'octavius-fusion-reactor': {
     name: "Octavius's Fusion Reactor",
     kind: 'technology',
@@ -686,6 +716,11 @@ export const objects = {
     name: 'Quantum Scanner',
     kind: 'technology',
     description: 'Device of a future Wakanda that looks across history and other realities. The last Black Panther uses it to find the moment that could save her world.',
+  },
+  'quill-walkman': {
+    name: "Quill's Walkman",
+    kind: 'technology',
+    description: "The Walkman Peter Quill takes from Earth in 1988, with his mother's mixtape, Awesome Mix Vol. 1. In 2014 a Kyln guard takes it and Quill goes back for it during the breakout, and on Knowhere he lets Gamora listen to it. His mother's last present, a second tape, Awesome Mix Vol. 2, waits unopened until after the Battle of Xandar.",
   },
   quinjet: {
     name: 'Quinjet',
@@ -761,6 +796,11 @@ export const objects = {
     name: 'Splinter Bomb',
     kind: 'weapon',
     description: 'A Hydra bomb from the 1940s that breaks its targets apart; Toshiro Mori builds them for the mercenaries who attack the U.N. in 2015, and one kills Sunil Bakshi.',
+  },
+  'star-lord-mask': {
+    name: "Star-Lord's Mask",
+    kind: 'cosmetic',
+    description: "The mask that closes over Peter Quill's face from behind his ears and lets him breathe in space. In 2014 he puts it on Gamora to keep her alive in open space outside Knowhere.",
   },
   starcore: {
     name: 'Starcore',
@@ -850,7 +890,7 @@ export const objects = {
   'universal-weapon': {
     name: 'Universal Weapon',
     kind: 'weapon',
-    description: 'The hammer of the Kree Accusers, carried by Ronan when Carol Danvers destroys his warheads and he retreats.',
+    description: 'The hammer of the Kree Accusers. In 1995 Ronan carries it when Carol Danvers destroys his warheads and he retreats. In 2014 he kills a captive Nova Corps officer and the Other with it, sets the Power Stone in it and destroys the Nova Corps fleet over Xandar, until Drax shatters it with the Hadron Enforcer.',
   },
   'valkyrie-bomber': {
     name: 'Valkyrie',
@@ -901,6 +941,11 @@ export const objects = {
     name: "Xavier's Chair",
     kind: 'cosmetic',
     description: 'The chair of Charles Xavier: a wheelchair after the bullet that costs him his legs in 1962, and a hoverchair in the animated series.',
+  },
+  'yondu-arrow': {
+    name: "Yondu's Arrow",
+    kind: 'weapon',
+    description: "The arrow Yondu Udonta steers by whistling. In 2014 he frightens the Broker with it, nearly kills Quill with it aboard his ship, and cuts down Ronan's soldiers with it on Xandar.",
   },
   'zero-matter': {
     name: 'Zero Matter',

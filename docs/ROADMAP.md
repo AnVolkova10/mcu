@@ -11,7 +11,7 @@
 
 ## Contenido
 
-Estado actual: `npm run content -- status` (70 producciones auditadas, 70 verificadas, 35 legacy de la v1).
+Estado actual: `npm run content -- status` (71 producciones auditadas, 71 verificadas, 34 legacy de la v1).
 
 **Lo que sigue.** Revisar una por una las 28 producciones auditadas en la v2 junto a quien mantiene el proyecto, con `docs/AUDIT_GUIDE.md`, y recién después seguir con lo demás. Van en el orden de la cronología de Aaron Perris (https://aaronperris.com/mcu/), que intercala piezas legacy de la v1, como _Stark Expo 1974_: se auditan en ese mismo orden.
 
@@ -83,6 +83,7 @@ Estado actual: `npm run content -- status` (70 producciones auditadas, 70 verifi
 - [x] _The Amazing Spider-Man_ (2012, Sony), universo nuevo: Earth-120703, Amazing Spider-Man
 - [x] _Captain America: The Winter Soldier_ (2014, Marvel Studios)
 - [x] _Agents of S.H.I.E.L.D._ T2 (2014–2015, ABC)
+- [x] _Guardians of the Galaxy_ (2014, Marvel Studios)
 
 **Puntos compartidos del mapa.** 4 puntos exactos siguen repartidos entre 9 lugares. Se separan a medida que se audita cada producción: el validador lo exige en las verificadas y lo muestra como aviso en las demás.
 

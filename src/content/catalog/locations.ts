@@ -434,6 +434,7 @@ export const locations = {
     kind: 'orbit',
     node: 'moon',
   },
+  'boot-of-jemiah': { name: 'Boot of Jemiah', country: 'Knowhere', kind: 'space', node: 'knowhere' },
   'boston-church': {
     name: 'Church',
     place: 'Boston, Massachusetts',
@@ -476,6 +477,7 @@ export const locations = {
     kind: 'earth',
     coords: [40.7583, -73.9876],
   },
+  'brokers-shop': { name: "The Broker's shop", country: 'Xandar', kind: 'space', node: 'xandar' },
   'brooklyn-boxing-gym': {
     name: 'Boxing Gym',
     place: 'Gowanus, Brooklyn',
@@ -985,6 +987,7 @@ export const locations = {
     kind: 'earth',
     coords: [19.432, -99.138],
   },
+  'dark-aster': { name: 'The Dark Aster', country: 'Deep space', kind: 'space', node: 'dark-aster' },
   'davids-commune': {
     name: "David's Commune",
     place: 'Cementon, Greene County, New York',
@@ -1122,6 +1125,7 @@ export const locations = {
     kind: 'earth',
     coords: [34.0729, -118.2606],
   },
+  eclector: { name: "Yondu's Ship", country: 'Deep space', kind: 'space', node: 'eclector' },
   'edgewood-towers': {
     name: 'Edgewood Towers',
     place: 'Los Angeles, California',
@@ -2158,6 +2162,7 @@ export const locations = {
     coords: [35.21, 24.91],
     approximate: true,
   },
+  knowhere: { name: 'Knowhere', kind: 'space', node: 'knowhere' },
   'kraussberg-hydra-central-fortress': {
     name: 'Hydra Headquarters',
     place: 'Swiss Alps',
@@ -2201,6 +2206,7 @@ export const locations = {
     kind: 'earth',
     coords: [34.7707, 71.0738],
   },
+  kyln: { name: 'The Kyln', country: 'Deep space', kind: 'space', node: 'kyln' },
   'la-comtesse-furieuse': {
     name: 'La Comtesse Furieuse',
     place: 'Wilmington, Delaware',
@@ -2694,6 +2700,7 @@ export const locations = {
     kind: 'earth',
     coords: [40.7542, -73.9695],
   },
+  milano: { name: 'The Milano', country: 'Deep space', kind: 'space', node: 'milano' },
   'miles-lydon-apartment': {
     name: "Miles Lydon's Apartment",
     place: '2108 Lavaca Street, Austin',
@@ -4121,6 +4128,13 @@ export const locations = {
     coords: [34.048, -118.252],
     approximate: true,
   },
+  'st-charles-hospital': {
+    name: 'Hospital',
+    place: 'St. Charles, Missouri',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.7809, -90.4849],
+  },
   'st-johns-newfoundland': {
     name: "St. John's",
     place: 'Newfoundland',
@@ -5142,6 +5156,7 @@ export const locations = {
     kind: 'earth',
     coords: [29.5203, 103.3327],
   },
+  xandar: { name: 'Xandar', kind: 'space', node: 'xandar' },
   'xavier-mansion-and-genosha-capital': {
     name: "Magneto's Fortress",
     place: 'Hammer Bay',
