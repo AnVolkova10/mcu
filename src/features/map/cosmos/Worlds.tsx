@@ -13,7 +13,7 @@ import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { seedOf, type Body } from './layout';
 import { galaxyFragment, galaxyVertex, glassFragment, MKRAAN } from './nexusStyles';
-import { bifrostFragment, darkHullFragment, emberNebulaFragment, fallsFragment, islandRockFragment, moonRockFragment, nebulaFragment, PLANET_SHADERS, spireFragment, throneFragment } from './planetStyles';
+import { bifrostFragment, darkHullFragment, emberNebulaFragment, fallsFragment, islandRockFragment, moonRockFragment, nebulaFragment, PLANET_SHADERS, spireFragment, starblasterFragment, throneFragment } from './planetStyles';
 import { glowFragment, portalVertex, surfaceVertex } from './shaders';
 
 interface WorldProps {
@@ -44,7 +44,7 @@ function chunkGeometry(seed: number) {
  * `strength` is the opacity the glow had on the sheet. There it dimmed the glow after the conversion to the screen;
  * here light adds up before it, so it counts to the power 2.2.
  */
-function Glow({ color, size, dim, strength = 1 }: { color: string; size: number; dim: number; strength?: number }) {
+export function Glow({ color, size, dim, strength = 1 }: { color: string; size: number; dim: number; strength?: number }) {
   const shader = useMemo(
     () => ({
       uniforms: { uColor: { value: new THREE.Color().setStyle(color, THREE.LinearSRGBColorSpace) }, uDim: { value: 1 } },
@@ -778,6 +778,123 @@ export function HeadInNebula({ body, dim }: WorldProps) {
           </group>
         </group>
       ))}
+    </group>
+  );
+}
+
+/** The rotation that stands a shape up on a world: its +y along the ground's normal in that direction. */
+const standing = (way: [number, number, number]) => new THREE.Quaternion().setFromUnitVectors(UP, new THREE.Vector3(...way).normalize());
+
+/** A direction on a world, from two fixed random numbers: anywhere but near the poles. */
+const wayOf = (i: number): [number, number, number] => {
+  const a = fixed(i) * Math.PI * 2;
+  const y = fixed(i + 7) * 1.4 - 0.7;
+  const r = Math.sqrt(1 - y * y);
+  return [Math.cos(a) * r, y, Math.sin(a) * r];
+};
+
+/** Morag's ruins: where each stands, how big it is in radii of Morag, and how it turns on the ground. The first is the temple of the Orb. */
+const RUINS = Array.from({ length: 6 }, (_, i) => ({ way: wayOf(i + 1300), size: i === 0 ? 0.38 : 0.15 + 0.08 * fixed(i + 1310), turn: fixed(i + 1320) * Math.PI }));
+
+/** One ruined arch, in units of its ruin: two pillars and what is left of the lintel. */
+const ARCH: { size: [number, number, number]; at: [number, number, number] }[] = [
+  { size: [0.07, 0.3, 0.07], at: [-0.14, 0.15, 0] },
+  { size: [0.07, 0.22, 0.07], at: [0.14, 0.11, 0] },
+  { size: [0.24, 0.05, 0.08], at: [-0.04, 0.32, 0] },
+];
+
+/**
+ * Morag: its chalk desert, with ruined arches standing out of the ground. The biggest is the temple that held the Orb,
+ * three arches in a row, glowing in the planet's color.
+ */
+export function TempleRuins({ body, dim }: WorldProps) {
+  const { radius } = body;
+  const turning = useRef<THREE.Group>(null);
+  const ground = useMemo(() => selfLit(body, PLANET_SHADERS['temple-ruins'], { uStill: { value: 1 } }), [body]);
+  const stone = useMemo(() => selfLit(body, PLANET_SHADERS.throne), [body]);
+  const ruins = useMemo(() => RUINS.map(({ way, size, turn }) => ({ at: new THREE.Vector3(...way).normalize().multiplyScalar(radius * 0.97), stand: standing(way), size: size * radius, turn })), [radius]);
+  useFrame((_, delta) => {
+    ground.uniforms.uTime.value += delta;
+    stone.uniforms.uTime.value += delta;
+    // The ground and its ruins turn together.
+    if (turning.current) turning.current.rotation.y += delta * 0.03;
+  });
+  return (
+    <group ref={turning}>
+      <mesh>
+        <sphereGeometry args={[radius, 64, 64]} />
+        <shaderMaterial args={[ground]} uniforms-uDim-value={dim} />
+      </mesh>
+      {ruins.map(({ at, stand, size, turn }, i) => (
+        <group key={i} position={at} quaternion={stand}>
+          <group rotation={[0, turn, 0]} scale={size}>
+            {(i === 0 ? [-0.36, 0, 0.36] : [0]).map((x) => ARCH.map(({ size: box, at: where }, j) => (
+              <mesh key={`${x}-${j}`} position={[where[0] + x, where[1], where[2]]}>
+                <boxGeometry args={box} />
+                <shaderMaterial args={[stone]} uniforms-uDim-value={dim} />
+              </mesh>
+            )))}
+            {i === 0 && (
+              <group position={[0, 0.18, 0]}>
+                <Glow color={body.node.color} size={0.9} dim={dim} strength={0.6} />
+              </group>
+            )}
+          </group>
+        </group>
+      ))}
+    </group>
+  );
+}
+
+/** How many Starblasters ring Xandar. */
+const FLEET = 16;
+/** How far out they fly, in radii of Xandar. */
+const FLEET_RING = 1.45;
+
+/** Xandar: its garden world, ringed by the Nova Corps' Starblasters, linked by the gold lines of their net. */
+export function NovaFleet({ body, dim }: WorldProps) {
+  const { radius } = body;
+  const ring = useRef<THREE.Group>(null);
+  const world = useMemo(() => selfLit(body, PLANET_SHADERS['nova-fleet']), [body]);
+  const hull = useMemo(() => selfLit(body, starblasterFragment), [body]);
+  const net = useMemo(() => {
+    const points: number[] = [];
+    for (let i = 0; i < FLEET; i++) {
+      const a = (i / FLEET) * Math.PI * 2;
+      const b = ((i + 1) / FLEET) * Math.PI * 2;
+      points.push(Math.cos(a) * FLEET_RING, 0, Math.sin(a) * FLEET_RING, Math.cos(b) * FLEET_RING, 0, Math.sin(b) * FLEET_RING);
+    }
+    const geometry = new THREE.BufferGeometry();
+    geometry.setAttribute('position', new THREE.Float32BufferAttribute(points, 3));
+    return geometry;
+  }, []);
+  useEffect(() => () => net.dispose(), [net]);
+  useFrame((_, delta) => {
+    world.uniforms.uTime.value += delta;
+    if (ring.current) ring.current.rotation.y += delta * 0.12;
+  });
+  return (
+    <group>
+      <mesh>
+        <sphereGeometry args={[radius, 64, 64]} />
+        <shaderMaterial args={[world]} uniforms-uDim-value={dim} />
+      </mesh>
+      <group rotation={[0.35, 0, 0.18]} scale={radius}>
+        <group ref={ring}>
+          <lineSegments geometry={net} raycast={() => null}>
+            <lineBasicMaterial color="#ffd56a" transparent opacity={0.35 * dim} blending={THREE.AdditiveBlending} depthWrite={false} />
+          </lineSegments>
+          {Array.from({ length: FLEET }, (_, i) => {
+            const a = (i / FLEET) * Math.PI * 2;
+            return (
+              <mesh key={i} position={[Math.cos(a) * FLEET_RING, 0, Math.sin(a) * FLEET_RING]} rotation={[0, -a, Math.PI / 2]} raycast={() => null}>
+                <coneGeometry args={[0.035, 0.11, 3]} />
+                <shaderMaterial args={[hull]} uniforms-uDim-value={dim} />
+              </mesh>
+            );
+          })}
+        </group>
+      </group>
     </group>
   );
 }

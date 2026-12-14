@@ -150,6 +150,54 @@ const celestialRock = /* glsl */ `
   }
 `;
 
+/**
+ * Morag: the pale chalk of an abandoned desert under a bright sky, broken by dark jagged rock, with pools in the hollows.
+ * `uStill` holds the ground still, for when the whole world turns with its ruins (Worlds.tsx).
+ */
+const chalkDesert = /* glsl */ `
+  ${cells}
+  ${spin}
+  uniform float uStill;
+  void main() {
+    vec3 p = spinY(normalize(vPos), uTime * 0.01 * (1.0 - uStill));
+    float ground = fbm(p * 3.6 + uSeed);
+    vec2 c = cells(p * 8.0 + uSeed);
+    float spires = (1.0 - smoothstep(0.0, 0.16, c.y - c.x)) * smoothstep(0.45, 0.7, ground);
+    float jag = smoothstep(0.62, 0.86, fbm(p * 15.0 + uSeed * 2.0));
+    vec3 chalk = mix(vec3(0.5, 0.47, 0.42), vec3(0.74, 0.71, 0.64), fbm(p * 9.0 + uSeed + 3.0));
+    vec3 col = mix(chalk, vec3(0.13, 0.12, 0.13), clamp(spires + jag * 0.55, 0.0, 1.0));
+    float pool = smoothstep(0.6, 0.64, 1.0 - ground);
+    col = mix(col, uColor * 0.75 + vec3(0.02, 0.05, 0.06), pool * 0.85);
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    col *= 0.2 + light * 0.9;
+    float edge = pow(rimOf(vNormal, vView), 2.2);
+    gl_FragColor = vec4((col + uColor * edge * 0.7) * uDim, 1.0);
+  }
+`;
+
+/** Xandar: blue seas and green continents of garden cities under thin cloud, with warm city lights on its night side. */
+const gardenWorld = /* glsl */ `
+  ${cells}
+  ${spin}
+  void main() {
+    vec3 p = spinY(normalize(vPos), uTime * 0.012);
+    float land = smoothstep(0.47, 0.53, fbm(p * 2.4 + uSeed));
+    vec3 sea = mix(uColor * 0.3, uColor * 0.65, fbm(p * 6.0 + uSeed + 2.0));
+    vec3 green = mix(vec3(0.1, 0.38, 0.2), vec3(0.36, 0.62, 0.3), fbm(p * 10.0 + uSeed + 5.0));
+    vec3 col = mix(sea, green, land);
+    float cloud = smoothstep(0.56, 0.82, fbm(spinY(p, uTime * 0.02) * 3.5 + uSeed + 9.0));
+    col = mix(col, vec3(0.93), cloud * 0.5);
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    vec3 lit = col * (0.14 + light);
+    vec2 c = cells(p * 30.0 + uSeed);
+    float city = land * (1.0 - smoothstep(0.0, 0.07, c.y - c.x)) * smoothstep(0.5, 0.75, fbm(p * 5.0 + uSeed + 11.0));
+    float dark = 1.0 - smoothstep(0.0, 0.35, light);
+    vec3 glow = vec3(1.0, 0.78, 0.42) * city * dark * 1.3;
+    float edge = pow(rimOf(vNormal, vView), 2.0);
+    gl_FragColor = vec4((lit + glow + uColor * edge * 0.8) * uDim, 1.0);
+  }
+`;
+
 const LOOKS = {
   // The Beyonder's paradise: continents, shallow seas and clouds, all in its own color. He speeds up time there,
   // so its days pass in seconds: the ground spins by under the light and the clouds race over it.
@@ -476,6 +524,10 @@ const LOOKS = {
   'burning-forest': forestOf(true),
   // Knowhere: the Celestial's head, its city lit in the cracks and the eyes, before its nebula (the shape is in Worlds.tsx).
   'head-in-nebula': celestialRock,
+  // Morag: its chalk desert, with the ruined temple of the Orb (the ruins are in Worlds.tsx).
+  'temple-ruins': chalkDesert,
+  // Xandar: its garden world, ringed by the Nova Corps' Starblasters (the ring is in Worlds.tsx).
+  'nova-fleet': gardenWorld,
 } as const satisfies Record<PlanetStyle, string>;
 
 /** Asgard's golden towers and Heimdall's observatory: brighter toward their tips (a cone's and a dome's uv.y is 1 there). */
@@ -601,6 +653,16 @@ export const emberNebulaFragment = head + /* glsl */ `
     col += vec3(1.0, 0.9, 0.7) * smoothstep(0.78, 0.95, cloud) * 0.3;
     float a = wisps * body;
     gl_FragColor = vec4(col * a * uDim, a);
+  }
+`;
+
+/** The Nova Corps' Starblasters around Xandar: gold hulls, bright where they face the light. */
+export const starblasterFragment = head + /* glsl */ `
+  void main() {
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    vec3 gold = vec3(1.0, 0.8, 0.35);
+    float edge = pow(rimOf(vNormal, vView), 2.0);
+    gl_FragColor = vec4((gold * (0.35 + light * 0.9) + gold * edge * 0.8) * uDim, 1.0);
   }
 `;
 

@@ -61,6 +61,35 @@ function hashRadius(id: string, min: number, max: number) {
   return min + ((h * 37) % 100) / 100 * (max - min);
 }
 
+/**
+ * Deep space is one long spiral arm, r = start + growth·θ, that starts in front of the galaxy's middle and winds back
+ * around it. The worlds sit along it in ORDER, one every `spacing` of arm, so a family stays side by side and no label
+ * covers another; at the back, where the camera sees things smaller, a world takes up to `back` more arm. The arm is
+ * stretched `stretch` times across the screen, and every other world rises `lift` above the plane while the rest sink
+ * as far below it. A new world lengthens the arm: with 29 worlds (almost two turns) no label covered another at any
+ * window size, so past that check the zone view again.
+ */
+const SPIRAL = { start: 36, growth: 5.1, spacing: 25, back: 0.3, stretch: 1.2, lift: 4 };
+
+/** Where the world at this place of the deep-space order sits on the spiral. */
+function spiralSeat(index: number): Vec3 {
+  // Walks the arm in small steps until it has covered this world's share of it.
+  const arc = index * SPIRAL.spacing;
+  let theta = 0;
+  let walked = 0;
+  while (walked < arc) {
+    const r = SPIRAL.start + SPIRAL.growth * theta;
+    walked += (Math.hypot(r, SPIRAL.growth) * 0.01) / (1 + SPIRAL.back * Math.max(0, -Math.sin(Math.PI / 2 - theta)));
+    theta += 0.01;
+  }
+  const r = SPIRAL.start + SPIRAL.growth * theta;
+  const angle = Math.PI / 2 - theta;
+  return [Math.cos(angle) * r * SPIRAL.stretch, index % 2 ? SPIRAL.lift : -SPIRAL.lift, Math.sin(angle) * r];
+}
+
+/** Stations of deep space, the ships among them, are big enough to show their shape from the zone's view. */
+const DEEP_STATION = 1.2;
+
 function place(node: CosmosNode, index: number, count: number): Body {
   switch (node.zone) {
     case 'orbit': {
@@ -71,12 +100,8 @@ function place(node: CosmosNode, index: number, count: number): Body {
     }
     case 'realms':
       return { node, position: REALMS[node.id] ?? [0, 20 + index, 0], radius: node.id === 'asgard' ? 2 : 1.25 };
-    case 'deep-space': {
-      // One spiral arm around the galaxy, so the worlds of a family stay side by side. It starts in front and grows toward the back, where the camera sees farthest.
-      const angle = Math.PI / 2 - (index / count) * Math.PI * 1.6;
-      const r = 38 + (27 * (index + 0.5)) / count;
-      return { node, position: [Math.cos(angle) * r, Math.sin(index * 1.7) * 4, Math.sin(angle) * r], radius: node.look === 'station' ? 0.8 : hashRadius(node.id, 1.5, 2.8) };
-    }
+    case 'deep-space':
+      return { node, position: spiralSeat(index), radius: node.look === 'station' ? DEEP_STATION : hashRadius(node.id, 1.5, 2.8) };
     case 'dimensions': {
       // An arch of doors behind the galaxy: seen from the front, none hides another.
       const angle = (count > 1 ? index / (count - 1) - 0.5 : 0) * Math.PI * 0.8;
@@ -111,12 +136,13 @@ export interface Zone {
 }
 
 export const ZONES = [
-  { id: 'overview', label: 'Everything', position: [0, 84, 153], target: [0, 13, 0] },
+  // Far enough back that the front of the deep-space spiral stays clear of the date bar.
+  { id: 'overview', label: 'Everything', position: [0, 110, 196], target: [0, 10, 0] },
   { id: 'orbit', label: 'Earth orbit', position: [0, 6, 19], target: [0, 0, 0] },
   // A little above Asgard, which stays level: from below it would show only its rock.
   { id: 'realms', label: 'The Nine Realms', position: [0, 30, 60], target: [0, 3, 0] },
-  // A little farther back since Sanctuary joined the arm: the worlds at its far end clear the filters.
-  { id: 'deep-space', label: 'Deep space', position: [0, 92, 106], target: [0, -12, 0] },
+  // High and far back enough to take in the whole spiral, with the worlds at its far end clear of the filters.
+  { id: 'deep-space', label: 'Deep space', position: [0, 128, 150], target: [0, -10, 0] },
   { id: 'dimensions', label: 'Dimensions', position: [0, 36, 112], target: [0, 34, -40] },
 ] as const satisfies readonly Zone[];
 
