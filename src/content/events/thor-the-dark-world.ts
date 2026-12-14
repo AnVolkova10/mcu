@@ -191,7 +191,7 @@ export default defineEvents('thor-the-dark-world', [
     date: { year: 2013, order: 25 },
     title: 'Sif and Volstagg entrust the Aether to the Collector',
     text: [
-      'In his museum, among his caged creatures, [Taneleer Tivan](taneleer-tivan), the Collector, receives [Sif](sif) and [Volstagg](volstagg), who hand him [the Aether](stone:reality) for safekeeping: the Tesseract is already in Asgard, and it would be unwise to keep two Infinity Stones so close together. He promises that it will be absolutely safe in his collection, and when they leave he says: "One down. Five to go."',
+      'In his museum, among his caged creatures, his servant [Carina](carina) presents [Taneleer Tivan](taneleer-tivan), the Collector, to [Sif](sif) and [Volstagg](volstagg), who hand him [the Aether](stone:reality) for safekeeping: the Tesseract is already in Asgard, and it would be unwise to keep two Infinity Stones so close together. He promises that it will be absolutely safe in his collection, and when they leave he says: "One down. Five to go."',
     ],
     locations: [
       'the-collectors-museum',

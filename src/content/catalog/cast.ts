@@ -260,7 +260,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'James Cromwell', universe: 'earth-96283', productions: ['spider-man-3'], photo: '/vpNQQbM5PtxsYmVm4oh79SGFyUK.jpg' },
   ],
   'carina': [
-    { actor: 'Ophelia Lovibond', universe: 'earth-616', productions: ['guardians-of-the-galaxy'], photo: '/oH5fas23dQpLN5wrYcL02Nn0YmD.jpg' },
+    { actor: 'Ophelia Lovibond', universe: 'earth-616', productions: ['thor-the-dark-world', 'guardians-of-the-galaxy'], photo: '/oH5fas23dQpLN5wrYcL02Nn0YmD.jpg' },
   ],
   'carol-danvers': [
     { actor: 'Brie Larson', universe: 'earth-616', productions: ['captain-marvel'], photo: '/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg' },
