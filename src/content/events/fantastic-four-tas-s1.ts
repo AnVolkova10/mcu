@@ -99,7 +99,7 @@ export default defineEvents('fantastic-four-tas-s1', [
     segment: 'E13',
     title: "Doom steals the Silver Surfer's power, and Galactus stops him",
     text: [
-      '[Doctor Doom](victor-von-doom) returns and steals the Power Cosmic from the [Silver Surfer](silver-surfer). With that power he takes on the Fantastic Four, then tries to steal the powers of [Galactus](galactus) as well, and Galactus himself stops him. Holograms of [Iron Man](tony-stark), [War Machine](war-machine) and [Ultimo](ultimo) also turn up.',
+      '[Doctor Doom](victor-von-doom) returns and steals the Power Cosmic from the [Silver Surfer](silver-surfer). With that power he takes on the Fantastic Four, then tries to steal the powers of [Galactus](galactus) as well, and Galactus himself stops him. Holograms of Iron Man, War Machine and Ultimo also turn up.',
     ],
     cast: ['reed-richards', 'sue-storm', 'johnny-storm', 'ben-grimm', 'alicia-masters'],
     locations: ['baxter-building-and-upper-manhattan', 'manhattan-stratosphere-and-taa-ii-worldship'],
@@ -107,9 +107,6 @@ export default defineEvents('fantastic-four-tas-s1', [
     whereabouts: {
       'silver-surfer': [],
       'galactus': ['manhattan-stratosphere-and-taa-ii-worldship'],
-      'tony-stark': [],
-      'war-machine': [],
-      'ultimo': [],
       'reed-richards': ['baxter-building-and-upper-manhattan'],
       'sue-storm': ['baxter-building-and-upper-manhattan'],
       'johnny-storm': ['baxter-building-and-upper-manhattan'],

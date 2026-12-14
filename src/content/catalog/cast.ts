@@ -666,7 +666,6 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Jack Betts', universe: 'earth-96283', productions: ['spider-man-2002'], photo: '/aC8uOwxVW2NJ5sYUvQImFZuVKQ7.jpg' },
   ],
   'henry-gyrich': [
-    { actor: 'Matthew Sharp', universe: 'earth-10005', productions: ['x-men-2000'], photo: '/r4YpRV7mTuuDx6esAVQKYkPHpUL.jpg' },
     { actor: 'Barry Flatman', universe: 'earth-92131', productions: ['x-men-tas-s1', 'x-men-tas-s5'], voice: true, photo: '/jFilSZK7Th9qTQFQ3ZToU53ieAY.jpg' },
     { actor: 'Todd Haberkorn', universe: 'earth-92131', productions: ['x-men-97-s1'], voice: true, photo: '/tT8YzZMfNXXJhhS7KyYRdxgoZcN.jpg' },
   ],

@@ -2128,10 +2128,6 @@ export const characters = {
     factions: ['anti-mutant-coalition'],
     origin: 'United States',
     bio: "Government official who runs the Mutant Control Agency and secretly backs Bolivar Trask's Sentinels; when the President shuts the program down, he moves it to Genosha. He later shoots Charles Xavier and is killed by Bastion.",
-    variants: {
-      'earth-10005':
-        "In the original timeline of the Fox films he is Senator Kelly's aide, spelled Guyrich in the credits. Around 2004 he has been dead for some time when Mystique takes his place to bring Kelly to Magneto, and his body turns up later, said to be mauled by a bear.",
-    },
   },
   'herbert-landon': {
     name: 'Herbert Landon',
