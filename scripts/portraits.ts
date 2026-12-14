@@ -47,6 +47,7 @@ const PAGES: Record<string, Record<string, string>> = {
   'black-tom-cassidy': { 'earth-92131': 'Black Tom Cassidy' },
   'black-widow': { 'earth-616': 'Natasha Romanoff', 'earth-92131': 'Black Widow (Age of Apocalypse)' },
   'blade-eric-brooks': { 'earth-26320': 'Eric Brooks (Earth-26320)' },
+  cal: { 'earth-616': 'Calvin Zabo' },
   'captain-stacy': { 'earth-96283': 'George Stacy (Earth-96283)', 'earth-120703': 'George Stacy' },
   chase: { 'earth-26320': 'Chase' },
   'christine-everhart': { 'earth-616': 'Christine Everhart' },

@@ -111,7 +111,9 @@ export const productions = {
     released: '2014–2015',
     network: 'ABC',
     universe: 'earth-616',
-    status: 'legacy',
+    status: 'audited',
+    verified: true,
+    description: "The second season of ABC's series: Director Phil Coulson rebuilds S.H.I.E.L.D. against Daniel Whitehall's Hydra and the alien writing he has been carving, which leads to a Kree city where Skye becomes an Inhuman, and ends the season fighting her mother's people.",
     poster: '/p8Qy60OIf0OaJ29KPw6ld51MSP7.jpg',
   },
   'agents-of-shield-s3': {

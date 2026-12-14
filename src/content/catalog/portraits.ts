@@ -59,6 +59,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'alistair-smythe': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/f/fd/Smythehuman.jpg/revision/latest/window-crop/width/300/x-offset/139/y-offset/0/window-width/184/window-height/184?cb=20080801203413',
   },
+  'alphonso-mackenzie': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/77/Mack_-_MAOSS6.jpg/revision/latest/scale-to-width-down/225?cb=20190412001902',
+  },
   'amaria': {
     'earth-688': 'https://static.wikia.nocookie.net/marvelmovies/images/5/5f/Amaria_MW.png/revision/latest/scale-to-width-down/234?cb=20251217220717',
   },
@@ -76,6 +79,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'andre-cocteau': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/b/b0/Andre_Cocteau.jpg/revision/latest/scale-to-width-down/300?cb=20110724032306',
+  },
+  'andrew-garner': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e6/Lash.jpg/revision/latest/scale-to-width-down/200?cb=20151019194851',
   },
   'angel-salvadore': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/3/35/Tempest_XMFC_Textless.jpg/revision/latest/scale-to-width-down/231?cb=20240115010426',
@@ -207,6 +213,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'blizzard': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/1/1c/Blizzard.jpg/revision/latest/scale-to-width-down/300?cb=20080823180521',
   },
+  'bobbi-morse': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d2/Bobbi_S3_2.jpg/revision/latest/scale-to-width-down/202?cb=20200619224717',
+  },
   'bolivar-trask': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/c/cf/Bolivar_Trask-1-.png/revision/latest/scale-to-width-down/247?cb=20140220011250',
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/b/bf/Bolivar_Trask.jpg/revision/latest/scale-to-width-down/300?cb=20170708002633',
@@ -225,6 +234,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'cable-nathan-summers': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/0f/Cable.jpg/revision/latest/scale-to-width-down/300?cb=20150321041237',
+  },
+  'cal': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/20/TheDoctorSkyesFather876.jpg/revision/latest/scale-to-width-down/225?cb=20150102202931',
   },
   'caliban': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/cd/Caliban_%28X-Men_TAS%29.PNG/revision/latest/scale-to-width-down/300?cb=20161119065633',
@@ -273,6 +285,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'chester-phillips': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/02/Chester_Phillips.png/revision/latest/scale-to-width-down/186?cb=20171028203842',
   },
+  'christian-ward': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/7a/Christian_Ward_Infobox.jpg/revision/latest/scale-to-width-down/202?cb=20250107114317',
+  },
   'christine-everhart': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/ef/Christine_Everhart_Infobox.PNG/revision/latest/scale-to-width-down/209?cb=20160424212715',
   },
@@ -315,6 +330,7 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'crusher-creel': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/cb/Absorbing_Man.jpg/revision/latest/scale-to-width-down/300?cb=20150321035925',
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/46/Absorbing_Man_Infobox.png/revision/latest/scale-to-width-down/180?cb=20200417110655',
   },
   'crystal': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/8/88/Crystal.PNG/revision/latest/scale-to-width-down/300?cb=20170316222257',
@@ -342,6 +358,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'daniel-sousa': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3c/Daniel_Sousa.jpg/revision/latest/window-crop/width/300/x-offset/563/y-offset/120/window-width/1125/window-height/1125?cb=20160106184613',
+  },
+  'daniel-whitehall': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/0c/Hen26.jpg/revision/latest/scale-to-width-down/200?cb=20141016191710',
   },
   'darcy-lewis': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c0/Darcy_Lewis_-_WandaVision.jpg/revision/latest/scale-to-width-down/201?cb=20210209171614',
@@ -589,6 +608,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'goose': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1e/Goose_The_Marvels.png/revision/latest/scale-to-width-down/232?cb=20231110014836',
   },
+  'gordon': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/de/Gordon.jpg/revision/latest/scale-to-width-down/219?cb=20200725011110',
+  },
   'gorgon': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/c8/Gorgon.jpg/revision/latest/scale-to-width-down/300?cb=20150321054031',
   },
@@ -711,6 +733,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'iron-fist': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5f/DRand-AskingForFruitRollUps.png/revision/latest/scale-to-width-down/300?cb=20181125034238',
   },
+  'isabelle-hartley': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/76/Isabelle.jpg/revision/latest/scale-to-width-down/199?cb=20150426023130',
+  },
   'ivan-vanko': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/cb/Whiplash_Profile.png/revision/latest/window-crop/width/300/x-offset/328/y-offset/0/window-width/438/window-height/438?cb=20240227160708',
   },
@@ -779,6 +804,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'jessica-jones': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/8a/Jessica_Jones_Infobox.png/revision/latest/scale-to-width-down/246?cb=20260506204207',
   },
+  'jiaying': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a6/Jiaying.jpg/revision/latest/scale-to-width-down/190?cb=20200318195125',
+  },
   'jim-morita': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a9/Morita_AoS.png/revision/latest/scale-to-width-down/185?cb=20200604163611',
   },
@@ -837,6 +865,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'ka-zar-kevin-plunder': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/4/4e/Ka-Zar.jpg/revision/latest/scale-to-width-down/300?cb=20131021143636',
+  },
+  'kara-palamas': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/bc/Agent_33_Infobox.png/revision/latest/scale-to-width-down/215?cb=20240807032257',
   },
   'karel-kounen': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/d/d1/Karl_Kounen.png/revision/latest/scale-to-width-down/300?cb=20170313194042',
@@ -900,6 +931,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'lady-dorma': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/af/Lady_Dorma.jpg/revision/latest/scale-to-width-down/226?cb=20170805204000',
   },
+  'lance-hunter': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/fa/Lance_Hunter.jpg/revision/latest/scale-to-width-down/200?cb=20171219211349',
+  },
   'last-black-panther': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a5/Black_Panther_%28Future%29_Infobox.png/revision/latest/scale-to-width-down/244?cb=20250802003220',
   },
@@ -924,6 +958,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'lilandra-neramani': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/d/d5/Lilandra_Neramani_29_from_X-Men_%2797_Concept_Art_001.webp/revision/latest/scale-to-width-down/195?cb=20241217041717',
+  },
+  'lincoln-campbell': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/be/Lincoln_Campbell.png/revision/latest/scale-to-width-down/200?cb=20160304031121',
   },
   'living-laser': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/3/35/Living_Laser.jpg/revision/latest?cb=20130915012025',
@@ -1280,6 +1317,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/a2/Joseph_Robertson.jpg/revision/latest/scale-to-width-down/300?cb=20170930002845',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/1/13/Robbie.png/revision/latest/scale-to-width-down/300?cb=20190927032322',
   },
+  'robert-gonzales': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3a/RG_promo.jpg/revision/latest/scale-to-width-down/200?cb=20150506070523',
+  },
   'robert-hendry': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/1/1b/Xmen-first-class-movie-2207.jpg/revision/latest/scale-to-width-down/251?cb=20140617192537',
   },
@@ -1313,6 +1353,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'sam-guthrie-cannonball': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/06/Cannonball.jpg/revision/latest/scale-to-width-down/300?cb=20131015231251',
+  },
+  'sam-koenig': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/72/Sam_Koenig.png/revision/latest/scale-to-width-down/226?cb=20140728221025',
   },
   'sandman-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/5/5b/Sandman_Infobox.jpg/revision/latest/scale-to-width-down/222?cb=20260427195135',
@@ -1442,6 +1485,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'sue-storm': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/c/cb/Invisible.jpg/revision/latest/scale-to-width-down/300?cb=20080901192636',
     'earth-121698': 'https://static.wikia.nocookie.net/marvelmovies/images/a/af/Invisible_Woman.jpg/revision/latest/scale-to-width-down/222?cb=20080407050347',
+  },
+  'sunil-bakshi': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5f/Agents-of-SHIELD-2x05-A-Hen-in-the-Wolf-House-22.jpg/revision/latest/scale-to-width-down/197?cb=20200323162721',
   },
   'sunspot-roberto-da-costa': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/b/b4/XMDOFP_Sunspot_Character_Poster.jpg/revision/latest/window-crop/width/300/x-offset/298/y-offset/346/window-width/397/window-height/397?cb=20140624194222',

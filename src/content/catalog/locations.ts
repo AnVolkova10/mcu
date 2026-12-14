@@ -31,6 +31,13 @@ export const locations = {
     kind: 'earth',
     coords: [14.164, 38.896],
   },
+  afterlife: {
+    name: 'Afterlife',
+    place: 'Himalayas',
+    country: 'Nepal',
+    kind: 'earth',
+    coords: [28.21, 85.52],
+  },
   'air-force-one': {
     name: 'Air Force One',
     place: 'Over Biscayne Bay, Miami',
@@ -51,6 +58,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.9164, -77.0498],
+  },
+  'alexandria-meeting-place': {
+    name: "Browning's Meeting Place",
+    place: 'Old Town, Alexandria, Virginia',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.806, -77.043],
   },
   'alkali-lake-weapon-x-facility': {
     name: 'Alkali Lake Facility',
@@ -127,12 +141,26 @@ export const locations = {
     kind: 'earth',
     coords: [30.0444, 31.2357],
   },
+  'aranda-de-duero-hideout': {
+    name: 'Abandoned Building',
+    place: 'outside Aranda de Duero',
+    country: 'Spain',
+    kind: 'earth',
+    coords: [41.69, -3.66],
+  },
   'arctic-glacial-chasm': {
     name: 'Ice Cave',
     place: 'Mohe, Heilongjiang',
     country: 'China',
     kind: 'earth',
     coords: [53.48, 122.37],
+  },
+  'arctic-hydra-research-facility': {
+    name: 'Hydra Arctic Base',
+    place: 'Kivalliq, Nunavut',
+    country: 'Canada',
+    kind: 'earth',
+    coords: [66.56, -97.0],
   },
   'arena-club': {
     name: 'Arena Club',
@@ -392,6 +420,13 @@ export const locations = {
     kind: 'earth',
     coords: [34.1866, -118.4487],
   },
+  'bloom-estate-winery': {
+    name: 'Bloom Estate Winery',
+    place: 'Napa Valley, California',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.44, -122.41],
+  },
   'blue-area-of-the-moon': {
     name: 'Blue Area of the Moon',
     place: 'Mare Tranquillitatis / Lunar Ruins',
@@ -486,6 +521,20 @@ export const locations = {
     coords: [35.5, -97.5],
     approximate: true,
   },
+  'bruges-safe-house': {
+    name: 'S.H.I.E.L.D. Safe House',
+    place: 'Bruges',
+    country: 'Belgium',
+    kind: 'earth',
+    coords: [51.202, 3.215],
+  },
+  'brynmore-psychiatric-facility': {
+    name: 'Brynmore Psychiatric Facility',
+    place: 'Muskingum County, Ohio',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.98, -81.9],
+  },
   'bullet-train': {
     name: 'Bullet Train',
     place: 'Tōkaidō Shinkansen, Kawasaki',
@@ -520,6 +569,13 @@ export const locations = {
     country: 'Czech Republic',
     kind: 'earth',
     coords: [50.0515, 14.4385],
+  },
+  'calvin-johnson-building': {
+    name: "Cal's Old Office",
+    place: 'Milwaukee',
+    country: 'United States',
+    kind: 'earth',
+    coords: [43.04, -87.915],
   },
   'camp-lehigh-military-training-base': {
     name: 'Camp Lehigh',
@@ -585,6 +641,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7672, -73.9215],
+  },
+  'castillo-san-cristobal': {
+    name: 'Castillo San Cristóbal',
+    place: 'Old San Juan',
+    country: 'Puerto Rico',
+    kind: 'earth',
+    coords: [18.4674, -66.1107],
   },
   'castle-doom-and-haasenstadt-citadel': {
     name: 'Castle Doom',
@@ -677,6 +740,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [35.048, -85.3056],
+  },
+  'chaves-dig-site': {
+    name: 'Dig Site',
+    place: 'Chaves',
+    country: 'Portugal',
+    kind: 'earth',
+    coords: [41.76, -7.44],
   },
   'chester-williams-building': {
     name: 'Chester Williams Building',
@@ -831,6 +901,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7497, -74.0022],
   },
+  'creel-drop-point': {
+    name: 'Hydra Drop Point',
+    place: 'Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.905, -76.99],
+  },
   'crown-regent-hotel': {
     name: 'Crown Regent Hotel',
     place: 'Minsk',
@@ -851,6 +928,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [36.7085, -81.962],
+  },
+  'culver-university-west-virginia': {
+    name: 'Culver University (West Virginia campus)',
+    place: 'Morgantown',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.635, -79.955],
   },
   'cybertek-headquarters': {
     name: 'Cybertek Headquarters',
@@ -1128,6 +1212,20 @@ export const locations = {
     kind: 'earth',
     coords: [62.2297, -133.3553],
   },
+  'faro-beach': {
+    name: 'Praia de Faro',
+    place: 'Faro',
+    country: 'Portugal',
+    kind: 'earth',
+    coords: [37.0031, -7.986],
+  },
+  'faro-hospital': {
+    name: 'Hospital',
+    place: 'Faro',
+    country: 'Portugal',
+    kind: 'earth',
+    coords: [37.0244, -7.9288],
+  },
   'farouks-palace': {
     name: "Farouk's Palace",
     place: 'Mouassine, Marrakesh medina',
@@ -1267,6 +1365,13 @@ export const locations = {
     kind: 'earth',
     coords: [34.005, -118.218],
   },
+  'gabriel-soto-mansion': {
+    name: "Gabriel Soto's Mansion",
+    place: 'Coral Gables, Miami',
+    country: 'United States',
+    kind: 'earth',
+    coords: [25.715, -80.27],
+  },
   'galapagos-ozt-bastion-citadel': {
     name: 'Isla Morada',
     place: 'Galápagos Islands',
@@ -1338,12 +1443,26 @@ export const locations = {
     kind: 'earth',
     coords: [40.8017, -80.127],
   },
+  'goldbrix-tavern': {
+    name: 'Goldbrix Tavern',
+    place: 'East Boston',
+    country: 'United States',
+    kind: 'earth',
+    coords: [42.375, -71.039],
+  },
   'golden-gate-bridge': {
     name: 'Golden Gate Bridge',
     place: 'San Francisco, California',
     country: 'United States',
     kind: 'earth',
     coords: [37.8183, -122.4784],
+  },
+  'government-storage-warehouse': {
+    name: 'Government Storage Warehouse',
+    place: 'Arlington, Virginia',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.846, -77.082],
   },
   'grand-central-terminal': {
     name: 'Grand Central Terminal',
@@ -1422,6 +1541,13 @@ export const locations = {
     country: 'Kree Empire',
     kind: 'space',
     node: 'hala',
+  },
+  'halfway-house-cafe': {
+    name: 'Halfway House Cafe',
+    place: 'off the highway, Delaware',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.33, -75.61],
   },
   'haller-house': {
     name: 'Haller House',
@@ -1580,6 +1706,13 @@ export const locations = {
     kind: 'earth',
     coords: [55.9527, -3.172],
   },
+  'honest-eddies-car-dealership': {
+    name: "Honest Eddie's Car Dealership",
+    place: 'Columbia, South Carolina',
+    country: 'United States',
+    kind: 'earth',
+    coords: [34.0, -81.03],
+  },
   'honeycomb-hideout': {
     name: 'Honeycomb Hideout',
     place: 'Unnamed city (Vancouver)',
@@ -1622,6 +1755,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7795, -73.9665],
     approximate: true,
+  },
+  'hotel-la-ona': {
+    name: 'Hotel La Ona',
+    place: 'Downtown Miami',
+    country: 'United States',
+    kind: 'earth',
+    coords: [25.774, -80.191],
   },
   'hotel-royal-monceau': {
     name: 'Paris Peace Summit',
@@ -1718,6 +1858,20 @@ export const locations = {
     kind: 'earth',
     coords: [47.516, 14.55],
   },
+  'hydra-fortress': {
+    name: 'Hydra Fortress',
+    place: 'Krähennest Thal',
+    country: 'Austria',
+    kind: 'earth',
+    coords: [47.25, 13.85],
+  },
+  'hydra-laboratories': {
+    name: 'Hydra Laboratories',
+    place: 'Dover, Delaware',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.18, -75.53],
+  },
   'hydra-mountain-train-railway': {
     name: 'Hydra Train',
     place: 'Austrian Alps',
@@ -1732,6 +1886,13 @@ export const locations = {
     country: 'Sokovia',
     kind: 'earth',
     coords: [45.815, 15.9819],
+  },
+  'hydra-warehouse': {
+    name: 'Hydra Warehouse',
+    place: 'Baltimore',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.255, -76.53],
   },
   'ian-quinns-mansion': {
     name: "Ian Quinn's Mansion",
@@ -1753,6 +1914,12 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.9025, -77.022],
+  },
+  iliad: {
+    name: 'Iliad',
+    place: 'Atlantic Ocean, off the Carolinas',
+    kind: 'earth',
+    coords: [34.0, -74.5],
   },
   'illyena-groitzig-apartment': {
     name: "Illyena Groitzig's Apartment",
@@ -1846,6 +2013,13 @@ export const locations = {
     kind: 'earth',
     coords: [51.5055, -0.0905],
   },
+  'janice-robbins-apartment': {
+    name: "Janice Robbins' Apartment",
+    place: 'Rhinebeck, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [41.929, -73.911],
+  },
   'japanese-wedding-garden': {
     name: 'Wedding Garden',
     place: 'Lake Ashi, Hakone',
@@ -1859,6 +2033,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7305, -73.9847],
+  },
+  'jemma-simmons-apartment': {
+    name: "Jemma Simmons' Apartment",
+    place: 'Dover, Delaware',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.15, -75.535],
   },
   'jennifer-walters-apartment': {
     name: "Jennifer Walters's Apartment",
@@ -1913,12 +2094,26 @@ export const locations = {
     kind: 'earth',
     coords: [-2.5, -60.5],
   },
+  'kaena-point-air-force-station': {
+    name: 'Kaena Point Air Force Station',
+    place: 'Oahu, Hawaii',
+    country: 'United States',
+    kind: 'earth',
+    coords: [21.5612, -158.2383],
+  },
   'kamar-taj': {
     name: 'Kamar-Taj',
     place: 'Kathmandu',
     country: 'Nepal',
     kind: 'earth',
     coords: [27.7172, 85.324],
+  },
+  'karla-faye-gideon-apartment': {
+    name: "Karla Faye Gideon's Apartment",
+    place: 'Coney Island, Brooklyn',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.579, -73.956],
   },
   'keener-residence': {
     name: 'Keener House',
@@ -1971,6 +2166,13 @@ export const locations = {
     coords: [46.6, 8.1],
     approximate: true,
   },
+  'kree-city': {
+    name: 'Kree City',
+    place: 'beneath San Juan',
+    country: 'Puerto Rico',
+    kind: 'earth',
+    coords: [18.464, -66.112],
+  },
   'kree-early-human-genetic-laboratory': {
     name: 'Kree Early Human Genetic Laboratory',
     place: 'Unknown Realm',
@@ -1998,6 +2200,13 @@ export const locations = {
     country: 'Afghanistan',
     kind: 'earth',
     coords: [34.7707, 71.0738],
+  },
+  'la-comtesse-furieuse': {
+    name: 'La Comtesse Furieuse',
+    place: 'Wilmington, Delaware',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.745, -75.548],
   },
   'lagos-warlord-compound-and-adamantium-extraction-site': {
     name: 'Diamond Trafficking Office',
@@ -2055,6 +2264,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.633, -73.756],
   },
+  'laura-creek-station': {
+    name: 'Laura Creek Station',
+    place: 'Queensland',
+    country: 'Australia',
+    kind: 'earth',
+    coords: [-15.59, 144.4],
+  },
   'le-desole': {
     name: 'Le Désolé',
     place: 'Erg Chigaga, Draa Valley',
@@ -2068,6 +2284,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [33.15, -106.62],
+  },
+  'leitner-wedding': {
+    name: 'Wedding Reception',
+    place: 'Coronado, San Diego',
+    country: 'United States',
+    kind: 'earth',
+    coords: [32.685, -117.18],
   },
   'lemurian-star': {
     name: 'Lemurian Star',
@@ -2227,6 +2450,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7079, -74.0017],
   },
+  'manama-warehouse': {
+    name: 'Warehouse',
+    place: 'Manama',
+    country: 'Bahrain',
+    kind: 'earth',
+    coords: [26.23, 50.59],
+  },
   'mandarin-mansion-miami': {
     name: "The Mandarin's Mansion",
     place: 'Miami, Florida',
@@ -2291,12 +2521,26 @@ export const locations = {
     kind: 'earth',
     coords: [40.7826, -73.9656],
   },
+  'manitowoc-high-school': {
+    name: 'Manitowoc High School',
+    place: 'Manitowoc, Wisconsin',
+    country: 'United States',
+    kind: 'earth',
+    coords: [44.085, -87.68],
+  },
   'mar-vells-cloaked-orbital-laboratory': {
     name: "Mar-Vell's Cloaked Orbital Laboratory",
     place: 'Low Earth Orbit',
     country: 'Space',
     kind: 'orbit',
     node: 'mar-vell-lab',
+  },
+  'maribel-del-mar': {
+    name: 'Maribel del Mar',
+    place: 'Port of Casablanca',
+    country: 'Morocco',
+    kind: 'earth',
+    coords: [33.605, -7.605],
   },
   'maries-house': {
     name: "Marie's House",
@@ -2311,6 +2555,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.6771, -73.9977],
+  },
+  'marrakesh-cafe': {
+    name: 'Café',
+    place: 'Marrakesh',
+    country: 'Morocco',
+    kind: 'earth',
+    coords: [31.617, -7.983],
   },
   'mary-and-richard-parker-house': {
     name: "Mary and Richard's House",
@@ -2387,6 +2638,13 @@ export const locations = {
     country: 'Nigeria',
     kind: 'earth',
     coords: [7.85, 3.93],
+  },
+  'metro-south-transit-station': {
+    name: 'Metro South Transit Station',
+    place: 'Atlanta',
+    country: 'United States',
+    kind: 'earth',
+    coords: [33.749, -84.3961],
   },
   'metropolitan-museum': {
     name: 'Metropolitan Museum',
@@ -3074,6 +3332,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.7488, -73.9854],
   },
+  'philadelphia-bus-station': {
+    name: 'Bus Station',
+    place: 'Philadelphia',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.9528, -75.157],
+  },
   'pier-13': {
     name: 'Pier 13',
     place: 'Brooklyn, New York',
@@ -3124,6 +3389,13 @@ export const locations = {
     kind: 'dimension',
     node: 'polemachus',
   },
+  'ponce-de-leon-theater': {
+    name: 'Ponce de León Theater',
+    place: 'Old San Juan',
+    country: 'Puerto Rico',
+    kind: 'earth',
+    coords: [18.4662, -66.1155],
+  },
   'portland-outdoor-theater': {
     name: 'Outdoor Theater',
     place: 'Washington Park, Portland',
@@ -3137,6 +3409,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [41.6415, -73.5605],
+  },
+  'potomac-plaza': {
+    name: 'Potomac Plaza',
+    place: 'Southwest, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.874, -77.011],
   },
   'potomac-river-recovery': {
     name: 'Potomac River',
@@ -3541,6 +3820,13 @@ export const locations = {
     kind: 'earth',
     coords: [37.7694, -122.4822],
   },
+  'san-francisco-restaurant': {
+    name: 'Restaurant',
+    place: 'San Francisco',
+    country: 'United States',
+    kind: 'earth',
+    coords: [37.76, -122.42],
+  },
   sanctuary: {
     name: 'Sanctuary',
     kind: 'space',
@@ -3552,6 +3838,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [40.7299, -73.9998],
+  },
+  'santa-maria-de-las-flores': {
+    name: 'Santa Maria de las Flores',
+    place: 'Little Havana, Miami',
+    country: 'United States',
+    kind: 'earth',
+    coords: [25.769, -80.22],
   },
   'sarajevo-outskirts': {
     name: 'Outskirts of Sarajevo',
@@ -3775,6 +4068,13 @@ export const locations = {
     country: 'United Kingdom',
     kind: 'earth',
     coords: [51.5083, -0.1083],
+  },
+  'south-beach': {
+    name: 'South Beach',
+    place: 'Miami Beach',
+    country: 'United States',
+    kind: 'earth',
+    coords: [25.7744, -80.1332],
   },
   'spaulding-chemical-plant': {
     name: 'Spaulding Chemical Plant',
@@ -4179,6 +4479,13 @@ export const locations = {
     kind: 'dimension',
     node: 'dark-dimension',
   },
+  'the-doctors-clinic': {
+    name: "The Doctor's Clinic",
+    place: 'Eastern Shore, Maryland',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.05, -75.95],
+  },
   'the-fridge': {
     name: 'The Fridge',
     place: 'Toole County, Montana',
@@ -4261,6 +4568,13 @@ export const locations = {
     kind: 'earth',
     coords: [38.8719, -77.0563],
   },
+  'the-rat': {
+    name: 'The Rat',
+    place: 'secret SSR prison',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.4, -80.2],
+  },
   'the-redcliff': {
     name: 'The Redcliff',
     place: 'Midtown, Manhattan',
@@ -4268,6 +4582,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.759, -73.9735],
     approximate: true,
+  },
+  'the-retreat': {
+    name: 'The Retreat',
+    place: 'Haywood County, North Carolina',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.6, -83.0],
   },
   'the-sandbox': {
     name: 'The Sandbox',
@@ -4311,12 +4632,33 @@ export const locations = {
     coords: [40.897, -73.886],
     approximate: true,
   },
+  'theta-protocol-facility': {
+    name: 'Theta Protocol Facility',
+    place: 'classified',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.5, -114.8],
+  },
+  'thompson-welding-and-electric': {
+    name: 'Thompson Welding & Electric',
+    place: 'Flagstaff, Arizona',
+    country: 'United States',
+    kind: 'earth',
+    coords: [35.2, -111.65],
+  },
   'three-mile-island-nuclear-facility-and-weapon-xi-laboratory': {
     name: 'Three Mile Island',
     place: 'Middletown, Pennsylvania',
     country: 'United States',
     kind: 'earth',
     coords: [40.1534, -76.7247],
+  },
+  'tijuana-meeting-place': {
+    name: 'Meeting Place',
+    place: 'Tijuana',
+    country: 'Mexico',
+    kind: 'earth',
+    coords: [32.53, -117.02],
   },
   'time-between-time': {
     name: 'The Time Between Time',
@@ -4361,6 +4703,13 @@ export const locations = {
     kind: 'space',
     node: 'torfa',
   },
+  'toshiro-mori-estate': {
+    name: "Toshiro Mori's Estate",
+    place: 'Okinawa',
+    country: 'Japan',
+    kind: 'earth',
+    coords: [26.65, 128.05],
+  },
   'tranquility-bridge': {
     name: 'Tranquility Bridge',
     place: 'Macon, Georgia',
@@ -4374,6 +4723,13 @@ export const locations = {
     country: 'Norway',
     kind: 'earth',
     coords: [60.1032, 9.2433],
+  },
+  'triplett-residence': {
+    name: 'Triplett Residence',
+    place: 'Boone, North Carolina',
+    country: 'United States',
+    kind: 'earth',
+    coords: [36.2, -81.67],
   },
   triskelion: {
     name: 'Triskelion',
@@ -4395,6 +4751,13 @@ export const locations = {
     country: 'Canada',
     kind: 'earth',
     coords: [63.55, -67.9],
+  },
+  'two-palms-cafe': {
+    name: 'Two Palms Cafe',
+    place: 'Manama',
+    country: 'Bahrain',
+    kind: 'earth',
+    coords: [26.237, 50.58],
   },
   'ueno-station': {
     name: 'Ueno Station',
@@ -4522,6 +4885,13 @@ export const locations = {
     kind: 'earth',
     coords: [49.2875, -123.1171],
   },
+  'vancouver-safe-house': {
+    name: 'S.H.I.E.L.D. Safe House',
+    place: 'Burnaby, Vancouver',
+    country: 'Canada',
+    kind: 'earth',
+    coords: [49.245, -123.015],
+  },
   'vanko-workshop': {
     name: "Vanko's Workshop",
     place: 'Kapotnya, Moscow',
@@ -4590,6 +4960,20 @@ export const locations = {
     country: 'Wakanda',
     kind: 'earth',
     coords: [5.225, 35.57],
+  },
+  'ward-residence': {
+    name: 'Ward Residence',
+    place: 'Barnstable, Massachusetts',
+    country: 'United States',
+    kind: 'earth',
+    coords: [41.68, -70.3],
+  },
+  'washington-air-force-facility': {
+    name: 'Washington, D.C. Air Force Facility',
+    place: 'Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.829, -77.018],
   },
   'washington-detention-center': {
     name: 'Detention Center',

@@ -141,7 +141,7 @@ export const characters = {
     status: 'deceased',
     factions: ['hydra', 'shield'],
     origin: 'United States',
-    bio: 'Secretary of the World Security Council and an old friend of Nick Fury, whom he made head of S.H.I.E.L.D. In 2014 he is revealed as the leader of Hydra inside S.H.I.E.L.D.: he sends the Winter Soldier after Fury and Captain America, launches Project Insight, and Fury shoots him dead at the Triskelion.',
+    bio: 'Secretary of the World Security Council and an old friend of Nick Fury, whom he made head of S.H.I.E.L.D. In 1989, as a S.H.I.E.L.D. undersecretary, he grants the imprisoned Werner Reinhardt medical parole. In 2014 he is revealed as the leader of Hydra inside S.H.I.E.L.D.: he sends the Winter Soldier after Fury and Captain America, launches Project Insight, and Fury shoots him dead at the Triskelion.',
   },
   'alfred-morris-noir': {
     name: 'Alfred Morris',
@@ -191,6 +191,14 @@ export const characters = {
     status: 'alive',
     factions: ['kingpin-syndicate'],
     bio: "Spencer Smythe's son, who moves in a hoverchair and builds Spider-Slayers for the Kingpin to destroy Spider-Man and the people he blames for his father's loss. The Kingpin has him turned into a cyborg, and he turns on him when he learns his father is alive. Later he gives Harry Osborn robots to attack Peter's wedding, and is one of the five villains the Beyonder sets loose in the Secret Wars.",
+  },
+  'alphonso-mackenzie': {
+    name: 'Alphonso "Mack" Mackenzie',
+    color: '#ba5a41',
+    role: 'hero',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "S.H.I.E.L.D. engineer, the Iliad's, who becomes Coulson's mechanic in 2014 while secretly reporting to Gonzales's faction. Possessed in the Kree city in 2015, he resigns over Coulson's secrets, then cuts off Coulson's hand to save his life and comes back.",
   },
   amaria: {
     name: 'Amaria',
@@ -242,6 +250,14 @@ export const characters = {
     factions: [],
     bio: "Scientist who builds giant robots for the Red Skull in 1944. Logan and Captain America believe he betrayed them, but he was a secret agent for the Allies and later sabotaged the Skull's plan; he is buried in Paris.",
   },
+  'andrew-garner': {
+    name: 'Andrew Garner',
+    color: '#afb7fe',
+    role: 'secondary',
+    status: 'deceased',
+    factions: [],
+    bio: "Psychologist and Melinda May's husband, whose marriage falls apart after Bahrain in 2008; in 2015 he assesses Skye, and May leaves S.H.I.E.L.D. to be with him.",
+  },
   'angel-salvadore': {
     name: 'Angel Salvadore',
     color: '#d946ef',
@@ -270,7 +286,7 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: ['shield'],
-    bio: 'Head of the S.H.I.E.L.D. Academy of Science and Technology, which holds out against Hydra in 2014.',
+    bio: "Head of the S.H.I.E.L.D. Academy of Science and Technology, which holds out against Hydra in 2014. In 2015 she sits on Robert Gonzales's board aboard the Iliad.",
   },
   annihilus: {
     name: 'Annihilus',
@@ -297,7 +313,7 @@ export const characters = {
     role: 'hero',
     status: 'deceased',
     factions: ['shield'],
-    bio: "Garrett's specialist and the grandson of a Howling Commando, who sides with Coulson when Garrett is unmasked in 2014.",
+    bio: "Garrett's specialist and the grandson of a Howling Commando, who sides with Coulson when Garrett is unmasked in 2014. He dies in 2015 in the temple of the Kree city, turned to stone trying to save Skye.",
   },
   'anton-vanko': {
     name: 'Anton Vanko',
@@ -529,7 +545,7 @@ export const characters = {
     role: 'secondary',
     status: 'alive',
     factions: ['shield'],
-    bio: "Eric Koenig's brother, who runs the Playground, the base where Coulson starts rebuilding S.H.I.E.L.D. in 2014.",
+    bio: "Eric Koenig's brother, who runs the Playground, the base where Coulson starts rebuilding S.H.I.E.L.D. in 2014. In 2015 he and his brother Sam protect Raina in Vancouver.",
   },
   'bishop-lucas-bishop': {
     name: 'Lucas Bishop',
@@ -652,6 +668,14 @@ export const characters = {
     factions: [],
     bio: 'Henchman of the Mandarin who freezes whatever he touches; the Mandarin scolds him for killing his begonias.',
   },
+  'bobbi-morse': {
+    name: 'Bobbi Morse',
+    color: '#0d75ed',
+    role: 'hero',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "S.H.I.E.L.D. agent who on the day S.H.I.E.L.D. falls in 2014 retakes the Iliad with Mack and Hartley instead of sinking it. Undercover as Hydra's head of security, she flies Jemma Simmons out in 2015; she steals Fury's toolbox for Gonzales's faction, and Ward and Kara Palamas torture her before she is shot saving Lance Hunter.",
+  },
   'bolivar-trask': {
     name: 'Dr. Bolivar Trask',
     color: '#65a30d',
@@ -722,6 +746,15 @@ export const characters = {
       'earth-92131':
         "In the animated series he is Nathan, the son of Scott Summers and Madelyne Pryor, who grew up in the future and fights Apocalypse in 3999. In 1997 he tries again and again to stop the attack on Genosha, joins the X-Men against Bastion and breaks free of Mister Sinister's control. In 1998 he founds X-Force against Apocalypse's Horsemen, shoots Gambit to kill Apocalypse inside him, and keeps the crystal where Rogue seals Apocalypse's mind.",
     },
+  },
+  cal: {
+    name: 'Cal',
+    alias: 'The Doctor',
+    color: '#2dc520',
+    role: 'anti-hero',
+    status: 'alive',
+    factions: [],
+    bio: 'A doctor, once named Johnson, whose wife Jiaying is cut apart by Reinhardt in 1989; he sews her back together and takes the lives she needs to heal. In 2014–2015 he seeks his daughter, Daisy, through Raina and Whitehall and a drug that makes him monstrously strong, and kills Jiaying to save her; his memories are erased and he becomes a vet.',
   },
   caliban: {
     name: 'Caliban',
@@ -875,6 +908,14 @@ export const characters = {
     origin: 'United States',
     bio: 'No-nonsense US Army colonel and military head of the Strategic Scientific Reserve during World War II.',
   },
+  'christian-ward': {
+    name: 'Christian Ward',
+    color: '#b63d91',
+    role: 'secondary',
+    status: 'deceased',
+    factions: [],
+    bio: "Senator from Massachusetts and Grant Ward's older brother, who campaigns against S.H.I.E.L.D. until Coulson hands him Grant in 2015; Grant kills him and their parents.",
+  },
   'christine-everhart': {
     name: 'Christine Everhart',
     color: '#c084fc',
@@ -977,7 +1018,7 @@ export const characters = {
     status: 'alive',
     factions: ['shield', 'avengers'],
     origin: 'Manitowoc, Wisconsin',
-    bio: "Heart of S.H.I.E.L.D., architect of the Avengers Initiative and director of the underground agency. Killed by Loki in 2012 and brought back days later with an alien drug, he leads his own team aboard the Bus and, after Hydra's rise in 2014, becomes Director of S.H.I.E.L.D.",
+    bio: "Heart of S.H.I.E.L.D., architect of the Avengers Initiative and director of the underground agency. Killed by Loki in 2012 and brought back days later with an alien drug, he leads his own team aboard the Bus and, after Hydra's rise in 2014, becomes Director of S.H.I.E.L.D. As Director he kills Daniel Whitehall in 2015 and loses his left hand on the Iliad.",
   },
   crease: {
     name: 'Crease',
@@ -1003,6 +1044,10 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "Allure's enforcer in Chicago, who takes on the strength of whatever he touches and drains the Grey Hulk's might. When Allure loses her power, he stays with her.",
+    variants: {
+      'earth-616':
+        'Carl Creel, a former boxer nicknamed the Crusher whom Hydra turned into a man who takes on the substance of anything he touches. In 2014 he kills Isabelle Hartley over the Obelisk, until Coulson turns him to stone and hands him to Glenn Talbot.',
+    },
   },
   crystal: {
     name: 'Crystalia Amaquelin',
@@ -1108,6 +1153,14 @@ export const characters = {
     factions: ['ssr', 'shield'],
     origin: 'United States',
     bio: 'Honorable WWII veteran and brilliant SSR Los Angeles Chief who fought alongside Peggy Carter against the Council of Nine.',
+  },
+  'daniel-whitehall': {
+    name: 'Daniel Whitehall',
+    color: '#de4672',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['hydra'],
+    bio: "Born Werner Reinhardt, a Hydra scientist who tests the Obelisk on prisoners in Austria until the SSR captures him in 1945. Released in 1989, he takes Jiaying's organs to become young again and, as Daniel Whitehall, leads Hydra in North America until Phil Coulson shoots him in 2015.",
   },
   'darcy-lewis': {
     name: 'Darcy Lewis',
@@ -1254,9 +1307,9 @@ export const characters = {
     name: 'Donnie Gill',
     color: '#4be9fc',
     role: 'villain',
-    status: 'deceased',
+    status: 'presumably-dead',
     factions: ['shield', 'hydra'],
-    bio: 'Gifted S.H.I.E.L.D. Academy cadet whose freezing machine kills his friend Seth in 2014 and leaves him able to freeze things.',
+    bio: 'Gifted S.H.I.E.L.D. Academy cadet whose freezing machine kills his friend Seth in 2014 and leaves him able to freeze things. In 2014 Hydra re-triggers his brainwashing, and Skye shoots him; he falls into the sea off Casablanca and his body is never found.',
   },
   dormammu: {
     name: 'Dormammu',
@@ -1290,7 +1343,7 @@ export const characters = {
     status: 'deceased',
     factions: ['hydra'],
     origin: 'Germany',
-    bio: 'Hydra scientist who works for Baron Strucker on the scepter and its test subjects in Sokovia. He dies in 2015.',
+    bio: "Hydra scientist who works for Baron Strucker on the scepter and its test subjects in Sokovia. He dies in 2015. In 2015 he tells Hydra's leaders that whoever destroys S.H.I.E.L.D. will replace Whitehall, and experiments on Inhumans in an Arctic base until S.H.I.E.L.D. raids it.",
   },
   dracula: {
     name: 'Dracula',
@@ -1328,7 +1381,7 @@ export const characters = {
     status: 'deceased',
     factions: ['howling-commandos', 'ssr', 'shield'],
     origin: 'Boston, Massachusetts',
-    bio: 'Bowler-hatted soldier of the 107th, freed by Steve Rogers at Krausberg, who joins the Howling Commandos.',
+    bio: "Bowler-hatted soldier of the 107th, freed by Steve Rogers at Krausberg, who joins the Howling Commandos. In 1945 he helps Peggy Carter and Jim Morita arrest Werner Reinhardt at Hydra's last European research facility.",
     variants: {
       'earth-92131':
         "In the animated series he is one of the Howling Commandos who blow up the Red Skull's facility in France in 1944. In 1995 he is a S.H.I.E.L.D. agent who tries to take over Stark's factory after the fire caused by the Star Well.",
@@ -1927,7 +1980,7 @@ export const characters = {
     bio: 'Officer of the U.S. military.',
     variants: {
       'earth-616':
-        "U.S. Air Force colonel who, after S.H.I.E.L.D.'s fall in 2014, hunts Coulson's team and storms Providence, led there by Maria Hill, who then sides with Coulson.",
+        "U.S. Air Force colonel who, after S.H.I.E.L.D.'s fall in 2014, hunts Coulson's team and storms Providence, led there by Maria Hill, who then sides with Coulson. Promoted to brigadier general, in 2014–2015 he deals with Coulson, takes Creel and Bakshi off his hands, and loses Bakshi to Ward and Kara Palamas.",
       'earth-92131':
         "Major and field commander of General Ross's Hulkbusters, who in the end refuses to follow Ross when he stops Betty's wedding.",
     },
@@ -1940,6 +1993,14 @@ export const characters = {
     factions: ['flerkens', 'cosmic-entities'],
     origin: 'Cosmic',
     bio: "Alien Flerken that looks like a ginger cat, with tentacles in its mouth that can swallow people and objects. In 1995 it swallows the Tesseract and scratches out Nick Fury's left eye.",
+  },
+  gordon: {
+    name: 'Gordon',
+    color: '#839862',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['inhumans'],
+    bio: 'An Inhuman with no eyes who can teleport, guided by Jiaying since his Terrigenesis in 1983. He brings Skye and Raina to Afterlife in 2015 and dies on the Iliad fighting for Jiaying.',
   },
   gorgon: {
     name: 'Gorgon Petragon',
@@ -1961,7 +2022,7 @@ export const characters = {
     role: 'villain',
     status: 'deceased',
     factions: ['shield', 'hydra'],
-    bio: "S.H.I.E.L.D. specialist whom John Garrett pulled out of juvenile detention in 1999 and raised for Hydra. On Coulson's team from 2013, he gives himself away in 2014 by killing Victoria Hand to free Garrett, and ends the season as Coulson's prisoner.",
+    bio: "S.H.I.E.L.D. specialist whom John Garrett pulled out of juvenile detention in 1999 and raised for Hydra. On Coulson's team from 2013, he gives himself away in 2014 by killing Victoria Hand to free Garrett, and ends the season as Coulson's prisoner. He escapes in 2015, kills his brother and parents, and after shooting Kara Palamas by mistake takes command of what is left of Hydra.",
   },
   'graydon-creed': {
     name: 'Graydon Creed',
@@ -2310,6 +2371,14 @@ export const characters = {
     origin: "K'un-Lun / New York",
     bio: "Immortal weapon of K'un-Lun who defeated Shou-Lao the Undying and channels dragon Chi into glowing golden fists.",
   },
+  'isabelle-hartley': {
+    name: 'Isabelle Hartley',
+    color: '#8b50be',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['shield'],
+    bio: 'S.H.I.E.L.D. agent who helps retake the Iliad in 2014 and then leads mercenaries for Coulson, until the Obelisk poisons her and Carl Creel kills her.',
+  },
   'ivan-vanko': {
     name: 'Ivan Vanko',
     color: '#1d4ed8',
@@ -2498,7 +2567,7 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['shield'],
-    bio: "S.H.I.E.L.D. biochemist, the Simmons of Fitz-Simmons, on Coulson's team from 2013. She survives a Chitauri virus by jumping from the Bus, and in 2014 saves Skye with GH-325.",
+    bio: "S.H.I.E.L.D. biochemist, the Simmons of Fitz-Simmons, on Coulson's team from 2013. She survives a Chitauri virus by jumping from the Bus, and in 2014 saves Skye with GH-325. In 2014–2015 she spies inside Hydra for Coulson; she kills Sunil Bakshi trying to kill Ward, and the Monolith swallows her.",
   },
   'jennifer-walters-she-hulk': {
     name: 'Jennifer Walters',
@@ -2522,6 +2591,14 @@ export const characters = {
     origin: 'New York',
     bio: 'Super-strong private investigator.',
   },
+  jiaying: {
+    name: 'Jiaying',
+    color: '#bf41d2',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['inhumans'],
+    bio: "The ageless leader of the Inhumans of Afterlife and Daisy Johnson's mother. Reinhardt tests the Obelisk on her in 1945 and cuts her apart in 1989; in 2015 she reunites with her daughter, starts a war against S.H.I.E.L.D., and Cal kills her.",
+  },
   'jim-morita': {
     name: 'Jim Morita',
     color: '#38bdf8',
@@ -2529,7 +2606,7 @@ export const characters = {
     status: 'deceased',
     factions: ['howling-commandos', 'ssr', 'us-military'],
     origin: 'Fresno, California',
-    bio: 'Japanese-American soldier from Fresno, freed by Steve Rogers at Krausberg, who joins the Howling Commandos. Grandfather of Principal Morita.',
+    bio: "Japanese-American soldier from Fresno, freed by Steve Rogers at Krausberg, who joins the Howling Commandos. In 1945 he helps Peggy Carter and Dum Dum Dugan arrest Werner Reinhardt at Hydra's last European research facility. Grandfather of Principal Morita.",
   },
   'jimmy-addison-noir': {
     name: 'Jimmy Addison',
@@ -2735,6 +2812,15 @@ export const characters = {
     factions: [],
     bio: 'Time traveler who says he has many names: "Nathaniel, Victor, Kang." Around 3000 BC he rules Egypt as the pharaoh Rama-Tut, with machines and robots from the future, and searches for a lost temple of beings from the stars. When En Sabah Nur takes its power and becomes Apocalypse, he leaves in his time machine for another age: "This time is no longer mine to conquer."',
   },
+  'kara-palamas': {
+    name: 'Kara Palamas',
+    alias: 'Agent 33',
+    color: '#e398fe',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['shield', 'hydra'],
+    bio: "S.H.I.E.L.D. agent whom Hydra captures and Whitehall brainwashes in 2014. Fused to a nanomask with May's face, she runs off with Grant Ward in 2015, helps him torture Bobbi Morse, and he shoots her by mistake while she wears May's face.",
+  },
   'karel-kounen': {
     name: 'Karel Kounen',
     color: '#57534e',
@@ -2935,6 +3021,14 @@ export const characters = {
     factions: [],
     bio: 'Atlantean who appears in Atlantis when Namor brings Sue Storm there to make her his queen.',
   },
+  'lance-hunter': {
+    name: 'Lance Hunter',
+    color: '#9a7802',
+    role: 'hero',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "English mercenary and Bobbi Morse's ex-husband, who works for Coulson with Isabelle Hartley in 2014, joins S.H.I.E.L.D. after her death and, in 2015, refuses to join Robert Gonzales's faction and signs on with Coulson for good.",
+  },
   'last-black-panther': {
     name: 'The Last Black Panther',
     alias: 'The Last Black Panther',
@@ -2983,7 +3077,7 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['shield'],
-    bio: "S.H.I.E.L.D. engineer, the Fitz of Fitz-Simmons, who builds the team's gadgets aboard the Bus from 2013. In 2014 Ward drops him and Simmons into the sea and he barely survives.",
+    bio: "S.H.I.E.L.D. engineer, the Fitz of Fitz-Simmons, who builds the team's gadgets aboard the Bus from 2013. In 2014 Ward drops him and Simmons into the sea and he barely survives. Brain damaged after the sea, he recovers through 2015 and kills the Inhuman Gordon by accident on the Iliad.",
   },
   'leonard-kirk': {
     name: 'Leonard',
@@ -3009,6 +3103,14 @@ export const characters = {
     factions: ['shiar-imperium', 'cosmic-entities'],
     origin: "Chandilar, Shi'ar Empire",
     bio: "Shi'ar princess who steals the M'Kraan Crystal to keep its power from her brother D'Ken and calls on Charles Xavier for help. As Majestrix she sentences the Dark Phoenix to death. She and Xavier love each other, but their duties keep them apart; in 1997 she announces their marriage, and he leaves for Earth when he sees Genosha fall.",
+  },
+  'lincoln-campbell': {
+    name: 'Lincoln Campbell',
+    color: '#c07ca6',
+    role: 'hero',
+    status: 'deceased',
+    factions: ['inhumans'],
+    bio: "An Inhuman of Afterlife who can charge things with electricity, Skye's guide through her change in 2015; Hydra captures him, and he helps Skye stop Jiaying.",
   },
   'living-laser': {
     name: 'Arthur Parks',
@@ -3189,7 +3291,7 @@ export const characters = {
     status: 'deceased',
     factions: ['shield', 'avengers'],
     origin: 'Chicago, Illinois',
-    bio: "Deputy Director of S.H.I.E.L.D. and Nick Fury's most trusted right hand. In 2013 she puts Ward on Coulson's team; in 2014, after S.H.I.E.L.D. falls, she helps Coulson against Hydra and goes to work for Stark.",
+    bio: "Deputy Director of S.H.I.E.L.D. and Nick Fury's most trusted right hand. In 2013 she puts Ward on Coulson's team; in 2014, after S.H.I.E.L.D. falls, she helps Coulson against Hydra and goes to work for Stark. In 2015 Coulson sends her the location of Strucker's base.",
   },
   'maria-rambeau': {
     name: 'Maria Rambeau',
@@ -3321,7 +3423,7 @@ export const characters = {
     status: 'alive',
     factions: ['shield'],
     origin: 'Earth',
-    bio: "Legendary S.H.I.E.L.D. combat pilot and martial artist known as The Cavalry. She joins Coulson's team in 2013 as its pilot and secretly reports to Fury on his health.",
+    bio: "Legendary S.H.I.E.L.D. combat pilot and martial artist known as The Cavalry. In Bahrain in 2008 she kills an Inhuman girl to save her team and is called the Cavalry; she leaves the field and her marriage to Andrew Garner falls apart. She joins Coulson's team in 2013 as its pilot and secretly reports to Fury on his health. In 2015 she takes a leave to be with him.",
   },
   'may-parker': {
     name: 'May Parker',
@@ -3438,7 +3540,7 @@ export const characters = {
     role: 'hero',
     status: 'alive',
     factions: ['shield', 'cyborgs'],
-    bio: "A laid-off factory worker and father whom Centipede gives powers in 2013. Rebuilt by Cybertek's Project Deathlok, he serves Garrett while Hydra holds his son, Ace, until he turns on him in 2014 and leaves to make amends.",
+    bio: "A laid-off factory worker and father whom Centipede gives powers in 2013. Rebuilt by Cybertek's Project Deathlok, he serves Garrett while Hydra holds his son, Ace, until he turns on him in 2014 and leaves to make amends. In 2015 he rescues Coulson, is captured by Hydra and freed in its Arctic base.",
   },
   'miles-warren': {
     name: 'Miles Warren',
@@ -3831,7 +3933,7 @@ export const characters = {
     status: 'deceased',
     factions: ['ssr', 'shield', 'howling-commandos'],
     origin: 'London, England',
-    bio: 'Founding director of S.H.I.E.L.D. and legendary SSR field agent.',
+    bio: "Founding director of S.H.I.E.L.D. and legendary SSR field agent. In 1945 she raids Hydra's last European research facility with Dum Dum Dugan and Jim Morita, arrests Werner Reinhardt and, at the Rat, the SSR's secret prison, refuses him a deal.",
   },
   'pepper-potts': {
     name: 'Pepper Potts',
@@ -4000,7 +4102,7 @@ export const characters = {
     role: 'villain',
     status: 'deceased',
     factions: ['centipede', 'inhumans'],
-    bio: "Centipede's recruiter, the girl in the flower dress, who serves the Clairvoyant and Garrett and in 2014 brings Skye's photo to her father.",
+    bio: "Centipede's recruiter, the girl in the flower dress, who serves the Clairvoyant and Garrett and in 2014 brings Skye's photo to her father. Transformed by the Terrigen mist in 2015, she gains visions of the future at Afterlife, and Jiaying kills her.",
   },
   'rajit-ratha': {
     name: 'Rajit Ratha',
@@ -4142,6 +4244,14 @@ export const characters = {
     factions: [],
     bio: "Eric Brooks's father. In 1967, in Detroit, he finds his pregnant wife, Vanessa, bitten outside their apartment and rushes her to the hospital, where their son is born. He hides the boy and feeds him blood for ten years, until in 1977 Eric kills some robbers and runs away; in 2006 Blade, now grown, rejects him.",
   },
+  'robert-gonzales': {
+    name: 'Robert Gonzales',
+    color: '#a0b788',
+    role: 'secondary',
+    status: 'deceased',
+    factions: ['shield'],
+    bio: "Commander of the Iliad, who leads the S.H.I.E.L.D. faction born there in 2014. In 2015 he takes Coulson's Playground, then joins him as head of his board, until Jiaying turns him to stone.",
+  },
   'robert-hendry': {
     name: 'Colonel Robert Hendry',
     color: '#a8a29e',
@@ -4257,6 +4367,14 @@ export const characters = {
     status: 'alive',
     factions: ['mutants'],
     bio: 'Young Kentucky miner whose mutant power saves his father from a cave-in. An Army agent tries to control him with a chip, until Rogue and the X-Men drive the soldiers away; he stays home with his family.',
+  },
+  'sam-koenig': {
+    name: 'Sam Koenig',
+    color: '#aadbc4',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['shield'],
+    bio: "Billy and Eric Koenig's brother, who runs Coulson's secret Theta Protocol, the refit of a Helicarrier, in 2014 and protects Raina in 2015.",
   },
   'sandman-noir': {
     name: 'Flint Marko',
@@ -4453,7 +4571,7 @@ export const characters = {
     status: 'alive',
     factions: ['asgard'],
     origin: 'Asgard (Nine Realms)',
-    bio: "Asgardian warrior and Thor's friend since childhood, one of the fiercest warriors of her realm. In 2010 she fights beside him in Jotunheim and goes to Earth with the Warriors Three to bring him home, where they take on the Destroyer. In 2013 she fights the marauders on Vanaheim and the prisoners' riot in Asgard, helps Thor escape with Jane and Loki, and with Volstagg entrusts the Aether to the Collector. In 2014 she comes to Earth after Lorelei and takes her back to Asgard with Coulson's help.",
+    bio: "Asgardian warrior and Thor's friend since childhood, one of the fiercest warriors of her realm. In 2010 she fights beside him in Jotunheim and goes to Earth with the Warriors Three to bring him home, where they take on the Destroyer. In 2013 she fights the marauders on Vanaheim and the prisoners' riot in Asgard, helps Thor escape with Jane and Loki, and with Volstagg entrusts the Aether to the Collector. In 2014 she comes to Earth after Lorelei and takes her back to Asgard with Coulson's help. In 2015 she comes to Earth after the Kree Vin-Tak and takes him home to Hala.",
   },
   'silver-sable': {
     name: 'Silver Sable',
@@ -4516,7 +4634,7 @@ export const characters = {
     status: 'alive',
     factions: ['shield', 'secret-warriors', 'inhumans', 'rising-tide'],
     origin: 'Hunan, China',
-    bio: "Inhuman seismic agent, hacker, and director of the Secret Warriors. Found as an 0-8-4 in Hunan in 1989, she grows up as Skye, a hacker of the Rising Tide, and joins Coulson's team in 2013.",
+    bio: "Inhuman agent of S.H.I.E.L.D. with seismic powers, born Daisy Johnson in Hunan on July 2, 1988. Found as an 0-8-4 in 1989, she grows up as Skye, a hacker of the Rising Tide, and joins Coulson's team in 2013. In 2015 the Terrigen mist of the Kree city gives her her powers; at Afterlife she learns that Jiaying is her mother, and after her father kills Jiaying she goes by Daisy and leads Coulson's team of gifted people.",
   },
   snowman: {
     name: 'Snowman',
@@ -4688,6 +4806,14 @@ export const characters = {
       'earth-121698':
         "In the Fox films she is Victor von Doom's director of genetic research and Reed's ex. In 2005 the cosmic storm on Victor's space station makes her invisible and able to raise force fields; she stands up to Victor when he becomes Doom, and says yes when Reed proposes. In 2007 the Silver Surfer interrupts her wedding on the Baxter Building's roof; she learns from him about Galactus, Victor's spear kills her in Shanghai and the Surfer brings her back, and she marries Reed in Japan.",
     },
+  },
+  'sunil-bakshi': {
+    name: 'Sunil Bakshi',
+    color: '#b16cfd',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['hydra'],
+    bio: "Daniel Whitehall's right hand in Hydra, who handles Carl Creel and Agent 33. Captured in 2015, he is freed and brainwashed by Grant Ward and Kara Palamas, and dies taking a splinter bomb meant for Ward.",
   },
   'sunspot-roberto-da-costa': {
     name: 'Roberto da Costa',

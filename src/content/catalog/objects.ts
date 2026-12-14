@@ -67,6 +67,11 @@ export const objects = {
     kind: 'material',
     description: "Marcus Van Sciver's project in Detroit, which the Pure Bloods of the House of Chthon fund as a vaccine against garlic, silver and sunlight. In 2006 Shen finds that it is a virus that kills only Pure Bloods: Marcus tests it on the Pure Blood Alex, and Blade releases it on the Pure Bloods of Chthon at their Conclave in Toronto.",
   },
+  'battle-staves': {
+    name: "Bobbi Morse's Battle Staves",
+    kind: 'weapon',
+    description: "Bobbi Morse's pair of fighting batons, which she draws as Hydra's head of security in 2015 and uses through the season.",
+  },
   'berserker-staff': {
     name: 'Berserker Staff',
     kind: 'weapon',
@@ -256,6 +261,11 @@ export const objects = {
     name: 'Destroyer',
     kind: 'weapon',
     description: "The enchanted metal giant that guards Odin's Weapons Vault in Asgard. In 2010 it kills three Frost Giants who break in, and King Loki sends it to Earth to kill Thor; it lays waste to Puente Antiguo, New Mexico, until Thor, with Mjolnir back in his hand, destroys it.",
+  },
+  diviner: {
+    name: 'Diviner',
+    kind: 'relic',
+    description: 'A Kree obelisk, called the Obelisk, that turns to stone anyone who touches it unless they carry Inhuman genes, and holds Terrigen crystals inside. Werner Reinhardt digs one up in Chaves and tests it in 1945, the SSR seizes it, and in 2014–2015 Hydra and S.H.I.E.L.D. fight over it until it opens in the temple of the Kree city and changes Skye and Raina. Afterlife keeps others of its kind.',
   },
   'division-3-airship': {
     name: 'Division 3 Airship',
@@ -462,6 +472,11 @@ export const objects = {
     kind: 'weapon',
     description: 'The heavy armor Tony Stark wears against the Hulk in Los Angeles and to stop the neutron bomb of Firepower.',
   },
+  iliad: {
+    name: 'Iliad',
+    kind: 'watercraft',
+    description: "S.H.I.E.L.D.'s aircraft carrier. On the day S.H.I.E.L.D. falls in 2014 its loyal agents retake it from Hydra instead of sinking it, and it becomes the base of Gonzales's faction; in 2015 Jiaying's Inhumans seize it.",
+  },
   'inhibitor-collars': {
     name: 'Inhibitor Collars',
     kind: 'technology',
@@ -540,7 +555,7 @@ export const objects = {
   lola: {
     name: 'Lola',
     kind: 'land-vehicle',
-    description: "Phil Coulson's red Corvette, which can fly. He drives it off the Bus in 2013, and in 2014 he escapes in it with Skye until Deathlok shoots it.",
+    description: "Phil Coulson's red Corvette, which can fly. He drives it off the Bus in 2013, and in 2014 he escapes in it with Skye until Deathlok shoots it. Repaired, in 2015 Coulson drives Skye to the Retreat in it.",
   },
   'magneto-helmet': {
     name: "Magneto's Helmet",
@@ -582,6 +597,11 @@ export const objects = {
     kind: 'relic',
     description: "Shi'ar crystal with a whole galaxy inside. Lilandra steals it to keep it from her brother D'Ken, the Starjammers take it from her ship, D'Ken breaches it, and the Phoenix carries it into the heart of the Sun, where no one can reach it again.",
   },
+  monolith: {
+    name: 'Monolith',
+    kind: 'relic',
+    description: 'A Kree rock, a weapon against the Inhumans, kept in the hold of the Iliad; in 2015 it breaks out at the Playground and swallows Jemma Simmons.',
+  },
   'mutant-cure': {
     name: 'Mutant Cure',
     kind: 'material',
@@ -591,6 +611,11 @@ export const objects = {
     name: 'Mutant Registration Act',
     kind: 'record',
     description: "The registration of mutants run by Henry Gyrich's Mutant Control Agency. The X-Men break into the agency and destroy its files, and the President shuts the program down.",
+  },
+  nanomask: {
+    name: 'Nanomask',
+    kind: 'technology',
+    description: "A Hydra mask that copies a face and voice. Bakshi wears Talbot's and Agent 33 May's until May fuses it to her face in 2015; repaired by its maker, it lets Kara Palamas take any face, and she dies wearing May's.",
   },
   'neogenic-recombinator': {
     name: 'Neogenic Recombinator',
@@ -620,7 +645,7 @@ export const objects = {
   'overkill-device': {
     name: 'Overkill Device',
     kind: 'weapon',
-    description: 'A weapon of South Ossetian separatists that fires enemy weapons from afar; in 2013 Grant Ward and Leo Fitz disable it.',
+    description: 'A weapon of South Ossetian separatists that fires enemy weapons from afar; in 2013 Grant Ward and Leo Fitz disable it. In 2014 Fitz and Mack rebuild it, and Coulson turns Carl Creel to stone with it.',
   },
   'panther-habit': {
     name: 'Panther Habit',
@@ -695,7 +720,7 @@ export const objects = {
   'shield-helicarrier': {
     name: 'S.H.I.E.L.D. Helicarrier',
     kind: 'aircraft',
-    description: "The flying aircraft carrier of S.H.I.E.L.D. In 2012 Nick Fury gathers the Avengers on it and holds Loki in a cell built for the Hulk, until Loki's agents knock out one of its engines and he escapes; during the Battle of New York a jet takes off from it with a nuclear missile for Manhattan. In 2014 three new ones, built in bays under the Triskelion for Project Insight, rise to kill Hydra's targets, until Captain America swaps their blades and they shoot each other down over the Potomac. In the animated series it hovers over New York Harbor, Nick Fury runs his agents from it, and Electro takes it over and demands to rule the world.",
+    description: "The flying aircraft carrier of S.H.I.E.L.D. In 2012 Nick Fury gathers the Avengers on it and holds Loki in a cell built for the Hulk, until Loki's agents knock out one of its engines and he escapes; during the Battle of New York a jet takes off from it with a nuclear missile for Manhattan. In 2014 three new ones, built in bays under the Triskelion for Project Insight, rise to kill Hydra's targets, until Captain America swaps their blades and they shoot each other down over the Potomac. Coulson's Theta Protocol refits one in 2014, which the Avengers use in Sokovia. In the animated series it hovers over New York Harbor, Nick Fury runs his agents from it, and Electro takes it over and demands to rule the world.",
   },
   ship: {
     name: 'Ship',
@@ -731,6 +756,11 @@ export const objects = {
     name: 'Spider Suit',
     kind: 'weapon',
     description: "Masked black suit that Ben Reilly wears as The Spider. He walls it up in his apartment when Ruby dies in 1928, takes it back five years later, and Robbie Robertson wears it once to pass for him.",
+  },
+  'splinter-bomb': {
+    name: 'Splinter Bomb',
+    kind: 'weapon',
+    description: 'A Hydra bomb from the 1940s that breaks its targets apart; Toshiro Mori builds them for the mercenaries who attack the U.N. in 2015, and one kills Sunil Bakshi.',
   },
   starcore: {
     name: 'Starcore',
@@ -790,12 +820,12 @@ export const objects = {
   'terrigen-mist': {
     name: 'Terrigen Mist',
     kind: 'material',
-    description: 'The mist that gives the Inhumans of Attilan their powers.',
+    description: "The mist that gives the Inhumans of Attilan their powers. On Earth-616 it comes from Terrigen crystals: those inside the Diviner change Skye and Raina in 2015, Afterlife grows its own, and Jiaying's, laced with Diviner metal, turn humans to stone.",
   },
   'the-bus': {
     name: 'The Bus',
     kind: 'aircraft',
-    description: "S.H.I.E.L.D.'s Airborne Mobile Command Station, refitted in 2013 as the plane of Phil Coulson's team. In 2014 Grant Ward flies it off for Hydra, and the team gets it back at Cybertek's factory.",
+    description: "S.H.I.E.L.D.'s Airborne Mobile Command Station, refitted in 2013 as the plane of Phil Coulson's team. In 2014 Grant Ward flies it off for Hydra, and the team gets it back at Cybertek's factory. In 2015 it is shot down over a Hydra base in the Arctic.",
   },
   'time-dilation-accelerator': {
     name: 'Time-Dilation Accelerator',
@@ -806,6 +836,11 @@ export const objects = {
     name: 'Time Machines',
     kind: 'technology',
     description: "Machines for crossing time. In the X-Men's animated series there are five: Forge's Time Portal, which sends Bishop and his sister Shard from 2055 into the past; the travelers' bracelets, the Temporal Transceivers that keep them in existence while history changes and send them home if broken, and the time bands Bishop brings to ancient Egypt to take the X-Men home; Cable's time computer, which Apocalypse takes in 3999 to reach the Axis of Time; the time ship Cable steals to follow him; and the ship in which Rama-Tut leaves ancient Egypt for another age.",
+  },
+  toolbox: {
+    name: "Fury's Toolbox",
+    kind: 'technology',
+    description: "Nick Fury's box of secrets, given to Coulson in 2014. In 2015 Bobbi Morse steals it for Gonzales's faction, Fitz and Simmons swap it for a fake, and Coulson hands it to Gonzales.",
   },
   tritium: {
     name: 'Tritium',
