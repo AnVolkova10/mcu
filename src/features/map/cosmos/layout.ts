@@ -68,8 +68,9 @@ function hashRadius(id: string, min: number, max: number) {
  * around it. The worlds sit along it in ORDER, one every `spacing` of arm, so a family stays side by side and no label
  * covers another; at the back, where the camera sees things smaller, a world takes up to `back` more arm. The arm is
  * stretched `stretch` times across the screen, and every other world rises `lift` above the plane while the rest sink
- * as far below it. A new world lengthens the arm: with 29 worlds (almost two turns) no label covered another at any
- * window size, so past that check the zone view again.
+ * as far below it. A new world lengthens the arm and moves every world after it in ORDER one seat along, so each new
+ * world means measuring the zone view again: no label covering another, every world clear of the filters and the time
+ * bar, at several window sizes.
  */
 const SPIRAL = { start: 36, growth: 5.1, spacing: 25, back: 0.3, stretch: 1.2, lift: 4 };
 
@@ -138,13 +139,13 @@ export interface Zone {
 }
 
 export const ZONES = [
-  // Far enough back that the front of the deep-space spiral stays clear of the date bar.
-  { id: 'overview', label: 'Everything', position: [0, 110, 196], target: [0, 10, 0] },
+  // Far enough back, and aimed a little forward, that the front of the deep-space spiral stays clear of the time bar.
+  { id: 'overview', label: 'Everything', position: [0, 116, 206], target: [0, 9, 8] },
   { id: 'orbit', label: 'Earth orbit', position: [0, 6, 19], target: [0, 0, 0] },
   // A little above Asgard, which stays level: from below it would show only its rock.
   { id: 'realms', label: 'The Nine Realms', position: [0, 30, 60], target: [0, 3, 0] },
-  // High and far back enough to take in the whole spiral, with the worlds at its far end clear of the filters.
-  { id: 'deep-space', label: 'Deep space', position: [0, 128, 150], target: [0, -10, 0] },
+  // High and far back enough to take in the whole spiral: its far end clear of the filters, its front (Morag) of the time bar.
+  { id: 'deep-space', label: 'Deep space', position: [0, 140, 163], target: [0, -10, 4] },
   { id: 'dimensions', label: 'Dimensions', position: [0, 36, 112], target: [0, 34, -40] },
 ] as const satisfies readonly Zone[];
 
