@@ -8,7 +8,7 @@ export default defineEvents('iron-man-2', [
     title: 'Anton Vanko dies in Moscow, and Ivan starts building an arc reactor',
     text: [
       'In Moscow, Russian television shows [Tony Stark](tony-stark) telling the world that he is Iron Man. [Anton Vanko](anton-vanko), old and dying, tells his son [Ivan](ivan-vanko): "That should be you." All he can leave him is his knowledge.',
-      'When Anton dies, Ivan takes out the [arc reactor](object:arc-reactor) blueprints that his father signed with [Howard Stark](howard-stark) and starts building one of his own.',
+      'When Anton dies, Ivan takes out the [arc reactor](object:arc-reactor) blueprints that his father signed with Howard Stark and starts building one of his own.',
     ],
     locations: [
       'vanko-workshop',
@@ -21,7 +21,6 @@ export default defineEvents('iron-man-2', [
     ],
     whereabouts: {
       'tony-stark': [],
-      'howard-stark': [],
     },
   },
   {

@@ -31,9 +31,9 @@ export default defineEvents('the-avengers', [
     date: { year: 2012, order: 4 },
     title: 'Nick Fury calls in Romanoff, Banner, Rogers and Stark',
     text: [
-      'In Russia, Agent [Natasha Romanoff](black-widow), tied to a chair at 114 Solenski Plaza, is getting everything she wants out of her captor, Georgi Luchkov, when [Phil Coulson](coulson) calls: [Clint Barton](hawkeye) has been compromised. She knocks out her captors and goes to bring in "the big guy".',
+      'In Russia, Agent [Natasha Romanoff](black-widow), tied to a chair at 114 Solenski Plaza, is getting everything she wants out of her captor, Georgi Luchkov, when [Phil Coulson](coulson) calls: Clint Barton has been compromised. She knocks out her captors and goes to bring in "the big guy".',
       'In Calcutta, where [Bruce Banner](hulk) works as a doctor and has gone more than a year without an incident, a girl leads him to a hut at the edge of the city, where Natasha asks him to find the cube by its gamma signature. He tests her by shouting, sees her draw a gun, and agrees to come.',
-      '[Nick Fury](fury) tells the World Security Council, which wants him to focus on Phase 2, that he needs a response team. He finds [Steve Rogers](steve-rogers), who cannot sleep after seventy years in the ice, punching bags in a gym, and asks him to help recover the cube that [Howard Stark](howard-stark) fished out of the ocean while looking for him.',
+      '[Nick Fury](fury) tells the World Security Council, which wants him to focus on Phase 2, that he needs a response team. He finds [Steve Rogers](steve-rogers), who cannot sleep after seventy years in the ice, punching bags in a gym, and asks him to help recover the cube that Howard Stark fished out of the ocean while looking for him.',
       'In New York, [Tony Stark](tony-stark) lights up Stark Tower with its own [arc reactor](object:arc-reactor) and celebrates with [Pepper Potts](pepper-potts), until Coulson walks in with the files on the cube and on the Avengers Initiative; Pepper leaves for Washington, and Tony stays up reading.',
       "Coulson, who helped design Steve's new uniform, flies him in a [Quinjet](object:quinjet) to a ship at sea, where Steve meets Natasha and Banner. The ship is the [Helicarrier](object:shield-helicarrier): it rises into the air and turns invisible, and Banner sets to work tracking the cube.",
     ],
@@ -59,8 +59,6 @@ export default defineEvents('the-avengers', [
       'pepper-potts': ['stark-tower'],
       'jarvis-ai': ['stark-tower'],
       coulson: ['stark-tower', 'helicarrier-over-new-york-harbor'],
-      hawkeye: [],
-      'howard-stark': [],
     },
   },
   {
@@ -110,7 +108,7 @@ export default defineEvents('the-avengers', [
     date: { year: 2012, order: 8 },
     title: 'Loki escapes the Helicarrier and kills Phil Coulson',
     text: [
-      "On the [Helicarrier](object:shield-helicarrier), [Loki](loki) is locked in a glass cell built for the Hulk, over a thirty-thousand-foot drop. [Thor](thor) tells the others about the Chitauri, [Tony Stark](tony-stark) explains what the iridium is for while secretly hacking S.H.I.E.L.D.'s files, and [Phil Coulson](coulson) tells Thor that [Jane Foster](jane-foster) has been moved to a remote observatory in Tromsø.",
+      "On the [Helicarrier](object:shield-helicarrier), [Loki](loki) is locked in a glass cell built for the Hulk, over a thirty-thousand-foot drop. [Thor](thor) tells the others about the Chitauri, [Tony Stark](tony-stark) explains what the iridium is for while secretly hacking S.H.I.E.L.D.'s files, and [Phil Coulson](coulson) tells Thor that Jane Foster has been moved to a remote observatory in Tromsø.",
       "[Natasha Romanoff](black-widow) lets Loki think he is breaking her and learns that he means to unleash the Hulk. [Steve Rogers](steve-rogers) finds S.H.I.E.L.D.'s Phase 2, weapons made with the cube, and [Nick Fury](fury) explains that the visitor from another planet who leveled a small town showed them how outgunned they are; the team falls into an argument in the lab, beside Loki's [scepter](stone:mind).",
       "At dawn, [Clint Barton](hawkeye) and Loki's other agents attack from a [Quinjet](object:quinjet). Barton's [arrow](object:hawkeye-bow) blows up an engine, and [Bruce Banner](hulk) turns into the Hulk and fights Thor until he leaps onto a fighter jet and falls into an empty building, where Banner comes to and a guard gives him clothes. Tony, in his [armor](object:iron-man-armor), restarts the engine with Steve's help, and Natasha knocks Barton free of Loki's control. Loki traps Thor in the cell, stabs Coulson in the back with the scepter and drops the cell from the ship; the dying Coulson shoots him with a prototype gun S.H.I.E.L.D. began building after the Destroyer, but Loki escapes in a Quinjet, and Thor breaks out with [Mjolnir](object:mjolnir) before the cell hits the ground.",
       "Coulson dies. Fury throws Coulson's [Captain America trading cards](object:captain-america-trading-cards), stained with his blood, in front of Steve and Tony; [Maria Hill](maria-hill) points out they were in his locker, not his jacket. Tony works out that Loki will open his portal over Stark Tower and flies there, and Steve, Natasha and Barton follow in a Quinjet.",
@@ -131,9 +129,6 @@ export default defineEvents('the-avengers', [
     ],
     stones: ['mind'],
     cast: ['jasper-sitwell', 'jarvis-ai'],
-    whereabouts: {
-      'jane-foster': [],
-    },
   },
   {
     id: 'avengers-repel-chitauri',

@@ -78,7 +78,7 @@ export default defineEvents('x-men-tas-s5', [
     title: 'Storm defies Arkon, and Logan learns the truth about Andre Cocteau',
     text: [
       '[Storm](storm-ororo-munroe) agrees to marry [Arkon](arkon) to save his storm-torn world, Polemachus, until the X-Men find that he raids a nearby planet for slaves, and she frees them. [Jubilee](jubilee-jubilation-lee) keeps a school group calm with a fairy tale when a cave-in traps them under the mansion, and [Rogue](rogue-anna-marie) and the X-Men shield [Sam Guthrie](sam-guthrie-cannonball) from an Army plan to control his powers with a chip.',
-      "At the grave of [Andre Cocteau](andre-cocteau) in Paris, [Justine Cocteau](justine-cocteau) tells [Wolverine](logan-wolverine) that Andre's betrayal in the war was a plan to spy on the Red Skull for the Allies, and Logan scratches \"Hero\" on the grave.",
+      "At the grave of Andre Cocteau in Paris, [Justine Cocteau](justine-cocteau) tells [Wolverine](logan-wolverine) that Andre's betrayal in the war was a plan to spy on the Red Skull for the Allies, and Logan scratches \"Hero\" on the grave.",
     ],
     cast: ['hank-mccoy', 'cyclops-scott-summers', 'charles-xavier', 'gambit-remy-lebeau', 'jean-grey'],
     locations: ['washington-monument', 'xaviers-school-for-gifted-youngsters', 'polemachus', 'pere-lachaise-cemetery', 'guthrie-farm'],
@@ -88,7 +88,6 @@ export default defineEvents('x-men-tas-s5', [
       'jubilee-jubilation-lee': ['washington-monument', 'xaviers-school-for-gifted-youngsters', 'polemachus'],
       'rogue-anna-marie': ['xaviers-school-for-gifted-youngsters', 'guthrie-farm'],
       'sam-guthrie-cannonball': ['guthrie-farm'],
-      'andre-cocteau': [],
       'justine-cocteau': ['pere-lachaise-cemetery'],
       'logan-wolverine': ['washington-monument', 'xaviers-school-for-gifted-youngsters', 'polemachus', 'pere-lachaise-cemetery'],
       'hank-mccoy': ['washington-monument', 'xaviers-school-for-gifted-youngsters', 'polemachus', 'guthrie-farm'],

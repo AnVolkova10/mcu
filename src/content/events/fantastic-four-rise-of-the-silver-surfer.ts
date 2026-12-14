@@ -58,7 +58,7 @@ export default defineEvents('fantastic-four-rise-of-the-silver-surfer', [
     text: [
       "At the Russell Glacier, in Greenland, the hooded [Victor von Doom](victor-von-doom) offers the [Silver Surfer](silver-surfer) an alliance; the Surfer blasts him through the ice, and the blast heals his body. At the Baxter Building, [Reed Richards](reed-richards) works out that every planet the Surfer visited, Altair 7, Rigel 3 and Vega 6, died eight days later, and where he will strike next. In London the Thames drains into a whirlpool and the London Eye nearly falls, until Reed, who has swapped powers with [Johnny Storm](johnny-storm) by accident, welds it with Johnny's flame.",
       "[General Hager](general-hager) brings Victor into the hunt, and Victor's recording of the glacier shows that the Surfer's power comes from his [board](object:silver-surfer-board). Reed designs a [tachyon pulse](object:tachyon-pulse-generator) to separate them, and in the Black Forest, where [Ben Grimm](ben-grimm) runs into a bear, [Sue Storm](sue-storm) talks to the Surfer as the army opens fire; he shields her from a missile, and the pulse knocks him off his board.",
-      "At Inyeptuk Station, an army base in Siberia, the Surfer is tortured. Invisible, Sue learns from him that he serves [Galactus](galactus), the Devourer of Worlds, to spare his world and the woman he loves, and that the board is the beacon that brings Galactus. Victor, in a new [armor](object:doctor-doom-armor), ties himself to the board, kills Hager and flies off, and Captain [Frankie Raye](frankie-raye) lets the four escape with the Surfer in Reed's new [flying car](object:fantasticar).",
+      "At Inyeptuk Station, an army base in Siberia, the Surfer is tortured. Invisible, Sue learns from him that he serves Galactus, the Devourer of Worlds, to spare his world and the woman he loves, and that the board is the beacon that brings Galactus. Victor, in a new [armor](object:doctor-doom-armor), ties himself to the board, kills Hager and flies off, and Captain [Frankie Raye](frankie-raye) lets the four escape with the Surfer in Reed's new [flying car](object:fantasticar).",
     ],
     locations: [
       'russell-glacier',
@@ -84,7 +84,6 @@ export default defineEvents('fantastic-four-rise-of-the-silver-surfer', [
       'general-hager': ['black-forest', 'inyeptuk-station'],
       'ben-grimm': ['baxter-building-57th-street', 'london-eye', 'black-forest', 'inyeptuk-station'],
       'sue-storm': ['baxter-building-57th-street', 'london-eye', 'black-forest', 'inyeptuk-station'],
-      galactus: [],
       'frankie-raye': ['black-forest', 'inyeptuk-station'],
     },
   },

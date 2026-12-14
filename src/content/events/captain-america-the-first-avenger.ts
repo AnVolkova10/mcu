@@ -7,14 +7,13 @@ export default defineEvents('captain-america-the-first-avenger', [
     date: { year: 1942, order: 10 },
     title: 'Johann Schmidt steals the Tesseract in Tønsberg',
     text: [
-      "In March 1942 [Johann Schmidt](red-skull) and his Hydra soldiers raid the church of Tønsberg, in occupied Norway, and find the [Tesseract](stone:space) hidden behind a carving of Yggdrasil. He has the keeper and the villagers killed, and takes the cube to Hydra's headquarters for [Arnim Zola](arnim-zola) to study.",
+      "In March 1942 [Johann Schmidt](red-skull) and his Hydra soldiers raid the church of Tønsberg, in occupied Norway, and find the [Tesseract](stone:space) hidden behind a carving of Yggdrasil. He has the keeper and the villagers killed, and takes the cube to Hydra's headquarters for Arnim Zola to study.",
     ],
     locations: ['ancient-norse-crypt', 'kraussberg-hydra-central-fortress'],
     deaths: [{ name: 'Church Keeper' }],
     stones: ['space'],
     whereabouts: {
       'red-skull': ['ancient-norse-crypt'],
-      'arnim-zola': [],
     },
   },
   {

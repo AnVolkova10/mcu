@@ -18,7 +18,7 @@ export default defineEvents('the-incredible-hulk', [
     date: { year: 2010, order: 44 },
     title: "Ross's men find Bruce Banner in Brazil, and the Hulk breaks out",
     text: [
-      'In Rocinha, a favela in Brazil, [Bruce Banner](hulk) has gone five months without turning into the Hulk: a watch warns him before his pulse reaches 200, and an aikido instructor teaches him to breathe. He works at a soda bottling plant and looks for a cure with a scientist he knows only online as ["Mr. Blue"](the-leader-samuel-sterns), to whom he sends a sample of his [blood](object:bruce-banner-blood).',
+      'In Rocinha, a favela in Brazil, [Bruce Banner](hulk) has gone five months without turning into the Hulk: a watch warns him before his pulse reaches 200, and an aikido instructor teaches him to breathe. He works at a soda bottling plant and looks for a cure with a scientist he knows only online as "Mr. Blue", to whom he sends a sample of his [blood](object:bruce-banner-blood).',
       'When he cuts his finger at the plant, a drop of his blood falls into a bottle of guarana soda, and in Milwaukee an old man, [Stan Lee](stan-lee-creator), drinks it and gets gamma sickness. Major [Kathleen Sparr](kathleen-sparr) brings the report to General [Thaddeus Ross](thaddeus-ross) at the Pentagon: the soda was bottled in Porto Verde, Brazil. Ross, who has hunted Banner for five years, gathers a team at Fort Johnson, in the Everglades, where General Joe Greller lends him a Royal Marine born in Russia and raised in England, [Emil Blonsky](emil-blonsky-abomination), to take Banner alive.',
       "Blonsky's commandos chase Banner across the rooftops of Rocinha to the bottling plant, where a gang of local toughs catches him first and beats him. His pulse passes 200, and the Hulk tears through the team, throws a forklift at Blonsky and disappears. In Banner's room Ross tells Blonsky that the creature was Banner, and Blonsky asks to be in on the next attempt.",
       'Banner wakes up in a forest in Guatemala and works his way north to Ciudad Hidalgo, in Mexico, where he gets by until he can buy some clothes and head for the United States.',
@@ -34,7 +34,6 @@ export default defineEvents('the-incredible-hulk', [
     ],
     whereabouts: {
       hulk: ['rocinha', 'pingo-doce-bottling-plant', 'rocinha', 'pingo-doce-bottling-plant', 'guatemalan-forest', 'ciudad-hidalgo'],
-      'the-leader-samuel-sterns': [],
       'stan-lee-creator': ['milwaukee'],
       'kathleen-sparr': ['the-pentagon', 'fort-johnson', 'rocinha'],
       'thaddeus-ross': ['the-pentagon', 'fort-johnson', 'rocinha'],

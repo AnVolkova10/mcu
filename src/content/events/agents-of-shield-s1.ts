@@ -70,7 +70,7 @@ export default defineEvents('agents-of-shield-s1', [
     title: "Fury's doctors bring Phil Coulson back from the dead",
     segment: 'E11, E14',
     text: [
-      "Days after the Battle of New York, [Phil Coulson](coulson), killed on the Helicarrier, lies on an operating table in a secret facility, the Guest House. On [Nick Fury](fury)'s orders, a team works on him around the clock with procedures no good doctor would allow and a drug, [GH-325](object:gh-325), while a machine works on his exposed brain.",
+      "Days after the Battle of New York, [Phil Coulson](coulson), killed on the Helicarrier, lies on an operating table in a secret facility, the Guest House. On Nick Fury's orders, a team works on him around the clock with procedures no good doctor would allow and a drug, [GH-325](object:gh-325), while a machine works on his exposed brain.",
       'Kept conscious so they can monitor his brain, Coulson begs them to let him die. Dr. [Streiten](streiten), brought in at the seventh operation, asks them to stop, but they go on; once he lives, they give him the false memory of recovering in Tahiti, "a magical place", to give him back his will to live.',
     ],
     locations: [
@@ -79,9 +79,6 @@ export default defineEvents('agents-of-shield-s1', [
     objects: [
       'gh-325',
     ],
-    whereabouts: {
-      fury: [],
-    },
   },
   {
     id: 'coulson-forms-team',
@@ -167,7 +164,7 @@ export default defineEvents('agents-of-shield-s1', [
     title: 'Centipede abducts Coulson, who learns he was dead for days',
     segment: 'E8–E11',
     text: [
-      "After [Thor](thor)'s battle in Greenwich, [Phil Coulson](coulson)'s team, [Melinda May](may), [Grant Ward](grant-ward), [Skye](skye), [Leo Fitz](leo-fitz) and [Jemma Simmons](jemma-simmons), helps clean up the university. In Norway a pagan hate group led by Jakob Nystrom and Petra Larsen finds a piece of an Asgardian [Berserker Staff](object:berserker-staff), which gives great strength and rage, and riots in Oslo; Professor [Elliot Randolph](elliot-randolph) of the University of Seville turns out to be the Asgardian who hid its three pieces centuries ago. The second piece, in the crypt of a Seville church, brings back Ward's darkest childhood memory; at a monastery in Ireland May takes up the whole staff and beats the pagans, and that night Ward follows her into her hotel room while Coulson dreams that Tahiti is too good to be true.",
+      "After Thor's battle in Greenwich, [Phil Coulson](coulson)'s team, [Melinda May](may), [Grant Ward](grant-ward), [Skye](skye), [Leo Fitz](leo-fitz) and [Jemma Simmons](jemma-simmons), helps clean up the university. In Norway a pagan hate group led by Jakob Nystrom and Petra Larsen finds a piece of an Asgardian [Berserker Staff](object:berserker-staff), which gives great strength and rage, and riots in Oslo; Professor [Elliot Randolph](elliot-randolph) of the University of Seville turns out to be the Asgardian who hid its three pieces centuries ago. The second piece, in the crypt of a Seville church, brings back Ward's darkest childhood memory; at a monastery in Ireland May takes up the whole staff and beats the pagans, and that night Ward follows her into her hotel room while Coulson dreams that Tahiti is too good to be true.",
       'In Batesville, Utah, the town blames the safety inspector Hannah Hutchins for a blast at the StatiCorp plant that killed four technicians, and for the strange accidents since. Aboard [the Bus](object:the-bus), forced down by a power cut, the team learns that one of the dead, Tobias Ford, is trapped between worlds and lashing out to protect her; he had loosened parts at the plant so she would come and see him. May lures him out and tells him to let her go, and he fades away.',
       "Centipede soldiers break [Edison Po](edison-po) out of Havenworth Federal Penitentiary, and Coulson brings in [Mike Peterson](mike-peterson), now training with S.H.I.E.L.D. Coulson and Ward find the soldiers' leader, Brian Hayward, through his sister at the University of Ohio, and in Oakland his [eye implant](object:eye-implant) kills him in the middle of the fight. Centipede takes Mike's son [Ace](ace-peterson) and offers him back for Mike, but at the exchange on a bridge in Long Beach [Raina](raina) asks for Coulson instead; Coulson goes with her, and an explosion seems to kill Mike.",
       "Agent [Victoria Hand](victoria-hand) takes over the search and has Skye put off the Bus; still wearing her bracelet, Skye poses as May to make Centipede's banker, Lloyd Rathman, find Coulson for her. In an abandoned nuclear test town in the Mojave Desert, Po tortures Coulson to learn how he came back, until the Clairvoyant kills Po over the phone; Raina gets Coulson to relive his memories in a machine, and he sees his own surgery and begs to die. The team rescues him and arrests Raina, and Coulson frees Skye from the bracelet. That night Dr. [Streiten](streiten) tells him he was dead for days and that Tahiti was a memory they gave him; elsewhere Mike wakes up burned, missing part of a leg, with an implant in his eye giving him orders.",
@@ -205,7 +202,6 @@ export default defineEvents('agents-of-shield-s1', [
       'leo-fitz': ['old-royal-naval-college', 'trillemarka-national-park', 'the-bus', 'university-of-seville', 'irish-monastery', 'batesville-utah', 'mojave-test-town'],
       'jemma-simmons': ['old-royal-naval-college', 'trillemarka-national-park', 'the-bus', 'irish-monastery', 'batesville-utah', 'mojave-test-town'],
       'elliot-randolph': ['university-of-seville', 'el-divino-nino-church', 'the-bus', 'irish-monastery'],
-      thor: [],
       'edison-po': ['havenworth-federal-penitentiary', 'mojave-test-town'],
       'mike-peterson': ['oakland-centipede-lab', 'long-beach-bridge'],
       'ace-peterson': ['long-beach-bridge'],
@@ -272,7 +268,7 @@ export default defineEvents('agents-of-shield-s1', [
     segment: 'E16–E17',
     text: [
       "[Deathlok](mike-peterson) attacks Agents [John Garrett](john-garrett) and [Antoine Triplett](antoine-triplett) at a S.H.I.E.L.D. safe house in Sydney, and they join [Phil Coulson](coulson)'s team, with Agents [Victoria Hand](victoria-hand), [Jasper Sitwell](jasper-sitwell) and [Felix Blake](felix-blake), to hunt the Clairvoyant; [Skye](skye), now a full agent, sends them in pairs after three candidates, and Sitwell is ordered to the *Lemurian Star*. [Grant Ward](grant-ward) and Triplett go to a prison in Milton Keynes, and at an assisted living home in Macon, Georgia, Deathlok crushes Blake's chest, but Blake tags him with a tracker. It leads to an abandoned racetrack in Pensacola, Florida, where Thomas Nash, a paralyzed man who speaks through a computer, claims to be the Clairvoyant and taunts them about Skye, and Ward shoots him. Coulson realizes that the Clairvoyant is a S.H.I.E.L.D. agent with access to their files; [Leo Fitz](leo-fitz) finds [Melinda May](may)'s secret line, and the Hub takes control of [the Bus](object:the-bus) while Hand orders everyone aboard killed but Coulson.",
-      "The Hub's drones attack Garrett's plane and he joins Coulson, who locks May in with Ward; Skye decodes a signal on S.H.I.E.L.D.'s network, \"Out of the shadows, into the light\", from Hydra. As Hydra rises across S.H.I.E.L.D., Agent [Anne Weaver](anne-weaver) warns from the besieged Academy, May hears that [Nick Fury](fury) is dead and admits she reported to him on Coulson's health, and at the Hub Hand tests [Jemma Simmons](jemma-simmons) and Triplett and proves loyal. Garrett lets slip a detail only Coulson's torturers knew, reveals himself as the Clairvoyant and calls on the Hydra agents among the soldiers, but Ward and Skye blow up the Hub's systems and the team overpowers them. Hand hears that [Captain America](steve-rogers) has brought down the helicarriers at the Triskelion and takes Garrett to the Fridge with Ward, who shoots her and two of her agents and frees him.",
+      "The Hub's drones attack Garrett's plane and he joins Coulson, who locks May in with Ward; Skye decodes a signal on S.H.I.E.L.D.'s network, \"Out of the shadows, into the light\", from Hydra. As Hydra rises across S.H.I.E.L.D., Agent [Anne Weaver](anne-weaver) warns from the besieged Academy, May hears that Nick Fury is dead and admits she reported to him on Coulson's health, and at the Hub Hand tests [Jemma Simmons](jemma-simmons) and Triplett and proves loyal. Garrett lets slip a detail only Coulson's torturers knew, reveals himself as the Clairvoyant and calls on the Hydra agents among the soldiers, but Ward and Skye blow up the Hub's systems and the team overpowers them. Hand hears that Captain America has brought down the helicarriers at the Triskelion and takes Garrett to the Fridge with Ward, who shoots her and two of her agents and frees him.",
     ],
     locations: [
       'sydney-safe-house',
@@ -305,8 +301,6 @@ export default defineEvents('agents-of-shield-s1', [
       'felix-blake': ['the-bus', 'tranquility-bridge'],
       'mike-peterson': ['sydney-safe-house', 'tranquility-bridge', 'pensacola-racetrack'],
       'anne-weaver': ['shield-academy-sci-tech'],
-      fury: [],
-      'steve-rogers': [],
     },
     alsoIn: ['captain-america-the-winter-soldier'],
   },

@@ -122,7 +122,7 @@ export default defineEvents('thor', [
     title: "Thor proves worthy of Mjolnir and halts Loki's plan",
     text: [
       'In Asgard, [Sif](sif), [Fandral](fandral), [Hogun](hogun) and [Volstagg](volstagg) commit treason to bring Thor home, and [Heimdall](heimdall), sworn not to open the bridge for them, steps aside so they can cross it. [Loki](loki) strips Heimdall of his post, freezes him with the [Casket](object:casket-of-ancient-winters) and sends [the Destroyer](object:destroyer) after them: "Ensure my brother does not return!"',
-      "The four find [Thor](thor) in Puente Antiguo and tell him that [Odin](odin) is alive. Where they landed, S.H.I.E.L.D. meets the Destroyer, and an agent asks [Coulson](coulson) whether it is one of [Stark](tony-stark)'s; it blasts them and walks into town. While Thor, [Jane Foster](jane-foster), [Erik Selvig](erik-selvig) and [Darcy Lewis](darcy-lewis) get people to safety, the warriors fight it and lose. Thor offers Loki his life for the town's, and the Destroyer strikes him down; the sacrifice proves him worthy, [Mjolnir](object:mjolnir) flies to his hand from its crater, and he destroys the Destroyer.",
+      "The four find [Thor](thor) in Puente Antiguo and tell him that [Odin](odin) is alive. Where they landed, S.H.I.E.L.D. meets the Destroyer, and an agent asks [Coulson](coulson) whether it is one of Stark's; it blasts them and walks into town. While Thor, [Jane Foster](jane-foster), [Erik Selvig](erik-selvig) and [Darcy Lewis](darcy-lewis) get people to safety, the warriors fight it and lose. Thor offers Loki his life for the town's, and the Destroyer strikes him down; the sacrifice proves him worthy, [Mjolnir](object:mjolnir) flies to his hand from its crater, and he destroys the Destroyer.",
       "Thor promises Coulson his help if S.H.I.E.L.D. gives Jane back her things, flies her to the Bifrost site and kisses her goodbye, promising to return. Heimdall breaks free, kills the giant guarding him and brings them home. There Loki, who has let [Laufey](laufey) into Odin's chambers, kills him with [Gungnir](object:gungnir) in front of [Frigga](frigga), to look like Odin's savior, and turns the [Bifröst](object:bifrost) on Jotunheim. Thor fights him and breaks the bridge to save Jotunheim; Odin wakes in time to catch his sons over the abyss, but at his \"No, Loki\", Loki lets go and falls into the void.",
       'Thor tells Odin that he has much to learn. From the broken end of the bridge Heimdall tells him that Jane is searching for him; on Earth she is back at work with Darcy and Selvig.',
     ],
@@ -161,7 +161,6 @@ export default defineEvents('thor', [
       'darcy-lewis': ['puente-antiguo', 'puente-antiguo-bifrost-site', 'puente-antiguo'],
       coulson: ['puente-antiguo-bifrost-site', 'puente-antiguo'],
       'jasper-sitwell': ['puente-antiguo-bifrost-site'],
-      'tony-stark': [],
     },
   },
   {

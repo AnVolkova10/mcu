@@ -85,7 +85,7 @@ export default defineEvents('x2', [
     title: "The X-Men bring Stryker's files to President McKenna",
     branch: 'fox-original',
     text: [
-      "In Washington, [Xavier](charles-xavier), [Logan](logan-wolverine), [Storm](storm-ororo-munroe), [Cyclops](cyclops-scott-summers), [Rogue](rogue-anna-marie), [Bobby](iceman-bobby-drake) and [Nightcrawler](nightcrawler-kurt-wagner) appear in the Oval Office as [President McKenna](president-mckenna) is about to address the nation, and give him William Stryker's files, which [Kitty Pryde](kitty-pryde) took by walking through walls. Xavier warns him that humans and mutants must work together: the next move is his.",
+      "In Washington, [Xavier](charles-xavier), [Logan](logan-wolverine), [Storm](storm-ororo-munroe), [Cyclops](cyclops-scott-summers), [Rogue](rogue-anna-marie), [Bobby](iceman-bobby-drake) and [Nightcrawler](nightcrawler-kurt-wagner) appear in the Oval Office as [President McKenna](president-mckenna) is about to address the nation, and give him William Stryker's files, which Kitty Pryde took by walking through walls. Xavier warns him that humans and mutants must work together: the next move is his.",
       'At the school, Xavier, Cyclops and Logan remember [Jean Grey](jean-grey) as Xavier begins a class, and a shape like a phoenix rises from the flooded Alkali Lake.',
     ],
     locations: [
@@ -102,7 +102,6 @@ export default defineEvents('x2', [
       'iceman-bobby-drake': ['the-white-house-lawn-and-rfk-stadium'],
       'nightcrawler-kurt-wagner': ['the-white-house-lawn-and-rfk-stadium'],
       'president-mckenna': ['the-white-house-lawn-and-rfk-stadium'],
-      'kitty-pryde': [],
       'jean-grey': [],
     },
   },

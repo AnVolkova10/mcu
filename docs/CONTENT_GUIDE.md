@@ -179,6 +179,8 @@ Si hay eventos con `order: 10` y `order: 20`, el tuyo va entre ellos con `order:
 
 Cada personaje enlazado en el texto queda asociado al evento solo; no hace falta listarlo aparte.
 
+**Solo se enlaza a quien se ve o se oye en el evento:** en persona, en un video o una pantalla, en un flashback, por radio, por teléfono o en un mensaje de voz. A quien solo se nombra, o aparece en una foto, un retrato, una revista o un expediente, no se lo enlaza: queda como texto, porque el enlace lo suma al elenco del evento y a su recorrido. Las excepciones las decide quien mantiene el proyecto, una por una; por ahora, solo el Mandarín de *All Hail the King*. Y al revés: si se sabe quién es alguien que la obra no nombra, se lo nombra y se lo enlaza, como a Gustav Fiers, el hombre de las sombras de *The Amazing Spider-Man*.
+
 ### Paso 8 · Personajes
 
 Para cada personaje importante del evento:
@@ -204,7 +206,7 @@ Para cada personaje importante del evento:
 - **Facción nueva:** agregala en `src/content/catalog/factions.ts`: `'division-3': { name: 'Division 3' },`.
 - **El mismo personaje en otro universo** (ej. el Wolverine de Fox y el animado) es **una sola ficha**. Si hace falta, explicá la versión en `variants: { 'earth-92131': 'Nota sobre esa versión.' }`.
 - Personajes que están en la escena pero no nombrás en el texto: `cast: ['syd-barrett'],`.
-- **Dónde se ve a cada uno.** Si el evento tiene varios lugares y un personaje no estuvo en todos, decí en cuáles se lo ve, en el orden de la historia: `whereabouts: { 'syd-barrett': ['division-3-airship'] },`. Si solo se lo nombra, va con `[]`. Quien estuvo en todos no lleva entrada. Su recorrido en el mapa sale de acá, como el de los objetos sale de `at`.
+- **Dónde se ve a cada uno.** Si el evento tiene varios lugares y un personaje no estuvo en todos, decí en cuáles se lo ve, en el orden de la historia: `whereabouts: { 'syd-barrett': ['division-3-airship'] },`. Si se lo ve o se lo oye en un lugar que no es del evento, como en una llamada o en una pantalla, va con `[]`; a quien solo se nombra no se lo enlaza. Quien estuvo en todos no lleva entrada. Su recorrido en el mapa sale de acá, como el de los objetos sale de `at`.
 
 ### Paso 9 · Lugares
 

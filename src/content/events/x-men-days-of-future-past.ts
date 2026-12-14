@@ -19,6 +19,9 @@ export default defineEvents('x-men-days-of-future-past', [
       'As the last American troops leave Vietnam, the government turns down the Sentinel program of [Bolivar Trask](bolivar-trask). In Saigon, [Mystique](raven-darkholme), disguised as an American colonel, stops Major [William Stryker](william-stryker) from shipping a group of mutant soldiers to Trask Industries for tests, among them [Alex Summers](alex-summers), Toad and Ink. She learns that Trask has been experimenting on mutants.',
     ],
     locations: ['saigon-air-base'],
+    whereabouts: {
+      'bolivar-trask': [],
+    },
   },
   {
     id: 'quicksilver-springs-magneto',

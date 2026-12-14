@@ -7,7 +7,7 @@ export default defineEvents('iron-man', [
     date: { year: 2008, order: 10 },
     title: 'Tony Stark escapes the Ten Rings in the first Iron Man armor',
     text: [
-      "In Las Vegas, [Tony Stark](tony-stark), heir to the weapons company of his father, [Howard Stark](howard-stark), skips the award that his friend and military liaison, Lieutenant Colonel [James Rhodes](war-machine), presents to him, and his father's old partner, [Obadiah Stane](obadiah-stane), accepts it in his place. A Vanity Fair reporter, [Christine Everhart](christine-everhart), calls him the Merchant of Death and spends the night at his house in Malibu, where his assistant, [Pepper Potts](pepper-potts), sees her out in the morning.",
+      "In Las Vegas, [Tony Stark](tony-stark), heir to the weapons company of his father, Howard Stark, skips the award that his friend and military liaison, Lieutenant Colonel [James Rhodes](war-machine), presents to him, and his father's old partner, [Obadiah Stane](obadiah-stane), accepts it in his place. A Vanity Fair reporter, [Christine Everhart](christine-everhart), calls him the Merchant of Death and spends the night at his house in Malibu, where his assistant, [Pepper Potts](pepper-potts), sees her out in the morning.",
       'Rhodes takes Stark from Bagram Air Base to Kunar Province to show the army his new [Jericho](object:jericho-missile) missile. On the way back the Ten Rings ambush the convoy: the three airmen escorting him are killed, and a missile made by his own company wounds him.',
       "In a cave in the mountains, a fellow prisoner, the doctor [Yinsen](ho-yinsen), keeps the shrapnel away from his heart with an electromagnet. The cell's leader, [Raza](raza), demands a Jericho of his own; instead, over three months, Stark and Yinsen secretly build a miniature [arc reactor](object:arc-reactor) and a [suit of armor](object:iron-man-armor). Yinsen dies buying him time, and Stark fights his way out, burns his company's weapons and flies off, crashing in the desert, where Rhodes finds him.",
     ],
@@ -30,7 +30,6 @@ export default defineEvents('iron-man', [
       { name: 'Ramirez', note: 'airman escorting Stark, killed in the ambush' },
     ],
     whereabouts: {
-      'howard-stark': [],
       'war-machine': ['caesars-palace', 'bagram-air-base', 'kunar-province'],
       'obadiah-stane': ['caesars-palace'],
       'christine-everhart': ['caesars-palace', 'stark-malibu-mansion'],
