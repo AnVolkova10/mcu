@@ -46,6 +46,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Lucas Till', universe: 'earth-10005', productions: ['x-men-first-class', 'x-men-days-of-future-past', 'x-men-apocalypse'], photo: '/5m8xgsOgT3FgCBo2AsMn7dewe57.jpg' },
     { actor: 'Teddy Sears', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/gYrGMZEPsvR9RYrKrNDtfQFNILE.jpg' },
   ],
+  'alexander-pierce': [
+    { actor: 'Robert Redford', universe: 'earth-616', productions: ['captain-america-the-winter-soldier'], photo: '/m5ayL8ASLdaaFYzqJZNYvrKRuhD.jpg' },
+  ],
   'alfred-morris-noir': [
     { actor: 'Michael Kostroff', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/w5kfGOzgGfVGTGB2CB0X8eIplES.jpg' },
   ],
@@ -116,7 +119,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Edi Gathegi', universe: 'earth-10005', productions: ['x-men-first-class'], photo: '/dt8yMyycDlzxkjhmuuJJ4tXDbp4.jpg' },
   ],
   'arnim-zola': [
-    { actor: 'Toby Jones', universe: 'earth-616', productions: ['captain-america-the-first-avenger', 'agent-carter-s1'], photo: '/1qNisdp4f1KstdfvAgYXMdrhwfk.jpg' },
+    { actor: 'Toby Jones', universe: 'earth-616', productions: ['captain-america-the-first-avenger', 'captain-america-the-winter-soldier', 'agent-carter-s1'], photo: '/1qNisdp4f1KstdfvAgYXMdrhwfk.jpg' },
   ],
   'asad': [
     { actor: 'Danny John-Jules', universe: 'earth-26320', productions: ['blade-ii'], photo: '/bQx3j5tMTohmjoUgnFTn1p9RDHl.jpg' },
@@ -191,7 +194,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Keith David', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/jJLJuR7FNHYL1fB5igjj7IXzOel.jpg' },
   ],
   'black-widow': [
-    { actor: 'Scarlett Johansson', universe: 'earth-616', productions: ['black-widow', 'iron-man-2', 'the-avengers', 'captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg' },
+    { actor: 'Scarlett Johansson', universe: 'earth-616', productions: ['black-widow', 'captain-america-the-winter-soldier', 'iron-man-2', 'the-avengers', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg' },
     { actor: 'Lake Bell', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/sITVdq39jtR1l3VohWYDyxorx1v.jpg' },
   ],
   'blade-eric-brooks': [
@@ -215,6 +218,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'bor': [
     { actor: 'Tony Curran', universe: 'earth-616', productions: ['thor-the-dark-world'], photo: '/s50kh2ubcoCV6rvXobebvcyNALE.jpg' },
+  ],
+  'brock-rumlow': [
+    { actor: 'Frank Grillo', universe: 'earth-616', productions: ['captain-america-the-winter-soldier'], photo: '/kuEco4vo1xrsM8DyrNSZUEi593P.jpg' },
   ],
   'bucky-barnes': [
     { actor: 'Sebastian Stan', universe: 'earth-616', productions: ['captain-america-the-winter-soldier', 'captain-america-civil-war', 'black-panther', 'avengers-infinity-war'], photo: '/v20RLWst39klatsqUgSrwHxhwee.jpg' },
@@ -390,6 +396,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'dr-cornelius': [
     { actor: 'Todd Haberkorn', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/tT8YzZMfNXXJhhS7KyYRdxgoZcN.jpg' },
+  ],
+  'dr-list': [
+    { actor: 'Henry Goodman', universe: 'earth-616', productions: ['captain-america-the-winter-soldier'], photo: '/5GTCMmzXa68PmitzuEyEpvjUUxO.jpg' },
   ],
   'dracula': [
     { actor: 'Dominic Purcell', universe: 'earth-26320', productions: ['blade-trinity'], photo: '/5GtHSYdnH7o2x5UIm09XqqLoJKO.jpg' },
@@ -580,6 +589,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'genevieve': [
     { actor: "Laurie O'Brien", universe: 'earth-92131', productions: ['spider-man-tas-s2'], voice: true, photo: '/jP81kDJDwP6TQ17UedkSkYNCJfp.jpg' },
+  ],
+  'georges-batroc': [
+    { actor: 'Georges St-Pierre', universe: 'earth-616', productions: ['captain-america-the-winter-soldier'], photo: '/1gRSxCOOf9jxJdGtYNi5FPoXS9l.jpg' },
   ],
   'ghost-rider-danny-ketch': [
     { actor: 'Richard Grieco', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true },
@@ -1184,7 +1196,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Eric Edwards', universe: 'earth-26320', productions: ['blade-1998'], photo: '/19AfQogqljLovvBrm0rIyb6LXKL.jpg' },
   ],
   'peggy-carter': [
-    { actor: 'Hayley Atwell', universe: 'earth-616', productions: ['agent-carter-s2', 'captain-america-the-first-avenger', 'agents-of-shield-s2', 'one-shot-agent-carter', 'agent-carter-s1', 'captain-america-the-winter-soldier'], photo: '/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg' },
+    { actor: 'Hayley Atwell', universe: 'earth-616', productions: ['agent-carter-s2', 'captain-america-the-first-avenger', 'captain-america-the-winter-soldier', 'agents-of-shield-s2', 'one-shot-agent-carter', 'agent-carter-s1'], photo: '/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg' },
   ],
   'pepper-potts': [
     { actor: 'Gwyneth Paltrow', universe: 'earth-616', productions: ['iron-man', 'iron-man-2', 'the-avengers', 'iron-man-3'], photo: '/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg' },
@@ -1354,7 +1366,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Len Carlson', universe: 'earth-92131', productions: ['x-men-tas-s1'], voice: true, photo: '/xmj4nwXFymJHFjrEErQ1aiFl16M.jpg' },
   ],
   'senator-stern': [
-    { actor: 'Garry Shandling', universe: 'earth-616', productions: ['iron-man-2'], photo: '/zGjPMqSqtZtP3npd5fhm7MYqxIU.jpg' },
+    { actor: 'Garry Shandling', universe: 'earth-616', productions: ['iron-man-2', 'captain-america-the-winter-soldier'], photo: '/zGjPMqSqtZtP3npd5fhm7MYqxIU.jpg' },
   ],
   'shadow-king-amahl-farouk': [
     { actor: 'Navid Negahban', universe: 'earth-19264', productions: ['legion-s3', 'legion-s2'], photo: '/pWi5tINf4mDvTYbNKZDJPODYKra.jpg' },
@@ -1362,6 +1374,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'shard-bishop': [
     { actor: 'Kay Tremblay', universe: 'earth-92131', productions: ['x-men-tas-s4'], voice: true },
+  ],
+  'sharon-carter': [
+    { actor: 'Emily VanCamp', universe: 'earth-616', productions: ['captain-america-the-winter-soldier'], photo: '/zTl2KVglr7D7jnBLjbqe1BbbJiV.jpg' },
   ],
   'shen-lu-wei': [
     { actor: 'Nelson Lee', universe: 'earth-26320', productions: ['blade-the-series-s1'], photo: '/3zKvaCGrZnxQLnlUxnCITeMp86K.jpg' },
@@ -1417,7 +1432,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Christopher Daniel Barnes', universe: 'earth-92131', productions: ['spider-man-tas-s1', 'spider-man-tas-s2', 'spider-man-tas-s3', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/dE99eEJ9F8RweONabFIzb2p57iK.jpg' },
   ],
   'stan-lee-creator': [
-    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2', 'thor', 'the-incredible-hulk', 'the-avengers', 'thor-the-dark-world', 'iron-man-3', 'agents-of-shield-s1'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
+    { actor: 'Stan Lee', universe: 'earth-616', productions: ['captain-marvel', 'iron-man', 'iron-man-2', 'thor', 'the-incredible-hulk', 'the-avengers', 'thor-the-dark-world', 'iron-man-3', 'agents-of-shield-s1', 'captain-america-the-winter-soldier'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2', 'spider-man-3'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-10005', productions: ['x-men-the-last-stand', 'x-men-2000'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
     { actor: 'Stan Lee', universe: 'earth-121698', productions: ['fantastic-four-2005', 'fantastic-four-rise-of-the-silver-surfer'], photo: '/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg' },
@@ -1429,7 +1444,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Chris Pratt', universe: 'earth-616', productions: ['guardians-of-the-galaxy-vol-2', 'guardians-of-the-galaxy', 'avengers-infinity-war'], photo: '/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg' },
   ],
   'steve-rogers': [
-    { actor: 'Chris Evans', universe: 'earth-616', productions: ['captain-america-the-first-avenger', 'the-avengers', 'spider-man-homecoming', 'captain-america-the-winter-soldier', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/3bOGNsHlrswhyW79uvIHH1V43JI.jpg' },
+    { actor: 'Chris Evans', universe: 'earth-616', productions: ['captain-america-the-first-avenger', 'captain-america-the-winter-soldier', 'the-avengers', 'spider-man-homecoming', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/3bOGNsHlrswhyW79uvIHH1V43JI.jpg' },
     { actor: 'Josh Keaton', universe: 'earth-92131', productions: ['x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg' },
     { actor: 'Lawrence Bayne', universe: 'earth-92131', productions: ['x-men-tas-s5'], voice: true, photo: '/mfb2WumVLTAHFE0FVvKWvEjgmV5.jpg' },
     { actor: 'David Hayter', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/zj0knrkaYOHbBEf6WyfGU30hjgx.jpg' },
@@ -1679,6 +1694,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'winston-noir': [
     { actor: 'Lukas Haas', universe: 'earth-62533', productions: ['spider-noir-s1'], photo: '/vabZQXlAhyW2GxQfDM1PhKURA8.jpg' },
+  ],
+  'wolfgang-von-strucker': [
+    { actor: 'Thomas Kretschmann', universe: 'earth-616', productions: ['captain-america-the-winter-soldier'], photo: '/7M0P39a3CVA22dJyv5YQEkTThU7.jpg' },
   ],
   'wong': [
     { actor: 'George Takei', universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true, photo: '/kfpkgfcuxcOrw2OCoAyQpPamQVv.jpg' },

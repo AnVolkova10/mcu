@@ -130,7 +130,7 @@ export const objects = {
   'captain-america-motorcycle': {
     name: "Captain America's Motorcycle",
     kind: 'land-vehicle',
-    description: "The motorcycle Steve Rogers rides in the war. In March 1945 he rides it alone into Hydra's headquarters in the Alps and uses it to blow up the doors, and Colonel Phillips storms the base behind him.",
+    description: "The motorcycles Steve Rogers rides. In March 1945 he rides his wartime one alone into Hydra's headquarters in the Alps and uses it to blow up the doors, and Colonel Phillips storms the base behind him. In 2014 he escapes the Triskelion on a modern one, bringing down a Quinjet with his shield.",
   },
   'captain-america-shield': {
     name: "Captain America's Shield",
@@ -322,6 +322,11 @@ export const objects = {
     kind: 'weapon',
     description: "Elektra Natchios's pair of sai. In 2002 she stabs Daredevil through the shoulder with one, and Bullseye kills her with one of them. Brought back to life, in 2004 she kills DeMarco, Kirigi and Typhoid with them.",
   },
+  'exo-7-falcon': {
+    name: 'EXO-7 Falcon',
+    kind: 'weapon',
+    description: 'The mechanical wings Sam Wilson flew as a pararescueman. In 2014 he takes the last pair from Fort Meade to help Captain America, catches Jasper Sitwell in mid-air and fights on the Insight Helicarriers until the Winter Soldier wrecks them.',
+  },
   extremis: {
     name: 'Extremis',
     kind: 'material',
@@ -366,6 +371,11 @@ export const objects = {
     name: "Fury's Pager",
     kind: 'technology',
     description: 'Two-way pager that Nick Fury carries in 1995. Carol Danvers takes it at Pegasus, then upgrades it to reach her across galaxies and gives it back for emergencies only. In 2018 the Avengers find it after the Snap, and Carol answers.',
+  },
+  'furys-suv': {
+    name: "Fury's SUV",
+    kind: 'land-vehicle',
+    description: "Nick Fury's armored S.H.I.E.L.D. SUV, with a talking computer, autopilot and a hidden gun. In 2014 Hydra gunmen and the Winter Soldier ambush him in it in Washington, and a grenade flips it over.",
   },
   'galactus-ship': {
     name: "Galactus's Ship",
@@ -501,6 +511,16 @@ export const objects = {
     name: 'Legacy Virus',
     kind: 'material',
     description: "The plague that Apocalypse brews for Graydon Creed in 1993, to be blamed on mutants. Bishop comes from 2055 to destroy it and Cable from 3999 to stop him, because the antibodies Wolverine makes against it save mutants in Cable's future.",
+  },
+  'lemurian-star': {
+    name: 'Lemurian Star',
+    kind: 'watercraft',
+    description: "S.H.I.E.L.D.'s mobile satellite launch ship, which puts Project Insight's satellites in orbit. In 2014 Batroc's pirates take it in the Indian Ocean, and Captain America, Black Widow and S.T.R.I.K.E. retake it.",
+  },
+  'lemurian-star-drive': {
+    name: 'Lemurian Star Drive',
+    kind: 'record',
+    description: "The flash drive onto which Black Widow copies the Lemurian Star's files in 2014. Nick Fury cannot open it and gives it to Steve Rogers before he is shot; Steve hides it in a hospital vending machine, Natasha takes it, and it leads them to Camp Lehigh, where it wakes Arnim Zola's mind.",
   },
   'light-speed-engine': {
     name: 'Light-Speed Engine',
@@ -675,7 +695,7 @@ export const objects = {
   'shield-helicarrier': {
     name: 'S.H.I.E.L.D. Helicarrier',
     kind: 'aircraft',
-    description: "The flying aircraft carrier of S.H.I.E.L.D. In 2012 Nick Fury gathers the Avengers on it and holds Loki in a cell built for the Hulk, until Loki's agents knock out one of its engines and he escapes; during the Battle of New York a jet takes off from it with a nuclear missile for Manhattan. In the animated series it hovers over New York Harbor, Nick Fury runs his agents from it, and Electro takes it over and demands to rule the world.",
+    description: "The flying aircraft carrier of S.H.I.E.L.D. In 2012 Nick Fury gathers the Avengers on it and holds Loki in a cell built for the Hulk, until Loki's agents knock out one of its engines and he escapes; during the Battle of New York a jet takes off from it with a nuclear missile for Manhattan. In 2014 three new ones, built in bays under the Triskelion for Project Insight, rise to kill Hydra's targets, until Captain America swaps their blades and they shoot each other down over the Potomac. In the animated series it hovers over New York Harbor, Nick Fury runs his agents from it, and Electro takes it over and demands to rule the world.",
   },
   ship: {
     name: 'Ship',
@@ -831,6 +851,11 @@ export const objects = {
     name: "Whistler's Garlic Spray",
     kind: 'weapon',
     description: 'Vampire mace of silver nitrate and garlic that Whistler gives Karen Jenson. She sprays Officer Krieger with it, and kills Mercury with it in the Temple of Eternal Night.',
+  },
+  'winter-soldier-arm': {
+    name: "Winter Soldier's Arm",
+    kind: 'weapon',
+    description: "The metal arm with a red star that Hydra gave Bucky Barnes in place of the one he lost when he fell from the train. In 2014, as the Winter Soldier, he tears open Nick Fury's armored SUV with it, catches Captain America's shield, and has it repaired in a Hydra vault in Washington.",
   },
   'wolverine-dog-tag': {
     name: "Wolverine's Dog Tag",

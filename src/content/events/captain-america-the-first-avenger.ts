@@ -108,7 +108,7 @@ export default defineEvents('captain-america-the-first-avenger', [
     date: { year: 1945, order: 5 },
     title: 'Zola is captured and Bucky falls from the train',
     text: [
-      "In February 1945 the Commandos board a Hydra train in the Alps to seize [Arnim Zola](arnim-zola). [Bucky Barnes](bucky-barnes) falls to his apparent death fighting beside [Steve Rogers](steve-rogers), and [Gabe Jones](gabe-jones) captures Zola, whose interrogation in London points to Hydra's last base. Steve mourns in the ruins of the pub, and [Peggy Carter](peggy-carter) pushes him to finish the fight.",
+      "In February 1945 the Commandos board a Hydra train in the Alps to seize [Arnim Zola](arnim-zola). [Bucky Barnes](bucky-barnes) falls to his apparent death fighting beside [Steve Rogers](steve-rogers); below, in the snow, he is still alive, his left arm gone. [Gabe Jones](gabe-jones) captures Zola, whose interrogation in London points to Hydra's last base. Steve mourns in the ruins of the pub, and [Peggy Carter](peggy-carter) pushes him to finish the fight.",
     ],
     locations: ['hydra-mountain-train-railway', 'london-ssr-underground-strategic-bunker', 'whip-and-fiddle'],
     objects: [{ id: 'captain-america-shield', at: ['hydra-mountain-train-railway'] }],
@@ -121,6 +121,7 @@ export default defineEvents('captain-america-the-first-avenger', [
       'peggy-carter': ['whip-and-fiddle', 'london-ssr-underground-strategic-bunker'],
       'chester-phillips': ['london-ssr-underground-strategic-bunker'],
     },
+    alsoIn: ['captain-america-the-winter-soldier'],
   },
   {
     id: 'valkyrie-arctic-plunge',

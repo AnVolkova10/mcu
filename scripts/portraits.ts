@@ -133,6 +133,7 @@ const PAGES: Record<string, Record<string, string>> = {
   'ruby-williams-noir': { 'earth-62533': 'Ruby J. Williams' },
   savin: { 'earth-616': 'Eric Savin' },
   'senator-stern': { 'earth-616': 'Stern' },
+  'sharon-carter': { 'earth-616': 'Sharon Carter' },
   'shen-lu-wei': { 'earth-26320': 'Shen' },
   'silver-samurai': { 'earth-10005': 'Kenuichio Harada' },
   'silver-surfer': { 'earth-121698': 'Norrin Radd' },

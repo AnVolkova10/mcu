@@ -134,6 +134,15 @@ export const characters = {
         "Havok, a member of X-Factor, the government's team of mutants, and Lorna Dane's partner. In 1998 X-Factor, under Val Cooper, hunts runaway young mutants and the fugitives of X-Force.",
     },
   },
+  'alexander-pierce': {
+    name: 'Alexander Pierce',
+    color: '#138282',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['hydra', 'shield'],
+    origin: 'United States',
+    bio: 'Secretary of the World Security Council and an old friend of Nick Fury, whom he made head of S.H.I.E.L.D. In 2014 he is revealed as the leader of Hydra inside S.H.I.E.L.D.: he sends the Winter Soldier after Fury and Captain America, launches Project Insight, and Fury shoots him dead at the Triskelion.',
+  },
   'alfred-morris-noir': {
     name: 'Alfred Morris',
     color: '#60a5fa',
@@ -347,7 +356,7 @@ export const characters = {
     status: 'deceased',
     factions: ['hydra', 'ssr', 'shield'],
     origin: 'Switzerland / Germany',
-    bio: "Brilliant HYDRA biochemist and geneticist who harnessed the Tesseract energy and later secretly planted HYDRA's parasite inside S.H.I.E.L.D.",
+    bio: "Brilliant HYDRA biochemist and geneticist who harnessed the Tesseract energy and later secretly planted HYDRA's parasite inside S.H.I.E.L.D. In 1972, dying, he saves his mind on databanks under Camp Lehigh; in 2014 it tells Captain America and Black Widow what Hydra has done, until a S.H.I.E.L.D. missile destroys it.",
   },
   asad: {
     name: 'Asad',
@@ -672,6 +681,15 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: 'Midwife of Mount Wundagore who took in Magda as she gave birth to the twins Pietro and Wanda, and brought the babies to Django and Marya Maximoff.',
+  },
+  'brock-rumlow': {
+    name: 'Brock Rumlow',
+    color: '#e74e05',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['hydra', 'shield'],
+    origin: 'United States',
+    bio: "Commander of S.H.I.E.L.D.'s counter-terrorism team, S.T.R.I.K.E., and a Hydra agent. In 2014 he hunts Captain America for Pierce and is buried under the falling Triskelion, surviving with burns; in 2016 he blows himself up in Lagos trying to kill Captain America.",
   },
   'bucky-barnes': {
     name: 'Bucky Barnes',
@@ -1265,6 +1283,15 @@ export const characters = {
     factions: ['weapon-x'],
     bio: "Scientist of the Weapon X program whose recordings show that he used a captured Brood, an alien hive mind, to wipe his subjects' memories. In 1998 Logan's old Team X comes to his new lab in the Arctic to kill him and finds that he has turned into one of the Brood; he dies when the lab explodes.",
   },
+  'dr-list': {
+    name: 'Dr. List',
+    color: '#ef46b5',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['hydra'],
+    origin: 'Germany',
+    bio: 'Hydra scientist who works for Baron Strucker on the scepter and its test subjects in Sokovia. He dies in 2015.',
+  },
   dracula: {
     name: 'Dracula',
     alias: 'Drake',
@@ -1732,7 +1759,7 @@ export const characters = {
     bio: 'Former Director of S.H.I.E.L.D. and founder of the Avengers.',
     variants: {
       'earth-616':
-        'In 2012 he has Coulson brought back from the dead, and in 2014, believed dead, he makes him Director of S.H.I.E.L.D.',
+        'In 2012 he has Coulson brought back from the dead. In 2014 the Winter Soldier shoots him; he fakes his death, helps Captain America bring down Hydra and S.H.I.E.L.D. with it, and, believed dead, makes Coulson Director of S.H.I.E.L.D.',
       'earth-92131':
         "In the animated series he is one of the Howling Commandos who blow up the Red Skull's facility in France in 1944, and in the 1993 that Cable erases he watches the Senate hearing on the plague at S.H.I.E.L.D. In 1994 the government fakes his death, and from the S.H.I.E.L.D. Helicarrier he and Spider-Man stop the Chameleon. In 1995 he works with Tony Stark against A.I.M. and asks him to stop Iron Man in the Armor Wars. In 1996 S.H.I.E.L.D. holds John Hardesky, who carries the super-soldier formula in his memory, and in 1997 it joins Spider-Man and the Six Forgotten Warriors against Electro, who takes over its Helicarrier.",
     },
@@ -1845,6 +1872,15 @@ export const characters = {
     status: 'alive',
     factions: ['mutants'],
     bio: "Herbert Landon's aide, who believes that destroying mutants is the only way to end their suffering, until her telekinesis holds up the X-Men's Blackbird and shows that she is a mutant. She leaves with the X-Men to meet Charles Xavier.",
+  },
+  'georges-batroc': {
+    name: 'Georges Batroc',
+    color: '#73bd00',
+    role: 'villain',
+    status: 'deceased',
+    factions: [],
+    origin: 'Algeria',
+    bio: "Mercenary and former commando of French intelligence's Action Division, at the top of Interpol's Red Notice. In 2014 he leads the pirates who take the Lemurian Star, hired anonymously through a trail that leads to Nick Fury, who needed a way onto the ship; he escapes Captain America, and S.H.I.E.L.D. picks him up in Algiers.",
   },
   ghost: {
     name: 'Ghost',
@@ -2435,8 +2471,8 @@ export const characters = {
     color: '#c2a14d',
     role: 'secondary',
     status: 'deceased',
-    factions: ['shield'],
-    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark. In 2010 he is at S.H.I.E.L.D.'s crater site in New Mexico, and he and Coulson are the first to face the Destroyer. In 2012, on the Helicarrier, he finds Loki in Stuttgart by facial recognition. Days after the Battle of New York, he tracks a couple robbing banks with a working Chitauri gun to a motel in Key West and, instead of neutralizing them as ordered, brings them into S.H.I.E.L.D. In 2013 Jemma Simmons knocks him out with a Night-Night pistol at the Hub; in 2014 he joins the hunt for the Clairvoyant until he is sent to the Lemurian Star.",
+    factions: ['shield', 'hydra'],
+    bio: "S.H.I.E.L.D. agent and Phil Coulson's colleague. In 2010, when the World Security Council wants Emil Blonsky for the Avengers Initiative, he comes up with sending a patsy to wreck the request, and the job goes to Tony Stark. In 2010 he is at S.H.I.E.L.D.'s crater site in New Mexico, and he and Coulson are the first to face the Destroyer. In 2012, on the Helicarrier, he finds Loki in Stuttgart by facial recognition. Days after the Battle of New York, he tracks a couple robbing banks with a working Chitauri gun to a motel in Key West and, instead of neutralizing them as ordered, brings them into S.H.I.E.L.D. In 2013 Jemma Simmons knocks him out with a Night-Night pistol at the Hub; in 2014 he joins the hunt for the Clairvoyant until he is sent to the Lemurian Star, where Batroc's pirates take him hostage. Unmasked as a Hydra mole, he tells Captain America that Zola's algorithm picks Project Insight's targets, and the Winter Soldier throws him into the traffic of a Washington expressway.",
   },
   'jean-grey': {
     name: 'Jean Grey',
@@ -4339,8 +4375,8 @@ export const characters = {
     color: '#9f1239',
     role: 'villain',
     status: 'alive',
-    factions: [],
-    bio: 'U.S. senator who in 2010 chairs the Senate Armed Services Committee hearing that demands Tony Stark hand over the Iron Man armor, backs Justin Hammer, and is made to pin medals on Tony and James Rhodes.',
+    factions: ['hydra'],
+    bio: "U.S. senator who in 2010 chairs the Senate Armed Services Committee hearing that demands Tony Stark hand over the Iron Man armor, backs Justin Hammer, and is made to pin medals on Tony and James Rhodes. A Hydra agent, in 2014 he whispers \"Hail Hydra\" to Jasper Sitwell, and the FBI arrests him when Hydra's files are leaked.",
   },
   'shadow-king-amahl-farouk': {
     name: 'Amahl Farouk',
@@ -4364,6 +4400,15 @@ export const characters = {
     status: 'alive',
     factions: [],
     bio: "Bishop's sister, from the 2055 of Forge's rebels. She goes back with him to stop Trevor Fitzroy from killing the young Charles Xavier, and later travels to the 1990s to find Bishop when he is lost in time.",
+  },
+  'sharon-carter': {
+    name: 'Sharon Carter',
+    color: '#07e5b6',
+    role: 'secondary',
+    status: 'alive',
+    factions: ['shield', 'cia'],
+    origin: 'United States',
+    bio: "Peggy Carter's niece and S.H.I.E.L.D.'s Agent 13. In 2014, on Nick Fury's orders, she lives across the hall from Steve Rogers posing as a nurse named Kate, and fights Hydra at the Triskelion; after S.H.I.E.L.D. falls she joins the CIA.",
   },
   'shen-lu-wei': {
     name: 'Shen Lu-Wei',
@@ -4543,7 +4588,7 @@ export const characters = {
     bio: 'The creator of Spider-Man and of many other heroes, who turns up as himself.',
     variants: {
       'earth-616':
-        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York. In 2013, in a psychiatric hospital in London, Erik Selvig borrows his shoe to explain the Convergence, and he asks for it back. In December 2013 he judges a Christmas beauty pageant in Tennessee while Tony Stark hides in a TV van outside. In 2014 he rides a train through the Italian Alps as Coulson's team hunts a Cybertek package.",
+        "In 1995 he rides a train in Los Angeles, rehearsing his lines, while Vers fights a Skrull aboard. In 2008 Tony Stark greets him as \"Hef\" at his benefit at the Disney Concert Hall. In 2010 Tony greets him as \"Larry King\" at the opening of the Stark Expo. In 2010, in Milwaukee, he drinks a guarana soda with a drop of Bruce Banner's blood in it and gets gamma sickness. In 2010, in New Mexico, he tries to tow Thor's hammer out of its crater with his pickup truck. In 2012, on the news after the Battle of New York, he scoffs at the idea of superheroes in New York. In 2013, in a psychiatric hospital in London, Erik Selvig borrows his shoe to explain the Convergence, and he asks for it back. In December 2013 he judges a Christmas beauty pageant in Tennessee while Tony Stark hides in a TV van outside. In 2014 he rides a train through the Italian Alps as Coulson's team hunts a Cybertek package. In Washington he is the Smithsonian guard who finds Captain America's old uniform gone: \"I am so fired.\"",
       'earth-10005':
         "In the original timeline of the Fox films, around 1986, he waters his lawn next to young Jean Grey's home when her power lifts the water from his hose; around 2004 he is at a hot dog stand on the beach where Senator Kelly comes out of the sea.",
       'earth-92131':
@@ -5366,6 +5411,16 @@ export const characters = {
     factions: ['silvermane-syndicate'],
     origin: 'New York City',
     bio: "Silvermane's right-hand man, who hires Ben Reilly to find Jimmy Addison. Ben frames him as the traitor, and Silvermane shoots him in 1933.",
+  },
+  'wolfgang-von-strucker': {
+    name: 'Wolfgang von Strucker',
+    alias: 'Baron Strucker',
+    color: '#6c4cef',
+    role: 'villain',
+    status: 'deceased',
+    factions: ['hydra'],
+    origin: 'Germany',
+    bio: "Hydra leader who keeps Loki's scepter in a research base in Sokovia and tries it on volunteers; the Maximoff twins are the only ones to survive. He dies in 2015.",
   },
   wong: {
     name: 'Wong',

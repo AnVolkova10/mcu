@@ -40,6 +40,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'alex-summers': {
     'earth-10005': 'https://static.wikia.nocookie.net/xmenmovies/images/5/59/Havok_XMFC_Textless.jpg/revision/latest/scale-to-width-down/231?cb=20240115033232',
   },
+  'alexander-pierce': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3e/Alexander_Pierce_profile.png/revision/latest/scale-to-width-down/183?cb=20231022031139',
+  },
   'alfred-morris-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/2/25/Alfred_Morris.png/revision/latest/scale-to-width-down/300?cb=20260712044841',
   },
@@ -210,6 +213,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'bor': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/62/Bor.png/revision/latest/scale-to-width-down/245?cb=20231130172425',
+  },
+  'brock-rumlow': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/88/Crossbones_Infobox.jpg/revision/latest/scale-to-width-down/197?cb=20160229172341',
   },
   'bucky-barnes': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/21/Winter_Soldier_Infobox.jpg/revision/latest/scale-to-width-down/225?cb=20250425194747',
@@ -390,6 +396,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'dottie-underwood': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/74/Dottie_Underwood.jpg/revision/latest/scale-to-width-down/225?cb=20160217154905',
   },
+  'dr-list': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a4/List-AoU.png/revision/latest/scale-to-width-down/162?cb=20161114174111',
+  },
   'dracula': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/b/b9/Purcell-drake.jpg/revision/latest/scale-to-width-down/300?cb=20090320051419',
   },
@@ -557,6 +566,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'general-slocum': {
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/e/e6/Slocum.jpg/revision/latest/scale-to-width-down/300?cb=20181110155858',
+  },
+  'georges-batroc': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/95/Baltroc_TF%26TWS.jpg/revision/latest/scale-to-width-down/216?cb=20210323160218',
   },
   'ghost': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/0/02/Ghost.PNG/revision/latest/scale-to-width-down/300?cb=20170812165017',
@@ -1344,6 +1356,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'shard-bishop': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/61/Shard.jpg/revision/latest/scale-to-width-down/268?cb=20130112132134',
   },
+  'sharon-carter': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4b/Power_Broker_Infobox.jpg/revision/latest/scale-to-width-down/210?cb=20240802142257',
+  },
   'shen-lu-wei': {
     'earth-26320': 'https://static.wikia.nocookie.net/marvelmovies/images/0/08/Lee_nelson_as_shen.jpg/revision/latest/scale-to-width-down/199?cb=20130818012134',
   },
@@ -1638,6 +1653,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   },
   'winston-noir': {
     'earth-62533': 'https://static.wikia.nocookie.net/spidermannoir/images/a/a6/Winston.png/revision/latest/scale-to-width-down/300?cb=20260529144232',
+  },
+  'wolfgang-von-strucker': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/42/Wolfgang-Von-Strucker-Profile-AoU.jpg/revision/latest/scale-to-width-down/215?cb=20150811230058',
   },
   'wong': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/a/a2/Wong.jpg/revision/latest/scale-to-width-down/300?cb=20080621151757',

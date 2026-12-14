@@ -87,12 +87,13 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'robert-hendry': ['Colonel Hendry'],
   ronan: ['Ronan'],
   'ruby-williams-noir': ['Ruby'],
+  'sharon-carter': ['Agent 13'],
   'shen-lu-wei': ['Shen'],
   'shingen-yashida': ['Shingen'],
   'silver-samurai': ['Harada'],
   'silvermane-noir': ['Finn Byrne'],
   'spider-carnage': ['Peter Parker'],
-  'stan-lee-creator': ['School Librarian', 'Pageant Judge', 'Debonair Gentleman', 'The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris', 'Man in Times Square', 'Willie Lumpkin', 'Waterhose Man', 'Rejected Wedding Guest', 'Milwaukee Man Drinking from Bottle', 'Stan the Man'],
+  'stan-lee-creator': ['Smithsonian Guard', 'School Librarian', 'Pageant Judge', 'Debonair Gentleman', 'The Man', 'Hot Dog Vendor', 'Man in Fair', 'Old Man at Crossing', 'Man Dodging Debris', 'Man in Times Square', 'Willie Lumpkin', 'Waterhose Man', 'Rejected Wedding Guest', 'Milwaukee Man Drinking from Bottle', 'Stan the Man'],
   'sue-storm': ['Sue Storm', 'Sue Richards'],
   'sunspot-roberto-da-costa': ['Roberto'],
   'syd-barrett': ['Sydney Barrett'],
@@ -105,6 +106,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'war-machine': ['Rhodey'],
   'william-stryker': ['Stryker', 'Bill Stryker'],
   'william-stryker-sr': ['William Stryker'],
+  'wolfgang-von-strucker': ['Baron Wolfgang von Strucker'],
   'young-nathan-summers': ['Nathan'],
 };
 

@@ -279,12 +279,12 @@ export const stones = {
         event: 'the-avengers.avengers-repel-chitauri',
       },
       {
-        date: { year: 2012, end: 2015 },
+        date: { year: 2014, end: 2015 },
         location: 'hydra-research-base',
         holder: 'Baron Strucker (HYDRA)',
         vessel: 'Chitauri Scepter',
-        note: 'HYDRA studies the scepter in Sokovia and creates Wanda and Pietro Maximoff.',
-        event: 'avengers-age-of-ultron.avengers-foil-ultron',
+        note: 'Baron Strucker studies the scepter in a Hydra base in Sokovia; of the volunteers he tries it on, only Wanda and Pietro Maximoff survive.',
+        event: 'captain-america-the-winter-soldier.strucker-studies-the-scepter',
       },
       {
         date: { year: 2015 },

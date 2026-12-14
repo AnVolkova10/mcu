@@ -45,6 +45,13 @@ export const locations = {
     kind: 'earth',
     coords: [37.8267, -122.4228],
   },
+  'alexander-pierce-residence': {
+    name: "Alexander Pierce's Residence",
+    place: 'Kalorama, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.9164, -77.0498],
+  },
   'alkali-lake-weapon-x-facility': {
     name: 'Alkali Lake Facility',
     place: 'Alberta',
@@ -301,6 +308,13 @@ export const locations = {
     country: 'Switzerland',
     kind: 'earth',
     coords: [46.9535, 7.4486],
+  },
+  'bethesda-hospital': {
+    name: 'Hospital',
+    place: 'Bethesda, Maryland',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.0002, -77.0936],
   },
   'beverly-grove-hospital': {
     name: 'Hospital',
@@ -995,6 +1009,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [42.2802, -71.1521],
+  },
+  'e-street-expressway': {
+    name: 'E Street Expressway',
+    place: 'Foggy Bottom, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.8957, -77.0517],
   },
   'eagle-plaza-ranch-and-sacred-caverns': {
     name: "Forge's Ranch",
@@ -1726,12 +1747,26 @@ export const locations = {
     kind: 'earth',
     coords: [46.75, 12.1],
   },
+  'ideal-federal-savings-bank': {
+    name: 'Ideal Federal Savings Bank',
+    place: 'Downtown, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.9025, -77.022],
+  },
   'illyena-groitzig-apartment': {
     name: "Illyena Groitzig's Apartment",
     place: 'Khamovniki, Moscow',
     country: 'Russia',
     kind: 'earth',
     coords: [55.731, 37.583],
+  },
+  'insight-helicarriers': {
+    name: 'Insight Helicarriers',
+    place: 'Over the Potomac, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.8955, -77.0608],
   },
   'interdimensional-limbo': {
     name: 'Limbo',
@@ -2034,6 +2069,12 @@ export const locations = {
     kind: 'earth',
     coords: [33.15, -106.62],
   },
+  'lemurian-star': {
+    name: 'Lemurian Star',
+    place: 'Indian Ocean, off Ratnagiri',
+    kind: 'earth',
+    coords: [16.9935, 73.07],
+  },
   'lilandra-starcruiser': {
     name: "Lilandra's Starcruiser",
     country: 'Lunar orbit',
@@ -2046,6 +2087,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.8893, -77.0502],
+  },
+  'lincoln-memorial-reflecting-pool': {
+    name: 'Lincoln Memorial Reflecting Pool',
+    place: 'National Mall, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.8893, -77.043],
   },
   'lions-kingdom': {
     name: "Lion's Kingdom",
@@ -2102,6 +2150,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [33.77, -118.229],
+  },
+  'long-island-road': {
+    name: 'Road',
+    place: 'Brookville, Long Island, New York',
+    country: 'United States',
+    kind: 'earth',
+    coords: [40.8132, -73.5674],
   },
   'los-angeles-train': {
     name: 'Los Angeles Train',
@@ -2688,6 +2743,13 @@ export const locations = {
     kind: 'earth',
     coords: [43.081, -79.0683],
   },
+  'nick-fury-grave': {
+    name: "Nick Fury's Grave",
+    place: 'Oak Hill Cemetery, Georgetown, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.9127, -77.0595],
+  },
   'nile-valley-and-giza-dunes': {
     name: 'Ancient Egypt',
     place: 'Nile Valley, near Memphis',
@@ -2767,6 +2829,13 @@ export const locations = {
     coords: [40.7248, -73.9903],
   },
   'odins-vault': { name: "Odin's vault", country: 'Asgard', kind: 'space', node: 'asgard' },
+  'odessa-cliff-road': {
+    name: 'Cliff Road',
+    place: 'Near Odesa',
+    country: 'Ukraine',
+    kind: 'earth',
+    coords: [46.33, 30.71],
+  },
   'okus-temple': {
     name: "Oku's Temple",
     place: 'Rural Japan',
@@ -2921,6 +2990,13 @@ export const locations = {
     kind: 'earth',
     coords: [34.044, -118.2544],
   },
+  'peggy-carter-care-home': {
+    name: "Peggy Carter's Care Home",
+    place: 'Northwest Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.9715, -77.0552],
+  },
   'pennsylvania-station': {
     name: 'Pennsylvania Station',
     place: 'Chelsea, Manhattan',
@@ -2934,6 +3010,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [30.46, -87.3],
+  },
+  'pentagon-city-mall': {
+    name: 'Shopping Mall',
+    place: 'Pentagon City, Arlington, Virginia',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.8634, -77.0605],
   },
   'pentagon-war-room': {
     name: 'Pentagon War Room',
@@ -3437,6 +3520,13 @@ export const locations = {
     kind: 'earth',
     coords: [41.3256, -73.659],
   },
+  'sam-wilson-duplex': {
+    name: "Sam Wilson's Duplex",
+    place: 'Brookland, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.933, -76.989],
+  },
   'san-francisco-church': {
     name: 'Church',
     place: 'South of Market, San Francisco',
@@ -3505,6 +3595,13 @@ export const locations = {
     kind: 'earth',
     coords: [39.2904, -76.6122],
   },
+  'seventh-and-d-streets-sw': {
+    name: '7th and D Streets',
+    place: 'Southwest, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.8846, -77.0219],
+  },
   'shanghai-waterfront': {
     name: 'Huangpu Waterfront',
     place: 'Shiliupu, Shanghai',
@@ -3532,6 +3629,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.88, -77.86],
+  },
+  'shield-dam-facility': {
+    name: 'S.H.I.E.L.D. Dam Facility',
+    place: 'Brighton Dam, Maryland',
+    country: 'United States',
+    kind: 'earth',
+    coords: [39.1928, -77.0054],
   },
   'shield-headquarters': {
     name: 'S.H.I.E.L.D. Headquarters',
@@ -3872,6 +3976,13 @@ export const locations = {
     kind: 'earth',
     coords: [40.6892, -74.0445],
   },
+  'steve-rogers-apartment-dc': {
+    name: "Steve Rogers' Apartment",
+    place: 'Capitol Hill, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.8853, -77.0006],
+  },
   'stick-camp': {
     name: "Stick's Camp",
     place: 'Olympic Mountains, Washington',
@@ -4122,6 +4233,13 @@ export const locations = {
     kind: 'dimension',
     node: 'negative-zone',
   },
+  'the-occidental': {
+    name: 'The Occidental',
+    place: 'Pennsylvania Avenue, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.8968, -77.0328],
+  },
   'the-olympic': {
     name: 'The Olympic',
     place: "Hell's Kitchen, Manhattan",
@@ -4256,6 +4374,13 @@ export const locations = {
     country: 'Norway',
     kind: 'earth',
     coords: [60.1032, 9.2433],
+  },
+  triskelion: {
+    name: 'Triskelion',
+    place: 'Theodore Roosevelt Island, Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.8962, -77.0655],
   },
   'trojan-battlefield-and-aegean-shore': {
     name: 'Troy',
@@ -4486,6 +4611,13 @@ export const locations = {
     country: 'United States',
     kind: 'earth',
     coords: [38.8895, -77.0353],
+  },
+  'washington-veterans-center': {
+    name: 'Veterans Center',
+    place: 'Washington, D.C.',
+    country: 'United States',
+    kind: 'earth',
+    coords: [38.93, -77.0105],
   },
   'waverley-station': {
     name: 'Waverley Station',

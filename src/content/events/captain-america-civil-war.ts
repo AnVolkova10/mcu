@@ -3,6 +3,24 @@ import { defineEvents } from '@/domain/define';
 
 export default defineEvents('captain-america-civil-war', [
   {
+    id: 'bucky-assassinates-starks',
+    date: { year: 1991, order: 30 },
+    title: 'The Winter Soldier kills Howard and Maria Stark',
+    text: [
+      "On Hydra's orders (\"Sanction and extract. No witnesses.\"), the [Winter Soldier](bucky-barnes) runs [Howard Stark](howard-stark)'s car off a road on Long Island on the night of December 16. Howard crawls out and begs him to help his wife, recognizing him: \"Sergeant Barnes?\" The Winter Soldier beats him to death, kills Maria Stark and takes the [super-soldier serum](object:super-soldier-serum) from the trunk, and the deaths pass for a car accident.",
+    ],
+    locations: [
+      'long-island-road',
+    ],
+    objects: [
+      'super-soldier-serum',
+    ],
+    deaths: [
+      'howard-stark',
+      { name: 'Maria Stark', note: 'killed by the Winter Soldier' },
+    ],
+  },
+  {
     id: 'sokovia-accords-stark-rogers',
     date: { year: 2016, order: 50 },
     title: 'The Sokovia Accords pit Stark against Rogers',
