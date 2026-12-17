@@ -50,6 +50,7 @@ const CREDITED_AS: Record<string, readonly string[]> = {
   'glenn-talbot': ['Major Talbot'],
   gordon: ['Young Gordon'],
   'grant-ward': ['Teenage Grant Ward'],
+  groot: ['Baby Groot'], // TMDB credits Vin Diesel as "Baby Groot" here and in Vol. 2
   'gustav-fiers': ['Man in the Shadows'], // his credit in The Amazing Spider-Man; The Amazing Spider-Man 2 names him
   'happy-hogan': ['Hogan'],
   'henry-gyrich': ['Henry Gyrich', 'Henry Guyrich'],

@@ -44,12 +44,13 @@ const ORBIT_SIZES: Record<string, number> = { sun: 3.2 };
  * Guardians' (it is also their planet in Vol. 2). In the zone view a world's label covers part of the world behind it: Ego
  * before Elysian hid a sun, and Ego after it lost half its face, so Xandar goes behind Elysian. The Guardians' ships sit by
  * the worlds of their film: the Kyln after Xandar, the Milano and Yondu's ship after Knowhere, and Ronan's Dark Aster
- * before Sanctuary, where he takes Thanos's orders.
+ * before Sanctuary, where he takes Thanos's orders. I Am Groot's worlds come after Vol. 2's: the Quadrant, then the planet
+ * of the Grunds and Gangalor.
  * Dimensions: the very small, other universes and hidden cities, the Beyonder's Battleworld, the mind, and time.
  * Another Earth is not a world of the Cosmos: it is a branch of the Multiverse, and its places go on the globe.
  */
 const ORDER: Partial<Record<CosmosNode['zone'], readonly string[]>> = {
-  'deep-space': ['hala', 'torfa', 'skrull-homeworld', 'shiar-empire', 'd-bari', 'elysian', 'xandar', 'kyln', 'ego', 'knowhere', 'milano', 'eclector', 'morag', 'sovereign', 'contraxia', 'sakaar', 'statesman', 'dark-aster', 'sanctuary', 'titan', 'vormir', 'maveth'],
+  'deep-space': ['hala', 'torfa', 'skrull-homeworld', 'shiar-empire', 'd-bari', 'elysian', 'xandar', 'kyln', 'ego', 'knowhere', 'milano', 'eclector', 'morag', 'sovereign', 'contraxia', 'quadrant', 'grunds-planet', 'gangalor', 'sakaar', 'statesman', 'dark-aster', 'sanctuary', 'titan', 'vormir', 'maveth'],
   dimensions: ['quantum-realm', 'negative-zone', 'polemachus', 'kun-lun', 'ta-lo', 'mojoverse', 'battleworld', 'interdimensional-limbo', 'dark-dimension', 'astral-plane', 'time-between-time', 'tva'],
 };
 

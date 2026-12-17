@@ -1397,6 +1397,7 @@ export const locations = {
     kind: 'earth',
     coords: [33.38, -106.48],
   },
+  gangalor: { name: 'Gangalor', kind: 'space', node: 'gangalor' },
   'garretts-land-wyoming': {
     name: "Garrett's Land",
     place: 'Bighorn Mountains, Wyoming',
@@ -1497,6 +1498,7 @@ export const locations = {
     coords: [40.738, -73.985],
     approximate: true,
   },
+  'grunds-planet': { name: 'Planet of the Grunds', kind: 'space', node: 'grunds-planet' },
   gstaad: {
     name: 'Gstaad',
     place: 'Bernese Oberland',
@@ -3507,6 +3509,7 @@ export const locations = {
     kind: 'earth',
     coords: [29.9792, 31.1342],
   },
+  quadrant: { name: 'The Quadrant', country: 'Deep space', kind: 'space', node: 'quadrant' },
   'queens-general-hospital': {
     name: 'Queens General Hospital',
     place: 'Jamaica, Queens',

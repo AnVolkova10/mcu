@@ -2428,6 +2428,14 @@ export const characters = {
     origin: 'Russia',
     bio: "Russian physicist and son of Anton Vanko, who spent fifteen years in prison for selling Soviet plutonium to Pakistan. When his father dies in Moscow in 2008, he builds his own arc reactor from Anton's blueprints. In 2010 he attacks Tony Stark with electrified whips in Monaco, is broken out of prison by Justin Hammer, turns Hammer's suits into drones, and dies when his own armor blows up at the Stark Expo.",
   },
+  iwua: {
+    name: 'Iwua',
+    color: '#047ca6',
+    role: 'villain',
+    status: 'presumably-dead',
+    factions: [],
+    bio: "A liquid, shapeshifting alien that escapes its jar aboard the Quadrant in 2014, takes Baby Groot's shape and challenges him to a dance-off. Groot dances him into the airlock and ejects him into space.",
+  },
   'j-jonah-jameson': {
     name: 'J. Jonah Jameson',
     color: '#71717a',

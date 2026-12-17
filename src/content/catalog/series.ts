@@ -22,6 +22,7 @@ export const series = {
   'x-men-97': { title: "X-Men '97", shortTitle: "X-Men '97", network: 'Disney+', animated: true, tmdbId: 138502 },
   legion: { title: 'Legion', shortTitle: 'Legion', network: 'FX', tmdbId: 67195 },
   'blade-the-series': { title: 'Blade: The Series', shortTitle: 'Blade: The Series', network: 'Spike', tmdbId: 4619 },
+  'i-am-groot': { title: 'I Am Groot', shortTitle: 'I Am Groot', network: 'Disney+', animated: true, tmdbId: 232125 },
 } as const satisfies Record<string, SeriesInput>;
 
 export type SeriesId = keyof typeof series;

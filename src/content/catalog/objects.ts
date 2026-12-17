@@ -712,6 +712,11 @@ export const objects = {
     kind: 'aircraft',
     description: "The S.H.I.E.L.D. jet that Vers and Nick Fury take from Project Pegasus to Louisiana. Refitted by Talos, it carries them to Mar-Vell's laboratory in orbit, and on the way back Maria Rambeau shoots down Minn-Erva from it over the Mojave.",
   },
+  quadrant: {
+    name: 'The Quadrant',
+    kind: 'spacecraft',
+    description: "The third Quadrant of Yondu's Ravager ship, which breaks away when the ship explodes. After the Milano is lost and Yondu dies, the Guardians live aboard it.",
+  },
   'quantum-scanner': {
     name: 'Quantum Scanner',
     kind: 'technology',

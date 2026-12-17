@@ -754,6 +754,9 @@ export const portraits: Partial<Record<CharacterId, CharacterPortraits>> = {
   'ivan-vanko': {
     'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/cb/Whiplash_Profile.png/revision/latest/window-crop/width/300/x-offset/328/y-offset/0/window-width/438/window-height/438?cb=20240227160708',
   },
+  'iwua': {
+    'earth-616': 'https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b5/Iwua_Profile.png/revision/latest/scale-to-width-down/292?cb=20230904025407',
+  },
   'j-jonah-jameson': {
     'earth-92131': 'https://static.wikia.nocookie.net/marvelanimated/images/6/60/J_Jonah_Jameson.jpg/revision/latest/scale-to-width-down/300?cb=20160613055419',
     'earth-96283': 'https://static.wikia.nocookie.net/marvelmovies/images/6/60/J_Jonah_Jameson.jpg/revision/latest/scale-to-width-down/229?cb=20080414081535',

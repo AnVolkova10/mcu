@@ -1320,6 +1320,21 @@ export const productions = {
     tmdbId: 1930,
     poster: '/3zbb5XD0hEA8IpAcUmv1J9Rej3B.jpg',
   },
+  'i-am-groot-s1': {
+    kind: 'season',
+    title: 'I Am Groot (Season 1)',
+    series: 'i-am-groot',
+    season: 1,
+    released: '2022',
+    network: 'Disney+',
+    phase: 'Phase 4',
+    universe: 'earth-616',
+    status: 'audited',
+    animated: true,
+    description: "Five nearly wordless shorts with Baby Groot in 2014. Between Guardians of the Galaxy and Vol. 2 he takes his first steps aboard the Milano; after Vol. 2 he tramples the tiny Grunds, dances the shapeshifter Iwua out of the Quadrant's airlock, sprouts leaves in a jungle mud bath and draws the Guardians for Rocket.",
+    verified: true,
+    poster: '/oZmqHnWJVQLOKOibDa34W4iGBZU.jpg',
+  },
 } as const satisfies Record<string, ProductionInput>;
 
 export type ProductionId = keyof typeof productions;

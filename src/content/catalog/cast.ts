@@ -24,7 +24,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'adrian-toomes': [
     { actor: 'Alan Johnson', universe: 'earth-92131', productions: ['spider-man-tas-s2', 'spider-man-tas-s4', 'spider-man-tas-s5'], voice: true, photo: '/6vYWantuDUpIee54iD4qcb0Cues.jpg' },
-    { actor: 'Eddie Albert', universe: 'earth-92131', productions: ['spider-man-tas-s2', 'spider-man-tas-s4'], voice: true, photo: '/5rsydgfJDcepnUkdOugXRjh0aJ0.jpg' },
+    { actor: 'Eddie Albert', universe: 'earth-92131', productions: ['spider-man-tas-s2', 'spider-man-tas-s4'], voice: true, photo: '/2AGB5pBsdHvkqgQaepatpT3mOWC.jpg' },
   ],
   'agent-zero': [
     { actor: 'Daniel Henney', universe: 'earth-10005', productions: ['x-men-origins-wolverine'], photo: '/elAolohpUG5nS99EZxHZjd44DsS.jpg' },
@@ -200,7 +200,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Keith David', universe: 'earth-92131', productions: ['fantastic-four-tas-s2'], voice: true, photo: '/jJLJuR7FNHYL1fB5igjj7IXzOel.jpg' },
   ],
   'black-widow': [
-    { actor: 'Scarlett Johansson', universe: 'earth-616', productions: ['black-widow', 'captain-america-the-winter-soldier', 'iron-man-2', 'the-avengers', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg' },
+    { actor: 'Scarlett Johansson', universe: 'earth-616', productions: ['black-widow', 'captain-america-the-winter-soldier', 'iron-man-2', 'the-avengers', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg' },
     { actor: 'Lake Bell', universe: 'earth-92131', productions: ['x-men-97-s2'], voice: true, photo: '/sITVdq39jtR1l3VohWYDyxorx1v.jpg' },
   ],
   'blade-eric-brooks': [
@@ -652,7 +652,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'John Stocker', universe: 'earth-92131', productions: ['x-men-tas-s2'], voice: true, photo: '/Aqz4LEZmrpnRCd1ru4y0A3jaoo7.jpg' },
   ],
   'groot': [
-    { actor: 'Vin Diesel', universe: 'earth-616', productions: ['guardians-of-the-galaxy', 'avengers-infinity-war'], voice: true, photo: '/nZdVry7lnUkE24PnXakok9okvL4.jpg' },
+    { actor: 'Vin Diesel', universe: 'earth-616', productions: ['guardians-of-the-galaxy', 'i-am-groot-s1', 'guardians-of-the-galaxy-vol-2', 'avengers-infinity-war'], voice: true, photo: '/nZdVry7lnUkE24PnXakok9okvL4.jpg' },
   ],
   'gustav-fiers': [
     { actor: 'Michael Massee', universe: 'earth-120703', productions: ['the-amazing-spider-man'], photo: '/swlvVVcDhaJztxr3fgB04YGoX6I.jpg' },
@@ -751,7 +751,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Shawn Ashmore', universe: 'earth-10005', productions: ['x-men-2000', 'x2', 'x-men-the-last-stand', 'x-men-days-of-future-past'], photo: '/tXA1gFtsp9HWnzlQsaZSoZC8L4r.jpg' },
   ],
   'ichiro-yashida': [
-    { actor: 'Hal Yamanouchi', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/xkVp8owZoRHs7hMD6ideMz61B4T.jpg' },
+    { actor: 'Hal Yamanouchi', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/xLKDaYedV8SmBQBC19HqCNSlRso.jpg' },
     { actor: 'Ken Yamamura', universe: 'earth-10005', productions: ['the-wolverine'], photo: '/hzAAtzS3NwmwPTqzmH3SSFRz3NS.jpg' },
   ],
   'impossible-man': [
@@ -765,6 +765,9 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
   ],
   'ivan-vanko': [
     { actor: 'Mickey Rourke', universe: 'earth-616', productions: ['iron-man-2'], photo: '/i6vXukUwRsJa7S9yhZgoKt9xLDv.jpg' },
+  ],
+  'iwua': [
+    { actor: 'Trevor Devall', universe: 'earth-616', productions: ['i-am-groot-s1'], voice: true, photo: '/iCFqgVzkhLkMOw9DKmUmfQ3OyCZ.jpg' },
   ],
   'j-jonah-jameson': [
     { actor: 'J.K. Simmons', universe: 'earth-96283', productions: ['spider-man-2002', 'spider-man-2', 'spider-man-3'], photo: '/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg' },
@@ -885,7 +888,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Casey Defranco', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true },
   ],
   'julia-cornwall': [
-    { actor: 'Sydney Sweeney', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/qYiaSl0Eb7G3VaxOg8PxExCFwon.jpg' },
+    { actor: 'Sydney Sweeney', universe: 'earth-688', productions: ['madame-web-2024'], photo: '/OR7qGVoyVc5CdVn0N4pnA98Cxq.jpg' },
   ],
   'justin-hammer': [
     { actor: 'Sam Rockwell', universe: 'earth-616', productions: ['iron-man-2', 'one-shot-all-hail-the-king'], photo: '/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg' },
@@ -1027,7 +1030,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Ed Gilbert', universe: 'earth-92131', productions: ['iron-man-tas-s1'], voice: true, photo: '/uuyoM4Bo3zzmsDoOPzr5JeJaMdE.jpg' },
   ],
   'mantis': [
-    { actor: 'Pom Klementieff', universe: 'earth-616', productions: ['guardians-of-the-galaxy-vol-2'], photo: '/hfUKAI2kXTMMWjno0i4sLPJud5N.jpg' },
+    { actor: 'Pom Klementieff', universe: 'earth-616', productions: ['guardians-of-the-galaxy-vol-2'], photo: '/6Jih1fz178231Ne1eg3WNBQ9vnJ.jpg' },
   ],
   'mar-vell-wendy-lawson': [
     { actor: 'Annette Bening', universe: 'earth-616', productions: ['captain-marvel'], photo: '/kGslMAWcpv8MKzODhDRDkFE0uX7.jpg' },
@@ -1363,7 +1366,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Glenn Morshower', universe: 'earth-10005', productions: ['x-men-first-class'], photo: '/SjgNUSLoBAVossDI4QkNtDxYDZ.jpg' },
   ],
   'rocket': [
-    { actor: 'Bradley Cooper', universe: 'earth-616', productions: ['guardians-of-the-galaxy', 'guardians-of-the-galaxy-vol-2', 'avengers-infinity-war'], voice: true, photo: '/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg' },
+    { actor: 'Bradley Cooper', universe: 'earth-616', productions: ['guardians-of-the-galaxy', 'guardians-of-the-galaxy-vol-2', 'i-am-groot-s1', 'avengers-infinity-war'], voice: true, photo: '/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg' },
   ],
   'rocket-racer': [
     { actor: "Billy 'Pop' Atmore", universe: 'earth-92131', productions: ['spider-man-tas-s3'], voice: true, photo: '/l3TFm5Snwk3mmeJ5MQhaFv2XSgr.jpg' },
@@ -1510,7 +1513,7 @@ export const cast: Partial<Record<CharacterId, readonly CharacterCredit[]>> = {
     { actor: 'Chris Pratt', universe: 'earth-616', productions: ['guardians-of-the-galaxy-vol-2', 'guardians-of-the-galaxy', 'avengers-infinity-war'], photo: '/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg' },
   ],
   'steve-rogers': [
-    { actor: 'Chris Evans', universe: 'earth-616', productions: ['captain-america-the-first-avenger', 'captain-america-the-winter-soldier', 'the-avengers', 'spider-man-homecoming', 'avengers-age-of-ultron', 'captain-america-civil-war', 'avengers-infinity-war', 'captain-marvel'], photo: '/3bOGNsHlrswhyW79uvIHH1V43JI.jpg' },
+    { actor: 'Chris Evans', universe: 'earth-616', productions: ['captain-america-the-first-avenger', 'captain-america-the-winter-soldier', 'the-avengers', 'spider-man-homecoming', 'avengers-age-of-ultron', 'captain-america-civil-war', 'black-widow', 'avengers-infinity-war', 'captain-marvel'], photo: '/3bOGNsHlrswhyW79uvIHH1V43JI.jpg' },
     { actor: 'Josh Keaton', universe: 'earth-92131', productions: ['x-men-97-s1', 'x-men-97-s2'], voice: true, photo: '/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg' },
     { actor: 'Lawrence Bayne', universe: 'earth-92131', productions: ['x-men-tas-s5'], voice: true, photo: '/mfb2WumVLTAHFE0FVvKWvEjgmV5.jpg' },
     { actor: 'David Hayter', universe: 'earth-92131', productions: ['spider-man-tas-s5'], voice: true, photo: '/zj0knrkaYOHbBEf6WyfGU30hjgx.jpg' },
