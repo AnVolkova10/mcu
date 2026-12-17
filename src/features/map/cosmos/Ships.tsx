@@ -1,6 +1,6 @@
 /**
  * The Guardians' ships that are worlds of deep space, with their GLSL in stationStyles.ts: the Kyln, the Dark Aster, the
- * Milano and Yondu's ship. Each is built in its own units, two to three long, and scaled by the station's radius; nothing
+ * Milano, Yondu's ship and the Quadrant. Each is built in its own units, two to three long, and scaled by the station's radius; nothing
  * rises above one radius, where the label sits. Like every world of the Cosmos they light themselves: the scene has no lights.
  */
 import { useMemo, useRef } from 'react';
@@ -405,6 +405,129 @@ export function Mothership({ body, dim }: ShapeProps) {
             </mesh>
           </group>
         ))}
+      </group>
+    </group>
+  );
+}
+
+/** Half the Quadrant seen from above, the face where it broke away forward along +x: the third section of Yondu's ship. */
+const SECTION: [number, number][] = [[0.78, 0], [0.78, 0.4], [0.45, 0.5], [-0.5, 0.52], [-0.86, 0.38], [-0.86, 0]];
+/** The red of Yondu's ship at the edges of the Quadrant's hull: it is a piece of that ship. */
+const YONDU_RED = '#dc2626';
+/** Its lit windows, in two rows along each side, a few of them dark; every third one pink, the rest violet. */
+const PORTS = [-1, 1].flatMap((side) => [0.07, -0.04].flatMap((y, row) => Array.from({ length: 7 }, (_, i) => i).flatMap((i) => (
+  (i * 7 + row * 3 + (side > 0 ? 1 : 0)) % 5 === 0 ? [] : [{ at: [-0.55 + i * 0.17, y, side * 0.535] as [number, number, number], pink: (i + row) % 3 === 0 }]
+))));
+
+/**
+ * The Quadrant, the third section of Yondu's ship, which breaks away when the ship explodes and becomes the Guardians'
+ * home. Its outside is built from Yondu's ship, the same rust, steel and seams, with the face where it broke away, the
+ * raised stern, fins and three engines. Its windows are lit in the violet and pink of its corridors in I Am Groot, and a
+ * violet halo sets it apart from far away.
+ */
+export function LitSection({ body, dim }: ShapeProps) {
+  const ship = useRef<THREE.Group>(null);
+  const seed = seedOf(body.node.id);
+  const block = useMemo(() => {
+    const geometry = extruded(mirrored(SECTION), 0.36, 0.035);
+    geometry.rotateX(Math.PI / 2);
+    return geometry;
+  }, []);
+  const fin = useMemo(() => extruded([[0.16, 0], [-0.2, 0], [-0.3, 0.26], [-0.08, 0.22]], 0.025, 0), []);
+  const rust = useMemo(() => hull(YONDU_RED, '#63241a', '#2a2629', -0.02, 5, seed, 1), [seed]);
+  const steel = useMemo(() => hull(YONDU_RED, '#3a383d', '#262529', 0, 8, seed + 2), [seed]);
+  const engineLight = useMemo(() => new THREE.Color('#ff9a4a').multiplyScalar(2.3 * dim), [dim]);
+  const running = useMemo(() => new THREE.Color('#ffb070').multiplyScalar(1.8 * dim), [dim]);
+  const violet = useMemo(() => new THREE.Color('#9d8cff').multiplyScalar(2.2 * dim), [dim]);
+  const pink = useMemo(() => new THREE.Color('#ff8fd0').multiplyScalar(2.0 * dim), [dim]);
+  useFrame(({ clock }) => {
+    const t = clock.elapsedTime;
+    if (ship.current) {
+      ship.current.position.y = Math.sin(t * 0.6) * 0.04;
+      ship.current.rotation.y = 0.5 + Math.sin(t * 0.15) * 0.2;
+    }
+  });
+  return (
+    <group scale={body.radius}>
+      <Glow color="#9d8cff" size={3.2} dim={dim} />
+      <group ref={ship}>
+        <mesh geometry={block}>
+          <shaderMaterial args={[rust]} uniforms-uDim-value={dim} />
+        </mesh>
+        <mesh geometry={block} position={[-0.6, 0.14, 0]} scale={[0.4, 0.75, 0.7]}>
+          <shaderMaterial args={[rust]} uniforms-uDim-value={dim} />
+        </mesh>
+        {/* The collar where it broke away from the rest of the ship: girders across it, a docking ring and its lights. */}
+        <mesh position={[0.79, 0, 0]}>
+          <boxGeometry args={[0.06, 0.34, 0.86]} />
+          <shaderMaterial args={[steel]} uniforms-uDim-value={dim} />
+        </mesh>
+        {[-0.27, 0, 0.27].map((z) => (
+          <mesh key={z} position={[0.81, 0, z]}>
+            <boxGeometry args={[0.04, 0.4, 0.05]} />
+            <shaderMaterial args={[steel]} uniforms-uDim-value={dim} />
+          </mesh>
+        ))}
+        <mesh position={[0.83, 0.02, 0]} rotation={[0, Math.PI / 2, 0]}>
+          <torusGeometry args={[0.1, 0.014, 8, 32]} />
+          <meshBasicMaterial color={running} toneMapped={false} />
+        </mesh>
+        <mesh position={[0.83, 0, 0]}>
+          <boxGeometry args={[0.012, 0.03, 0.7]} />
+          <meshBasicMaterial color={running} toneMapped={false} />
+        </mesh>
+        {[-1, 1].map((side) => (
+          <mesh key={side} geometry={fin} position={[-0.5, 0.02, side * 0.47]} rotation={[(side * Math.PI) / 2, 0, 0]}>
+            <shaderMaterial args={[steel]} uniforms-uDim-value={dim} side={THREE.DoubleSide} />
+          </mesh>
+        ))}
+        {/* The deck on top, its bridge windows, and the keel. */}
+        <mesh position={[0.05, 0.2, 0]} scale={[0.55, 0.1, 0.3]}>
+          <octahedronGeometry args={[1, 0]} />
+          <shaderMaterial args={[rust]} uniforms-uDim-value={dim} />
+        </mesh>
+        <mesh position={[0.36, 0.22, 0]}>
+          <boxGeometry args={[0.012, 0.03, 0.22]} />
+          <meshBasicMaterial color={running} toneMapped={false} />
+        </mesh>
+        <mesh position={[-0.05, -0.2, 0]} scale={[0.75, 0.1, 0.28]}>
+          <octahedronGeometry args={[1, 0]} />
+          <shaderMaterial args={[steel]} uniforms-uDim-value={dim} />
+        </mesh>
+        {[[-0.45, 0.2], [-0.45, -0.2], [0.5, 0.25], [0.5, -0.25], [-0.2, 0.3], [-0.2, -0.3]].map(([x, z]) => (
+          <mesh key={`${x}${z}`} position={[x, 0.2, z]}>
+            <boxGeometry args={[0.13, 0.06, 0.1]} />
+            <shaderMaterial args={[steel]} uniforms-uDim-value={dim} />
+          </mesh>
+        ))}
+        {[-0.26, 0, 0.26].map((z) => (
+          <group key={z} position={[-0.9, 0, z]}>
+            <mesh rotation={[0, 0, Math.PI / 2]}>
+              <cylinderGeometry args={[0.08, 0.1, 0.2, 14]} />
+              <shaderMaterial args={[steel]} uniforms-uDim-value={dim} />
+            </mesh>
+            <mesh position={[-0.11, 0, 0]} rotation={[0, Math.PI / 2, 0]}>
+              <circleGeometry args={[0.07, 14]} />
+              <meshBasicMaterial color={engineLight} toneMapped={false} side={THREE.DoubleSide} />
+            </mesh>
+          </group>
+        ))}
+        {/* Running lights along both sides, and the windows of its rooms. */}
+        {[-1, 1].flatMap((side) => [0.6, 0.2, -0.2, -0.6].map((x) => (
+          <mesh key={`${side}${x}`} position={[x, -0.13, side * 0.52]}>
+            <boxGeometry args={[0.05, 0.02, 0.01]} />
+            <meshBasicMaterial color={running} toneMapped={false} />
+          </mesh>
+        )))}
+        {PORTS.map(({ at, pink: isPink }) => (
+          <mesh key={at.join()} position={at}>
+            <boxGeometry args={[0.05, 0.035, 0.012]} />
+            <meshBasicMaterial color={isPink ? pink : violet} toneMapped={false} />
+          </mesh>
+        ))}
+      </group>
+      <group position={[-1.0, 0, 0]}>
+        <Glow color="#ff9a4a" size={0.7} dim={dim} />
       </group>
     </group>
   );

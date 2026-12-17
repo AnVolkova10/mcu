@@ -6,7 +6,7 @@
 import type { StationStyle } from '@/domain/schema';
 import { noise, rim } from './shaders';
 
-const STYLES: Record<StationStyle, true> = { asteroid: true, cloaked: true, orbits: true, panopticon: true, 'stone-warship': true, 'in-flight': true, mothership: true };
+const STYLES: Record<StationStyle, true> = { asteroid: true, cloaked: true, orbits: true, panopticon: true, 'stone-warship': true, 'in-flight': true, mothership: true, 'lit-section': true };
 export const STATION_STYLES = Object.keys(STYLES) as StationStyle[];
 
 /**

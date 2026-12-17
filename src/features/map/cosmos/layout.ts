@@ -64,15 +64,17 @@ function hashRadius(id: string, min: number, max: number) {
 }
 
 /**
- * Deep space is one long spiral arm, r = start + growth·θ, that starts in front of the galaxy's middle and winds back
- * around it. The worlds sit along it in ORDER, one every `spacing` of arm, so a family stays side by side and no label
- * covers another; at the back, where the camera sees things smaller, a world takes up to `back` more arm. The arm is
- * stretched `stretch` times across the screen, and every other world rises `lift` above the plane while the rest sink
- * as far below it. A new world lengthens the arm and moves every world after it in ORDER one seat along, so each new
- * world means measuring the zone view again: no label covering another, every world clear of the filters and the time
- * bar, at several window sizes.
+ * Deep space is one long spiral arm, r = start + growth·θ, that starts in front of the galaxy's middle, a little to the
+ * right (`from`, the angle of its first world), and winds back around it. The worlds sit along it in ORDER, one every
+ * `spacing` of arm, so a family stays side by side; at the back, where the camera sees things smaller, a world takes up
+ * to `back` more arm. The arm is stretched `stretch` times across the screen, and every other world rises `lift` above
+ * the plane while the rest sink as far below it. The numbers were searched against the real labels of every stage up to
+ * the second season of I Am Groot (29 worlds) at seven window sizes: no label covers another, and every world stays clear
+ * of the filters, the time bar and the zone list. A new world lengthens the arm and moves every world after it in ORDER
+ * one seat along, and a label grows when its world gets its first events, so each production that adds a world, or
+ * events to a deep-space world, means measuring the zone view again.
  */
-const SPIRAL = { start: 36, growth: 5.1, spacing: 25, back: 0.3, stretch: 1.2, lift: 4 };
+const SPIRAL = { start: 34.6, growth: 5.3, spacing: 21.4, back: 0.82, stretch: 1.14, lift: 1.25, from: 1.45 };
 
 /** Where the world at this place of the deep-space order sits on the spiral. */
 function spiralSeat(index: number): Vec3 {
@@ -82,11 +84,11 @@ function spiralSeat(index: number): Vec3 {
   let walked = 0;
   while (walked < arc) {
     const r = SPIRAL.start + SPIRAL.growth * theta;
-    walked += (Math.hypot(r, SPIRAL.growth) * 0.01) / (1 + SPIRAL.back * Math.max(0, -Math.sin(Math.PI / 2 - theta)));
+    walked += (Math.hypot(r, SPIRAL.growth) * 0.01) / (1 + SPIRAL.back * Math.max(0, -Math.sin(SPIRAL.from - theta)));
     theta += 0.01;
   }
   const r = SPIRAL.start + SPIRAL.growth * theta;
-  const angle = Math.PI / 2 - theta;
+  const angle = SPIRAL.from - theta;
   return [Math.cos(angle) * r * SPIRAL.stretch, index % 2 ? SPIRAL.lift : -SPIRAL.lift, Math.sin(angle) * r];
 }
 
@@ -144,8 +146,8 @@ export const ZONES = [
   { id: 'orbit', label: 'Earth orbit', position: [0, 6, 19], target: [0, 0, 0] },
   // A little above Asgard, which stays level: from below it would show only its rock.
   { id: 'realms', label: 'The Nine Realms', position: [0, 30, 60], target: [0, 3, 0] },
-  // High and far back enough to take in the whole spiral: its far end clear of the filters, its front (Morag) of the time bar.
-  { id: 'deep-space', label: 'Deep space', position: [0, 140, 163], target: [0, -10, 4] },
+  // High enough above the spiral that its back opens up, with its far end clear of the filters and its front of the time bar.
+  { id: 'deep-space', label: 'Deep space', position: [0, 155, 159], target: [0, -4.5, 6] },
   { id: 'dimensions', label: 'Dimensions', position: [0, 36, 112], target: [0, 34, -40] },
 ] as const satisfies readonly Zone[];
 

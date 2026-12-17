@@ -898,3 +898,21 @@ export function NovaFleet({ body, dim }: WorldProps) {
     </group>
   );
 }
+
+/** Gangalor: its jungle with the mud pools alight in violet, which give the whole world a violet glow. */
+export function GlowingMud({ body, dim }: WorldProps) {
+  const { radius } = body;
+  const world = useMemo(() => selfLit(body, PLANET_SHADERS['glowing-mud']), [body]);
+  useFrame((_, delta) => {
+    world.uniforms.uTime.value += delta;
+  });
+  return (
+    <group>
+      <Glow color="#b26bff" size={radius * 3.2} dim={dim} />
+      <mesh>
+        <sphereGeometry args={[radius, 64, 64]} />
+        <shaderMaterial args={[world]} uniforms-uDim-value={dim} />
+      </mesh>
+    </group>
+  );
+}

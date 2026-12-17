@@ -174,21 +174,21 @@ export type PortalStyle = 'nebula' | 'doors' | 'crackle' | 'flames' | 'hollow' |
 
 /**
  * What a planet, moon or realm shows instead of the plain banded sphere. `shattered`, `twin-suns`, `face`, `island`,
- * `crumbling`, `throne`, `ship-graveyard`, `head-in-nebula`, `temple-ruins` and `nova-fleet` are more than a surface:
+ * `crumbling`, `throne`, `ship-graveyard`, `head-in-nebula`, `temple-ruins`, `nova-fleet` and `glowing-mud` are more than a surface:
  * D'Bari in pieces around its burning core, Elysian with its two suns and its moons, Ego, whose face turns to whoever
  * looks at it, Asgard floating with its falls and the Bifröst, Jotunheim falling to pieces, Sanctuary, Thanos's throne on
  * its rock before a nebula, Svartalfheim, the Dark World, strewn with the wrecks of the Dark Elf fleet, Knowhere, a
- * Celestial's severed head before its nebula, Morag, a chalk desert with the ruins of the temple that held the Orb, and
- * Xandar, ringed by the Nova Corps' Starblasters (Worlds.tsx).
+ * Celestial's severed head before its nebula, Morag, a chalk desert with the ruins of the temple that held the Orb,
+ * Xandar, ringed by the Nova Corps' Starblasters, and Gangalor, whose mud pools glow violet (Worlds.tsx).
  */
-export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area' | 'city' | 'fog-fires' | 'toxic' | 'shattered' | 'twin-suns' | 'face' | 'island' | 'crumbling' | 'throne' | 'ship-graveyard' | 'burning-forest' | 'head-in-nebula' | 'temple-ruins' | 'nova-fleet';
+export type PlanetStyle = 'paradise' | 'cyclones' | 'blue-area' | 'city' | 'fog-fires' | 'toxic' | 'shattered' | 'twin-suns' | 'face' | 'island' | 'crumbling' | 'throne' | 'ship-graveyard' | 'burning-forest' | 'head-in-nebula' | 'temple-ruins' | 'nova-fleet' | 'red-desert' | 'glowing-mud';
 
 /**
  * What a station is instead of the plain ring: Asteroid M's rock, Mar-Vell's cloak, the paths of Low Earth orbit, and
  * the Guardians' ships (Ships.tsx): the Kyln's ring of cells around its watchtower, the Dark Aster with the Power Stone
- * aboard, the Milano in flight and Yondu's ship with its M-ships.
+ * aboard, the Milano in flight, Yondu's ship with its M-ships, and the Quadrant, a section of that ship with its windows lit.
  */
-export type StationStyle = 'asteroid' | 'cloaked' | 'orbits' | 'panopticon' | 'stone-warship' | 'in-flight' | 'mothership';
+export type StationStyle = 'asteroid' | 'cloaked' | 'orbits' | 'panopticon' | 'stone-warship' | 'in-flight' | 'mothership' | 'lit-section';
 
 /** What a nexus is instead of the plain wire crystal: the M'Kraan Crystal of the Shi'ar, with a whole galaxy inside. */
 export type NexusStyle = 'mkraan';

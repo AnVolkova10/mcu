@@ -198,6 +198,63 @@ const gardenWorld = /* glsl */ `
   }
 `;
 
+/** The planet of the Grunds: cracked red-brown rock, pink sandstone mesas with their cliffs, dark boulders, and the pale blue of its sky at the edge. */
+const redDesert = /* glsl */ `
+  ${cells}
+  ${spin}
+  void main() {
+    vec3 p = spinY(normalize(vPos), uTime * 0.012);
+    vec2 c = cells(p * 11.0 + uSeed);
+    float crack = 1.0 - smoothstep(0.0, 0.05, c.y - c.x);
+    vec3 rock = mix(vec3(0.2, 0.04, 0.016), vec3(0.4, 0.085, 0.035), fbm(p * 8.0 + uSeed + 2.0));
+    float field = fbm(p * 3.6 + uSeed + 7.0);
+    float mesa = smoothstep(0.62, 0.64, field);
+    float cliff = smoothstep(0.58, 0.62, field) * (1.0 - mesa);
+    vec3 sand = mix(vec3(0.55, 0.16, 0.12), vec3(0.72, 0.27, 0.2), fbm(p * 14.0 + uSeed));
+    vec3 col = mix(rock, sand, mesa);
+    col = mix(col, vec3(0.09, 0.016, 0.01), cliff * 0.85);
+    col *= 1.0 - crack * 0.55 * (1.0 - mesa);
+    vec2 b = cells(p * 26.0 + uSeed + 5.0);
+    col = mix(col, vec3(0.025, 0.014, 0.012), (1.0 - smoothstep(0.08, 0.14, b.x)) * 0.85 * (1.0 - mesa));
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    float edge = pow(rimOf(vNormal, vView), 2.4);
+    gl_FragColor = vec4((col * (0.2 + light) + vec3(0.3, 0.52, 0.95) * edge * 0.6) * uDim, 1.0);
+  }
+`;
+
+/**
+ * Gangalor: a jungle canopy in deep greens, yellow and orange flowers, and mud pools that shine violet like oil, more where
+ * they are seen at a slant. The pools give off their own violet light, brightest on the night side.
+ */
+const glowingMud = /* glsl */ `
+  ${cells}
+  ${spin}
+  void main() {
+    vec3 p = spinY(normalize(vPos), uTime * 0.01);
+    float canopy = fbm(p * 6.0 + uSeed);
+    float fine = fbm(p * 22.0 + uSeed * 1.7);
+    vec3 leaf = mix(vec3(0.035, 0.15, 0.04), uColor * 0.4, 0.25);
+    vec3 col = mix(vec3(0.01, 0.045, 0.016), leaf, smoothstep(0.3, 0.75, canopy * 0.7 + fine * 0.3));
+    vec2 f = cells(p * 18.0 + uSeed + 3.0);
+    float flower = (1.0 - smoothstep(0.12, 0.3, f.x)) * smoothstep(0.55, 0.62, fbm(p * 7.0 + uSeed + 6.0));
+    vec3 bloom = mix(vec3(1.0, 0.55, 0.03), vec3(1.0, 0.22, 0.02), fbm(p * 30.0 + uSeed));
+    col = mix(col, bloom * 0.7, flower * 0.8);
+    float field = fbm(p * 3.0 + uSeed + 11.0);
+    float pool = smoothstep(0.6, 0.63, field);
+    float swirl = fbm(p * 12.0 + vec3(uTime * 0.05, 0.0, -uTime * 0.04) + uSeed);
+    vec3 oil = 0.5 + 0.5 * cos(6.2832 * (swirl * 1.4 + vec3(0.0, 0.33, 0.67)));
+    float slant = rimOf(vNormal, vView);
+    vec3 slick = mix(vec3(0.13, 0.015, 0.26), oil * vec3(0.6, 0.22, 0.9), 0.3 + 0.45 * slant);
+    col = mix(col, mix(vec3(0.02, 0.01, 0.015), slick, 0.8), pool);
+    float light = clamp(dot(vNormal, sunDir()), 0.0, 1.0);
+    vec3 lit = col * (0.2 + light);
+    float dark = 1.0 - smoothstep(0.0, 0.4, light);
+    lit += (vec3(0.5, 0.05, 1.0) + oil * vec3(0.4, 0.15, 0.5)) * pool * (0.3 + 0.8 * dark) * (0.75 + 0.25 * sin(uTime * 1.3 + swirl * 9.0));
+    float edge = pow(rimOf(vNormal, vView), 2.6);
+    gl_FragColor = vec4((lit + uColor * edge * 0.5) * uDim, 1.0);
+  }
+`;
+
 const LOOKS = {
   // The Beyonder's paradise: continents, shallow seas and clouds, all in its own color. He speeds up time there,
   // so its days pass in seconds: the ground spins by under the light and the clouds race over it.
@@ -528,6 +585,10 @@ const LOOKS = {
   'temple-ruins': chalkDesert,
   // Xandar: its garden world, ringed by the Nova Corps' Starblasters (the ring is in Worlds.tsx).
   'nova-fleet': gardenWorld,
+  // The planet of the Grunds: its red desert of rock and sandstone mesas.
+  'red-desert': redDesert,
+  // Gangalor: its jungle with the mud pools alight in violet (its glow is in Worlds.tsx).
+  'glowing-mud': glowingMud,
 } as const satisfies Record<PlanetStyle, string>;
 
 /** Asgard's golden towers and Heimdall's observatory: brighter toward their tips (a cone's and a dome's uv.y is 1 there). */
